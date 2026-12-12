@@ -850,4 +850,11 @@ window.AIDODO_I18N.en = {
   "내 계정": "My account",
   "통합 회원 · 접수 내역": "One account · my requests",
   "AIDODO 통합 회원 · 내 계정": "AIDODO one account · my account",
+  "주식회사 케이알시스 (KRSYS Inc.) · 대표이사 이영도": "KRSYS Inc. · CEO Youngdo Lee",
+  "사업자등록번호 214-87-82859 · 통신판매업신고 제2014-경기광명-0064호": "Business registration no. 214-87-82859 · E-commerce registration 제2014-경기광명-0064호",
+  "경기도 광명시 하안로 60, B동 1008호 (소하동, 광명테크노파크)": "B-1008, 60 Haan-ro, Gwangmyeong-si, Gyeonggi-do, Korea (Soha-dong, Gwangmyeong Technopark)",
+  "대표전화 02-1544-7668 · 이메일 ydlee@krsys.net": "Tel +82-2-1544-7668 · ydlee@krsys.net",
+  "이용약관": "Terms of Service",
+  "개인정보처리방침": "Privacy Policy",
+  "사업자 정보": "Business information",
 };
