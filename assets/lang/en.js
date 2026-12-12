@@ -499,7 +499,7 @@ window.AIDODO_I18N.en = {
   "위 정보를 이 신청 건의 접수·회신 목적으로 AIDODO가 사용하는 데 동의합니다. 진단 외 목적으로 쓰지 않고, 요청하시면 파기합니다.": "I agree that AIDODO may use the information above to receive and answer this request. It is not used for anything other than the triage and is destroyed on request.",
   "으로 과금되고, 필요하면 1차 진단 문서·본계약으로 이어집니다. 일본·베트남 고객은 자기 나라 말로 묻습니다. 전문가는 최종 확정만 합니다.": ", then leads on to a triage document or a main contract when needed. Japanese and Vietnamese customers ask in their own language. The expert only approves.",
   "으로 별도 협의합니다.": " separately by agreement.",
-  "으로 요금이 쌓입니다.": " fees build up.",
+  "으로 요금이 쌓입니다.": " — fees build up that way.",
   "으로만 쓸 수 있고 외부 공개·재배포·재판매는 불가합니다.": " and may not be published, redistributed or resold.",
   "은 10초 100원 같은 초 단위 요금으로 정산합니다. 마켓 화면은 한국어·English·Tiếng Việt·日本語·中文 5개국어로 열립니다.": " are settled at a per-second rate such as KRW 100 per 10 seconds. The market opens in five languages.",
   "을 같이 적는 것이 핵심입니다.": " — written next to them is the point.",
