@@ -827,7 +827,7 @@
         </div>
 
         <div class="mkt-grid" id="mktGrid">
-          <article class="mkt-card is-live" data-cat="ax" data-name="작가 리노 Lino 이영도 AX 경영진단 진단서">
+          <article class="mkt-card is-live" data-static-slug="lino" data-cat="ax" data-name="작가 리노 Lino 이영도 AX 경영진단 진단서">
             <div class="mc-top"><span class="mc-ava">L</span><span class="mc-tag is-live">1호 실증 · 실제 판매</span></div>
             <h3>작가 리노(Lino) · 이영도</h3>
             <p class="mc-role">AX 경영진단 · 케이알시스 창업자·의장</p>
@@ -2903,6 +2903,11 @@
     .then(function (d) {
       if (!d || !d.ok || !d.experts || !d.experts.length) return;
       grid.insertAdjacentHTML("afterbegin", d.experts.map(cardHTML).join(""));
+      // 같은 전문가가 정적 예시 카드로도 있으면 실카드만 남긴다(중복 방지).
+      d.experts.forEach(function (e) {
+        var dup = grid.querySelector('.mkt-card[data-static-slug="' + e.slug + '"]');
+        if (dup) dup.remove();
+      });
       if (window.AIDODO_MARKET_REFRESH) window.AIDODO_MARKET_REFRESH();
       var n = d.experts.length;
       var flag = document.querySelector(".mkt-flag");
@@ -3081,7 +3086,7 @@
 
   function summaryLine(s) {
     var unit = s.unitLabel || "";
-    var line = "상담 종료 · 경과 " + fmtClock(s.elapsedSeconds || 0) + " · " + (s.units || 0) + unit + " × " + money(s.unitPrice || 0, s.currency) + " = " + money(s.grossAmount || 0, s.currency);
+    var line = "상담 종료 · 경과 " + fmtClock(s.elapsedSeconds || 0) + " · " + (s.units || 0) + " " + unit + " × " + money(s.unitPrice || 0, s.currency) + " = " + money(s.grossAmount || 0, s.currency);
     if (s.billingStatus === "recorded") line += "\n정산 원장 기록 완료 · 수수료 " + money(s.feeAmount || 0, s.currency) + " 제외 수취인 몫 " + money(s.netAmount || 0, s.currency);
     else if (s.billingStatus === "skipped") line += "\n정산 기록 없음 (" + (s.billingNote === "free_consultation" ? "무료 상담" : s.billingNote === "expert_member_unlinked" ? "수취인 미연결" : s.billingNote || "사유 있음") + ")";
     else if (s.billingStatus === "failed") line += "\n정산 기록 실패 — 관리자 확인이 필요합니다.";
