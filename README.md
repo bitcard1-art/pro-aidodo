@@ -1,9 +1,9 @@
 # pro-aidodo — pro.aidodo.kr
 
-PANC 전문가 마켓 · 고액 패키지 신청 페이지의 독립 배포본입니다.
-원본은 `aidodo.kr/pro/`(운영 저장소 `aidodo-deploy`)이며, 이 저장소는 `https://pro.aidodo.kr/` 단독 배포용으로 경로·canonical만 조정했습니다.
+「PANC AI 분신 마켓」 마켓 퍼스트 사이트입니다. 첫 화면은 숨고·크몽형 마켓(검색 + 분야 아이콘 탭 + AI 분신 카드 그리드)이고, 카드마다 상담 과금 방식(시간 단위 10분당 / 건당)과 검증 배지가 붙습니다. 전문가가 노하우를 올리면 고객 AI 비서와 PANC 분신이 사전 조율하고, 전문가는 최종 확정만 합니다. 40·80·150만 원 리노 패키지 신청서·조건·FAQ는 메뉴 뒤에 있습니다. 폰 홈 화면 앱(PWA)으로 설치할 수 있습니다.
 
 - 라이브: https://pro.aidodo.kr/
 - 배포: GitHub Pages (branch `main`, root `/`), 커스텀 도메인 `pro.aidodo.kr`, HTTPS 강제
-- 구성: `index.html`, `assets/`(site.css·견본 PDF·OG 이미지), `video/`(2분 37초 맛보기), `CNAME`, `robots.txt`, `sitemap.xml`, `llms.txt`
+- 구성: `index.html`, `assets/`(site.css·견본 PDF·OG 이미지·icons/), `video/`(2분 37초 맛보기), `manifest.webmanifest`, `sw.js`, `CNAME`, `robots.txt`, `sitemap.xml`, `llms.txt`
+- 화면: `#market`(AI 분신 마켓, 기본) · `#money`(어떻게 돈이 되나?) · `#packages`(리노 패키지 신청)
 - 문의: bitcard1@gmail.com · KRSYS Inc. / 이영도(Lino)

@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>고액 패키지 신청 · 40만·80만 원 심화·런치, 150만 원 경영진 특강 | AIDODO 리노</title>
-<meta name="description" content="aidodo.kr 2단계 상품 신청서. 40만 원 비동기 AX 심화 리포트, 80만 원 AI 리노 런치 패키지(워크숍 90분·실행 키트 3종·서면 보정 2회), 150만 원 경영진 60분 라이브 특강(정가 200만 원·런칭 2건). 신청서를 남기면 AI 리노가 범위·일정·세금계산서 정보를 회신으로 확정합니다. 이 화면에서는 결제하지 않습니다.">
+<title>AI 분신 마켓 · 비서끼리 조율, 상담 시간만큼 수익 | AIDODO PRO</title>
+<meta name="description" content="전문가의 노하우가 PANC AI 분신이 되어 24시간 상담·사전 조율하고, 상담한 시간만큼(10분 단위) 또는 건당으로 수익이 쌓이는 마켓. 자격·면허·경력 검증 후 게시. 1호 실증 작가 리노($149). 40·80·150만 원 패키지 신청은 메뉴에서.">
 <meta name="author" content="이영도(Lino)">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://pro.aidodo.kr/">
@@ -12,76 +12,380 @@
 <link rel="alternate" hreflang="x-default" href="https://pro.aidodo.kr/">
 <link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt (AI용 사이트 안내)">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="AIDODO · 실전 AX 컨설팅">
+<meta property="og:site_name" content="AIDODO PRO · AI 분신 마켓">
 <meta property="og:locale" content="ko_KR">
-<meta property="og:title" content="고액 패키지 신청 · 40만·80만 원 심화·런치, 150만 원 경영진 특강">
-<meta property="og:description" content="2단계 상품을 신청서 한 장으로 접수합니다. 40만 원 비동기 심화 리포트, 80만 원 AI 리노 런치 패키지(90분), 150만 원 경영진 60분 라이브 특강. 부가세 별도·세금계산서 발행·선금 50%.">
+<meta property="og:title" content="AI 분신 마켓 · 비서끼리 조율, 상담 시간만큼 수익">
+<meta property="og:description" content="고객의 AI 비서가 내 PANC 분신과 24시간 상담·사전 조율. 상담 10분 단위 또는 건당으로 과금, 나는 최종 확정만. 자격·면허 검증 후 게시.">
 <meta property="og:url" content="https://pro.aidodo.kr/">
 <meta property="og:image" content="https://pro.aidodo.kr/assets/og-aidodo.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="고액 패키지 신청 · AIDODO 리노">
-<meta name="twitter:description" content="40만 원 심화 리포트 · 80만 원 런치 패키지(90분) · 150만 원 경영진 60분 특강. 신청서 접수 후 범위·일정·세금계산서 정보를 회신으로 확정합니다.">
+<meta name="twitter:title" content="AI 분신 마켓 · 비서끼리 조율 · AIDODO PRO">
+<meta name="twitter:description" content="노하우만 올리면 비서끼리 조율해 수익이 쌓입니다. 상담 10분 단위·건당 과금, 자격·면허 검증.">
 <meta name="twitter:image" content="https://pro.aidodo.kr/assets/og-aidodo.jpg">
 <meta name="theme-color" content="#0F172A">
+<!-- PWA -->
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/icons/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="AIDODO PRO">
+<meta name="application-name" content="AIDODO PRO">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/site.css?v=20261212c">
+<link rel="stylesheet" href="assets/site.css?v=20261212d">
 <style>
-  /* ---------- /pro/ 전용 ---------- */
-  /* ---------- 실행 연결 (AIDODO 6대 플랫폼 · 케이알시스) ---------- */
-  .run-links{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:36px;}
-  .run-link{display:flex;flex-direction:column;gap:6px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px 22px;text-decoration:none;box-shadow:var(--shadow-sm);transition:border-color .16s ease,transform .16s ease;}
-  .run-link:hover{border-color:#C9D4E2;transform:translateY(-2px);}
-  .run-link .rl-k{font-size:10.5px;font-weight:800;letter-spacing:.11em;text-transform:uppercase;color:var(--gold);}
-  .run-link b{font-size:15.5px;font-weight:750;letter-spacing:-.025em;color:var(--navy);line-height:1.42;}
-  .run-link span{font-size:13px;line-height:1.68;color:var(--muted);}
-  .run-link em{margin-top:auto;padding-top:8px;font-style:normal;font-size:12px;font-weight:700;color:var(--accent);}
-  .run-ent{margin-top:18px;background:var(--navy);border-radius:14px;padding:26px 26px 22px;color:#fff;}
-  .run-ent .re-k{font-size:10.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#D8B689;}
-  .run-ent h3{margin:10px 0 0;font-size:clamp(18px,2vw,22px);font-weight:800;letter-spacing:-.035em;color:#fff;line-height:1.42;}
-  .run-ent p{margin:10px 0 0;font-size:13.5px;line-height:1.75;color:#C3CEDE;}
-  .run-ent p b{color:#fff;}
-  .run-ent a{color:#E3C89E;text-decoration:none;}
-  .run-ent a:hover{text-decoration:underline;}
-  @media (max-width:760px){.run-links{grid-template-columns:1fr;gap:12px;}.run-ent{padding:22px 20px 20px;}}
-
-  .hero--pro .hero-grid{padding-bottom:72px;}
-  .hero--pro h1{font-size:clamp(30px,3.55vw,48px);word-break:keep-all;}
-  .hero--pro .hero-lead,.hero--pro .hero-cred,.prod h3,.flow-step h3,.apply-side h2,.form-head h3,.section h2,.prod li,.notice p,.section-lead,.flow-step p,.apply-facts li,.prod-note,.tnote,.form-head p,.consent,.field .hint,.result p,.prod .prod-price small{word-break:keep-all;}
-
-  /* hero 요약 카드 */
-  .pro-card{
-    background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.16);
-    border-radius:16px;padding:24px 24px 22px;backdrop-filter:blur(6px);
-    box-shadow:0 30px 60px -34px rgba(0,0,0,.7);
+  /* ---------- 보기 전환 (한 화면에 한 뷰) ---------- */
+  .view[hidden]{display:none !important;}
+  .nav-links a[aria-current="page"]{background:var(--soft-2);color:var(--navy);font-weight:700;}
+  .nav-install{
+    display:inline-flex;align-items:center;gap:6px;flex:0 0 auto;white-space:nowrap;
+    appearance:none;cursor:pointer;font-family:inherit;font-size:12.5px;font-weight:750;line-height:1;
+    color:#0B1220;background:#F0D9BC;border:1px solid #E0C29A;border-radius:999px;padding:9px 13px;
+    box-shadow:var(--shadow-sm);transition:background .15s ease,transform .12s ease;
   }
-  .pc-k{font-size:11px;font-weight:750;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);}
-  .pc-list{margin:14px 0 0;display:grid;gap:0;}
-  .pc-list li{
-    display:grid;grid-template-columns:104px 1fr;gap:14px;align-items:baseline;
-    padding:13px 0;border-bottom:1px solid rgba(255,255,255,.1);
-  }
-  .pc-list li:first-child{padding-top:4px;}
-  .pc-list b{font-size:19px;font-weight:800;letter-spacing:-0.03em;color:#fff;font-variant-numeric:tabular-nums;white-space:nowrap;}
-  .pc-list span{font-size:13.5px;color:#C6D0DE;line-height:1.55;}
-  .pc-list em{display:block;font-style:normal;margin-top:3px;font-size:11.5px;color:#93A2B6;}
-  .pc-foot{margin:16px 0 18px;font-size:12px;line-height:1.7;color:#9CAABC;}
-  .pc-foot p{margin:0;}
-  .pc-note{margin:11px 0 0;font-size:11.5px;line-height:1.6;color:#8C9AAE;text-align:center;}
+  .nav-install:hover{background:#EACDA6;}
+  .nav-install:active{transform:translateY(1px);}
+  .nav-install svg{width:13px;height:13px;flex:0 0 auto;}
+  .nav-install[hidden]{display:none;}
+  @media (max-width:1000px){.nav-install{margin-left:auto;}}
+  @media (max-width:420px){.nav-install span{display:none;} .nav-install{padding:9px 10px;}}
 
-  /* ---------- 상품 3종 ---------- */
-  .prod-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:44px;align-items:stretch;}
-  .prod{
-    position:relative;display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);
-    border-radius:16px;padding:28px 24px 24px;box-shadow:var(--shadow-sm);
+  /* ---------- 마켓 히어로 (숨고·크몽형) ---------- */
+  .mkt-hero{background:linear-gradient(180deg,#F7F9FC 0%,#FFFFFF 100%);border-bottom:1px solid var(--line-2);padding:26px 0 18px;}
+  .mkt-hero .container{display:grid;grid-template-columns:1.04fr .96fr;gap:20px 44px;align-items:center;}
+  .mkt-hero .mh-copy{min-width:0;}
+  .mkt-hero .mh-side{min-width:0;padding-top:6px;}
+  .mkt-hero .mh-side .mkt-search{max-width:none;margin-top:0;}
+  @media (max-width:980px){
+    .mkt-hero .container{display:block;}
+    .mkt-hero .mh-side{padding-top:0;}
+    .mkt-hero .mh-side .mkt-search{margin-top:13px;}
   }
+  .mkt-hero h1{margin:9px 0 0;font-size:clamp(24px,2.75vw,36px);font-weight:800;letter-spacing:-.042em;line-height:1.24;color:var(--navy);word-break:keep-all;}
+  .mkt-hero h1 em{font-style:normal;background:linear-gradient(180deg,transparent 62%, rgba(176,131,68,.28) 62%);padding-bottom:2px;}
+  .mkt-hero .mh-kicker{display:inline-flex;align-items:center;gap:8px;margin:0;font-size:11.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);}
+  .mkt-hero .mh-kicker::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gold);}
+  .mkt-hero .mh-lead{margin:10px 0 0;font-size:15px;line-height:1.68;color:var(--muted);max-width:46em;word-break:keep-all;}
+  .mkt-hero .mh-lead b{color:var(--navy);font-weight:700;}
+  .mkt-search{display:flex;gap:8px;margin-top:16px;max-width:720px;}
+  .mkt-search .ms-field{position:relative;flex:1 1 auto;min-width:0;}
+  .mkt-search .ms-field svg{position:absolute;left:15px;top:50%;transform:translateY(-50%);width:18px;height:18px;color:var(--muted-2);pointer-events:none;}
+  .mkt-search input{
+    width:100%;font-family:inherit;font-size:15px;color:var(--ink);background:#fff;border:1.5px solid var(--navy);
+    border-radius:12px;padding:14px 15px 14px 44px;box-shadow:0 8px 20px -16px rgba(15,23,42,.5);
+  }
+  .mkt-search input::placeholder{color:#93A1B2;}
+  .mkt-search input:focus{outline:none;box-shadow:0 0 0 3px rgba(15,23,42,.1);}
+  .mkt-search .btn{padding:0 22px;border-radius:12px;flex:0 0 auto;}
+  .mh-pop{margin:10px 0 0;display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:12px;color:var(--muted-2);}
+  .mh-pop b{font-weight:700;color:var(--muted);}
+  .mh-pop button{appearance:none;cursor:pointer;font-family:inherit;font-size:11.5px;font-weight:650;color:var(--slate);background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 10px;}
+  .mh-pop button:hover{border-color:#B9C5D4;color:var(--navy);}
+
+  /* 카테고리 아이콘 탭 */
+  .cat-tabs{display:flex;gap:6px;margin:0;padding:10px 0 2px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;}
+  .cat-tabs::-webkit-scrollbar{display:none;}
+  .cat-tab{
+    appearance:none;cursor:pointer;font-family:inherit;flex:0 0 auto;display:flex;flex-direction:column;align-items:center;gap:7px;
+    min-width:86px;padding:12px 10px 10px;border:1px solid transparent;border-radius:14px;background:transparent;
+    font-size:12px;font-weight:650;color:var(--muted);transition:background .15s,border-color .15s,color .15s;
+  }
+  .cat-tab:hover{background:var(--soft);color:var(--navy);}
+  .cat-tab .cat-ico{display:flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:14px;background:#F1F5FA;border:1px solid #E4EBF3;color:var(--navy);transition:background .15s,border-color .15s,color .15s;}
+  .cat-tab .cat-ico svg{width:21px;height:21px;}
+  .cat-tab[aria-pressed="true"]{background:#fff;border-color:var(--navy);color:var(--navy);font-weight:750;box-shadow:var(--shadow-sm);}
+  .cat-tab[aria-pressed="true"] .cat-ico{background:var(--navy);border-color:var(--navy);color:#fff;}
+  .cat-tab:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+  @media (max-width:720px){.cat-tabs{margin:0 -20px;padding:10px 20px 4px;} .cat-tab{min-width:68px;font-size:11px;padding:9px 7px 8px;gap:5px;} .cat-tab .cat-ico{width:34px;height:34px;border-radius:11px;} .cat-tab .cat-ico svg{width:18px;height:18px;}}
+
+  /* 비서끼리 조율 흐름 */
+  .flow-strip{background:var(--navy);color:#fff;border-radius:16px;padding:16px 18px 14px;margin:12px 0 0;box-shadow:0 24px 50px -34px rgba(15,23,42,.6);}
+  .fs-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;}
+  .fs-k{margin:0;display:inline-flex;align-items:center;gap:8px;font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#D8B689;}
+  .fs-k::before{content:"";width:7px;height:7px;border-radius:2px;background:#D8B689;}
+  .fs-note{margin:0 0 0 auto;font-size:10.5px;font-weight:650;color:#8C9AAE;}
+  .fs-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:14px 0 0;padding:0;list-style:none;}
+    .fs-steps li{position:relative;display:grid;grid-template-columns:auto 1fr;gap:2px 8px;align-items:center;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.13);border-radius:10px;padding:9px 11px;}
+  .fs-steps li .fs-n{grid-row:1 / span 2;}
+  .fs-steps li b{grid-column:2;}
+  .fs-steps li + li::before{content:"→";position:absolute;left:-9px;top:50%;transform:translateY(-50%);font-size:12px;color:#8C9AAE;}
+  .fs-n{display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:50%;background:#F0D9BC;color:#3F2610;font-size:10px;font-weight:800;line-height:1;}
+  .fs-steps b{display:block;margin-top:0;font-size:12.5px;font-weight:750;letter-spacing:-.02em;color:#fff;line-height:1.4;}
+  .fs-steps span.fs-d{display:block;grid-column:2;margin-top:1px;font-size:10.8px;line-height:1.45;color:#A9B6C9;}
+  .fs-foot{margin:11px 0 0;padding-top:10px;border-top:1px solid rgba(255,255,255,.12);font-size:11.5px;line-height:1.6;color:#A9B6C9;}
+  .fs-foot b{color:#E8EDF5;font-weight:650;}
+  @media (max-width:900px){.fs-steps{grid-template-columns:1fr 1fr;} .fs-steps li:nth-child(3)::before{display:none;}}
+  @media (max-width:720px){.fs-steps{grid-template-columns:1fr 1fr;gap:8px;} .fs-steps li{padding:9px 10px;} .fs-steps li + li::before{display:none;} .fs-steps span.fs-d{display:none;} .fs-steps b{margin-top:5px;font-size:11.5px;} .fs-note{display:none;} .fs-k{font-size:10px;} .flow-strip{padding:14px 14px 12px;border-radius:12px;}}
+
+  /* 결과 헤더 */
+  .mkt-res{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin:20px 0 0;}
+  .mkt-res h2{margin:0;font-size:19px;font-weight:800;letter-spacing:-.03em;color:var(--navy);}
+  .mkt-res p{margin:0;font-size:12px;color:var(--muted-2);}
+  .mkt-res .mkt-flag{margin-left:auto;}
+
+  /* ---------- 히어로 (짧게) ---------- */
+  .mhero{
+    position:relative;color:#fff;overflow:hidden;
+    background:
+      radial-gradient(900px 420px at 88% -20%, rgba(64,96,158,.55) 0%, rgba(15,23,42,0) 62%),
+      radial-gradient(640px 360px at 2% 110%, rgba(176,131,68,.16) 0%, rgba(15,23,42,0) 60%),
+      linear-gradient(168deg,#0F172A 0%, #101B31 55%, #0C1424 100%);
+    padding:44px 0 34px;
+  }
+  .mhero::after{
+    content:"";position:absolute;inset:0;pointer-events:none;
+    background-image:linear-gradient(rgba(255,255,255,.03) 1px, transparent 1px),
+                     linear-gradient(90deg, rgba(255,255,255,.03) 1px, transparent 1px);
+    background-size:72px 72px;
+    mask-image:radial-gradient(680px 380px at 20% 20%, #000 0%, transparent 78%);
+    -webkit-mask-image:radial-gradient(680px 380px at 20% 20%, #000 0%, transparent 78%);
+  }
+  .mhero .container{position:relative;z-index:1;}
+  .mhero h1{
+    margin:14px 0 0;font-size:clamp(28px,3.3vw,42px);font-weight:800;letter-spacing:-.042em;line-height:1.24;
+    word-break:keep-all;
+  }
+  .mhero h1 em{font-style:normal;background:linear-gradient(180deg,transparent 62%, rgba(176,131,68,.30) 62%);padding-bottom:2px;}
+  .mhero-lead{margin:15px 0 0;font-size:16px;line-height:1.72;color:#C6D0DE;max-width:40em;word-break:keep-all;}
+  .mhero-lead strong{color:#fff;font-weight:650;}
+  .mstats{
+    margin:26px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;
+    border-top:1px solid rgba(255,255,255,.13);padding-top:16px;max-width:660px;
+  }
+  .mstats li{padding-right:16px;}
+  .mstats b{display:block;font-size:20px;font-weight:800;letter-spacing:-.03em;color:#fff;line-height:1.2;font-variant-numeric:tabular-nums;}
+  .mstats span{display:block;margin-top:4px;font-size:12px;color:#93A2B6;line-height:1.5;}
+  @media (max-width:720px){
+    /* 모바일: 마켓 카드가 먼저, 조율 흐름 설명은 카드 뒤에 */
+    .mkt-section .container{display:flex;flex-direction:column;}
+    .mkt-section .cat-tabs{order:1;}
+    .mkt-section .mkt-res{order:2;}
+    .mkt-section #mktGrid{order:3;}
+    .mkt-section #mktEmpty{order:4;}
+    .mkt-section .flow-strip{order:5;}
+    .mkt-section .mkt-honest{order:6;}
+    .mkt-section .flow-strip{margin-top:18px;}
+    .mkt-hero{padding:20px 0 14px;}
+    .mkt-hero h1{font-size:clamp(23px,6.9vw,29px);line-height:1.26;}
+    .mkt-hero .mh-lead{font-size:13.8px;margin-top:9px;}
+    .mkt-search{margin-top:13px;gap:6px;}
+    .mkt-search input{padding:12px 12px 12px 40px;font-size:14px;border-radius:11px;}
+    .mkt-search .ms-field svg{left:13px;width:16px;height:16px;}
+    .mkt-search .btn{padding:0 16px;font-size:14px;border-radius:11px;}
+    .mh-pop{font-size:11px;gap:5px;}
+    .mh-pop button{font-size:10.8px;padding:4px 9px;}
+    .mkt-res{margin-top:14px;}
+    .mkt-res h2{font-size:17px;}
+    .mkt-res .mkt-flag{display:none;}
+    .mhero{padding:34px 0 26px;}
+    .mhero h1{font-size:clamp(25px,7.4vw,32px);}
+    .mhero-lead{font-size:14.8px;margin-top:12px;}
+    .mstats{margin-top:20px;padding-top:13px;}
+    .mstats b{font-size:17px;}
+    .mstats span{font-size:11px;}
+  }
+
+  /* ---------- 마켓 ---------- */
+  .mkt-top{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px 24px;}
+  .mkt-top h2{margin:8px 0 0;font-size:clamp(22px,2.5vw,30px);font-weight:800;letter-spacing:-.038em;line-height:1.3;}
+  .mkt-flag{
+    display:inline-flex;align-items:center;gap:8px;margin:0;padding:7px 12px;border:1px solid #E7D6C1;background:#FBF7F1;
+    border-radius:999px;font-size:11.5px;font-weight:700;color:#8A5B12;line-height:1.4;white-space:nowrap;
+  }
+  .mkt-flag::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gold);flex:0 0 auto;}
+  .mkt-section{padding:22px 0 0;}
+  .mkt-section .mkt-cats{margin-top:18px;}
+  .mkt-section .mkt-grid{margin-top:16px;}
+
+  .mkt-card .mc-d{font-size:12.8px;}
+  .mc-tag.is-live{background:#E8EFFB;color:#1E40AF;}
+  .mc-store{display:flex;flex-wrap:wrap;gap:5px;margin-top:10px;}
+  .mc-store span{font-size:10px;font-weight:700;color:var(--muted-2);border:1px solid var(--line);border-radius:5px;padding:2px 6px;background:#FBFCFE;}
+  .mkt-card.is-live .mc-store span{border-color:#DCE6F3;background:#F4F8FE;color:#3A5A8C;}
+
+  /* ---------- 마켓 카드 (숨고·크몽형) ---------- */
+  .mkt-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px;}
+  .mkt-card{
+    display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:16px;
+    padding:20px 20px 18px;box-shadow:var(--shadow-sm);
+    transition:transform .16s ease,box-shadow .16s ease,border-color .16s ease;
+  }
+  .mkt-card:hover{transform:translateY(-2px);box-shadow:0 18px 38px -26px rgba(15,23,42,.35);border-color:#D5DEE9;}
+  .mkt-card.is-live{border:1.5px solid var(--navy);box-shadow:0 24px 48px -30px rgba(15,23,42,.45);}
+  .mkt-card[hidden]{display:none;}
+  .mc-top{display:flex;align-items:center;gap:10px;}
+  .mc-ava{width:42px;height:42px;border-radius:13px;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:800;flex:0 0 auto;}
+  .mkt-card:not(.is-live) .mc-ava{background:#F1F5FA;color:var(--navy);border:1px solid #E2E9F2;}
+  .mc-tag{margin-left:auto;font-size:10px;font-weight:800;letter-spacing:.06em;border-radius:999px;padding:4px 9px;background:#F3EADF;color:#8A5B12;white-space:nowrap;}
+  .mc-tag.is-live{background:#E8EFFB;color:#1E40AF;}
+  .mkt-card h3{margin:13px 0 0;font-size:16px;font-weight:750;letter-spacing:-.03em;color:var(--navy);line-height:1.4;word-break:keep-all;}
+  .mkt-card .mc-role{margin:4px 0 0;font-size:12px;font-weight:700;color:var(--gold);}
+  .mkt-card .mc-d{margin:9px 0 0;font-size:12.8px;line-height:1.62;color:var(--muted);word-break:keep-all;}
+  .mc-out{margin:10px 0 0;font-size:11.5px;line-height:1.55;color:var(--muted);padding:8px 10px;background:#F8FAFD;border:1px solid var(--line-2);border-radius:8px;word-break:keep-all;}
+  .mc-out b{display:block;font-size:9.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--muted-2);margin-bottom:2px;}
+  .mc-bill{display:flex;align-items:center;gap:7px;margin-top:10px;font-size:11.5px;font-weight:650;color:var(--slate);line-height:1.45;}
+  .mc-bill-tag{font-size:9.5px;font-weight:800;letter-spacing:.06em;padding:3px 7px;border-radius:5px;white-space:nowrap;flex:0 0 auto;}
+  .mc-bill-tag.is-time{background:#E9F7F4;border:1px solid #B9E6DD;color:#0B6157;}
+  .mc-bill-tag.is-case{background:#EEF2FB;border:1px solid #D6E0F2;color:#28457A;}
+  .mc-price{margin:10px 0 0;font-size:20px;font-weight:800;letter-spacing:-.03em;color:var(--navy);font-variant-numeric:tabular-nums;line-height:1.3;}
+  .mc-price small{display:block;margin-top:3px;font-size:11.5px;font-weight:600;color:var(--muted-2);letter-spacing:0;line-height:1.5;}
+  .mc-badges{margin:11px 0 0;display:flex;flex-wrap:wrap;gap:5px;}
+  .mc-badges span{font-size:10px;font-weight:700;padding:3px 7px;border-radius:5px;background:#F5F8FB;border:1px solid var(--line);color:var(--slate);}
+  .mc-badges .is-trace{background:#E9F7F4;border-color:#B9E6DD;color:#0B6157;}
+  .mc-foot{margin:auto 0 0;padding-top:14px;}
+  .mc-foot .btn{width:100%;}
+  .mc-verify{display:flex;align-items:flex-start;gap:6px;margin-top:9px;padding:7px 9px;border-radius:8px;font-size:10.5px;font-weight:700;line-height:1.45;word-break:keep-all;}
+  .mc-verify svg{width:13px;height:13px;flex:0 0 auto;margin-top:1px;}
+  .mc-verify.is-real{background:#E9F7F4;border:1px solid #B9E6DD;color:#0B6157;}
+  .mc-verify.is-example{background:#FBF7F1;border:1px solid #E7D6C1;color:#8A5B12;}
+  .verify-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:20px;}
+  .verify-step{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 16px 14px;box-shadow:var(--shadow-sm);}
+  .verify-step .vs-k{display:inline-flex;align-items:center;gap:6px;font-size:9.5px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:var(--gold);}
+  .verify-step h4{margin:7px 0 0;font-size:14px;font-weight:750;letter-spacing:-.02em;color:var(--navy);line-height:1.45;word-break:keep-all;}
+  .verify-step p{margin:6px 0 0;font-size:12px;line-height:1.62;color:var(--muted);word-break:keep-all;}
+  @media (max-width:900px){.verify-steps{grid-template-columns:1fr;}}
+  .mc-wait{display:block;text-align:center;font-size:11.5px;color:var(--muted-2);padding:10px 0;border:1px dashed var(--line);border-radius:9px;}
+  .mkt-honest{margin:18px 0 0;font-size:12.3px;line-height:1.72;color:var(--muted-2);}
+  .mkt-honest b{color:var(--slate);}
+  .mkt-cmp{margin-top:26px;}
+  .mkt-cmp table.cmp{min-width:720px;}
+
+  /* 입점 3단계 (돈이 되나 뷰) */
+  .mkt-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:30px 0 0;padding:0;list-style:none;}
+  .mkt-step{background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:22px 20px 20px;}
+  .mkt-step .ms-n{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:#F0D9BC;color:#3F2610;font-size:12px;font-weight:800;}
+  .mkt-step h3{margin:13px 0 0;font-size:16px;font-weight:750;letter-spacing:-.025em;color:#fff;line-height:1.42;word-break:keep-all;}
+  .mkt-step p{margin:9px 0 0;font-size:12.8px;line-height:1.7;color:#A9B6C9;word-break:keep-all;}
+  .mkt-step p b{color:#E8EDF5;font-weight:650;}
+  .mkt-step a{color:#E3C89E;}
+  .mkt-flow-note{margin:18px 0 0;font-size:12.3px;line-height:1.72;color:#9FB0C6;}
+  .mkt-flow-note b{color:#D8C7AC;}
+  @media (max-width:1080px){.mkt-steps{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;}}
+  @media (max-width:620px){.mkt-steps{grid-template-columns:1fr;}}
+
+  /* 과금 방식 선택 (미리보기 폼) */
+  .bill-choice{display:grid;grid-template-columns:1fr 1fr;gap:8px;}
+  .bill-choice label{display:flex;align-items:flex-start;gap:9px;border:1px solid #D5DDE7;border-radius:10px;padding:10px 11px;cursor:pointer;transition:border-color .15s,background .15s,box-shadow .15s;background:#fff;}
+  .bill-choice label:hover{border-color:#B9C5D4;}
+  .bill-choice input{margin:3px 0 0;accent-color:var(--navy);width:15px;height:15px;flex:0 0 auto;}
+  .bill-choice b{display:block;font-size:12.5px;font-weight:750;color:var(--navy);line-height:1.35;}
+  .bill-choice small{display:block;margin-top:2px;font-size:10.8px;line-height:1.4;color:var(--muted-2);}
+  .bill-choice label:has(input:checked){border-color:var(--navy);background:#F7F9FC;box-shadow:inset 0 0 0 1px var(--navy);}
+  .mp-bill{display:flex;align-items:center;gap:7px;margin-top:12px;font-size:11.5px;font-weight:650;color:#DCE4EF;}
+
+  /* ---------- 조율 데모 모달 ---------- */
+  .demo-sheet{position:fixed;inset:0;z-index:210;display:flex;align-items:flex-end;justify-content:center;background:rgba(6,10,20,.58);padding:0;}
+  .demo-sheet[hidden]{display:none;}
+  .demo-box{width:100%;max-width:560px;max-height:92vh;overflow:auto;background:#fff;border-radius:18px 18px 0 0;padding:20px 20px calc(20px + env(safe-area-inset-bottom));box-shadow:0 -30px 60px -30px rgba(0,0,0,.5);}
+  .demo-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;}
+  .demo-k{display:inline-flex;align-items:center;gap:7px;margin:0;font-size:10px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);}
+  .demo-k::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gold);animation:pulse 1.6s ease-in-out infinite;}
+  @keyframes pulse{0%,100%{opacity:1;transform:scale(1);}50%{opacity:.45;transform:scale(.85);}}
+  .demo-head h3{margin:4px 0 0;flex:1 1 100%;font-size:16.5px;font-weight:800;letter-spacing:-.03em;color:var(--navy);line-height:1.4;word-break:keep-all;}
+  .demo-chat{margin:16px 0 0;display:grid;gap:9px;}
+  .dc{display:grid;grid-template-columns:34px 1fr;gap:9px;align-items:start;}
+  .dc .dc-av{display:flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:10px;font-size:11px;font-weight:800;background:#F1F5FA;border:1px solid #E2E9F2;color:var(--navy);}
+  .dc.is-me .dc-av{background:var(--navy);border-color:var(--navy);color:#fff;}
+  .dc .dc-body{background:#F5F8FB;border:1px solid var(--line-2);border-radius:3px 12px 12px 12px;padding:9px 11px;}
+  .dc.is-me .dc-body{background:#F7F9FC;border-color:#DCE6F3;}
+  .dc .dc-who{display:block;font-size:9.5px;font-weight:800;letter-spacing:.06em;color:var(--muted-2);text-transform:uppercase;margin-bottom:3px;}
+  .dc p{margin:0;font-size:12.5px;line-height:1.62;color:var(--slate);word-break:keep-all;}
+  .dc.is-me p{color:var(--navy);}
+  .demo-sum{margin:14px 0 0;display:grid;gap:6px;background:#FBF7F1;border:1px solid #E7D6C1;border-radius:10px;padding:12px 13px;}
+  .demo-sum div{display:flex;flex-wrap:wrap;gap:4px 10px;justify-content:space-between;font-size:12px;line-height:1.5;color:#6B5527;}
+  .demo-sum b{font-weight:800;color:#3F2610;}
+  .demo-foot{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;}
+  .demo-foot .btn{flex:1 1 160px;padding:12px 16px;font-size:14px;}
+  .demo-note{margin:10px 0 0;font-size:10.8px;line-height:1.6;color:var(--muted-2);}
+  @media (min-width:561px){.demo-sheet{align-items:center;padding:24px;} .demo-box{border-radius:18px;}}
+
+  /* 과금 예시 표 */
+  .rate-table{width:100%;border-collapse:collapse;font-size:13px;margin-top:16px;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+  .rate-table th,.rate-table td{padding:11px 14px;text-align:left;border-bottom:1px solid var(--line-2);}
+  .rate-table th{font-size:10.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted-2);background:#FBFCFE;}
+  .rate-table tr:last-child td{border-bottom:0;}
+  .rate-table td:first-child{font-weight:750;color:var(--navy);white-space:nowrap;}
+  .rate-table td{color:var(--slate);line-height:1.55;}
+
+  /* ---------- 나는 뭐만 하면 되지 ---------- */
+  .simple-lead{max-width:46em;}
+  .steps3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:30px 0 0;padding:0;list-style:none;counter-reset:s3;}
+  .steps3 li{
+    position:relative;background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px 22px 20px;
+    box-shadow:var(--shadow-sm);display:flex;flex-direction:column;
+  }
+  .steps3 .s3n{
+    display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;
+    background:var(--navy);color:#fff;font-size:12.5px;font-weight:800;line-height:1;
+  }
+  .steps3 h3{margin:12px 0 0;font-size:16px;font-weight:750;letter-spacing:-.028em;color:var(--navy);line-height:1.45;word-break:keep-all;}
+  .steps3 p{margin:8px 0 0;font-size:13px;line-height:1.68;color:var(--muted);word-break:keep-all;}
+  .steps3 em{
+    margin-top:12px;align-self:flex-start;font-style:normal;font-size:10.5px;font-weight:800;letter-spacing:.07em;
+    color:var(--gold);border:1px solid #E7D6C1;background:#FBF7F1;border-radius:5px;padding:3px 8px;
+  }
+  .steps3 li:last-child{border-color:var(--navy);box-shadow:0 20px 40px -30px rgba(15,23,42,.5);}
+
+  /* 분신 미리보기 */
+  .mk-wrap{display:grid;grid-template-columns:1.02fr .98fr;gap:24px;margin-top:26px;align-items:start;}
+  .mk-form{display:grid;grid-template-columns:1fr 1fr;gap:13px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px 22px 20px;box-shadow:var(--shadow-sm);}
+  .mk-form .field--full{grid-column:1/-1;}
+  .mk-form textarea{min-height:74px;}
+  .mk-actions{display:flex;flex-direction:column;gap:4px;align-items:stretch;}
+  .mk-reset{appearance:none;background:none;border:0;font:inherit;font-size:12px;font-weight:650;color:var(--muted);cursor:pointer;text-decoration:underline;text-underline-offset:3px;padding:6px 2px;text-align:center;}
+  .mk-reset:hover{color:var(--navy);}
+  .mk-hint{margin:0;font-size:11.5px;line-height:1.55;color:var(--muted-2);}
+  .mk-preview{position:relative;background:var(--navy);border-radius:18px;padding:24px 22px 20px;color:#fff;box-shadow:0 30px 60px -40px rgba(15,23,42,.85);min-height:300px;}
+  .mk-preview .mp-k{font-size:10.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#D8B689;}
+  .mk-empty{margin-top:14px;font-size:13px;line-height:1.7;color:#A9B6C9;}
+  .mk-empty b{color:#E8EDF5;}
+  .mp-top{display:flex;align-items:center;gap:12px;margin-top:16px;}
+  .mp-ava{width:44px;height:44px;border-radius:12px;background:#F0D9BC;color:#3F2610;display:flex;align-items:center;justify-content:center;font-size:16px;font-weight:800;flex:0 0 auto;}
+  .mp-name{font-size:16.5px;font-weight:800;letter-spacing:-.025em;color:#fff;line-height:1.35;word-break:keep-all;}
+  .mp-cat{margin-top:3px;font-size:11.5px;font-weight:700;color:#D8B689;}
+  .mp-state{margin-left:auto;font-size:10px;font-weight:800;letter-spacing:.06em;padding:4px 8px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);color:#E8EDF5;white-space:nowrap;}
+  .mp-know{margin:15px 0 0;font-size:13px;line-height:1.7;color:#C3CEDE;word-break:keep-all;}
+  .mp-price{margin:15px 0 0;padding-top:13px;border-top:1px solid rgba(255,255,255,.14);font-size:21px;font-weight:800;letter-spacing:-.03em;color:#fff;font-variant-numeric:tabular-nums;}
+  .mp-price small{display:block;margin-top:4px;font-size:11.5px;font-weight:600;color:#9FB0C6;}
+  .mp-badges{margin:13px 0 0;display:flex;flex-wrap:wrap;gap:6px;}
+  .mp-badges span{font-size:10.5px;font-weight:700;padding:4px 8px;border-radius:6px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);color:#DCE4EF;}
+  .mp-foot{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;}
+  .mp-foot .btn{flex:1 1 150px;}
+  .mp-note{margin:11px 0 0;font-size:10.8px;line-height:1.6;color:#8C9AAE;}
+  @media (max-width:1080px){
+    .mkt-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+    .mk-wrap{grid-template-columns:1fr;gap:18px;}
+    .steps3{grid-template-columns:1fr;gap:12px;}
+  }
+  @media (max-width:760px){
+    .mkt-grid{grid-template-columns:1fr;}
+    .mk-form{grid-template-columns:1fr;padding:18px 18px 16px;}
+    .mk-preview{padding:20px 18px 18px;border-radius:14px;}
+  }
+
+  /* ---------- 돈이 되나 ---------- */
+  .page-head{background:var(--navy);color:#fff;padding:46px 0 40px;}
+  .page-head h1{margin:14px 0 0;font-size:clamp(26px,3.1vw,38px);font-weight:800;letter-spacing:-.04em;line-height:1.26;word-break:keep-all;}
+  .page-head p{margin:14px 0 0;font-size:15.5px;line-height:1.75;color:#B7C3D4;max-width:44em;}
+  .page-head .eyebrow{color:#D8B689;}
+
+  .money-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:26px;}
+  .money-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px 20px 18px;box-shadow:var(--shadow-sm);}
+  .money-card .mk-k{font-size:10.5px;font-weight:800;letter-spacing:.11em;color:var(--gold);text-transform:uppercase;}
+  .money-card h3{margin:9px 0 0;font-size:15.5px;font-weight:750;letter-spacing:-.025em;color:var(--navy);line-height:1.45;word-break:keep-all;}
+  .money-card p{margin:8px 0 0;font-size:12.8px;line-height:1.68;color:var(--muted);word-break:keep-all;}
+  .money-card a{color:var(--accent);font-weight:650;text-decoration:none;border-bottom:1px solid rgba(29,78,216,.3);}
+  @media (max-width:900px){.money-grid{grid-template-columns:1fr;}}
+
+  /* ---------- 패키지 (기존 상품·신청서) ---------- */
+  .prod-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px;align-items:stretch;}
+  .prod{position:relative;display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:16px;padding:28px 24px 24px;box-shadow:var(--shadow-sm);}
   .prod.is-main{border:1.5px solid var(--navy);box-shadow:0 26px 50px -28px rgba(15,23,42,.45);}
-  .prod-flag{
-    position:absolute;top:-11px;left:22px;background:var(--navy);color:#fff;font-size:10.5px;font-weight:750;
-    letter-spacing:.09em;padding:4px 10px;border-radius:5px;text-transform:uppercase;
-  }
+  .prod-flag{position:absolute;top:-11px;left:22px;background:var(--navy);color:#fff;font-size:10.5px;font-weight:750;letter-spacing:.09em;padding:4px 10px;border-radius:5px;text-transform:uppercase;}
   .prod-step{font-size:11.5px;font-weight:750;letter-spacing:.12em;color:var(--gold);text-transform:uppercase;}
   .prod h3{margin:12px 0 0;font-size:18.5px;font-weight:750;letter-spacing:-0.03em;line-height:1.4;color:var(--navy);}
   .prod .prod-price{margin:18px 0 2px;font-size:27px;font-weight:800;letter-spacing:-0.04em;color:var(--navy);line-height:1.2;}
@@ -97,27 +401,19 @@
   .prod-link:hover{color:var(--navy);text-decoration:underline;}
   .prod-note{margin:26px 0 0;font-size:12.5px;color:var(--muted-2);line-height:1.75;}
 
-  /* ---------- 절차 5단계 ---------- */
-  .flow5{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:42px;counter-reset:fl;}
-  .flow-step{
-    position:relative;background:#fff;border:1px solid var(--line);border-radius:14px;
-    padding:22px 18px 20px;box-shadow:var(--shadow-sm);
-  }
-  .flow-step .fn{
-    display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;
-    background:var(--navy);color:#fff;font-size:12px;font-weight:800;line-height:1;
-  }
+  .flow5{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:38px;}
+  .flow-step{position:relative;background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 18px 20px;box-shadow:var(--shadow-sm);}
+  .flow-step .fn{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:var(--navy);color:#fff;font-size:12px;font-weight:800;line-height:1;}
   .flow-step h3{margin:12px 0 0;font-size:14.5px;font-weight:750;letter-spacing:-0.02em;color:var(--navy);line-height:1.45;}
   .flow-step p{margin:8px 0 0;font-size:12.6px;line-height:1.65;color:var(--muted);}
   .flow-step p b{color:var(--slate);font-weight:650;}
 
-  /* ---------- 신청 폼 ---------- */
   .apply-grid{display:grid;grid-template-columns:.82fr 1.18fr;gap:44px;align-items:start;}
   .apply-side{position:sticky;top:96px;}
   .apply-side h2{font-size:clamp(24px,2.8vw,33px);}
   .apply-side .lead{margin:16px 0 0;font-size:15px;line-height:1.75;color:#B7C3D4;}
   .apply-side .lead strong{color:#fff;font-weight:650;}
-  .apply-facts{margin:24px 0 0;padding:0;list-style:none;display:grid;gap:11px;border-top:1px solid rgba(255,255,255,.12);padding-top:20px;}
+  .apply-facts{margin:24px 0 0;padding:20px 0 0;list-style:none;display:grid;gap:11px;border-top:1px solid rgba(255,255,255,.12);}
   .apply-facts li{position:relative;padding-left:19px;font-size:13px;line-height:1.65;color:#A9B7C8;}
   .apply-facts li::before{content:"";position:absolute;left:0;top:8px;width:5px;height:5px;background:var(--gold);transform:rotate(45deg);}
   .apply-facts b{color:#E8EDF5;font-weight:650;}
@@ -128,10 +424,7 @@
   .form-head h3{margin:0;font-size:19px;font-weight:800;letter-spacing:-0.03em;color:var(--navy);}
   .form-head p{margin:8px 0 0;font-size:12.8px;line-height:1.65;color:var(--muted);}
   .choice{display:grid;gap:10px;margin-top:10px;}
-  .choice label{
-    display:flex;align-items:flex-start;gap:11px;border:1px solid #D5DDE7;border-radius:11px;
-    padding:13px 14px;cursor:pointer;transition:border-color .15s,background .15s,box-shadow .15s;
-  }
+  .choice label{display:flex;align-items:flex-start;gap:11px;border:1px solid #D5DDE7;border-radius:11px;padding:13px 14px;cursor:pointer;transition:border-color .15s,background .15s,box-shadow .15s;}
   .choice label:hover{border-color:#B9C5D4;}
   .choice input{margin:3px 0 0;accent-color:var(--navy);width:16px;height:16px;flex:0 0 auto;}
   .choice .cl-t{display:block;font-size:14px;font-weight:700;color:var(--navy);letter-spacing:-0.02em;line-height:1.45;}
@@ -143,11 +436,7 @@
   .field label{font-size:12px;font-weight:660;letter-spacing:.02em;color:var(--slate);}
   .field label .req{color:#B4472F;margin-left:2px;}
   .field label .opt{color:var(--muted-2);font-weight:600;margin-left:3px;}
-  .field input,.field select,.field textarea{
-    font-family:inherit;font-size:14.5px;color:var(--ink);background:#fff;
-    border:1px solid #D5DDE7;border-radius:9px;padding:11px 13px;width:100%;
-    transition:border-color .15s,box-shadow .15s;appearance:none;
-  }
+  .field input,.field select,.field textarea{font-family:inherit;font-size:14.5px;color:var(--ink);background:#fff;border:1px solid #D5DDE7;border-radius:9px;padding:11px 13px;width:100%;transition:border-color .15s,box-shadow .15s;appearance:none;}
   .field textarea{min-height:118px;resize:vertical;line-height:1.65;}
   .field input::placeholder,.field textarea::placeholder{color:#9AA7B6;}
   .field input:focus,.field textarea:focus{outline:none;border-color:var(--navy);box-shadow:0 0 0 3px rgba(15,23,42,.08);}
@@ -172,129 +461,82 @@
   .result p{margin:8px 0 0;font-size:12.8px;color:#3D5A54;line-height:1.65;}
   .result.is-warn p{color:#6B5527;}
   .result .ref{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12.5px;background:#fff;border:1px solid #D8E6E1;border-radius:6px;padding:2px 7px;}
-  .result pre{
-    margin:14px 0 0;background:#fff;border:1px solid #D8E6E1;border-radius:9px;padding:14px;
-    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11.6px;line-height:1.65;
-    color:#22333A;white-space:pre-wrap;word-break:break-word;max-height:320px;overflow:auto;
-  }
+  .result pre{margin:14px 0 0;background:#fff;border:1px solid #D8E6E1;border-radius:9px;padding:14px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11.6px;line-height:1.65;color:#22333A;white-space:pre-wrap;word-break:break-word;max-height:320px;overflow:auto;}
   .result-actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:14px;}
 
-  /* ---------- 조건 ---------- */
   .notice-grid.wide{grid-template-columns:repeat(2,1fr);}
-
+  .run-links{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:32px;}
+  .run-link{display:flex;flex-direction:column;gap:6px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px 22px;text-decoration:none;box-shadow:var(--shadow-sm);transition:border-color .16s ease,transform .16s ease;}
+  .run-link:hover{border-color:#C9D4E2;transform:translateY(-2px);}
+  .run-link .rl-k{font-size:10.5px;font-weight:800;letter-spacing:.11em;text-transform:uppercase;color:var(--gold);}
+  .run-link b{font-size:15.5px;font-weight:750;letter-spacing:-.025em;color:var(--navy);line-height:1.42;}
+  .run-link span{font-size:13px;line-height:1.68;color:var(--muted);}
+  .run-link em{margin-top:auto;padding-top:8px;font-style:normal;font-size:12px;font-weight:700;color:var(--accent);}
+  .run-ent{margin-top:18px;background:var(--navy);border-radius:14px;padding:26px 26px 22px;color:#fff;}
+  .run-ent .re-k{font-size:10.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#D8B689;}
+  .run-ent h3{margin:10px 0 0;font-size:clamp(18px,2vw,22px);font-weight:800;letter-spacing:-.035em;color:#fff;line-height:1.42;}
+  .run-ent p{margin:10px 0 0;font-size:13.5px;line-height:1.75;color:#C3CEDE;}
+  .run-ent p b{color:#fff;}
+  .run-ent a{color:#E3C89E;text-decoration:none;}
   @media (max-width:1080px){
     .prod-grid{grid-template-columns:1fr;gap:16px;}
     .flow5{grid-template-columns:repeat(2,1fr);}
     .apply-grid{grid-template-columns:1fr;gap:30px;}
     .apply-side{position:static;}
+    .run-links{grid-template-columns:1fr;gap:12px;}
   }
   @media (max-width:720px){
-    .hero--pro .hero-grid{padding-bottom:56px;}
-    .pro-card{padding:20px 18px 18px;}
-    .pc-list li{grid-template-columns:88px 1fr;gap:10px;}
-    .pc-list b{font-size:17px;}
     .prod{padding:24px 20px 20px;}
     .form-card{padding:22px 18px;}
     .form-row{grid-template-columns:1fr;}
     .flow5{grid-template-columns:1fr;}
     .notice-grid.wide{grid-template-columns:1fr;}
+    .run-ent{padding:22px 20px 20px;}
   }
 
-  /* 헤더: 8개 메뉴가 1001~1260px에서 넘치지 않게 압축 */
-  @media (min-width:1001px) and (max-width:1260px){
-    .nav-inner{gap:14px;}
-    .brand-sub{display:none;}
-    .nav-links a{padding:8px 8px;font-size:13px;}
-  }
-  /* ---------- PANC 전문가 마켓 (프로토타입) ---------- */
-  .section h2 .mkt-hl{background:linear-gradient(180deg,transparent 62%, rgba(176,131,68,.24) 62%);padding-bottom:2px;}
-  .mkt-note{display:inline-flex;align-items:center;gap:8px;margin-top:20px;padding:8px 13px;border:1px solid #E7D6C1;background:#FBF7F1;border-radius:999px;font-size:12px;font-weight:650;color:#8A5B12;line-height:1.4;}
-  .mkt-note::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gold);flex:0 0 auto;}
-  .mkt-cmp{margin-top:34px;}
-  .mkt-cmp table.cmp{min-width:720px;}
-  .mkt-cats{display:flex;flex-wrap:wrap;gap:8px;margin-top:30px;}
-  .mkt-chip{appearance:none;border:1px solid #D5DDE7;background:#fff;border-radius:999px;padding:9px 15px;font:inherit;font-size:13px;font-weight:650;color:var(--slate);cursor:pointer;transition:background .15s,border-color .15s,color .15s;}
-  .mkt-chip:hover{border-color:#B9C5D4;color:var(--navy);}
-  .mkt-chip[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff;}
-  .mkt-chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
-  .mkt-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:22px;}
-  .mkt-card{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px 22px 20px;box-shadow:var(--shadow-sm);}
-  .mkt-card.is-live{border:1.5px solid var(--navy);box-shadow:0 24px 48px -30px rgba(15,23,42,.45);}
-  .mkt-card[hidden]{display:none;}
-  .mc-top{display:flex;align-items:center;gap:10px;}
-  .mc-ava{width:40px;height:40px;border-radius:12px;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:800;flex:0 0 auto;}
-  .mc-tag{margin-left:auto;font-size:10px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;border-radius:999px;padding:4px 9px;background:#E8EFFB;color:#1E40AF;white-space:nowrap;}
-  .mc-tag.is-example{background:#F3EADF;color:#8A5B12;}
-  .mkt-card h3{margin:14px 0 0;font-size:16px;font-weight:750;letter-spacing:-.03em;color:var(--navy);line-height:1.4;word-break:keep-all;}
-  .mkt-card .mc-role{margin:5px 0 0;font-size:12px;font-weight:700;color:var(--gold);}
-  .mkt-card .mc-d{margin:10px 0 0;font-size:13px;line-height:1.65;color:var(--muted);word-break:keep-all;}
-  .mc-price{margin:14px 0 0;font-size:20px;font-weight:800;letter-spacing:-.03em;color:var(--navy);font-variant-numeric:tabular-nums;}
-  .mc-price small{display:block;margin-top:3px;font-size:11.5px;font-weight:600;color:var(--muted-2);letter-spacing:0;}
-  .mc-badges{margin:12px 0 0;display:flex;flex-wrap:wrap;gap:6px;}
-  .mc-badges span{font-size:10.5px;font-weight:700;padding:4px 8px;border-radius:6px;background:#F5F8FB;border:1px solid var(--line);color:var(--slate);}
-  .mc-badges .is-trace{background:#E9F7F4;border-color:#B9E6DD;color:#0B6157;}
-  .mc-foot{margin:auto 0 0;padding-top:16px;}
-  .mc-foot .btn{width:100%;}
-  .mc-wait{display:block;text-align:center;font-size:11.5px;color:var(--muted-2);padding:10px 0;border:1px dashed var(--line);border-radius:9px;}
-  .mkt-honest{margin:18px 0 0;font-size:12.3px;line-height:1.72;color:var(--muted-2);}
-  .mkt-honest b{color:var(--slate);}
+  /* ---------- 섹션 간격 (기존보다 촘촘) ---------- */
+  .section--tight{padding:56px 0;}
+  .cta-band{background:var(--soft);border-top:1px solid var(--line-2);}
+  .cta-band .container{display:flex;flex-wrap:wrap;gap:14px 26px;align-items:center;justify-content:space-between;padding-top:20px;padding-bottom:20px;}
+  .cta-band p{margin:0;font-size:14.5px;color:var(--slate);line-height:1.6;}
+  .cta-band b{color:var(--navy);}
+  .cta-band .cta-row{display:flex;flex-wrap:wrap;gap:10px;}
+  @media (max-width:720px){.cta-band .container{flex-direction:column;align-items:stretch;} .cta-band .btn{width:100%;}}
 
-  /* 입점 3단계 */
-  .mkt-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:34px 0 0;padding:0;list-style:none;}
-  .mkt-step{background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:24px 22px 22px;}
-  .mkt-step .ms-n{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:#F0D9BC;color:#3F2610;font-size:12px;font-weight:800;}
-  .mkt-step h3{margin:13px 0 0;font-size:16px;font-weight:750;letter-spacing:-.025em;color:#fff;line-height:1.42;word-break:keep-all;}
-  .mkt-step p{margin:9px 0 0;font-size:12.8px;line-height:1.7;color:#A9B6C9;word-break:keep-all;}
-  .mkt-step p b{color:#E8EDF5;font-weight:650;}
-  .mkt-step a{color:#E3C89E;}
-  .mkt-flow-note{margin:18px 0 0;font-size:12.3px;line-height:1.72;color:#9FB0C6;}
-  .mkt-flow-note b{color:#D8C7AC;}
+  /* ---------- 앱 설치 안내 시트 ---------- */
+  .sheet{position:fixed;inset:0;z-index:200;display:flex;align-items:flex-end;justify-content:center;background:rgba(6,10,20,.55);padding:0;}
+  .sheet[hidden]{display:none;}
+  .sheet-box{width:100%;max-width:480px;background:#fff;border-radius:18px 18px 0 0;padding:24px 22px calc(24px + env(safe-area-inset-bottom));box-shadow:0 -30px 60px -30px rgba(0,0,0,.5);}
+  .sheet-box h3{margin:0;font-size:17px;font-weight:800;letter-spacing:-.03em;color:var(--navy);}
+  .sheet-box p.sheet-lead{margin:8px 0 0;font-size:13px;line-height:1.65;color:var(--muted);}
+  .sheet-list{margin:16px 0 0;display:grid;gap:10px;}
+  .sheet-list li{display:grid;grid-template-columns:64px 1fr;gap:10px;font-size:13px;line-height:1.6;color:var(--slate);}
+  .sheet-list b{font-size:11px;font-weight:800;letter-spacing:.06em;color:var(--gold);text-transform:uppercase;padding-top:2px;}
+  .sheet-box .btn{margin-top:16px;width:100%;}
+  @media (min-width:561px){.sheet{align-items:center;padding:24px;} .sheet-box{border-radius:18px;}}
 
-  /* 분신 미리보기 */
-  .mk-wrap{display:grid;grid-template-columns:1.06fr .94fr;gap:26px;margin-top:36px;align-items:start;}
-  .mk-form{display:grid;grid-template-columns:1fr 1fr;gap:14px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px 22px;box-shadow:var(--shadow-sm);}
-  .mk-form .field--full{grid-column:1/-1;}
-  .mk-form textarea{min-height:96px;}
-  .mk-actions{display:flex;flex-direction:column;gap:6px;align-items:stretch;margin-top:4px;}
-  .mk-reset{appearance:none;background:none;border:0;font:inherit;font-size:12.5px;font-weight:650;color:var(--muted);cursor:pointer;text-decoration:underline;text-underline-offset:3px;padding:6px 2px;text-align:center;}
-  .mk-reset:hover{color:var(--navy);}
-  .mk-hint{margin:2px 0 0;font-size:11.5px;line-height:1.6;color:var(--muted-2);}
-  .mk-preview{position:relative;background:var(--navy);border-radius:18px;padding:26px 24px 22px;color:#fff;box-shadow:0 30px 60px -40px rgba(15,23,42,.85);min-height:320px;}
-  .mk-preview .mp-k{font-size:10.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#D8B689;}
-  .mk-empty{margin-top:14px;font-size:13px;line-height:1.7;color:#A9B6C9;}
-  .mk-empty b{color:#E8EDF5;}
-  .mp-top{display:flex;align-items:center;gap:12px;margin-top:16px;}
-  .mp-ava{width:46px;height:46px;border-radius:13px;background:#F0D9BC;color:#3F2610;display:flex;align-items:center;justify-content:center;font-size:17px;font-weight:800;flex:0 0 auto;}
-  .mp-name{font-size:17px;font-weight:800;letter-spacing:-.025em;color:#fff;line-height:1.35;word-break:keep-all;}
-  .mp-cat{margin-top:3px;font-size:11.5px;font-weight:700;color:#D8B689;letter-spacing:.02em;}
-  .mp-state{margin-left:auto;font-size:10px;font-weight:800;letter-spacing:.06em;padding:4px 8px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);color:#E8EDF5;white-space:nowrap;}
-  .mp-know{margin:16px 0 0;font-size:13px;line-height:1.7;color:#C3CEDE;word-break:keep-all;}
-  .mp-price{margin:16px 0 0;padding-top:14px;border-top:1px solid rgba(255,255,255,.14);font-size:22px;font-weight:800;letter-spacing:-.03em;color:#fff;font-variant-numeric:tabular-nums;}
-  .mp-price small{display:block;margin-top:4px;font-size:11.5px;font-weight:600;color:#9FB0C6;letter-spacing:0;}
-  .mp-badges{margin:14px 0 0;display:flex;flex-wrap:wrap;gap:6px;}
-  .mp-badges span{font-size:10.5px;font-weight:700;padding:4px 8px;border-radius:6px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);color:#DCE4EF;}
-  .mp-foot{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px;}
-  .mp-foot .btn{flex:1 1 160px;}
-  .mp-note{margin:12px 0 0;font-size:11px;line-height:1.6;color:#8C9AAE;}
-  @media (max-width:1080px){
-    .mkt-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
-    .mkt-steps{grid-template-columns:1fr;}
-    .mk-wrap{grid-template-columns:1fr;gap:20px;}
-  }
-  @media (max-width:760px){
-    .mkt-grid{grid-template-columns:1fr;}
-    .mk-form{grid-template-columns:1fr;padding:20px 18px;}
-    .mk-preview{padding:22px 20px 20px;border-radius:14px;}
-  }
+  /* 과금 방식 라디오: .field input 공통 규칙을 되돌림 */
+  .field .bill-choice{display:grid;grid-template-columns:1fr 1fr;gap:8px;}
+  .field .bill-choice label{display:flex;align-items:flex-start;gap:9px;border:1px solid #D5DDE7;border-radius:10px;padding:10px 11px;cursor:pointer;background:#fff;transition:border-color .15s,background .15s,box-shadow .15s;}
+  .field .bill-choice label:hover{border-color:#B9C5D4;}
+  .field .bill-choice input[type="radio"]{width:15px;height:15px;min-width:15px;flex:0 0 15px;margin:3px 0 0;padding:0;border:0;border-radius:50%;box-shadow:none;appearance:auto;accent-color:var(--navy);}
+  .field .bill-choice input[type="radio"]:focus{box-shadow:none;}
+  .field .bill-choice label:has(input:checked){border-color:var(--navy);background:#F7F9FC;box-shadow:inset 0 0 0 1px var(--navy);}
+  .field .bill-choice b{display:block;font-size:12.5px;font-weight:750;color:var(--navy);line-height:1.35;}
+  .field .bill-choice small{display:block;margin-top:2px;font-size:10.8px;line-height:1.4;color:var(--muted-2);}
+  @media (max-width:420px){.field .bill-choice{grid-template-columns:1fr;}}
+
+  /* ---------- 인쇄/모션 ---------- */
+  @media (prefers-reduced-motion:reduce){ *{scroll-behavior:auto;} }
 </style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "name": "고액 패키지 신청 · AIDODO 리노",
+  "name": "AIDODO PRO · AI 분신 마켓",
   "url": "https://pro.aidodo.kr/",
   "inLanguage": "ko",
-  "description": "aidodo.kr 2단계 상품(40만 원 비동기 심화 리포트, 80만 원 AI 리노 런치 패키지 90분, 150만 원 경영진 60분 라이브 특강) 신청서. 접수 후 범위·일정·세금계산서 정보를 회신으로 확정합니다.",
+  "description": "전문가의 노하우가 PANC AI 분신이 되어 24시간 상담·사전 조율하고, 상담 시간(10분 단위) 또는 건당으로 과금되는 AI 분신 마켓. 자격·면허·경력 검증 후 게시. 1호 실증 작가 리노($149).",
   "isPartOf": {"@type": "WebSite", "name": "AIDODO · 무인 AX 경영진단", "url": "https://aidodo.kr/"},
   "publisher": {"@type": "Organization", "name": "AIDODO", "founder": {"@type": "Person", "name": "이영도", "alternateName": "Lino"}},
   "offers": [
@@ -309,646 +551,809 @@
 
 <header class="site-header">
   <div class="nav-inner">
-    <a class="brand" href="https://aidodo.kr/" aria-label="AIDODO 홈">
+    <a class="brand" href="#market" data-nav="market" aria-label="AIDODO PRO · AI 분신 마켓">
       <span class="brand-dot" aria-hidden="true"></span>
       <span class="brand-name">AIDODO</span>
-      <span class="brand-sub">2단계 · 패키지 신청</span>
+      <span class="brand-sub">PRO · AI 분신 마켓</span>
     </a>
     <nav class="nav-links" id="navLinks" aria-label="주요 메뉴">
-      <a href="#products">상품 3종</a>
-      <a href="#market">전문가 마켓</a>
-      <a href="#run">실행 연결</a>
-      <a href="#process">신청 절차</a>
-      <a href="#apply">신청서</a>
-      <a href="#terms">조건·환불</a>
-      <a href="#faq">질문</a>
-      <a href="https://aidodo.kr/#pricing">본문 가격표</a>
+      <a href="#market" data-nav="market" aria-current="page">AI 분신 마켓</a>
+      <a href="#money" data-nav="money">어떻게 돈이 되나?</a>
+      <a href="#packages" data-nav="packages">리노 패키지 신청</a>
     </nav>
     <div class="lang-switch" role="group" aria-label="언어 선택 · Language">
       <a href="/" hreflang="ko" lang="ko" aria-current="page">KR</a>
       <a href="https://aidodo.kr/en/" hreflang="en" lang="en">EN</a>
     </div>
-    <a class="nav-account" href="https://cloud.aidodo.kr/account/" aria-label="내 계정 · Account">
-      <svg class="nav-acc-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8.2" r="3.6"/><path d="M4.9 20a7.1 7.1 0 0 1 14.2 0"/></svg>
-      <span class="lbl">내 계정</span>
-    </a>
-    <a class="btn btn-primary btn-sm nav-cta" href="#apply">신청서 작성</a>
+    <button class="nav-install" id="installBtn" type="button" aria-label="앱으로 설치">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v11"/><path d="M7.5 10.5 12 15l4.5-4.5"/><path d="M4.5 17.5v1.8a1.7 1.7 0 0 0 1.7 1.7h11.6a1.7 1.7 0 0 0 1.7-1.7v-1.8"/></svg>
+      <span>앱 설치</span>
+    </button>
     <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks">메뉴</button>
   </div>
 </header>
 
 <main id="top">
 
-  <!-- HERO -->
-  <section class="hero hero--pro">
-    <div class="container hero-grid">
-      <div class="hero-copy">
-        <p class="eyebrow">2단계 · 심화 · 런치 패키지 · 특강</p>
-        <h1>40만·80만 원 패키지,<br><span class="hl">신청서로 접수</span>합니다</h1>
-        <p class="hero-lead">본문 가격표에 적힌 2단계 상품을 그대로 신청하는 페이지입니다. 상품을 고르고 <strong>회사·담당자·고민 업무</strong>만 적어 주시면, AI 리노가 범위와 일정, 세금계산서 정보를 회신으로 확정합니다. <strong>이 화면에서는 결제하지 않습니다.</strong></p>
-        <p class="hero-cred">IT 솔루션 기업 <a href="https://www.krsys.net" target="_blank" rel="noopener">케이알시스(www.krsys.net)</a> <strong>창업자이자 의장 이영도</strong> · 작가 리노(Lino)</p>
+  <!-- ==================== 뷰 1 · AI 분신 마켓 ==================== -->
+  <section class="view" id="view-market" data-view="market">
+
+    <section class="mkt-hero">
+      <div class="container">
+        <div class="mh-copy">
+          <p class="mh-kicker">AI 분신 마켓 · 1호 리노 판매 중</p>
+          <h1>노하우만 올리면,<br><em>비서끼리 조율해</em> 돈을 벌어옵니다</h1>
+          <p class="mh-lead">고객의 AI 비서가 내 PANC 분신과 24시간 상담하고 범위·일정·견적을 먼저 맞춥니다. <b>나는 최종 확정만.</b> 상담한 시간만큼 요금이 쌓입니다.</p>
+        </div>
+        <div class="mh-side">
+          <form class="mkt-search" id="mktSearchForm" role="search">
+            <div class="ms-field">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg>
+              <input id="mktSearch" type="search" placeholder="어떤 도움이 필요하세요? 예: 지방세 신고 전 점검" autocomplete="off" aria-label="전문가 검색">
+            </div>
+            <button class="btn btn-primary" type="submit">검색</button>
+          </form>
+          <p class="mh-pop"><b>많이 찾는 것</b>
+            <button type="button" data-q="지방세">지방세 점검</button>
+            <button type="button" data-q="수출">수출 서류</button>
+            <button type="button" data-q="특허">특허 명세서</button>
+            <button type="button" data-q="AX">AX 진단</button>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="mkt-section" id="market">
+      <div class="container">
+        <div class="cat-tabs" role="group" aria-label="전문가 분야">
+          <button class="cat-tab" type="button" data-cat="all" aria-pressed="true">
+            <span class="cat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.6"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.6"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg></span>
+            <span>전체 6</span>
+          </button>
+          <button class="cat-tab" type="button" data-cat="ax" aria-pressed="false">
+            <span class="cat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V9"/><path d="M10 19V5"/><path d="M16 19v-7"/><path d="M21 19H3"/></svg></span>
+            <span>AX·경영진단</span>
+          </button>
+          <button class="cat-tab" type="button" data-cat="tax" aria-pressed="false">
+            <span class="cat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/></svg></span>
+            <span>세무·지방세</span>
+          </button>
+          <button class="cat-tab" type="button" data-cat="trade" aria-pressed="false">
+            <span class="cat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h13l3 3v7a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 3 17z"/><path d="M3 11h18"/><path d="M8 15h4"/></svg></span>
+            <span>K-뷰티·무역</span>
+          </button>
+          <button class="cat-tab" type="button" data-cat="legal" aria-pressed="false">
+            <span class="cat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18"/><path d="M5 7h14"/><path d="M8 7 5 14h6z"/><path d="M16 7l-3 7h6z"/><path d="M8 21h8"/></svg></span>
+            <span>법무·특허</span>
+          </button>
+          <button class="cat-tab" type="button" data-cat="it" aria-pressed="false">
+            <span class="cat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/><path d="m9 8-2 2 2 2M15 8l2 2-2 2"/></svg></span>
+            <span>IT·아키텍처</span>
+          </button>
+          <button class="cat-tab" type="button" data-cat="sns" aria-pressed="false">
+            <span class="cat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V10M10 19V5M16 19v-6"/><circle cx="19.5" cy="6" r="2"/></svg></span>
+            <span>마케팅·SNS</span>
+          </button>
+        </div>
+
+        <div class="flow-strip" aria-label="비서끼리 사전 조율 흐름">
+          <div class="fs-head">
+            <p class="fs-k">PANC의 차이 · 비서끼리 사전 조율</p>
+            <p class="fs-note">흐름 예시 · 실제 연결은 1호 리노</p>
+          </div>
+          <ol class="fs-steps">
+            <li><span class="fs-n">1</span><b>고객의 AI 비서</b><span class="fs-d">사람 대신 조건을 물어봅니다</span></li>
+            <li><span class="fs-n">2</span><b>내 PANC 분신</b><span class="fs-d">24시간 응답·범위 확인</span></li>
+            <li><span class="fs-n">3</span><b>사전 조율</b><span class="fs-d">범위·일정·견적을 맞춤</span></li>
+            <li><span class="fs-n">4</span><b>전문가 최종 확정</b><span class="fs-d">누르면 계약·정산</span></li>
+          </ol>
+          <p class="fs-foot"><b>상담한 시간만큼 요금이 쌓입니다</b> — 10분 단위 초소액 정산, 필요하면 1차 진단 문서·본계약으로 연결합니다.</p>
+        </div>
+
+        <div class="mkt-res">
+          <h2>AI 분신 <span id="mktCount">6</span>명</h2>
+          <p id="mktQueryNote">분야를 고르거나 검색해 보세요.</p>
+          <p class="mkt-flag">리노만 실제 연결 · 나머지 5명은 가상 예시</p>
+        </div>
+
+        <div class="mkt-grid" id="mktGrid">
+          <article class="mkt-card is-live" data-cat="ax" data-name="작가 리노 Lino 이영도 AX 경영진단 진단서">
+            <div class="mc-top"><span class="mc-ava">L</span><span class="mc-tag is-live">1호 실증 · 실제 판매</span></div>
+            <h3>작가 리노(Lino) · 이영도</h3>
+            <p class="mc-role">AX 경영진단 · 케이알시스 창업자·의장</p>
+            <p class="mc-d">업무 하나를 네 쪽 진단서로 쪼개는 AI 분신입니다. 범위·일정을 먼저 확인하고, 진단서는 24시간 안에 이메일로 넘깁니다.</p>
+            <p class="mc-out"><b>1차 산출물</b> 4쪽 진단서(PDF) — 병목 1건 · 개선 순서 · 개입의 문</p>
+            <div class="mc-bill"><span class="mc-bill-tag is-case">건당</span><span>1차 소견 무료 · 진단 $149</span></div>
+            <p class="mc-price">$149<small>4쪽 진단서 · 24시간 내 이메일 납품</small></p>
+            <div class="mc-badges"><span>AI 분신 상담(PANC)</span><span class="is-trace">TRACE 실거래 검증</span></div>
+            <div class="mc-verify is-real"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.2c0 4.3-2.9 7.6-7 9.3-4.1-1.7-7-5-7-9.3V6z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg>사업자 · 저서 · 특허 검증 <b>실증</b></div>
+            <div class="mc-foot"><a class="btn btn-primary btn-sm" href="https://panc.krsys.net/c/cmxb4crzj011d8pn7jvjchriw" target="_blank" rel="noopener">AI 분신과 바로 조율 →</a></div>
+          </article>
+
+          <article class="mkt-card" data-cat="tax" data-name="세무 지방세 종합소득세 점검표" data-rate="상담 10분 3,000원">
+            <div class="mc-top"><span class="mc-ava">세</span><span class="mc-tag is-example">예시</span></div>
+            <h3>세무·지방세 전문가</h3>
+            <p class="mc-role">지방세 · 종합소득세 1차 정리</p>
+            <p class="mc-d">고지서와 매출 자료를 읽고 신고 전 점검표를 만듭니다. 최종 신고와 세무 판단은 제휴 세무사가 확인합니다.</p>
+            <p class="mc-out"><b>1차 산출물</b> 신고 전 점검표 + 확인 질문지</p>
+            <div class="mc-bill"><span class="mc-bill-tag is-time">시간 과금</span><span>상담 10분 3,000원</span></div>
+            <p class="mc-price">3만 원~<small>1차 AI 진단 · 서면</small></p>
+            <div class="mc-badges"><span>AI 분신 상담(PANC)</span><span class="is-trace">TRACE 검증(예정)</span></div>
+            <div class="mc-verify is-example"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.2c0 4.3-2.9 7.6-7 9.3-4.1-1.7-7-5-7-9.3V6z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg>검증 예시 · 세무사 자격·경력 확인 단계</div>
+            <div class="mc-foot"><button class="btn btn-outline btn-sm" type="button" data-demo="tax">AI 분신과 바로 조율 →</button></div>
+          </article>
+
+          <article class="mkt-card" data-cat="trade" data-name="K-뷰티 무역 수출 서류 인증" data-rate="상담 10분 $3">
+            <div class="mc-top"><span class="mc-ava">무</span><span class="mc-tag is-example">예시</span></div>
+            <h3>K-뷰티·무역 전문가</h3>
+            <p class="mc-role">수출 서류 · 인증 경로 1차 진단</p>
+            <p class="mc-d">도착국 규제(MoCRA·CPNP)와 서류(CoA·CFS)를 가격보다 먼저 확인하고, 빠진 서류를 목록으로 돌려드립니다.</p>
+            <p class="mc-out"><b>1차 산출물</b> 빠진 서류 목록 + 준비 순서</p>
+            <div class="mc-bill"><span class="mc-bill-tag is-time">시간 과금</span><span>상담 10분 $3</span></div>
+            <p class="mc-price">$149<small>1차 AI 진단 · 영문·국문</small></p>
+            <div class="mc-badges"><span>AI 분신 상담(PANC)</span><span class="is-trace">TRACE 검증(예정)</span></div>
+            <div class="mc-verify is-example"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.2c0 4.3-2.9 7.6-7 9.3-4.1-1.7-7-5-7-9.3V6z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg>검증 예시 · 사업자·수출 경력 확인 단계</div>
+            <div class="mc-foot"><button class="btn btn-outline btn-sm" type="button" data-demo="trade">AI 분신과 바로 조율 →</button></div>
+          </article>
+
+          <article class="mkt-card" data-cat="legal" data-name="법무 특허 선행기술 명세서" data-rate="명세서 점검 9만 원~">
+            <div class="mc-top"><span class="mc-ava">법</span><span class="mc-tag is-example">예시</span></div>
+            <h3>법무·특허 전문가</h3>
+            <p class="mc-role">출원 전 선행기술 · 명세서 1차 점검</p>
+            <p class="mc-d">아이디어를 정리해 선행기술 조사 항목과 명세서 초안 목차를 만듭니다. 법적 판단과 출원 대리는 변리사가 맡습니다.</p>
+            <p class="mc-out"><b>1차 산출물</b> 선행기술 조사 항목 + 명세서 목차</p>
+            <div class="mc-bill"><span class="mc-bill-tag is-case">건당</span><span>명세서 점검 9만 원~</span></div>
+            <p class="mc-price">9만 원~<small>1차 AI 진단 · 서면</small></p>
+            <div class="mc-badges"><span>AI 분신 상담(PANC)</span><span class="is-trace">TRACE 검증(예정)</span></div>
+            <div class="mc-verify is-example"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.2c0 4.3-2.9 7.6-7 9.3-4.1-1.7-7-5-7-9.3V6z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg>검증 예시 · 변리사 자격 확인 단계</div>
+            <div class="mc-foot"><button class="btn btn-outline btn-sm" type="button" data-demo="legal">AI 분신과 바로 조율 →</button></div>
+          </article>
+
+          <article class="mkt-card" data-cat="it" data-name="IT 아키텍처 시스템 연동 리스크" data-rate="상담 10분 8,000원">
+            <div class="mc-top"><span class="mc-ava">IT</span><span class="mc-tag is-example">예시</span></div>
+            <h3>IT·아키텍처 전문가</h3>
+            <p class="mc-role">시스템 구조 · 연동 리스크 1차 진단</p>
+            <p class="mc-d">지금 쓰는 시스템과 연동 지점을 표로 정리하고, 먼저 터질 곳과 비용이 커지는 지점을 짚습니다.</p>
+            <p class="mc-out"><b>1차 산출물</b> 연동 지점 표 + 리스크 순서</p>
+            <div class="mc-bill"><span class="mc-bill-tag is-time">시간 과금</span><span>상담 10분 8,000원</span></div>
+            <p class="mc-price">15만 원~<small>1차 AI 진단 · 서면</small></p>
+            <div class="mc-badges"><span>AI 분신 상담(PANC)</span><span class="is-trace">TRACE 검증(예정)</span></div>
+            <div class="mc-verify is-example"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.2c0 4.3-2.9 7.6-7 9.3-4.1-1.7-7-5-7-9.3V6z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg>검증 예시 · 경력·기술 자격 확인 단계</div>
+            <div class="mc-foot"><button class="btn btn-outline btn-sm" type="button" data-demo="it">AI 분신과 바로 조율 →</button></div>
+          </article>
+
+          <article class="mkt-card" data-cat="sns" data-name="마케팅 SNS 매장 홍보물" data-rate="홍보물 1건 2만 원~">
+            <div class="mc-top"><span class="mc-ava">S</span><span class="mc-tag is-example">예시</span></div>
+            <h3>마케팅·SNS 전문가</h3>
+            <p class="mc-role">매장 SNS · 홍보물 1차 진단</p>
+            <p class="mc-d">매장 소개와 메뉴·가격을 넣으면 SNS 게시물 초안과 홍보물 문구를 만들고, 올릴 시간과 채널을 정리합니다.</p>
+            <p class="mc-out"><b>1차 산출물</b> 게시물 초안 3개 + 업로드 시간표</p>
+            <div class="mc-bill"><span class="mc-bill-tag is-case">건당</span><span>홍보물 1건 2만 원~</span></div>
+            <p class="mc-price">2만 원~<small>1차 AI 진단 · 파일</small></p>
+            <div class="mc-badges"><span>AI 분신 상담(PANC)</span><span class="is-trace">TRACE 검증(예정)</span></div>
+            <div class="mc-verify is-example"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.2c0 4.3-2.9 7.6-7 9.3-4.1-1.7-7-5-7-9.3V6z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg>검증 예시 · 사업자·경력 확인 단계</div>
+            <div class="mc-foot"><button class="btn btn-outline btn-sm" type="button" data-demo="sns">AI 분신과 바로 조율 →</button></div>
+          </article>
+        </div>
+
+        <p class="mkt-empty" id="mktEmpty" hidden><b>검색 결과가 없습니다.</b>다른 말로 찾거나 분야를 바꿔 보세요. <button type="button" id="mktReset">전체 보기</button></p>
+
+        <p class="mkt-honest">리노 카드만 실제 PANC 명함과 $149 진단 상품에 연결되어 있습니다. 나머지 다섯 장은 마켓이 어떻게 보일지 보여 주는 <b>가상 예시</b>이며, 실존 전문가나 실제 가격이 아닙니다. 카드의 ‘시간 과금·건당’은 전문가가 올릴 때 고르는 과금 방식의 예시입니다. 실제 입점 시에는 <b>자격증·면허·사업자·경력을 확인한 뒤</b> 검증 배지가 붙습니다.</p>
+      </div>
+    </section>
+
+    <section class="section section--soft" id="preview">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">그럼 나는?</p>
+          <h2>나는 노하우만 올리면 끝입니다</h2>
+          <p class="section-lead simple-lead">비서끼리 조율하고, 상담한 시간만큼 요금이 쌓이고, 확정만 하면 됩니다. 상담·견적·일정 응대는 분신이 합니다.</p>
+        </div>
+
+        <ol class="steps3">
+          <li>
+            <span class="s3n">1</span>
+            <h3>내 노하우 한 줄·문서 올리기</h3>
+            <p>경력, 사례, 자주 받는 질문, 쓰던 양식. <b style="color:var(--navy);">자격증·면허 확인</b>을 거쳐 검증 배지가 붙습니다.</p>
+            <em>10분</em>
+          </li>
+          <li>
+            <span class="s3n">2</span>
+            <h3>비서끼리 24시간 사전 조율·상담</h3>
+            <p>고객의 AI 비서가 내 분신과 범위·일정·견적을 맞춥니다. 상담은 <b style="color:var(--navy);">10분 단위</b> 또는 <b style="color:var(--navy);">건당</b>으로 요금이 쌓입니다.</p>
+            <em>자동</em>
+          </li>
+          <li>
+            <span class="s3n">3</span>
+            <h3>나는 최종 확정·수익 수령만</h3>
+            <p>분신이 넘긴 건만 확인해 확정합니다. 상담료와 판매 대금은 <a href="https://pay.aidodo.kr/" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;">pay.aidodo.kr</a>에서 한 번에.</p>
+            <em>확정만</em>
+          </li>
+        </ol>
+
+        <div class="mk-wrap">
+          <form class="mk-form" id="twinForm" novalidate>
+            <div class="field">
+              <label for="twinCat">분야</label>
+              <select id="twinCat">
+                <option>AX · 경영진단</option>
+                <option>세무 · 지방세</option>
+                <option>K-뷰티 · 무역</option>
+                <option>법무 · 특허</option>
+                <option>IT · 아키텍처</option>
+                <option>마케팅 · SNS</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="twinPrice" id="twinPriceLabel">상담 10분 요금</label>
+              <input id="twinPrice" maxlength="20" placeholder="예: 3,000원 / $3" autocomplete="off">
+            </div>
+            <div class="field field--full">
+              <label for="twinKnow">내 노하우 한 줄</label>
+              <input id="twinKnow" maxlength="120" placeholder="예: 소규모 사업자의 신고 전 점검. 15년 400건. 신고는 하지 않고 점검표만 만듭니다." autocomplete="off">
+              <p class="mk-hint">잘 쓴 문장이 아니어도 됩니다. 누구를, 무엇까지, 어디서 멈추는지가 들어가면 충분합니다.</p>
+            </div>
+            <div class="field field--full">
+              <label id="twinBillLabel">과금 방식</label>
+              <div class="bill-choice" id="twinBillChoice" role="radiogroup" aria-labelledby="twinBillLabel">
+                <label><input type="radio" name="twinBill" value="time" checked><span><b>시간 단위</b><small>상담 10분마다 요금</small></span></label>
+                <label><input type="radio" name="twinBill" value="case"><span><b>건당</b><small>1건 진단·검토 요금</small></span></label>
+              </div>
+              <p class="mk-hint">입점 시 자격증·면허·사업자·경력을 확인한 뒤 검증 배지가 붙습니다. 통과 전에는 마켓에 게시되지 않습니다.</p>
+            </div>
+            <div class="mk-actions field--full">
+              <button class="btn btn-primary" type="submit">내 AI 분신 카드 미리보기</button>
+              <button class="mk-reset" type="button" id="twinReset">처음부터 다시</button>
+            </div>
+          </form>
+
+          <aside class="mk-preview" id="twinPreview" aria-live="polite">
+            <p class="mp-k">Preview · 내 분신 카드</p>
+            <p class="mk-empty"><b>아직 카드가 없습니다.</b><br>분야·노하우·과금 방식을 채우고 <b>미리보기</b>를 누르면, 이 자리에 24시간 조율하는 분신 카드가 그려집니다. 입력한 내용은 서버로 보내지 않습니다.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <div class="cta-band">
+      <div class="container">
+        <p><b>이게 어떻게 돈이 되는지</b> 크몽·숨고와 다른 점, 유입과 정산 구조는 따로 정리해 두었습니다.</p>
         <div class="cta-row">
-          <a class="btn btn-light" href="#apply">신청서 작성하기</a>
-          <a class="btn btn-ghost-light" href="#products">상품 3종 먼저 보기</a>
-          <a class="btn btn-ghost-light" href="https://panc.krsys.net/c/cmxb4crzj011d8pn7jvjchriw" target="_blank" rel="noopener">명함으로 문의</a>
+          <a class="btn btn-outline btn-sm" href="#money" data-nav="money">어떻게 돈이 되나? →</a>
+          <a class="btn btn-primary btn-sm" href="#packages" data-nav="packages">리노 패키지 신청</a>
         </div>
-        <ul class="hero-facts">
-          <li><b>40만</b><span>비동기 심화 리포트</span></li>
-          <li><b>80만</b><span>런치 패키지 90분</span></li>
-          <li><b>150만</b><span>경영진 특강 (런칭 2건)</span></li>
-          <li><b>₩0</b><span>신청 단계 결제 없음</span></li>
-        </ul>
       </div>
-      <aside class="pro-card" aria-label="이 페이지에서 신청하는 상품">
-        <p class="pc-k">이 페이지에서 신청하는 상품</p>
-        <ul class="pc-list">
-          <li><b>40만 원</b><span>비동기 AX 심화 리포트<em>네 축 전체 진단 · 서류 1~3종</em></span></li>
-          <li><b>80만 원</b><span>AI 리노 런치 패키지<em>워크숍 90분 · 실행 키트 3종 · 서면 보정 2회</em></span></li>
-          <li><b>150만 원</b><span>경영진 60분 라이브 특강<em>정가 200만 원 · 런칭 2건 한정</em></span></li>
-        </ul>
-        <div class="pc-foot">
-          <p>모든 금액 부가세(VAT) 별도 · 세금계산서 발행</p>
-          <p>선금 50% · 잔금 50% · 납품 전 전액 환불</p>
-        </div>
-        <a class="btn btn-light btn-block" href="#apply">신청서 작성하기</a>
-        <p class="pc-note">금액·일정·계약은 접수 후 회신으로 확정합니다.</p>
-      </aside>
     </div>
+
   </section>
 
-  <div class="band">
-    <div class="container band-inner">
-      <span>부가세 별도 · 세금계산서 발행</span>
-      <span>선금 50% · 잔금 50%</span>
-      <span>납품 전 전액 환불</span>
-      <span>진행은 AI 리노 · 결정과 승인은 대표</span>
-      <span class="band-patent"><i>2단계 서류 1~3종 · 가려서 보내도 됩니다</i></span>
+  <!-- ==================== 뷰 2 · 어떻게 돈이 되나? ==================== -->
+  <section class="view" id="view-money" data-view="money" hidden>
+
+    <div class="page-head">
+      <div class="container">
+        <p class="eyebrow">어떻게 돈이 되나?</p>
+        <h1>상담한 시간만큼,<br>수익이 쌓입니다</h1>
+        <p>고객의 AI 비서가 내 PANC 분신과 상담·사전 조율을 합니다. 상담은 <strong style="color:#fff;">10분 단위</strong> 또는 <strong style="color:#fff;">건당</strong>으로 과금되고, 필요하면 1차 진단 문서·본계약으로 이어집니다. 전문가는 최종 확정만 합니다.</p>
+      </div>
     </div>
-  </div>
 
-  <!-- PRODUCTS -->
-  <section class="section" id="products">
-    <div class="container">
-      <div class="section-head">
-        <p class="eyebrow">상품 3종 · 금액과 범위</p>
-        <h2>본문 가격표와 같은 금액, 같은 구성입니다</h2>
-        <p class="section-lead">세 상품 모두 <a class="link-arrow" style="font-size:inherit;border-bottom-width:1px;" href="https://aidodo.kr/#pricing">aidodo.kr 상품·가격</a> 표에 적힌 금액과 구성 그대로입니다. 포함되는 것과 포함되지 않는 것을 나눠 적었습니다. 원화 금액은 부가세 별도입니다.</p>
-      </div>
+    <section class="section section--tight">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">비교</p>
+          <h2>크몽·숨고와 무엇이 다른가</h2>
+          <p class="section-lead">같은 시장이지만, 첫 응답을 누가 하느냐가 다릅니다. 전문가의 시간이 상담에 묶이지 않습니다.</p>
+        </div>
 
-      <div class="prod-grid">
-        <article class="prod" id="p40">
-          <p class="prod-step">2단계 · 심화</p>
-          <h3>비동기 AX 심화 리포트</h3>
-          <p class="prod-price">40만 원<small>부가세 별도 · 비동기(문서) 진행</small></p>
-          <ul>
-            <li><b>네 축 전체 진단</b> — 고객·사람·자원·비용을 모두 봅니다. $149 진단서가 병목 1건이라면, 심화는 네 축입니다.</li>
-            <li><b>서류 1~3종 반영</b> — 실제로 멈추는 업무의 견적서·품의서·발주서·보고서 양식</li>
-            <li><b>5단계 일 나누기 표</b> — 누가(사람/AI) 무엇을 하고 어디서 멈추는지</li>
-            <li><b>‘개입의 문’ 기준표</b> — 예외를 사람이 받는 조건과 결재선</li>
-            <li>같은 내용에 한해 <b>수정 1회</b> 포함</li>
-          </ul>
-          <p class="prod-not"><b>포함되지 않음</b>실시간 워크숍 · 실행 키트 3종 · 서면 보정 2회 · 오프라인 방문</p>
-          <div class="prod-cta">
-            <a class="btn btn-outline btn-block" href="#apply" data-product="p40">40만 원으로 신청</a>
+        <div class="table-wrap mkt-cmp">
+          <div class="table-scroll">
+            <table class="cmp">
+              <caption style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);">크몽·숨고와 PANC 전문가 마켓 비교</caption>
+              <thead>
+                <tr>
+                  <th scope="col">비교</th>
+                  <th scope="col">크몽 · 숨고</th>
+                  <th scope="col" class="is-lino">PANC AI 분신 마켓<small>AIDODO PRO</small></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">첫 응답</th><td data-l="크몽 · 숨고">전문가가 접속해야 답장</td><td data-l="PANC 마켓" class="is-lino">AI 분신이 24시간 즉시 응답</td></tr>
+                <tr><th scope="row">상담 방식</th><td data-l="크몽 · 숨고">사람과 채팅·전화</td><td data-l="PANC 마켓" class="is-lino">AI 분신 상담 → 필요하면 사람이 확정</td></tr>
+                <tr><th scope="row">1차 산출물</th><td data-l="크몽 · 숨고">대부분 견적서와 채팅 기록</td><td data-l="PANC 마켓" class="is-lino">1차 AI 진단(문서) · 자료 판매까지 자동</td></tr>
+                <tr><th scope="row">고객</th><td data-l="크몽 · 숨고">사람만</td><td data-l="PANC 마켓" class="is-lino">사람 + 외부 AI(MCP · x402 · 카드)</td></tr>
+                <tr><th scope="row">전문가가 하는 일</th><td data-l="크몽 · 숨고">상담·견적·일정·응대 전부</td><td data-l="PANC 마켓" class="is-lino">노하우·경력 업로드와 최종 확정</td></tr>
+                <tr><th scope="row">신뢰</th><td data-l="크몽 · 숨고">리뷰·별점</td><td data-l="PANC 마켓" class="is-lino">TRACE 거래·검증 기록</td></tr>
+                <tr><th scope="row">과금</th><td data-l="크몽 · 숨고">건당 결제 · 에스크로</td><td data-l="PANC 마켓" class="is-lino">상담 10분/건당 초소액 정산 + 진단 문서·본계약</td></tr>
+                <tr><th scope="row">정산</th><td data-l="크몽 · 숨고">플랫폼 정산</td><td data-l="PANC 마켓" class="is-lino">pay.aidodo.kr — 카드·계좌이체, 기업은 0.5% 월말 인보이스</td></tr>
+              </tbody>
+            </table>
           </div>
-        </article>
-
-        <article class="prod is-main" id="p80">
-          <span class="prod-flag">40만 원 리포트 전량 포함</span>
-          <p class="prod-step" style="margin-top:6px;">2단계 · 런치 패키지</p>
-          <h3>AI 리노 런치 패키지 <span style="font-weight:650;font-size:15px;color:var(--muted);">90분</span></h3>
-          <p class="prod-price">80만 원<small>40만 원 심화 리포트 전량 포함 · 부가세 별도</small></p>
-          <ul>
-            <li><b>40만 원 비동기 심화 리포트 전량 포함</b></li>
-            <li><b>AI 리노 실시간 온라인 워크숍 90분</b> — 임원·실무진 최대 4인, 첫 2개 업무와 승인 경계선 확정</li>
-            <li><b>바로 쓰는 실행 키트 3종</b> — 확정 업무 2건 복붙용 AI 지침 · 예외/결재선 원페이지 규칙표 · 직원 공유용 1장 안내문</li>
-            <li><b>2주 파일럿 서면 보정 2회</b> — 실제 적용 중 이메일·판크로 2회 질의하면 지침을 서면으로 수정</li>
-            <li><b>진행은 AI 리노</b> — 영도 님 직접 미팅 없이 진행합니다</li>
-          </ul>
-          <p class="prod-not" style="background:#FBF7F1;border-color:#E7D6C1;"><b>확인해 두실 점</b>워크숍은 온라인 90분 1회입니다. 대면 방문·창업자 직접 자문은 아래 2,000만 원 오프라인 트랙입니다.</p>
-          <div class="prod-cta">
-            <a class="btn btn-primary btn-block" href="#apply" data-product="p80">80만 원으로 신청</a>
-            <a class="prod-link" href="assets/lino-ax-kit-sample-800k.pdf" target="_blank" rel="noopener">📄 실행 키트 3종 견본 PDF 보기 →</a>
-          </div>
-        </article>
-
-        <article class="prod" id="p150">
-          <p class="prod-step">3단계 · 조직</p>
-          <h3>경영진 60분 라이브 특강</h3>
-          <p class="prod-price">150만 원<small>정가 200만 원 · 런칭 2건 한정 · 부가세 별도</small></p>
-          <ul>
-            <li><b>경영진·임원 대상 60분 라이브</b> — AI 리노가 진행하고, 사내 교육용으로 녹화할 수 있습니다</li>
-            <li><b>AX 심화 진단보고서(40만 원 상당) 포함</b> — 강의 전에 진단서를 먼저 받고, 강의는 그 진단을 기준으로 진행합니다</li>
-            <li><b>진단 문항이 강연의 질문과 동일</b> — 남의 회사 사례가 아니라 우리 회사 진단으로 시작합니다</li>
-            <li>정가 <b>200만 원</b>, 런칭 2건에 한해 150만 원 (구성은 동일)</li>
-          </ul>
-          <p class="prod-not"><b>포함되지 않음</b>대면 출강 (별도 트랙 · 2,000만 원) · 외부 공개·재배포·재판매</p>
-          <div class="prod-cta">
-            <a class="btn btn-outline btn-block" href="#apply" data-product="p150">150만 원으로 신청</a>
-            <a class="prod-link" href="video/lino-ax-60min-ch1-1.mp4" target="_blank" rel="noopener">2분 37초 맛보기 영상 →</a>
-          </div>
-        </article>
+        </div>
+        <p class="mkt-honest">이 표는 두 방식의 구조 차이를 설명하기 위한 것입니다. 크몽·숨고의 실제 기능·수수료·정산 조건은 각 사이트 기준을 따르며, 이 표는 그 조건을 평가하지 않습니다.</p>
       </div>
+    </section>
 
-      <p class="prod-note">세 상품 모두 AI(리노)가 진행하며, 사람이 최종 검수하지 않은 초안일 수 있습니다. 영도 님이 직접 방문하는 <strong>오프라인 전면 진단·대면 출강은 2,000만 원 별도 트랙</strong>이며, 그 트랙은 이 신청서가 아니라 상담으로 일정·범위를 협의합니다. <a class="link-arrow" style="font-size:inherit;" href="https://aidodo.kr/#pricing">본문 가격표에서 전체 사다리 보기 →</a></p>
-    </div>
-  </section>
+    <section class="section section--navy" id="join">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">입점 4단계 · 자격 검증 포함</p>
+          <h2>검증을 통과해야,<br>마켓에 올라갑니다</h2>
+          <p class="section-lead">아무나 AI 분신을 만들 수는 없습니다. 자격증·면허·사업자·경력을 확인한 뒤 검증 배지가 붙고, 그때부터 비서끼리 조율이 시작됩니다.</p>
+        </div>
+        <ol class="mkt-steps">
+          <li class="mkt-step">
+            <span class="ms-n">01</span>
+            <h3>노하우 · 경력 업로드</h3>
+            <p>경력, 사례, 자주 받는 질문, 쓰던 문서 양식을 올립니다. <b>판단 기준과 하지 않는 일</b>을 같이 적는 것이 핵심입니다.</p>
+          </li>
+          <li class="mkt-step">
+            <span class="ms-n">02</span>
+            <h3>자격증 · 면허 · 경력 검증</h3>
+            <p>세무사·변리사·의사 면허 같은 <b>전문 자격증</b>, 사업자등록, 경력·저서·특허를 확인합니다. 통과하면 <b>검증 배지</b>가 붙습니다.</p>
+          </li>
+          <li class="mkt-step">
+            <span class="ms-n">03</span>
+            <h3>PANC 분신 &amp; 상품 생성</h3>
+            <p>검증된 자료로 <b>24시간 상담하는 분신 명함</b>과 <b>1차 상품</b>이 만들어집니다. 과금은 <b>시간 단위(10분당)</b>와 <b>건당</b> 중에서 고릅니다.</p>
+          </li>
+          <li class="mkt-step">
+            <span class="ms-n">04</span>
+            <h3>비서끼리 조율 · 정산</h3>
+            <p>고객의 AI 비서가 분신과 <b>사전 조율</b>하고, 상담 시간만큼 초소액으로 정산됩니다. 결제·정산은 <a href="https://pay.aidodo.kr/" target="_blank" rel="noopener">pay.aidodo.kr</a>에서 이뤄집니다.</p>
+          </li>
+        </ol>
+        <p class="mkt-flow-note"><b>프로토타입 안내.</b> 02의 검증, 03의 자동 생성과 04의 정산은 설계된 흐름입니다. 지금 실제로 동작하는 것은 1호 리노의 분신·진단이고, 다른 전문가의 입점과 자동 정산은 아직 열려 있지 않습니다.</p>
 
-  <!-- PANC 전문가 마켓 · 프로토타입 -->
-  <section class="section" id="market">
-    <div class="container">
-      <div class="section-head">
-        <p class="eyebrow">PANC 전문가 마켓 · 프로토타입</p>
-        <h2>크몽·숨고는 사람이 채팅합니다.<br>여기서는 <span class="mkt-hl">AI 분신</span>이 24시간 일합니다</h2>
-        <p class="section-lead">전문가는 노하우만 올립니다. PANC AI 분신이 그 노하우로 24시간 상담하고, 1차 진단을 만들고, 자료를 판매합니다. 사람은 결정과 확정만 합니다 — <strong>AI 시대의 크몽·숨고</strong>입니다. 이 화면은 동작을 보여 주는 <strong>프로토타입</strong>이며, 실제 입점·결제·정산은 아직 열려 있지 않습니다.</p>
-        <p class="mkt-note">프로토타입 · 아래 예시 카드는 가상입니다. 실제 연결된 분신은 1호 리노뿐입니다.</p>
+        <div class="verify-steps" style="margin-top:16px;">
+          <div class="verify-step" style="background:rgba(255,255,255,.045);border-color:rgba(255,255,255,.14);">
+            <p class="vs-k" style="color:#D8B689;">자격 · 면허</p>
+            <h4 style="color:#fff;">전문 자격증 원본 확인</h4>
+            <p style="color:#A9B6C9;">세무사·변리사·의사 면허 등 해당 분야 자격증을 확인합니다.</p>
+          </div>
+          <div class="verify-step" style="background:rgba(255,255,255,.045);border-color:rgba(255,255,255,.14);">
+            <p class="vs-k" style="color:#D8B689;">사업자 · 경력</p>
+            <h4 style="color:#fff;">사업자등록·경력·저서·특허</h4>
+            <p style="color:#A9B6C9;">사업자 상태와 실제 수행 경력, 저서·특허 같은 공개 근거를 확인합니다.</p>
+          </div>
+          <div class="verify-step" style="background:rgba(255,255,255,.045);border-color:rgba(255,255,255,.14);">
+            <p class="vs-k" style="color:#D8B689;">배지 · 비공개</p>
+            <h4 style="color:#fff;">통과 전에는 마켓에 비공개</h4>
+            <p style="color:#A9B6C9;">검증을 통과해야 카드가 게시되고, 배지에 확인 범위를 적습니다.</p>
+          </div>
+        </div>
       </div>
+    </section>
 
-      <div class="table-wrap mkt-cmp">
-        <div class="table-scroll">
-          <table class="cmp">
-            <caption style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);">크몽·숨고와 PANC 전문가 마켓 비교</caption>
-            <thead>
-              <tr>
-                <th scope="col">비교</th>
-                <th scope="col">크몽 · 숨고</th>
-                <th scope="col" class="is-lino">PANC 전문가 마켓<small>AIDODO</small></th>
-              </tr>
-            </thead>
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">돈의 네 갈래</p>
+          <h2>상담 시간부터 시작해, 네 번 돕니다</h2>
+          <p class="section-lead">전문가가 붙잡고 있던 상담 시간이 그대로 상품이 됩니다. 상담 → 1차 진단 문서 → 외부 AI 호출 → 본계약 순서로 이어집니다.</p>
+        </div>
+        <div class="money-grid" style="grid-template-columns:repeat(2,minmax(0,1fr));">
+          <div class="money-card">
+            <p class="mk-k">01 · 상담 시간</p>
+            <h3>비서끼리 조율한 시간만큼 자동 과금</h3>
+            <p>고객 AI 비서와 상담한 시간을 <b style="color:var(--navy);">10분 단위</b>로 정산합니다. 전문가가 채팅창을 붙잡지 않아도 상담 자체가 수익이 됩니다.</p>
+          </div>
+          <div class="money-card">
+            <p class="mk-k">02 · 1차 진단 문서</p>
+            <h3>반복되는 질문을 문서 상품으로</h3>
+            <p>같은 질문에 매번 답하지 않습니다. 분신이 1차 진단서를 만들고 $149·3만 원 같은 <b style="color:var(--navy);">건당</b> 상품으로 계속 팝니다.</p>
+          </div>
+          <div class="money-card">
+            <p class="mk-k">03 · 외부 AI</p>
+            <h3>사람이 아닌 AI가 사 가는 유입</h3>
+            <p>llms.txt·MCP로 외부 AI가 조건을 읽고 호출합니다. 결제는 x402 초소액 레일, 사람이 없어도 거래가 남습니다.</p>
+          </div>
+          <div class="money-card">
+            <p class="mk-k">04 · 본계약</p>
+            <h3>확정된 건만 사람이 맡기</h3>
+            <p>범위가 큰 건은 분신이 정리해 넘깁니다. 전문가는 견적·일정 협의 없이 <b>확정과 수행</b>만 합니다.</p>
+          </div>
+        </div>
+
+        <div class="money-card" style="margin-top:16px;">
+          <p class="mk-k">과금 예시 · 전문가가 고르는 두 가지</p>
+          <table class="rate-table">
+            <thead><tr><th>방식</th><th>예시 요금</th><th>어떻게 쌓이나</th></tr></thead>
             <tbody>
-              <tr><th scope="row">첫 응답</th><td data-l="크몽 · 숨고">전문가가 접속해야 답장</td><td data-l="PANC 마켓" class="is-lino">AI 분신이 24시간 즉시 응답</td></tr>
-              <tr><th scope="row">상담 방식</th><td data-l="크몽 · 숨고">사람과 채팅·전화</td><td data-l="PANC 마켓" class="is-lino">AI 분신 상담 → 필요하면 사람이 확정</td></tr>
-              <tr><th scope="row">1차 산출물</th><td data-l="크몽 · 숨고">대부분 견적서와 채팅 기록</td><td data-l="PANC 마켓" class="is-lino">1차 AI 진단(문서) · 자료 판매까지 자동</td></tr>
-              <tr><th scope="row">고객</th><td data-l="크몽 · 숨고">사람만</td><td data-l="PANC 마켓" class="is-lino">사람 + 외부 AI(MCP · x402 · 카드)</td></tr>
-              <tr><th scope="row">전문가가 하는 일</th><td data-l="크몽 · 숨고">상담·견적·일정·응대 전부</td><td data-l="PANC 마켓" class="is-lino">노하우·경력 업로드와 최종 확정</td></tr>
-              <tr><th scope="row">신뢰</th><td data-l="크몽 · 숨고">리뷰·별점</td><td data-l="PANC 마켓" class="is-lino">TRACE 거래·검증 기록</td></tr>
-              <tr><th scope="row">정산</th><td data-l="크몽 · 숨고">플랫폼 정산</td><td data-l="PANC 마켓" class="is-lino">pay.aidodo.kr — 카드·계좌이체, 기업은 0.5% 월말 인보이스</td></tr>
+              <tr><td>시간 단위</td><td>상담 10분 3,000원 · 30분 9,000원</td><td>고객 AI 비서와 상담한 시간만큼 자동 정산</td></tr>
+              <tr><td>건당</td><td>1차 진단 3만 원 · $149</td><td>1건 납품 단위로 결제, 상담은 상품에 포함</td></tr>
             </tbody>
           </table>
-        </div>
-      </div>
-      <p class="mkt-honest">이 표는 두 방식의 구조 차이를 설명하기 위한 것입니다. 크몽·숨고의 실제 기능·수수료·정산 조건은 각 사이트 기준을 따르며, 이 표는 그 조건을 평가하지 않습니다.</p>
-    </div>
-  </section>
-
-  <!-- 분신 디렉토리 -->
-  <section class="section section--soft" id="experts">
-    <div class="container">
-      <div class="section-head">
-        <p class="eyebrow">분신 디렉토리 · 예시</p>
-        <h2>분야마다 한 명씩, AI 분신이 먼저 상담합니다</h2>
-        <p class="section-lead">카테고리를 눌러 분야별 분신을 봅니다. 카드의 표시는 그 분신이 실제로 할 수 있는 일입니다 — <strong>1차 AI 진단</strong>, <strong>AI 분신 상담(PANC)</strong>, <strong>TRACE 실거래 검증</strong>.</p>
-      </div>
-
-      <div class="mkt-cats" role="group" aria-label="전문가 분야 필터">
-        <button class="mkt-chip" type="button" data-cat="all" aria-pressed="true">전체 6</button>
-        <button class="mkt-chip" type="button" data-cat="ax" aria-pressed="false">AX · 경영진단</button>
-        <button class="mkt-chip" type="button" data-cat="tax" aria-pressed="false">세무 · 지방세</button>
-        <button class="mkt-chip" type="button" data-cat="trade" aria-pressed="false">K-뷰티 · 무역</button>
-        <button class="mkt-chip" type="button" data-cat="legal" aria-pressed="false">법무 · 특허</button>
-        <button class="mkt-chip" type="button" data-cat="it" aria-pressed="false">IT · 아키텍처</button>
-        <button class="mkt-chip" type="button" data-cat="sns" aria-pressed="false">마케팅 · SNS</button>
-      </div>
-
-      <div class="mkt-grid" id="mktGrid">
-        <article class="mkt-card is-live" data-cat="ax">
-          <div class="mc-top"><span class="mc-ava">L</span><span class="mc-tag">1호 실증 · 실제 연결</span></div>
-          <h3>작가 리노(Lino) · 이영도</h3>
-          <p class="mc-role">AX 경영진단 · 케이알시스 창업자·의장</p>
-          <p class="mc-d">업무 하나를 네 쪽 진단서로 쪼개는 AI 분신입니다. $149 진단서와 40만·80만 원 패키지를 직접 안내하고, 상담은 리노 PANC 명함에서 24시간 이어집니다.</p>
-          <p class="mc-price">$149<small>1차 AI 진단 · 24시간 내 이메일 납품</small></p>
-          <div class="mc-badges"><span>1차 AI 진단 $149</span><span>AI 분신 상담(PANC)</span><span class="is-trace">TRACE 실거래 검증</span></div>
-          <div class="mc-foot"><a class="btn btn-primary btn-sm" href="https://panc.krsys.net/c/cmxb4crzj011d8pn7jvjchriw" target="_blank" rel="noopener">리노 분신과 상담 →</a></div>
-        </article>
-
-        <article class="mkt-card" data-cat="tax">
-          <div class="mc-top"><span class="mc-ava">세</span><span class="mc-tag is-example">예시</span></div>
-          <h3>세무·지방세 전문가 (예시)</h3>
-          <p class="mc-role">지방세 · 종합소득세 1차 정리</p>
-          <p class="mc-d">고지서와 매출 자료를 읽고 신고 전 점검표를 만듭니다. 최종 신고와 세무 판단은 제휴 세무사가 확인합니다.</p>
-          <p class="mc-price">3만 원~<small>1차 AI 진단 · 서면</small></p>
-          <div class="mc-badges"><span>1차 AI 진단</span><span>AI 분신 상담(PANC)</span><span class="is-trace">TRACE 검증(예정)</span></div>
-          <div class="mc-foot"><span class="mc-wait">입점 준비 중 — 가상 예시</span></div>
-        </article>
-
-        <article class="mkt-card" data-cat="trade">
-          <div class="mc-top"><span class="mc-ava">무</span><span class="mc-tag is-example">예시</span></div>
-          <h3>K-뷰티·무역 전문가 (예시)</h3>
-          <p class="mc-role">수출 서류 · 인증 경로 1차 진단</p>
-          <p class="mc-d">도착국 규제(MoCRA·CPNP)와 서류(CoA·CFS)를 가격보다 먼저 확인하고, 빠진 서류를 목록으로 돌려드립니다.</p>
-          <p class="mc-price">$149<small>1차 AI 진단 · 영문·국문</small></p>
-          <div class="mc-badges"><span>1차 AI 진단</span><span>AI 분신 상담(PANC)</span><span class="is-trace">TRACE 검증(예정)</span></div>
-          <div class="mc-foot"><span class="mc-wait">입점 준비 중 — 가상 예시</span></div>
-        </article>
-
-        <article class="mkt-card" data-cat="legal">
-          <div class="mc-top"><span class="mc-ava">법</span><span class="mc-tag is-example">예시</span></div>
-          <h3>법무·특허 전문가 (예시)</h3>
-          <p class="mc-role">출원 전 선행기술 · 명세서 1차 점검</p>
-          <p class="mc-d">아이디어를 정리해 선행기술 조사 항목과 명세서 초안 목차를 만듭니다. 법적 판단과 출원 대리는 변리사가 맡습니다.</p>
-          <p class="mc-price">9만 원~<small>1차 AI 진단 · 서면</small></p>
-          <div class="mc-badges"><span>1차 AI 진단</span><span>AI 분신 상담(PANC)</span><span class="is-trace">TRACE 검증(예정)</span></div>
-          <div class="mc-foot"><span class="mc-wait">입점 준비 중 — 가상 예시</span></div>
-        </article>
-
-        <article class="mkt-card" data-cat="it">
-          <div class="mc-top"><span class="mc-ava">IT</span><span class="mc-tag is-example">예시</span></div>
-          <h3>IT·아키텍처 전문가 (예시)</h3>
-          <p class="mc-role">시스템 구조 · 연동 리스크 1차 진단</p>
-          <p class="mc-d">지금 쓰는 시스템과 연동 지점을 표로 정리하고, 먼저 터질 곳과 비용이 커지는 지점을 짚습니다.</p>
-          <p class="mc-price">15만 원~<small>1차 AI 진단 · 서면</small></p>
-          <div class="mc-badges"><span>1차 AI 진단</span><span>AI 분신 상담(PANC)</span><span class="is-trace">TRACE 검증(예정)</span></div>
-          <div class="mc-foot"><span class="mc-wait">입점 준비 중 — 가상 예시</span></div>
-        </article>
-
-        <article class="mkt-card" data-cat="sns">
-          <div class="mc-top"><span class="mc-ava">S</span><span class="mc-tag is-example">예시</span></div>
-          <h3>마케팅·SNS 전문가 (예시)</h3>
-          <p class="mc-role">매장 SNS · 홍보물 1차 진단</p>
-          <p class="mc-d">매장 소개와 메뉴·가격을 넣으면 SNS 게시물 초안과 홍보물 문구를 만들고, 올릴 시간과 채널을 정리합니다.</p>
-          <p class="mc-price">2만 원~<small>1차 AI 진단 · 파일</small></p>
-          <div class="mc-badges"><span>1차 AI 진단</span><span>AI 분신 상담(PANC)</span><span class="is-trace">TRACE 검증(예정)</span></div>
-          <div class="mc-foot"><span class="mc-wait">입점 준비 중 — 가상 예시</span></div>
-        </article>
-      </div>
-
-      <p class="mkt-honest">리노 카드만 실제 PANC 명함과 진단 상품에 연결되어 있습니다. 나머지 다섯 장은 마켓이 어떻게 보일지 보여 주는 <b>가상 예시</b>이며, 실존 전문가나 실제 가격이 아닙니다. 입점이 열리면 이 자리에 실제 분신이 들어갑니다.</p>
-    </div>
-  </section>
-
-  <!-- 전문가 입점 3단계 -->
-  <section class="section section--navy" id="join">
-    <div class="container">
-      <div class="section-head">
-        <p class="eyebrow">전문가 입점 · 3단계</p>
-        <h2>노하우를 올리면,<br>AI 분신과 1차 상품이 함께 생깁니다</h2>
-        <p class="section-lead">상담·견적·일정에 쓰던 시간을, 분신이 대신 일하는 구조로 바꿉니다. 전문가는 올리고 확정하는 두 가지만 합니다.</p>
-      </div>
-      <ol class="mkt-steps">
-        <li class="mkt-step">
-          <span class="ms-n">01</span>
-          <h3>노하우 · 경력 업로드</h3>
-          <p>경력, 사례, 자주 받는 질문, 쓰던 문서 양식을 올립니다. <b>판단 기준과 하지 않는 일</b>을 같이 적는 것이 핵심입니다.</p>
-        </li>
-        <li class="mkt-step">
-          <span class="ms-n">02</span>
-          <h3>PANC AI 분신 &amp; 1차 상품 자동 생성</h3>
-          <p>올린 자료로 <b>24시간 상담하는 분신 명함</b>과 <b>1차 진단 상품</b>이 만들어집니다. 가격·범위·납품 시간은 전문가가 확정합니다.</p>
-        </li>
-        <li class="mkt-step">
-          <span class="ms-n">03</span>
-          <h3>사람 고객 + 외부 AI 동시 유입 · 정산</h3>
-          <p>사람은 화면으로, 외부 AI는 <b>MCP · llms.txt</b>로 찾아옵니다. 결제는 카드·계좌이체, AI 호출은 <b>x402</b> 초소액 레일, 정산은 <a href="https://pay.aidodo.kr/" target="_blank" rel="noopener">pay.aidodo.kr</a>에서 이뤄집니다.</p>
-        </li>
-      </ol>
-      <p class="mkt-flow-note"><b>프로토타입 안내.</b> 02의 자동 생성과 03의 정산은 설계된 흐름입니다. 지금 실제로 동작하는 것은 1호 리노의 분신·진단이고, 다른 전문가의 입점과 자동 정산은 아직 열려 있지 않습니다.</p>
-    </div>
-  </section>
-
-  <!-- 체험 · 내 PANC AI 분신 미리보기 -->
-  <section class="section" id="preview">
-    <div class="container">
-      <div class="section-head">
-        <p class="eyebrow">체험 · 내 PANC AI 분신 미리보기</p>
-        <h2>세 칸만 채우면, 내 분신 카드가 보입니다</h2>
-        <p class="section-lead">분야·노하우·1차 진단 가격을 넣고 미리보기를 누르면, 마켓에 올라갈 카드 모양이 바로 나옵니다. 입력한 내용은 서버로 보내지 않고 이 브라우저 안에서만 그립니다.</p>
-      </div>
-
-      <div class="mk-wrap">
-        <form class="mk-form" id="mkForm" novalidate>
-          <div class="field">
-            <label for="mkName">이름 · 직함</label>
-            <input id="mkName" maxlength="40" placeholder="예: 김세무 세무사" autocomplete="off">
-          </div>
-          <div class="field">
-            <label for="mkCat">분야</label>
-            <select id="mkCat">
-              <option>AX · 경영진단</option>
-              <option>세무 · 지방세</option>
-              <option>K-뷰티 · 무역</option>
-              <option>법무 · 특허</option>
-              <option>IT · 아키텍처</option>
-              <option>마케팅 · SNS</option>
-            </select>
-          </div>
-          <div class="field field--full">
-            <label for="mkKnow">노하우 요약</label>
-            <textarea id="mkKnow" maxlength="300" placeholder="예: 소규모 사업자의 지방세·종합소득세 신고 전 점검. 15년, 400건. 신고는 하지 않고 점검표와 질문지만 만듭니다."></textarea>
-            <p class="mk-hint">잘 쓴 문장이 아니어도 됩니다. 누구를, 무엇까지, 어디서 멈추는지가 들어가면 충분합니다.</p>
-          </div>
-          <div class="field">
-            <label for="mkPrice">1차 진단 가격</label>
-            <input id="mkPrice" maxlength="20" placeholder="예: $149 / 3만 원" autocomplete="off">
-          </div>
-          <div class="field">
-            <label for="mkTurn">납품 시간</label>
-            <input id="mkTurn" maxlength="20" placeholder="예: 24시간 / 영업일 2일" autocomplete="off">
-          </div>
-          <div class="mk-actions field--full">
-            <button class="btn btn-primary" type="submit">내 PANC AI 분신 미리보기</button>
-            <button class="mk-reset" type="button" id="mkReset">처음부터 다시</button>
-          </div>
-        </form>
-
-        <aside class="mk-preview" id="mkPreview" aria-live="polite">
-          <p class="mp-k">Preview · 내 분신 카드</p>
-          <p class="mk-empty"><b>아직 카드가 없습니다.</b><br>왼쪽에 이름·분야·노하우를 넣고 <b>미리보기</b>를 누르면, 이 자리에 24시간 상담하는 분신 카드가 그려집니다.</p>
-        </aside>
-      </div>
-      <p class="mkt-honest">미리보기는 화면 예시입니다. 실제 PANC 명함을 만들려면 <a class="link-arrow" style="font-size:inherit;" href="https://panc.krsys.net/" target="_blank" rel="noopener">panc.krsys.net</a>에서 명함을 만들고, 입점 문의는 <a class="link-arrow" style="font-size:inherit;" href="mailto:bitcard1@gmail.com?subject=PANC%20%EC%A0%84%EB%AC%B8%EA%B0%80%20%EB%A7%88%EC%BC%93%20%EC%9E%85%EC%A0%90%20%EB%AC%B8%EC%9D%98">bitcard1@gmail.com</a>으로 보내 주세요.</p>
-    </div>
-  </section>
-
-  <!-- 실행 연결 · 신청 다음 -->
-  <section class="section section--soft" id="run">
-    <div class="container">
-      <div class="section-head">
-        <p class="eyebrow">신청 다음 · 실행 연결</p>
-        <h2>패키지가 끝나는 자리에서, 실행으로 넘깁니다</h2>
-        <p class="section-lead">40만·80만 원 패키지는 진단과 문서·워크숍까지입니다. 그 결과(확정한 업무 2건과 승인 경계선)를 실제로 돌리는 단계는 AIDODO 6대 플랫폼과 케이알시스 제품으로 이어집니다. 실행은 이 신청서가 아니라 각 사이트·별도 계약에서 범위와 금액을 확정합니다.</p>
-      </div>
-
-      <div class="run-links">
-        <a class="run-link" href="https://cloud.aidodo.kr/" target="_blank" rel="noopener">
-          <span class="rl-k">실행 ① · 도구를 산다</span>
-          <b>KR AX Cloud — 일 나누기 표를 우리 회사 테넌트에</b>
-          <span>영업·견적 5단계 AI, Multi-PPR 승인선, TRACE 기록을 고객사 전용 테넌트로. 4주 파일럿 후 월 구독.</span>
-          <em>cloud.aidodo.kr ↗</em>
-        </a>
-        <a class="run-link" href="https://bpo.aidodo.kr/" target="_blank" rel="noopener">
-          <span class="rl-k">실행 ② · 일을 맡긴다</span>
-          <b>AI BPO — 콜센터·CS·재무·리서치를 통째로</b>
-          <span>운영할 사람을 새로 뽑지 않고 반복 업무를 위탁합니다. 2주 Shadow Run 파일럿 뒤 월정액.</span>
-          <em>bpo.aidodo.kr ↗</em>
-        </a>
-        <a class="run-link" href="https://b2b.aidodo.kr/" target="_blank" rel="noopener">
-          <span class="rl-k">실행 ③ · 해외만 맡긴다</span>
-          <b>B2B 글로벌 소싱 — 해외 영업 조직 없이</b>
-          <span>7대 업종 무인 소싱 데스크. 영문 24시간 접수, 도착국 서류·규제를 가격보다 먼저 확인.</span>
-          <em>b2b.aidodo.kr ↗</em>
-        </a>
-        <a class="run-link" href="https://pay.aidodo.kr/" target="_blank" rel="noopener">
-          <span class="rl-k">실행 ④ · 정산까지</span>
-          <b>AIDODO Pay — 해외 결제와 정산 경로</b>
-          <span>인보이스 한 장으로 관할·통화에 맞는 결제 경로를 고릅니다. 자금은 비수탁, 인허가 파트너가 수취·정산.</span>
-          <em>pay.aidodo.kr ↗</em>
-        </a>
-      </div>
-
-      <div class="run-ent">
-        <p class="re-k">2,000만 원 트랙 · 엔터프라이즈</p>
-        <h3>현장 진단 뒤에는 케이알시스 정식 제품 사내 구축</h3>
-        <p><b>KR OFFICE · PANC · KAMF · TRACE · AI DODO</b> — 업무·결재, AI 페르소나 명함, 공식 챗봇, 승인·실행 기록, AX 에이전트 플랫폼. 별도 견적·계약이며, 일정과 범위는 협의로 확정합니다.</p>
-        <p><a href="https://www.krsys.net" target="_blank" rel="noopener">www.krsys.net ↗</a> · 1544-7668 · cs@krsys.net</p>
-      </div>
-
-      <p class="tnote">이 페이지의 신청 상품에는 구축·개발·운영이 포함되지 않습니다. 실행은 각 플랫폼·케이알시스의 별도 계약이며, ‘가동 중’은 실제로 운영 중인 자사 사이트를 뜻합니다.</p>
-    </div>
-  </section>
-
-  <!-- PROCESS -->
-  <section class="section section--soft" id="process">
-    <div class="container">
-      <div class="section-head">
-        <p class="eyebrow">신청 절차</p>
-        <h2>신청서를 남기면 이렇게 진행됩니다</h2>
-        <p class="section-lead">신청서는 <strong>접수만</strong> 합니다. 금액·일정·계약은 회신으로 확정하고, 그 뒤에 세금계산서와 선금이 오갑니다. 신청 단계에서 카드 결제나 계좌 이체를 요구하지 않습니다.</p>
-      </div>
-
-      <div class="flow5">
-        <article class="flow-step">
-          <span class="fn" aria-hidden="true">1</span>
-          <h3>신청서 접수</h3>
-          <p>이 페이지에서 <b>상품·회사·담당자·고민 업무</b>를 남깁니다. 1분이면 됩니다.</p>
-        </article>
-        <article class="flow-step">
-          <span class="fn" aria-hidden="true">2</span>
-          <h3>접수 확인 메일</h3>
-          <p>등록하신 이메일로 <b>접수 번호</b>가 담긴 확인 메일이 자동 발송됩니다.</p>
-        </article>
-        <article class="flow-step">
-          <span class="fn" aria-hidden="true">3</span>
-          <h3>범위·일정 회신</h3>
-          <p>AI 리노가 고민 업무를 읽고 범위·일정·세금계산서 정보를 회신합니다. <b>이 단계에서 금액과 일정이 확정</b>됩니다.</p>
-        </article>
-        <article class="flow-step">
-          <span class="fn" aria-hidden="true">4</span>
-          <h3>세금계산서 · 선금 50%</h3>
-          <p>확정된 내용으로 <b>세금계산서를 발행</b>하고 선금 50%를 받습니다.</p>
-        </article>
-        <article class="flow-step">
-          <span class="fn" aria-hidden="true">5</span>
-          <h3>진행 · 납품</h3>
-          <p>약속한 산출물을 이메일로 납품하고 잔금 50%로 마무리합니다. <b>납품 전에는 전액 환불</b>합니다.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- APPLY -->
-  <section class="section section--navy" id="apply">
-    <div class="container apply-grid">
-      <div class="apply-side">
-        <p class="eyebrow">신청서 · 1분</p>
-        <h2>상품 하나 고르고, 고민 업무 한 건만 적어 주세요</h2>
-        <p class="lead">진단은 서류를 많이 받는다고 좋아지지 않습니다. 담당자가 그 업무를 한 문장으로 말할 수 있으면 시작할 수 있습니다. 나머지는 회신에서 하나씩 확인합니다.</p>
-        <ul class="apply-facts">
-          <li><b>결제 없음</b> — 신청 단계에서 카드·계좌 정보를 받지 않습니다.</li>
-          <li><b>세금계산서</b> — 사업자등록번호와 수취 이메일을 적어 두시면 회신 때 바로 확인합니다. (선택)</li>
-          <li><b>서류는 나중에</b> — 2단계는 서류 1~3종. 회신 후에 보내셔도 됩니다.</li>
-          <li><b>가려서 보내도 됩니다</b> — 고객 실명·계좌번호·단가·거래처명은 가려 주세요.</li>
-          <li><b>AI가 읽고 회신합니다</b> — 접수와 1차 회신은 AI 리노가 맡고, 계약·금액 확정은 대표가 승인합니다.</li>
-        </ul>
-        <p class="apply-contact">바로 대화가 필요하면 <a href="https://panc.krsys.net/c/cmxb4crzj011d8pn7jvjchriw" target="_blank" rel="noopener">리노 AI 명함(24시간)</a> 또는 <a href="mailto:bitcard1@gmail.com">bitcard1@gmail.com</a>. 영문으로 진행하시려면 <a href="https://aidodo.kr/en/" target="_blank" rel="noopener">영문 안내(/en/)</a>를 보시고 같은 양식으로 메일 주셔도 됩니다.</p>
-      </div>
-
-      <div class="form-card">
-        <div class="form-head">
-          <h3>2단계 상품 신청서</h3>
-          <p><span style="color:#B4472F;">*</span> 표시는 필수입니다. 접수 확인 메일이 등록하신 주소로 발송되니 이메일을 정확히 적어 주세요.</p>
+          <p class="mkt-honest" style="margin-top:10px;">위 요금은 구조를 보여 주는 예시입니다. 실제 요금은 전문가가 정하고, 1호 리노는 1차 소견 무료 · 진단 $149(건당)입니다.</p>
         </div>
 
-        <form id="proForm" novalidate>
-          <fieldset style="border:0;padding:0;margin:18px 0 0;">
-            <legend style="font-size:12px;font-weight:660;letter-spacing:.02em;color:var(--slate);padding:0;">신청 상품 <span style="color:#B4472F;">*</span></legend>
-            <div class="choice" id="productChoice">
-              <label>
-                <input type="radio" name="product" value="p40">
-                <span><span class="cl-t">40만 원 · 비동기 AX 심화 리포트</span><span class="cl-d">네 축 전체 진단 · 서류 1~3종 반영 · 문서로 진행</span></span>
-              </label>
-              <label>
-                <input type="radio" name="product" value="p80">
-                <span><span class="cl-t">80만 원 · AI 리노 런치 패키지 (90분)</span><span class="cl-d">심화 리포트 전량 + 워크숍 90분 + 실행 키트 3종 + 서면 보정 2회</span></span>
-              </label>
-              <label>
-                <input type="radio" name="product" value="p150">
-                <span><span class="cl-t">150만 원 · 경영진 60분 라이브 특강</span><span class="cl-d">정가 200만 원 · 런칭 2건 한정 · 심화 진단보고서 포함</span></span>
-              </label>
-            </div>
-          </fieldset>
-
-          <div class="form-row">
-            <div class="field">
-              <label for="f_company">회사명 <span class="req">*</span></label>
-              <input id="f_company" name="company" type="text" maxlength="200" autocomplete="organization" placeholder="(주)회사명">
-            </div>
-            <div class="field">
-              <label for="f_name">담당자 <span class="req">*</span></label>
-              <input id="f_name" name="name" type="text" maxlength="120" autocomplete="name" placeholder="홍길동 대표">
+        <div class="cta-band" style="background:transparent;border-top:0;margin-top:26px;">
+          <div class="container" style="padding-left:0;padding-right:0;">
+            <p><b>먼저 시장을 보셨다면</b> 다음은 내 카드가 어떻게 보일지 확인하는 순서입니다.</p>
+            <div class="cta-row">
+              <a class="btn btn-outline btn-sm" href="#market" data-nav="market">시장 다시 보기</a>
+              <a class="btn btn-primary btn-sm" href="#preview" data-nav="market">내 분신 미리보기</a>
             </div>
           </div>
-
-          <div class="form-row">
-            <div class="field">
-              <label for="f_email">이메일 <span class="req">*</span></label>
-              <input id="f_email" name="email" type="email" maxlength="320" autocomplete="email" placeholder="name@company.co.kr" inputmode="email">
-            </div>
-            <div class="field">
-              <label for="f_phone">연락처 <span class="req">*</span></label>
-              <input id="f_phone" name="phone" type="tel" maxlength="40" autocomplete="tel" placeholder="010-0000-0000" inputmode="tel">
-            </div>
-          </div>
-
-          <div class="form-row">
-            <div class="field">
-              <label for="f_biz">사업자등록번호 <span class="opt">(선택)</span></label>
-              <input id="f_biz" name="biz" type="text" maxlength="40" placeholder="000-00-00000" inputmode="numeric">
-              <span class="hint">세금계산서 발행용입니다. 회신 때 확인합니다.</span>
-            </div>
-            <div class="field">
-              <label for="f_tax">세금계산서 수취 이메일 <span class="opt">(선택)</span></label>
-              <input id="f_tax" name="tax_email" type="email" maxlength="320" placeholder="tax@company.co.kr" inputmode="email">
-              <span class="hint">담당자 이메일과 같으면 비워 두세요.</span>
-            </div>
-          </div>
-
-          <div class="field field--full" style="margin-top:14px;">
-            <label for="f_task">고민 업무 설명 <span class="req">*</span></label>
-            <textarea id="f_task" name="task" maxlength="4000" placeholder="예) 견적서를 만들고 결재를 받아 고객에게 보내기까지 사흘이 걸립니다. 누가 무엇을 확인하는지 정해져 있지 않아 대표 결재에서 매번 멈춥니다."></textarea>
-            <span class="hint">가장 자주 멈추는 업무 하나를, 지금 어떻게 처리하는지 그대로 적어 주세요. 잘 쓴 문장이 아니어도 됩니다.</span>
-          </div>
-
-          <div class="field field--full" style="margin-top:14px;">
-            <label for="f_when">희망 일정 <span class="opt">(선택)</span></label>
-            <input id="f_when" name="when" type="text" maxlength="120" placeholder="예) 12월 3주 화요일 오후 / 1월 중">
-            <span class="hint">희망만 적어 주세요. 확정은 회신에서 합니다.</span>
-          </div>
-
-          <label class="consent" for="f_consent">
-            <input id="f_consent" name="consent" type="checkbox">
-            <span>위 정보를 이 신청 건의 접수·회신 목적으로 AIDODO가 사용하는 데 동의합니다. 진단 외 목적으로 쓰지 않고, 요청하시면 파기합니다. <span style="color:#B4472F;">*</span></span>
-          </label>
-
-          <div class="hp" aria-hidden="true">
-            <label for="f_website">website</label>
-            <input id="f_website" name="website" type="text" tabindex="-1" autocomplete="off">
-          </div>
-
-          <div class="form-foot">
-            <button class="btn btn-primary" type="submit" id="submitBtn">신청서 접수하기</button>
-            <a class="btn btn-outline" href="https://panc.krsys.net/c/cmxb4crzj011d8pn7jvjchriw" target="_blank" rel="noopener">신청 대신 명함으로 문의</a>
-          </div>
-          <p class="form-err" id="formErr" role="alert"></p>
-          <p class="privacy">접수되면 서버에 신청 내용이 저장되고, 등록하신 이메일로 접수 확인 메일이 발송됩니다. 메일은 AIDODO 접수 시스템의 공통 서식이며, 상품·회사명·담당자가 함께 표시됩니다.</p>
-
-          <div class="result" id="applyResult" hidden aria-live="polite">
-            <h3 id="resultTitle">접수되었습니다</h3>
-            <p id="resultMsg"></p>
-            <pre id="resultSummary" hidden></pre>
-            <div class="result-actions">
-              <button class="btn btn-outline btn-sm" type="button" id="copyBtn">신청 내용 복사</button>
-              <a class="btn btn-outline btn-sm" id="mailBtn" href="mailto:bitcard1@gmail.com">메일로도 보내기</a>
-            </div>
-          </div>
-
-          <noscript>
-            <div class="form-err">이 신청서는 브라우저에서 접수 내용을 만들어 전송합니다. JavaScript가 꺼져 있으면 전송되지 않습니다. 같은 항목을 적어 <a href="mailto:bitcard1@gmail.com">bitcard1@gmail.com</a>으로 보내 주세요.</div>
-          </noscript>
-        </form>
+        </div>
       </div>
-    </div>
+    </section>
+
   </section>
 
-  <!-- TERMS -->
-  <section class="section" id="terms">
-    <div class="container">
-      <div class="section-head">
-        <p class="eyebrow">거래 조건 · 환불</p>
-        <h2>돈이 오가기 전에 정해 두는 것</h2>
-        <p class="section-lead">본문 조건과 같은 내용입니다. 신청서를 보내는 것만으로는 어떤 금액도 확정되지 않습니다.</p>
-      </div>
-      <div class="notice-grid wide">
-        <div class="notice">
-          <b>금액과 세금계산서</b>
-          <p>원화 금액은 <strong>부가세(VAT) 별도</strong>이며 <strong>세금계산서를 발행</strong>합니다. 발행을 위해 사업자등록번호와 수취 이메일을 신청서에 적어 주세요. 결제는 <strong>선금 50% · 잔금 50%</strong>로 진행합니다.</p>
-          <p style="margin-top:8px">해외 법인·해외 바이어 결제와 정산 경로는 <a href="https://pay.aidodo.kr/" target="_blank" rel="noopener" style="color:var(--accent);font-weight:650;text-decoration:none;border-bottom:1px solid rgba(29,78,216,.35)">AIDODO Pay · pay.aidodo.kr ↗</a> 에서 확인하실 수 있습니다.</p>
-        </div>
-        <div class="notice">
-          <b>환불</b>
-          <p>산출물을 받기 전이면 <strong>전액 환불</strong>합니다. 납품 후에는 같은 내용에 한해 <strong>수정 1회</strong>를 포함합니다. 진단이 도움이 되지 않았다면 그 사실을 알려 주시면 됩니다.</p>
-        </div>
-        <div class="notice">
-          <b>누가 진행하는가</b>
-          <p>작성과 진행은 <strong>AI(리노)</strong>가 맡고, 사람이 최종 검수하지 않은 초안일 수 있습니다. 이 사실을 첫 회신에 밝힙니다. 금액·일정·계약의 최종 확정과 승인은 대표(이영도)가 합니다.</p>
-        </div>
-        <div class="notice">
-          <b>자료와 녹화</b>
-          <p>제출한 자료는 이 진단 목적으로만 쓰고 요청 시 파기합니다. 고객 실명·주민번호·계좌번호·단가·거래처명은 가려서 보내셔도 됩니다. 특강 녹화는 <strong>사내 교육용</strong>으로만 쓸 수 있고 외부 공개·재배포·재판매는 불가합니다.</p>
-        </div>
-      </div>
-      <p class="tnote">법률·세무·노무 판단과 시스템 구축·개발은 이 상품의 범위가 아닙니다. 신청서에 적힌 내용은 진단 범위를 정하기 위한 것이며, 그 자체로 계약이 성립하지는 않습니다.</p>
-    </div>
-  </section>
+  <!-- ==================== 뷰 3 · 리노 패키지 신청 ==================== -->
+  <section class="view" id="view-packages" data-view="packages" hidden>
 
-  <!-- FAQ -->
-  <section class="section section--soft" id="faq">
-    <div class="container">
-      <div class="section-head">
-        <p class="eyebrow">자주 묻는 질문</p>
-        <h2>신청 전에 확인하실 여섯 가지</h2>
-      </div>
-      <div class="faq-list">
-        <details class="details">
-          <summary>신청서를 내면 바로 결제되나요?</summary>
-          <div class="body"><p>아니요. 이 화면은 <strong>접수만</strong> 합니다. 접수 확인 뒤 AI 리노가 범위·일정·세금계산서 정보를 회신으로 확정하고, 그 뒤에 세금계산서 발행과 선금 50%가 진행됩니다. 신청 단계에서 카드나 계좌 정보를 받지 않습니다.</p></div>
-        </details>
-        <details class="details">
-          <summary>40만 원과 80만 원은 무엇이 다른가요?</summary>
-          <div class="body"><p>80만 원은 <strong>40만 원 심화 리포트 전량</strong>에 ① AI 리노 실시간 온라인 워크숍 90분(임원·실무진 최대 4인, 첫 2개 업무와 승인 경계선 확정) ② 실행 키트 3종(확정 업무 2건 복붙용 AI 지침 · 예외/결재선 원페이지 규칙표 · 직원 공유용 1장 안내문) ③ 2주 파일럿 서면 보정 2회가 더해집니다. 40만 원은 문서만으로 진행하는 비동기 상품입니다.</p></div>
-        </details>
-        <details class="details">
-          <summary>150만 원은 언제까지인가요?</summary>
-          <div class="body"><p>경영진 60분 라이브 특강의 정가는 200만 원이고, <strong>런칭 2건에 한해 150만 원</strong>입니다. 구성은 정가와 같습니다(AX 심화 진단보고서 40만 원 상당 포함). 두 건이 차면 200만 원으로 돌아갑니다.</p></div>
-        </details>
-        <details class="details">
-          <summary>이영도 의장이 직접 오나요?</summary>
-          <div class="body"><p>2단계(40만·80만 원)와 3단계 온라인 특강은 <strong>AI 리노가 진행</strong>하며, 영도 님의 직접 미팅은 포함되지 않습니다. 사람이 방문하는 전면 진단과 대면 출강은 <strong>2,000만 원 오프라인 트랙</strong>으로 별도 협의합니다. <a href="https://aidodo.kr/#pricing">본문 가격표</a>에 두 트랙이 나란히 적혀 있습니다.</p></div>
-        </details>
-        <details class="details">
-          <summary>자료는 얼마나 준비해야 하나요?</summary>
-          <div class="body"><p>2단계는 서류 1~3종입니다 — 실제 멈추는 업무의 양식 1~2종, 요청·승인 흐름 1건, 있고 있으면 기존 매뉴얼·체크리스트. 신청서 단계에서는 필요 없고, 회신 후에 보내시면 됩니다. 개인정보·금액은 가려서 보내셔도 진단 품질에 지장이 없습니다.</p></div>
-        </details>
-        <details class="details">
-          <summary>세금계산서 발행과 일정 조정은 어떻게 하나요?</summary>
-          <div class="body"><p>신청서의 사업자등록번호·수취 이메일·희망 일정을 보고 회신에서 확인합니다. 사업자등록번호를 나중에 주셔도 되고, 일정은 회신에서 조정합니다. 특강은 사내 일정에 맞춰 날짜를 정하고, 녹화 여부도 그때 정하시면 됩니다.</p></div>
-        </details>
+    <div class="page-head">
+      <div class="container">
+        <p class="eyebrow">리노 패키지 신청 · 40만·80만·150만 원</p>
+        <h1>깊게 들어가야 할 때만,<br>패키지로 진행합니다</h1>
+        <p>시장을 보고 내 분신을 만들 준비가 되셨다면, 그다음은 심화 진단입니다. 상품을 고르고 회사·담당자·고민 업무만 적어 주세요. AI 리노가 범위·일정·세금계산서 정보를 회신으로 확정하며, <strong style="color:#fff;">이 화면에서는 결제하지 않습니다.</strong></p>
       </div>
     </div>
-  </section>
 
-  <!-- FINAL -->
-  <section class="final">
-    <div class="container final-grid">
-      <div>
-        <h2>아직 규모를 정하지 못했다면, $149 진단서부터</h2>
-        <p>병목 1건을 네 쪽 진단서로 먼저 받아 보고, 심화·런치로 갈지 정하셔도 됩니다. 1차 소견은 명함에서 바로, 진단서는 24시간 내 이메일로.</p>
-      </div>
-      <div class="cta-row">
-        <a class="btn btn-light" href="https://panc.krsys.net/c/cmxb4crzj011d8pn7jvjchriw" target="_blank" rel="noopener">24시간 리노 AI 명함 상담</a>
-        <a class="btn btn-ghost-light" href="https://aidodo.kr/intake/">$149 진단 설문 (12분)</a>
-        <a class="btn btn-ghost-light" href="#apply">패키지 신청서로 돌아가기</a>
+    <div class="band">
+      <div class="container band-inner">
+        <span>부가세 별도 · 세금계산서 발행</span>
+        <span>선금 50% · 잔금 50%</span>
+        <span>납품 전 전액 환불</span>
+        <span>진행은 AI 리노 · 결정과 승인은 대표</span>
       </div>
     </div>
+
+    <section class="section section--tight" id="products">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">상품 3종 · 금액과 범위</p>
+          <h2>본문 가격표와 같은 금액, 같은 구성입니다</h2>
+          <p class="section-lead">세 상품 모두 <a class="link-arrow" style="font-size:inherit;border-bottom-width:1px;" href="https://aidodo.kr/#pricing">aidodo.kr 상품·가격</a> 표에 적힌 금액과 구성 그대로입니다. 포함되는 것과 포함되지 않는 것을 나눠 적었습니다. 원화 금액은 부가세 별도입니다.</p>
+        </div>
+
+        <div class="prod-grid">
+          <article class="prod" id="p40">
+            <p class="prod-step">2단계 · 심화</p>
+            <h3>비동기 AX 심화 리포트</h3>
+            <p class="prod-price">40만 원<small>부가세 별도 · 비동기(문서) 진행</small></p>
+            <ul>
+              <li><b>네 축 전체 진단</b> — 고객·사람·자원·비용을 모두 봅니다. $149 진단서가 병목 1건이라면, 심화는 네 축입니다.</li>
+              <li><b>서류 1~3종 반영</b> — 실제로 멈추는 업무의 견적서·품의서·발주서·보고서 양식</li>
+              <li><b>5단계 일 나누기 표</b> — 누가(사람/AI) 무엇을 하고 어디서 멈추는지</li>
+              <li><b>‘개입의 문’ 기준표</b> — 예외를 사람이 받는 조건과 결재선</li>
+              <li>같은 내용에 한해 <b>수정 1회</b> 포함</li>
+            </ul>
+            <p class="prod-not"><b>포함되지 않음</b>실시간 워크숍 · 실행 키트 3종 · 서면 보정 2회 · 오프라인 방문</p>
+            <div class="prod-cta">
+              <a class="btn btn-outline btn-block" href="#apply" data-product="p40">40만 원으로 신청</a>
+            </div>
+          </article>
+
+          <article class="prod is-main" id="p80">
+            <span class="prod-flag">40만 원 리포트 전량 포함</span>
+            <p class="prod-step" style="margin-top:6px;">2단계 · 런치 패키지</p>
+            <h3>AI 리노 런치 패키지 <span style="font-weight:650;font-size:15px;color:var(--muted);">90분</span></h3>
+            <p class="prod-price">80만 원<small>40만 원 심화 리포트 전량 포함 · 부가세 별도</small></p>
+            <ul>
+              <li><b>40만 원 비동기 심화 리포트 전량 포함</b></li>
+              <li><b>AI 리노 실시간 온라인 워크숍 90분</b> — 임원·실무진 최대 4인, 첫 2개 업무와 승인 경계선 확정</li>
+              <li><b>바로 쓰는 실행 키트 3종</b> — 확정 업무 2건 복붙용 AI 지침 · 예외/결재선 원페이지 규칙표 · 직원 공유용 1장 안내문</li>
+              <li><b>2주 파일럿 서면 보정 2회</b> — 실제 적용 중 이메일·판크로 2회 질의하면 지침을 서면으로 수정</li>
+              <li><b>진행은 AI 리노</b> — 영도 님 직접 미팅 없이 진행합니다</li>
+            </ul>
+            <p class="prod-not" style="background:#FBF7F1;border-color:#E7D6C1;"><b>확인해 두실 점</b>워크숍은 온라인 90분 1회입니다. 대면 방문·창업자 직접 자문은 2,000만 원 오프라인 트랙입니다.</p>
+            <div class="prod-cta">
+              <a class="btn btn-primary btn-block" href="#apply" data-product="p80">80만 원으로 신청</a>
+              <a class="prod-link" href="assets/lino-ax-kit-sample-800k.pdf" target="_blank" rel="noopener">📄 실행 키트 3종 견본 PDF 보기 →</a>
+            </div>
+          </article>
+
+          <article class="prod" id="p150">
+            <p class="prod-step">3단계 · 조직</p>
+            <h3>경영진 60분 라이브 특강</h3>
+            <p class="prod-price">150만 원<small>정가 200만 원 · 런칭 2건 한정 · 부가세 별도</small></p>
+            <ul>
+              <li><b>경영진·임원 대상 60분 라이브</b> — AI 리노가 진행하고, 사내 교육용으로 녹화할 수 있습니다</li>
+              <li><b>AX 심화 진단보고서(40만 원 상당) 포함</b> — 강의 전에 진단서를 먼저 받고, 강의는 그 진단을 기준으로 진행합니다</li>
+              <li><b>진단 문항이 강연의 질문과 동일</b> — 남의 회사 사례가 아니라 우리 회사 진단으로 시작합니다</li>
+              <li>정가 <b>200만 원</b>, 런칭 2건에 한해 150만 원 (구성은 동일)</li>
+            </ul>
+            <p class="prod-not"><b>포함되지 않음</b>대면 출강 (별도 트랙 · 2,000만 원) · 외부 공개·재배포·재판매</p>
+            <div class="prod-cta">
+              <a class="btn btn-outline btn-block" href="#apply" data-product="p150">150만 원으로 신청</a>
+              <a class="prod-link" href="video/lino-ax-60min-ch1-1.mp4" target="_blank" rel="noopener">2분 37초 맛보기 영상 →</a>
+            </div>
+          </article>
+        </div>
+
+        <p class="prod-note">세 상품 모두 AI(리노)가 진행하며, 사람이 최종 검수하지 않은 초안일 수 있습니다. 영도 님이 직접 방문하는 <strong>오프라인 전면 진단·대면 출강은 2,000만 원 별도 트랙</strong>이며, 그 트랙은 이 신청서가 아니라 상담으로 일정·범위를 협의합니다. <a class="link-arrow" style="font-size:inherit;" href="https://aidodo.kr/#pricing">본문 가격표에서 전체 사다리 보기 →</a></p>
+      </div>
+    </section>
+
+    <section class="section section--soft section--tight" id="process">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">신청 절차</p>
+          <h2>신청서를 남기면 이렇게 진행됩니다</h2>
+          <p class="section-lead">신청서는 <strong>접수만</strong> 합니다. 금액·일정·계약은 회신으로 확정하고, 그 뒤에 세금계산서와 선금이 오갑니다. 신청 단계에서 카드 결제나 계좌 이체를 요구하지 않습니다.</p>
+        </div>
+
+        <div class="flow5">
+          <article class="flow-step">
+            <span class="fn" aria-hidden="true">1</span>
+            <h3>신청서 접수</h3>
+            <p>이 페이지에서 <b>상품·회사·담당자·고민 업무</b>를 남깁니다. 1분이면 됩니다.</p>
+          </article>
+          <article class="flow-step">
+            <span class="fn" aria-hidden="true">2</span>
+            <h3>접수 확인 메일</h3>
+            <p>등록하신 이메일로 <b>접수 번호</b>가 담긴 확인 메일이 자동 발송됩니다.</p>
+          </article>
+          <article class="flow-step">
+            <span class="fn" aria-hidden="true">3</span>
+            <h3>범위·일정 회신</h3>
+            <p>AI 리노가 고민 업무를 읽고 범위·일정·세금계산서 정보를 회신합니다. <b>이 단계에서 금액과 일정이 확정</b>됩니다.</p>
+          </article>
+          <article class="flow-step">
+            <span class="fn" aria-hidden="true">4</span>
+            <h3>세금계산서 · 선금 50%</h3>
+            <p>확정된 내용으로 <b>세금계산서를 발행</b>하고 선금 50%를 받습니다.</p>
+          </article>
+          <article class="flow-step">
+            <span class="fn" aria-hidden="true">5</span>
+            <h3>진행 · 납품</h3>
+            <p>약속한 산출물을 이메일로 납품하고 잔금 50%로 마무리합니다. <b>납품 전에는 전액 환불</b>합니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight" id="run">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">신청 다음 · 실행 연결</p>
+          <h2>패키지가 끝나는 자리에서, 실행으로 넘깁니다</h2>
+          <p class="section-lead">40만·80만 원 패키지는 진단과 문서·워크숍까지입니다. 그 결과(확정한 업무 2건과 승인 경계선)를 실제로 돌리는 단계는 AIDODO 6대 플랫폼과 케이알시스 제품으로 이어집니다. 실행은 이 신청서가 아니라 각 사이트·별도 계약에서 범위와 금액을 확정합니다.</p>
+        </div>
+
+        <div class="run-links">
+          <a class="run-link" href="https://cloud.aidodo.kr/" target="_blank" rel="noopener">
+            <span class="rl-k">실행 ① · 도구를 산다</span>
+            <b>KR AX Cloud — 일 나누기 표를 우리 회사 테넌트에</b>
+            <span>영업·견적 5단계 AI, Multi-PPR 승인선, TRACE 기록을 고객사 전용 테넌트로. 4주 파일럿 후 월 구독.</span>
+            <em>cloud.aidodo.kr ↗</em>
+          </a>
+          <a class="run-link" href="https://bpo.aidodo.kr/" target="_blank" rel="noopener">
+            <span class="rl-k">실행 ② · 일을 맡긴다</span>
+            <b>AI BPO — 콜센터·CS·재무·리서치를 통째로</b>
+            <span>운영할 사람을 새로 뽑지 않고 반복 업무를 위탁합니다. 2주 Shadow Run 파일럿 뒤 월정액.</span>
+            <em>bpo.aidodo.kr ↗</em>
+          </a>
+          <a class="run-link" href="https://b2b.aidodo.kr/" target="_blank" rel="noopener">
+            <span class="rl-k">실행 ③ · 해외만 맡긴다</span>
+            <b>B2B 글로벌 소싱 — 해외 영업 조직 없이</b>
+            <span>7대 업종 무인 소싱 데스크. 영문 24시간 접수, 도착국 서류·규제를 가격보다 먼저 확인.</span>
+            <em>b2b.aidodo.kr ↗</em>
+          </a>
+          <a class="run-link" href="https://pay.aidodo.kr/" target="_blank" rel="noopener">
+            <span class="rl-k">실행 ④ · 정산까지</span>
+            <b>AIDODO Pay — 해외 결제와 정산 경로</b>
+            <span>인보이스 한 장으로 관할·통화에 맞는 결제 경로를 고릅니다. 자금은 비수탁, 인허가 파트너가 수취·정산.</span>
+            <em>pay.aidodo.kr ↗</em>
+          </a>
+        </div>
+
+        <div class="run-ent">
+          <p class="re-k">2,000만 원 트랙 · 엔터프라이즈</p>
+          <h3>현장 진단 뒤에는 케이알시스 정식 제품 사내 구축</h3>
+          <p><b>KR OFFICE · PANC · KAMF · TRACE · AI DODO</b> — 업무·결재, AI 페르소나 명함, 공식 챗봇, 승인·실행 기록, AX 에이전트 플랫폼. 별도 견적·계약이며, 일정과 범위는 협의로 확정합니다.</p>
+          <p><a href="https://www.krsys.net" target="_blank" rel="noopener">www.krsys.net ↗</a> · 1544-7668 · cs@krsys.net</p>
+        </div>
+
+        <p class="tnote">이 페이지의 신청 상품에는 구축·개발·운영이 포함되지 않습니다. 실행은 각 플랫폼·케이알시스의 별도 계약이며, ‘가동 중’은 실제로 운영 중인 자사 사이트를 뜻합니다.</p>
+      </div>
+    </section>
+
+    <section class="section section--navy" id="apply">
+      <div class="container apply-grid">
+        <div class="apply-side">
+          <p class="eyebrow">신청서 · 1분</p>
+          <h2>상품 하나 고르고, 고민 업무 한 건만 적어 주세요</h2>
+          <p class="lead">진단은 서류를 많이 받는다고 좋아지지 않습니다. 담당자가 그 업무를 한 문장으로 말할 수 있으면 시작할 수 있습니다. 나머지는 회신에서 하나씩 확인합니다.</p>
+          <ul class="apply-facts">
+            <li><b>결제 없음</b> — 신청 단계에서 카드·계좌 정보를 받지 않습니다.</li>
+            <li><b>세금계산서</b> — 사업자등록번호와 수취 이메일을 적어 두시면 회신 때 바로 확인합니다. (선택)</li>
+            <li><b>서류는 나중에</b> — 2단계는 서류 1~3종. 회신 후에 보내셔도 됩니다.</li>
+            <li><b>가려서 보내도 됩니다</b> — 고객 실명·계좌번호·단가·거래처명은 가려 주세요.</li>
+            <li><b>AI가 읽고 회신합니다</b> — 접수와 1차 회신은 AI 리노가 맡고, 계약·금액 확정은 대표가 승인합니다.</li>
+          </ul>
+          <p class="apply-contact">바로 대화가 필요하면 <a href="https://panc.krsys.net/c/cmxb4crzj011d8pn7jvjchriw" target="_blank" rel="noopener">리노 AI 명함(24시간)</a> 또는 <a href="mailto:bitcard1@gmail.com">bitcard1@gmail.com</a>. 영문으로 진행하시려면 <a href="https://aidodo.kr/en/" target="_blank" rel="noopener">영문 안내(/en/)</a>를 보시고 같은 양식으로 메일 주셔도 됩니다.</p>
+        </div>
+
+        <div class="form-card">
+          <div class="form-head">
+            <h3>2단계 상품 신청서</h3>
+            <p><span style="color:#B4472F;">*</span> 표시는 필수입니다. 접수 확인 메일이 등록하신 주소로 발송되니 이메일을 정확히 적어 주세요.</p>
+          </div>
+
+          <form id="proForm" novalidate>
+            <fieldset style="border:0;padding:0;margin:18px 0 0;">
+              <legend style="font-size:12px;font-weight:660;letter-spacing:.02em;color:var(--slate);padding:0;">신청 상품 <span style="color:#B4472F;">*</span></legend>
+              <div class="choice" id="productChoice">
+                <label>
+                  <input type="radio" name="product" value="p40">
+                  <span><span class="cl-t">40만 원 · 비동기 AX 심화 리포트</span><span class="cl-d">네 축 전체 진단 · 서류 1~3종 반영 · 문서로 진행</span></span>
+                </label>
+                <label>
+                  <input type="radio" name="product" value="p80">
+                  <span><span class="cl-t">80만 원 · AI 리노 런치 패키지 (90분)</span><span class="cl-d">심화 리포트 전량 + 워크숍 90분 + 실행 키트 3종 + 서면 보정 2회</span></span>
+                </label>
+                <label>
+                  <input type="radio" name="product" value="p150">
+                  <span><span class="cl-t">150만 원 · 경영진 60분 라이브 특강</span><span class="cl-d">정가 200만 원 · 런칭 2건 한정 · 심화 진단보고서 포함</span></span>
+                </label>
+              </div>
+            </fieldset>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="f_company">회사명 <span class="req">*</span></label>
+                <input id="f_company" name="company" type="text" maxlength="200" autocomplete="organization" placeholder="(주)회사명">
+              </div>
+              <div class="field">
+                <label for="f_name">담당자 <span class="req">*</span></label>
+                <input id="f_name" name="name" type="text" maxlength="120" autocomplete="name" placeholder="홍길동 대표">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="f_email">이메일 <span class="req">*</span></label>
+                <input id="f_email" name="email" type="email" maxlength="320" autocomplete="email" placeholder="name@company.co.kr" inputmode="email">
+              </div>
+              <div class="field">
+                <label for="f_phone">연락처 <span class="req">*</span></label>
+                <input id="f_phone" name="phone" type="tel" maxlength="40" autocomplete="tel" placeholder="010-0000-0000" inputmode="tel">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="f_biz">사업자등록번호 <span class="opt">(선택)</span></label>
+                <input id="f_biz" name="biz" type="text" maxlength="40" placeholder="000-00-00000" inputmode="numeric">
+                <span class="hint">세금계산서 발행용입니다. 회신 때 확인합니다.</span>
+              </div>
+              <div class="field">
+                <label for="f_tax">세금계산서 수취 이메일 <span class="opt">(선택)</span></label>
+                <input id="f_tax" name="tax_email" type="email" maxlength="320" placeholder="tax@company.co.kr" inputmode="email">
+                <span class="hint">담당자 이메일과 같으면 비워 두세요.</span>
+              </div>
+            </div>
+
+            <div class="field field--full" style="margin-top:14px;">
+              <label for="f_task">고민 업무 설명 <span class="req">*</span></label>
+              <textarea id="f_task" name="task" maxlength="4000" placeholder="예) 견적서를 만들고 결재를 받아 고객에게 보내기까지 사흘이 걸립니다. 누가 무엇을 확인하는지 정해져 있지 않아 대표 결재에서 매번 멈춥니다."></textarea>
+              <span class="hint">가장 자주 멈추는 업무 하나를, 지금 어떻게 처리하는지 그대로 적어 주세요. 잘 쓴 문장이 아니어도 됩니다.</span>
+            </div>
+
+            <div class="field field--full" style="margin-top:14px;">
+              <label for="f_when">희망 일정 <span class="opt">(선택)</span></label>
+              <input id="f_when" name="when" type="text" maxlength="120" placeholder="예) 12월 3주 화요일 오후 / 1월 중">
+              <span class="hint">희망만 적어 주세요. 확정은 회신에서 합니다.</span>
+            </div>
+
+            <label class="consent" for="f_consent">
+              <input id="f_consent" name="consent" type="checkbox">
+              <span>위 정보를 이 신청 건의 접수·회신 목적으로 AIDODO가 사용하는 데 동의합니다. 진단 외 목적으로 쓰지 않고, 요청하시면 파기합니다. <span style="color:#B4472F;">*</span></span>
+            </label>
+
+            <div class="hp" aria-hidden="true">
+              <label for="f_website">website</label>
+              <input id="f_website" name="website" type="text" tabindex="-1" autocomplete="off">
+            </div>
+
+            <div class="form-foot">
+              <button class="btn btn-primary" type="submit" id="submitBtn">신청서 접수하기</button>
+              <a class="btn btn-outline" href="https://panc.krsys.net/c/cmxb4crzj011d8pn7jvjchriw" target="_blank" rel="noopener">신청 대신 명함으로 문의</a>
+            </div>
+            <p class="form-err" id="formErr" role="alert"></p>
+            <p class="privacy">접수되면 서버에 신청 내용이 저장되고, 등록하신 이메일로 접수 확인 메일이 발송됩니다. 메일은 AIDODO 접수 시스템의 공통 서식이며, 상품·회사명·담당자가 함께 표시됩니다.</p>
+
+            <div class="result" id="applyResult" hidden aria-live="polite">
+              <h3 id="resultTitle">접수되었습니다</h3>
+              <p id="resultMsg"></p>
+              <pre id="resultSummary" hidden></pre>
+              <div class="result-actions">
+                <button class="btn btn-outline btn-sm" type="button" id="copyBtn">신청 내용 복사</button>
+                <a class="btn btn-outline btn-sm" id="mailBtn" href="mailto:bitcard1@gmail.com">메일로도 보내기</a>
+              </div>
+            </div>
+
+            <noscript>
+              <div class="form-err">이 신청서는 브라우저에서 접수 내용을 만들어 전송합니다. JavaScript가 꺼져 있으면 전송되지 않습니다. 같은 항목을 적어 <a href="mailto:bitcard1@gmail.com">bitcard1@gmail.com</a>으로 보내 주세요.</div>
+            </noscript>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight" id="terms">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">거래 조건 · 환불</p>
+          <h2>돈이 오가기 전에 정해 두는 것</h2>
+          <p class="section-lead">본문 조건과 같은 내용입니다. 신청서를 보내는 것만으로는 어떤 금액도 확정되지 않습니다.</p>
+        </div>
+        <div class="notice-grid wide">
+          <div class="notice">
+            <b>금액과 세금계산서</b>
+            <p>원화 금액은 <strong>부가세(VAT) 별도</strong>이며 <strong>세금계산서를 발행</strong>합니다. 발행을 위해 사업자등록번호와 수취 이메일을 신청서에 적어 주세요. 결제는 <strong>선금 50% · 잔금 50%</strong>로 진행합니다.</p>
+            <p style="margin-top:8px">해외 법인·해외 바이어 결제와 정산 경로는 <a href="https://pay.aidodo.kr/" target="_blank" rel="noopener" style="color:var(--accent);font-weight:650;text-decoration:none;border-bottom:1px solid rgba(29,78,216,.35)">AIDODO Pay · pay.aidodo.kr ↗</a> 에서 확인하실 수 있습니다.</p>
+          </div>
+          <div class="notice">
+            <b>환불</b>
+            <p>산출물을 받기 전이면 <strong>전액 환불</strong>합니다. 납품 후에는 같은 내용에 한해 <strong>수정 1회</strong>를 포함합니다. 진단이 도움이 되지 않았다면 그 사실을 알려 주시면 됩니다.</p>
+          </div>
+          <div class="notice">
+            <b>누가 진행하는가</b>
+            <p>작성과 진행은 <strong>AI(리노)</strong>가 맡고, 사람이 최종 검수하지 않은 초안일 수 있습니다. 이 사실을 첫 회신에 밝힙니다. 금액·일정·계약의 최종 확정과 승인은 대표(이영도)가 합니다.</p>
+          </div>
+          <div class="notice">
+            <b>자료와 녹화</b>
+            <p>제출한 자료는 이 진단 목적으로만 쓰고 요청 시 파기합니다. 고객 실명·주민번호·계좌번호·단가·거래처명은 가려서 보내셔도 됩니다. 특강 녹화는 <strong>사내 교육용</strong>으로만 쓸 수 있고 외부 공개·재배포·재판매는 불가합니다.</p>
+          </div>
+        </div>
+        <p class="tnote">법률·세무·노무 판단과 시스템 구축·개발은 이 상품의 범위가 아닙니다. 신청서에 적힌 내용은 진단 범위를 정하기 위한 것이며, 그 자체로 계약이 성립하지는 않습니다.</p>
+      </div>
+    </section>
+
+    <section class="section section--soft section--tight" id="faq">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">자주 묻는 질문</p>
+          <h2>신청 전에 확인하실 여섯 가지</h2>
+        </div>
+        <div class="faq-list">
+          <details class="details">
+            <summary>신청서를 내면 바로 결제되나요?</summary>
+            <div class="body"><p>아니요. 이 화면은 <strong>접수만</strong> 합니다. 접수 확인 뒤 AI 리노가 범위·일정·세금계산서 정보를 회신으로 확정하고, 그 뒤에 세금계산서 발행과 선금 50%가 진행됩니다. 신청 단계에서 카드나 계좌 정보를 받지 않습니다.</p></div>
+          </details>
+          <details class="details">
+            <summary>40만 원과 80만 원은 무엇이 다른가요?</summary>
+            <div class="body"><p>80만 원은 <strong>40만 원 심화 리포트 전량</strong>에 ① AI 리노 실시간 온라인 워크숍 90분(임원·실무진 최대 4인, 첫 2개 업무와 승인 경계선 확정) ② 실행 키트 3종(확정 업무 2건 복붙용 AI 지침 · 예외/결재선 원페이지 규칙표 · 직원 공유용 1장 안내문) ③ 2주 파일럿 서면 보정 2회가 더해집니다. 40만 원은 문서만으로 진행하는 비동기 상품입니다.</p></div>
+          </details>
+          <details class="details">
+            <summary>150만 원은 언제까지인가요?</summary>
+            <div class="body"><p>경영진 60분 라이브 특강의 정가는 200만 원이고, <strong>런칭 2건에 한해 150만 원</strong>입니다. 구성은 정가와 같습니다(AX 심화 진단보고서 40만 원 상당 포함). 두 건이 차면 200만 원으로 돌아갑니다.</p></div>
+          </details>
+          <details class="details">
+            <summary>이영도 의장이 직접 오나요?</summary>
+            <div class="body"><p>2단계(40만·80만 원)와 3단계 온라인 특강은 <strong>AI 리노가 진행</strong>하며, 영도 님의 직접 미팅은 포함되지 않습니다. 사람이 방문하는 전면 진단과 대면 출강은 <strong>2,000만 원 오프라인 트랙</strong>으로 별도 협의합니다. <a href="https://aidodo.kr/#pricing">본문 가격표</a>에 두 트랙이 나란히 적혀 있습니다.</p></div>
+          </details>
+          <details class="details">
+            <summary>자료는 얼마나 준비해야 하나요?</summary>
+            <div class="body"><p>2단계는 서류 1~3종입니다 — 실제 멈추는 업무의 양식 1~2종, 요청·승인 흐름 1건, 있으면 기존 매뉴얼·체크리스트. 신청서 단계에서는 필요 없고, 회신 후에 보내시면 됩니다. 개인정보·금액은 가려서 보내셔도 진단 품질에 지장이 없습니다.</p></div>
+          </details>
+          <details class="details">
+            <summary>세금계산서 발행과 일정 조정은 어떻게 하나요?</summary>
+            <div class="body"><p>신청서의 사업자등록번호·수취 이메일·희망 일정을 보고 회신에서 확인합니다. 사업자등록번호를 나중에 주셔도 되고, 일정은 회신에서 조정합니다. 특강은 사내 일정에 맞춰 날짜를 정하고, 녹화 여부도 그때 정하시면 됩니다.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="final">
+      <div class="container final-grid">
+        <div>
+          <h2>아직 규모를 정하지 못했다면, $149 진단서부터</h2>
+          <p>병목 1건을 네 쪽 진단서로 먼저 받아 보고, 심화·런치로 갈지 정하셔도 됩니다. 1차 소견은 명함에서 바로, 진단서는 24시간 내 이메일로.</p>
+        </div>
+        <div class="cta-row">
+          <a class="btn btn-light" href="https://panc.krsys.net/c/cmxb4crzj011d8pn7jvjchriw" target="_blank" rel="noopener">24시간 리노 AI 명함 상담</a>
+          <a class="btn btn-ghost-light" href="https://aidodo.kr/intake/">$149 진단 설문 (12분)</a>
+          <a class="btn btn-ghost-light" href="#market" data-nav="market">시장으로 돌아가기</a>
+        </div>
+      </div>
+    </section>
+
   </section>
 
 </main>
@@ -972,8 +1377,8 @@
 
     <div class="foot-grid">
       <div>
-        <p class="foot-brand">AIDODO</p>
-        <p style="margin-top:10px;max-width:26em;">실전 AX 컨설팅 · 작가 리노(Lino)<br>케이알시스 창업자이자 의장 이영도</p>
+        <p class="foot-brand">AIDODO PRO</p>
+        <p style="margin-top:10px;max-width:26em;">AI 분신 마켓 · 실전 AX 컨설팅<br>작가 리노(Lino) · 케이알시스 창업자이자 의장 이영도</p>
       </div>
       <div class="foot-cols">
         <div class="foot-col">
@@ -989,11 +1394,12 @@
         </div>
         <div class="foot-col">
           <b>바로가기</b>
-          <a href="#products">상품 3종</a>
-          <a href="#run">실행 연결 (6대 플랫폼)</a>
-          <a href="#apply">신청서</a>
-          <a href="#terms">조건·환불</a>
+          <a href="#market" data-nav="market">AI 분신 마켓</a>
+          <a href="#money" data-nav="money">어떻게 돈이 되나?</a>
+          <a href="#packages" data-nav="packages">리노 패키지 신청</a>
+          <a href="#terms" data-nav="packages">조건·환불</a>
           <a href="https://aidodo.kr/intake/">진단 설문 (12분)</a>
+          <a href="#" id="footInstall">앱으로 설치</a>
         </div>
       </div>
     </div>
@@ -1004,7 +1410,406 @@
   </div>
 </footer>
 
+<!-- 비서끼리 조율 데모 (예시) -->
+<div class="demo-sheet" id="demoSheet" hidden>
+  <div class="demo-box" role="dialog" aria-modal="true" aria-labelledby="demoTitle">
+    <div class="demo-head">
+      <p class="demo-k">비서끼리 사전 조율 중 · 예시</p>
+      <h3 id="demoTitle">고객 AI 비서 ↔ 전문가 PANC 분신</h3>
+    </div>
+    <div class="demo-chat" id="demoChat"></div>
+    <div class="demo-sum" id="demoSum"></div>
+    <div class="demo-foot">
+      <button class="btn btn-primary" type="button" id="demoCta">이 흐름으로 내 분신 만들기</button>
+      <button class="btn btn-outline" type="button" id="demoClose">닫기</button>
+    </div>
+    <p class="demo-note">예시 화면입니다. 실제 결제·전송은 없으며, 지금 실제로 연결된 분신은 1호 리노뿐입니다.</p>
+  </div>
+</div>
+
+<!-- 앱 설치 안내 시트 -->
+<div class="sheet" id="installSheet" hidden>
+  <div class="sheet-box" role="dialog" aria-modal="true" aria-labelledby="installTitle">
+    <h3 id="installTitle">홈 화면에 앱으로 추가</h3>
+    <p class="sheet-lead">주소창 없이 전체 화면으로 열리고, 홈 화면 아이콘으로 바로 시작합니다. 설치비는 없습니다.</p>
+    <ul class="sheet-list">
+      <li><b>iPhone</b><span>Safari에서 공유(⤴) → <strong>홈 화면에 추가</strong> → 추가</span></li>
+      <li><b>Android</b><span>Chrome 오른쪽 위 ⋮ → <strong>앱 설치</strong>(또는 홈 화면에 추가)</span></li>
+      <li><b>PC</b><span>Chrome·Edge 주소창 오른쪽의 설치 아이콘 클릭</span></li>
+    </ul>
+    <button class="btn btn-primary" type="button" id="installClose">닫기</button>
+  </div>
+</div>
+
 <script>
+/* ============ 화면 전환 (AI 분신 마켓 / 어떻게 돈이 되나? / 리노 패키지 신청) ============ */
+(function () {
+  var VIEW_OF = {
+    market: 'market', money: 'money', packages: 'packages',
+    /* 뷰 안의 섹션 해시 → 뷰 */
+    experts: 'market', preview: 'market', join: 'money',
+    products: 'packages', process: 'packages', run: 'packages',
+    apply: 'packages', terms: 'packages', faq: 'packages'
+  };
+  var TITLES = {
+    market: 'AI 분신 마켓 · 노하우만 올리면 24시간 판매 | AIDODO PRO',
+    money: '어떻게 돈이 되나? · AI 분신 마켓 | AIDODO PRO',
+    packages: '리노 패키지 신청 · 40만·80만·150만 원 | AIDODO PRO'
+  };
+  var links = [].slice.call(document.querySelectorAll('.nav-links a[data-nav]'));
+
+  function show(view, target) {
+    ['market', 'money', 'packages'].forEach(function (v) {
+      var el = document.getElementById('view-' + v);
+      if (el) el.hidden = (v !== view);
+    });
+    links.forEach(function (a) {
+      if (a.getAttribute('data-nav') === view) a.setAttribute('aria-current', 'page');
+      else a.removeAttribute('aria-current');
+    });
+    document.title = TITLES[view] || TITLES.market;
+    if (target) {
+      var t = document.getElementById(target);
+      if (t) { setTimeout(function () { t.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 30); return; }
+    }
+    window.scrollTo(0, 0);
+  }
+
+  function route() {
+    var h = (location.hash || '').replace('#', '');
+    var view = VIEW_OF[h] || 'market';
+    var target = (h && h !== view) ? h : null;
+    show(view, target);
+    /* 이동 후 해시가 뷰 이름이 아니면, 다시 새로고침해도 그 섹션이 보이게 유지 */
+  }
+
+  function go(hash) {
+    if (('#' + hash) === location.hash) { route(); return; }
+    location.hash = hash;
+  }
+
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest ? e.target.closest('a[data-nav], a[data-product]') : null;
+    if (!a) return;
+    var nav = a.getAttribute('data-nav');
+    var prod = a.getAttribute('data-product');
+    if (nav) {
+      e.preventDefault();
+      var href = a.getAttribute('href') || '';
+      go(href.replace('#', '') || 'market');
+      closeMenu();
+    } else if (prod) {
+      e.preventDefault();
+      go('apply');
+      var input = document.querySelector('#proForm input[name="product"][value="' + prod + '"]');
+      if (input) { input.checked = true; paintChoices(); }
+      setTimeout(function () {
+        var t = document.getElementById('apply');
+        if (t) t.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }, 60);
+      closeMenu();
+    }
+  });
+
+  window.addEventListener('hashchange', route);
+
+  /* 메뉴 (모바일) */
+  var menuBtn = document.getElementById('menuBtn');
+  var navLinks = document.getElementById('navLinks');
+  function closeMenu() {
+    if (!navLinks || !menuBtn) return;
+    navLinks.classList.remove('open');
+    menuBtn.setAttribute('aria-expanded', 'false');
+    menuBtn.textContent = '메뉴';
+  }
+  if (menuBtn && navLinks) {
+    menuBtn.addEventListener('click', function () {
+      var open = navLinks.classList.toggle('open');
+      menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      menuBtn.textContent = open ? '닫기' : '메뉴';
+    });
+  }
+
+  /* 상품 선택 표시 (신청서) */
+  function paintChoices() {
+    var wrap = document.getElementById('productChoice');
+    if (!wrap) return;
+    [].slice.call(wrap.querySelectorAll('label')).forEach(function (label) {
+      var input = label.querySelector('input');
+      label.classList.toggle('is-picked', !!(input && input.checked));
+    });
+  }
+  window.paintChoices = paintChoices;
+
+  /* URL ?product=p80 로 들어오면 미리 선택 */
+  try {
+    var q = new URLSearchParams(location.search).get('product') || '';
+    if (q) {
+      var input = document.querySelector('#proForm input[name="product"][value="' + q + '"]');
+      if (input) input.checked = true;
+    }
+  } catch (err) {}
+  paintChoices();
+
+  route();
+})();
+</script>
+
+<script>
+/* ============ 마켓: 카테고리 · 검색 · 조율 데모 · 분신 카드 미리보기 ============ */
+(function () {
+  var tabs = [].slice.call(document.querySelectorAll('.cat-tab'));
+  var cards = [].slice.call(document.querySelectorAll('#mktGrid .mkt-card'));
+  var search = document.getElementById('mktSearch');
+  var searchForm = document.getElementById('mktSearchForm');
+  var countEl = document.getElementById('mktCount');
+  var noteEl = document.getElementById('mktQueryNote');
+  var emptyEl = document.getElementById('mktEmpty');
+  var resetEl = document.getElementById('mktReset');
+  var activeCat = 'all';
+
+  function apply() {
+    var q = ((search && search.value) || '').trim();
+    var ql = q.toLowerCase();
+    var shown = 0;
+    cards.forEach(function (card) {
+      var okCat = activeCat === 'all' || card.getAttribute('data-cat') === activeCat;
+      var hay = ((card.getAttribute('data-name') || '') + ' ' + card.textContent).toLowerCase();
+      var okQ = !ql || hay.indexOf(ql) !== -1;
+      var show = okCat && okQ;
+      card.hidden = !show;
+      if (show) shown++;
+    });
+    if (countEl) countEl.textContent = String(shown);
+    if (noteEl) {
+      var label = '전체 분야';
+      tabs.forEach(function (t) { if (t.getAttribute('data-cat') === activeCat) label = t.textContent.trim().replace(/\s+/g, ' '); });
+      noteEl.textContent = label + (q ? ' · “' + q + '” 검색 결과' : ' · 분야를 고르거나 검색해 보세요.');
+    }
+    if (emptyEl) emptyEl.hidden = shown !== 0;
+  }
+
+  tabs.forEach(function (tab) {
+    tab.addEventListener('click', function () {
+      activeCat = tab.getAttribute('data-cat');
+      tabs.forEach(function (t) { t.setAttribute('aria-pressed', t === tab ? 'true' : 'false'); });
+      apply();
+    });
+  });
+
+  if (searchForm) {
+    searchForm.addEventListener('submit', function (e) {
+      e.preventDefault();
+      apply();
+      var grid = document.getElementById('mktGrid');
+      if (grid) grid.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  }
+  if (search) search.addEventListener('input', apply);
+  if (resetEl) resetEl.addEventListener('click', function () {
+    if (search) search.value = '';
+    activeCat = 'all';
+    tabs.forEach(function (t) { t.setAttribute('aria-pressed', t.getAttribute('data-cat') === 'all' ? 'true' : 'false'); });
+    apply();
+  });
+
+  [].slice.call(document.querySelectorAll('.mh-pop button[data-q]')).forEach(function (b) {
+    b.addEventListener('click', function () {
+      if (search) search.value = b.getAttribute('data-q');
+      activeCat = 'all';
+      tabs.forEach(function (t) { t.setAttribute('aria-pressed', t.getAttribute('data-cat') === 'all' ? 'true' : 'false'); });
+      apply();
+      var grid = document.getElementById('mktGrid');
+      if (grid) grid.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  });
+
+  /* ---------- 비서끼리 조율 데모 (예시) ---------- */
+  var DEMO = {
+    tax: {
+      who: '세무·지방세 전문가',
+      msgs: [
+        ['bot', '고객 AI 비서', '매장 지방세·종합소득세 신고 전 점검이 필요합니다. 연매출 3.2억, 직원 2명입니다.'],
+        ['me', '세무 분신', '확인했습니다. 점검표와 확인 질문지로 3만 원, 24시간 안에 드립니다. 상담은 10분 단위 3,000원입니다.'],
+        ['bot', '고객 AI 비서', '이번 주 금요일까지 받을 수 있을까요?'],
+        ['me', '세무 분신', '가능합니다. 범위·일정·견적을 맞춰 전문가 확정을 요청했습니다.']
+      ],
+      sum: [['상담 시간', '6분'], ['상담 과금', '1,800원 (10분 3,000원 기준)'], ['전문가 확정 뒤', '점검표 3만 원']]
+    },
+    trade: {
+      who: 'K-뷰티·무역 전문가',
+      msgs: [
+        ['bot', '고객 AI 비서', '스킨케어를 캐나다로 수출하려 합니다. MoCRA 서류와 CFS가 필요한지 확인 부탁드립니다.'],
+        ['me', '무역 분신', '도착국 규제와 필요한 서류(CoA·CFS)를 먼저 확인하겠습니다. 상담은 10분 단위 $3, 빠진 서류 목록 진단은 $149입니다.'],
+        ['bot', '고객 AI 비서', '영업일 2일 안에 목록만 받을 수 있나요?'],
+        ['me', '무역 분신', '가능합니다. 준비 순서까지 붙여 정리하고 전문가 확정을 요청했습니다.']
+      ],
+      sum: [['상담 시간', '8분'], ['상담 과금', '$2.40 (10분 $3 기준)'], ['전문가 확정 뒤', '서류 목록 진단 $149']]
+    },
+    legal: {
+      who: '법무·특허 전문가',
+      msgs: [
+        ['bot', '고객 AI 비서', '특허 출원 전에 선행기술 조사 항목과 명세서 목차를 정리하고 싶습니다.'],
+        ['me', '특허 분신', '아이디어 요약을 주시면 선행기술 조사 항목과 명세서 초안 목차를 만듭니다. 건당 9만 원, 영업일 2일입니다.'],
+        ['bot', '고객 AI 비서', '상담료는 따로 있나요?'],
+        ['me', '특허 분신', '이 상품은 건당이라 상담은 포함입니다. 범위·일정을 맞춰 전문가 확정을 요청했습니다.']
+      ],
+      sum: [['상담 시간', '12분'], ['상담 과금', '포함 (건당 상품)'], ['전문가 확정 뒤', '명세서 점검 9만 원~']]
+    },
+    it: {
+      who: 'IT·아키텍처 전문가',
+      msgs: [
+        ['bot', '고객 AI 비서', '쇼핑몰·ERP·택배 연동이 자주 끊깁니다. 어디부터 손대야 할까요?'],
+        ['me', 'IT 분신', '연동 지점을 표로 정리하고 먼저 터질 곳을 짚겠습니다. 상담 10분 8,000원, 연동 지점 표 진단은 15만 원부터입니다.'],
+        ['bot', '고객 AI 비서', '이번 주 안에 상담 30분 가능할까요?'],
+        ['me', 'IT 분신', '가능합니다. 30분 상담으로 범위를 잡고 진단 범위를 확정하겠습니다. 전문가 확정을 요청했습니다.']
+      ],
+      sum: [['상담 시간', '14분'], ['상담 과금', '11,200원 (10분 8,000원 기준)'], ['전문가 확정 뒤', '연동 지점 표 15만 원~']]
+    },
+    sns: {
+      who: '마케팅·SNS 전문가',
+      msgs: [
+        ['bot', '고객 AI 비서', '매장 오픈 홍보물과 인스타 게시물 초안이 필요합니다. 메뉴와 가격은 정리되어 있습니다.'],
+        ['me', 'SNS 분신', '게시물 초안 3개와 업로드 시간표로 2만 원, 파일로 드립니다. 이 상품은 건당입니다.'],
+        ['bot', '고객 AI 비서', '사진은 매장에서 찍은 걸 쓰면 되나요?'],
+        ['me', 'SNS 분신', '네, 가능합니다. 필요한 컷 목록도 함께 정리해 전문가 확정을 요청했습니다.']
+      ],
+      sum: [['상담 시간', '7분'], ['상담 과금', '포함 (건당 상품)'], ['전문가 확정 뒤', '홍보물 1건 2만 원~']]
+    }
+  };
+
+  var sheet = document.getElementById('demoSheet');
+  var chat = document.getElementById('demoChat');
+  var sumEl = document.getElementById('demoSum');
+  var titleEl = document.getElementById('demoTitle');
+  var closeBtn = document.getElementById('demoClose');
+  var ctaBtn = document.getElementById('demoCta');
+
+  function openDemo(key) {
+    var d = DEMO[key];
+    if (!d || !sheet) return;
+    if (titleEl) titleEl.textContent = '고객 AI 비서 ↔ ' + d.who + ' PANC 분신';
+    if (chat) {
+      chat.innerHTML = d.msgs.map(function (m) {
+        return '<div class="dc' + (m[0] === 'me' ? ' is-me' : '') + '">' +
+          '<span class="dc-av">' + (m[0] === 'me' ? 'P' : 'AI') + '</span>' +
+          '<div class="dc-body"><span class="dc-who">' + m[1] + '</span><p>' + m[2] + '</p></div></div>';
+      }).join('');
+    }
+    if (sumEl) {
+      sumEl.innerHTML = d.sum.map(function (r) {
+        return '<div><span>' + r[0] + '</span><b>' + r[1] + '</b></div>';
+      }).join('');
+    }
+    sheet.hidden = false;
+    document.body.style.overflow = 'hidden';
+  }
+  function closeDemo() {
+    if (!sheet) return;
+    sheet.hidden = true;
+    document.body.style.overflow = '';
+  }
+
+  [].slice.call(document.querySelectorAll('[data-demo]')).forEach(function (b) {
+    b.addEventListener('click', function () { openDemo(b.getAttribute('data-demo')); });
+  });
+  if (closeBtn) closeBtn.addEventListener('click', closeDemo);
+  if (sheet) sheet.addEventListener('click', function (e) { if (e.target === sheet) closeDemo(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeDemo(); });
+  if (ctaBtn) ctaBtn.addEventListener('click', function () {
+    closeDemo();
+    location.hash = 'preview';
+    setTimeout(function () {
+      var k = document.getElementById('twinKnow');
+      if (k) k.focus({ preventScroll: true });
+    }, 400);
+  });
+
+  /* ---------- 내 분신 카드 미리보기 (3칸 + 과금 방식) ---------- */
+  var form = document.getElementById('twinForm');
+  var preview = document.getElementById('twinPreview');
+  if (!form || !preview) return;
+
+  var EMPTY_HTML = '<p class="mp-k">Preview · 내 분신 카드</p><p class="mk-empty"><b>아직 카드가 없습니다.</b><br>분야·노하우·과금 방식을 채우고 <b>미리보기</b>를 누르면, 이 자리에 24시간 조율하는 분신 카드가 그려집니다. 입력한 내용은 서버로 보내지 않습니다.</p>';
+  var priceLabel = document.getElementById('twinPriceLabel');
+  var priceInput = document.getElementById('twinPrice');
+  var billWrap = document.getElementById('twinBillChoice');
+
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+
+  function billType() {
+    var picked = form.querySelector('input[name="twinBill"]:checked');
+    return picked ? picked.value : 'time';
+  }
+
+  function syncBill() {
+    var t = billType();
+    if (priceLabel) priceLabel.textContent = (t === 'time') ? '상담 10분 요금' : '1건 요금';
+    if (priceInput) priceInput.placeholder = (t === 'time') ? '예: 3,000원 / $3' : '예: 3만 원 / $149';
+  }
+  if (billWrap) {
+    billWrap.addEventListener('change', syncBill);
+    syncBill();
+  }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var cat = document.getElementById('twinCat').value;
+    var know = document.getElementById('twinKnow').value.trim();
+    var price = document.getElementById('twinPrice').value.trim();
+    var type = billType();
+
+    if (!know) {
+      preview.innerHTML = '<p class="mp-k">Preview · 내 분신 카드</p><p class="mk-empty"><b>노하우 한 줄만 있으면 됩니다.</b><br>무엇을, 어디까지 해 주는지 한 문장으로 적어 보세요.</p>';
+      document.getElementById('twinKnow').focus();
+      return;
+    }
+
+    var priceText = price || (type === 'time' ? '10분 요금 미정' : '건당 요금 미정');
+    var small = (type === 'time')
+      ? '상담 10분 기준 · 시간 단위 자동 정산'
+      : '1건 기준 · 상담 포함';
+    var nameText = cat + ' AI 분신';
+    var initial = cat.charAt(0);
+
+    preview.innerHTML =
+      '<p class="mp-k">Preview · 내 분신 카드</p>' +
+      '<div class="mp-top"><span class="mp-ava">' + esc(initial) + '</span>' +
+      '<div><div class="mp-name">' + esc(nameText) + '</div><div class="mp-cat">' + esc(cat) + '</div></div>' +
+      '<span class="mp-state">24시간 조율</span></div>' +
+      '<p class="mp-know">' + esc(know) + '</p>' +
+      '<p class="mp-price">' + esc(priceText) + '<small>' + esc(small) + '</small></p>' +
+      '<div class="mp-bill"><span class="mc-bill-tag ' + (type === 'time' ? 'is-time' : 'is-case') + '">' + (type === 'time' ? '시간 과금' : '건당') + '</span><span>' + (type === 'time' ? '고객 AI 비서와 상담한 시간만큼' : '1건 납품 단위로 결제') + '</span></div>' +
+      '<div class="mp-badges"><span>자격·면허 검증 후 게시</span><span>비서끼리 사전 조율</span><span>TRACE 검증(예정)</span></div>' +
+      '<div class="mp-foot"><a class="btn btn-light btn-sm" href="https://panc.krsys.net/" target="_blank" rel="noopener">PANC 명함 만들기</a>' +
+      '<a class="btn btn-ghost-light btn-sm" id="twinInquiry" href="#">이 내용으로 입점 문의</a></div>' +
+      '<p class="mp-note">화면 예시입니다. 입력은 저장·전송되지 않고 이 브라우저 안에서만 그려집니다.</p>';
+
+    var body = 'PANC AI 분신 마켓 입점 문의\n\n분야: ' + cat + '\n노하우: ' + know +
+      '\n과금 방식: ' + (type === 'time' ? '시간 단위(10분당)' : '건당') +
+      '\n요금: ' + (price || '미정') + '\n\n(pro.aidodo.kr 미리보기 카드에서 보냄)';
+    var inq = document.getElementById('twinInquiry');
+    if (inq) inq.setAttribute('href', 'mailto:bitcard1@gmail.com?subject=' + encodeURIComponent('[AIDODO PRO] AI 분신 입점 문의 · ' + cat) + '&body=' + encodeURIComponent(body));
+  });
+
+  var resetBtn = document.getElementById('twinReset');
+  if (resetBtn) {
+    resetBtn.addEventListener('click', function () {
+      form.reset();
+      syncBill();
+      preview.innerHTML = EMPTY_HTML;
+      document.getElementById('twinKnow').focus();
+    });
+  }
+})();
+</script>
+
+<script>
+/* ============ 패키지 신청서 (접수 = 저장 + 확인 메일) ============ */
 (function () {
   "use strict";
 
@@ -1032,27 +1837,16 @@
   var choiceWrap = document.getElementById("productChoice");
   var lastSummary = "";
 
-  /* ---------- 메뉴 ---------- */
-  var menuBtn = document.getElementById("menuBtn");
-  var navLinks = document.getElementById("navLinks");
-  if (menuBtn && navLinks) {
-    menuBtn.addEventListener("click", function () {
-      var open = navLinks.classList.toggle("open");
-      menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
-      menuBtn.textContent = open ? "닫기" : "메뉴";
-    });
-  }
-
-  /* ---------- 상품 선택 표시 ---------- */
-  function paintChoices() {
+  function paint() {
     var labels = choiceWrap.querySelectorAll("label");
     for (var i = 0; i < labels.length; i++) {
       var input = labels[i].querySelector("input");
       labels[i].classList.toggle("is-picked", !!(input && input.checked));
     }
   }
+
   choiceWrap.addEventListener("change", function () {
-    paintChoices();
+    paint();
     var picked = form.querySelector('input[name="product"]:checked');
     if (picked) {
       var p = PRODUCTS[picked.value];
@@ -1060,22 +1854,15 @@
     }
   });
 
-  /* 상품 카드의 신청 버튼 → 라디오 선택 후 폼으로 이동 */
   var jumpLinks = document.querySelectorAll('[data-product]');
   for (var j = 0; j < jumpLinks.length; j++) {
-    jumpLinks[j].addEventListener("click", function (e) {
+    jumpLinks[j].addEventListener("click", function () {
       var key = this.getAttribute("data-product");
       var input = form.querySelector('input[name="product"][value="' + key + '"]');
-      if (input) {
-        input.checked = true;
-        paintChoices();
-      }
-      // 앵커 기본 동작(#apply)은 그대로 둔다
-      if (!key) e.preventDefault();
+      if (input) { input.checked = true; paint(); }
     });
   }
 
-  /* ?product=p80 로 들어온 경우 미리 선택 */
   (function () {
     var q = "";
     try { q = new URLSearchParams(location.search).get("product") || ""; } catch (e) {}
@@ -1083,7 +1870,7 @@
       var input = form.querySelector('input[name="product"][value="' + q + '"]');
       if (input) input.checked = true;
     }
-    paintChoices();
+    paint();
   })();
 
   function liveStatus(text) {
@@ -1095,7 +1882,6 @@
     }
   }
 
-  /* ---------- 값 읽기 ---------- */
   function val(id) {
     var el = document.getElementById(id);
     return el ? String(el.value || "").trim() : "";
@@ -1147,7 +1933,6 @@
     for (var i = 0; i < marks.length; i++) marks[i].removeAttribute("aria-invalid");
   }
 
-  /* ---------- 전송 본문 ---------- */
   function apiMessage(d) {
     var p = PRODUCTS[d.product];
     return [
@@ -1234,7 +2019,6 @@
     });
   }
 
-  /* ---------- 제출 ---------- */
   form.addEventListener("submit", function (e) {
     e.preventDefault();
     clearInvalid();
@@ -1314,7 +2098,6 @@
     }).then(restore);
   });
 
-  /* ---------- 복사 ---------- */
   function fallbackCopy(text, done) {
     var ta = document.createElement("textarea");
     ta.value = text;
@@ -1344,67 +2127,54 @@
 </script>
 
 <script>
-/* PANC 전문가 마켓 (프로토타입) — 카테고리 필터 · 분신 카드 미리보기 */
+/* ============ PWA: 설치 버튼 + 서비스 워커 ============ */
 (function () {
-  var chips = Array.prototype.slice.call(document.querySelectorAll('.mkt-chip'));
-  var cards = Array.prototype.slice.call(document.querySelectorAll('#mktGrid .mkt-card'));
-  chips.forEach(function (chip) {
-    chip.addEventListener('click', function () {
-      var cat = chip.getAttribute('data-cat');
-      chips.forEach(function (c) { c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
-      cards.forEach(function (card) {
-        card.hidden = !(cat === 'all' || card.getAttribute('data-cat') === cat);
-      });
-    });
+  var btn = document.getElementById('installBtn');
+  var sheet = document.getElementById('installSheet');
+  var closeBtn = document.getElementById('installClose');
+  var footLink = document.getElementById('footInstall');
+  var deferred = null;
+
+  var standalone = false;
+  try {
+    standalone = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
+  } catch (e) {}
+
+  function openSheet() { if (sheet) { sheet.hidden = false; document.body.style.overflow = 'hidden'; } }
+  function closeSheet() { if (sheet) { sheet.hidden = true; document.body.style.overflow = ''; } }
+
+  window.addEventListener('beforeinstallprompt', function (e) {
+    e.preventDefault();
+    deferred = e;
   });
 
-  var form = document.getElementById('mkForm');
-  var preview = document.getElementById('mkPreview');
-  if (!form || !preview) return;
+  window.addEventListener('appinstalled', function () {
+    deferred = null;
+    closeSheet();
+    if (btn) btn.hidden = true;
+  });
 
-  var EMPTY_HTML = '<p class="mp-k">Preview · 내 분신 카드</p><p class="mk-empty"><b>아직 카드가 없습니다.</b><br>왼쪽에 이름·분야·노하우를 넣고 <b>미리보기</b>를 누르면, 이 자리에 24시간 상담하는 분신 카드가 그려집니다.</p>';
-
-  function esc(s) {
-    return String(s).replace(/[&<>"']/g, function (c) {
-      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
-    });
+  function tryInstall() {
+    if (deferred) {
+      deferred.prompt();
+      deferred.userChoice.then(function () { deferred = null; }).catch(function () {});
+    } else {
+      openSheet();
+    }
   }
 
-  form.addEventListener('submit', function (e) {
-    e.preventDefault();
-    var name = document.getElementById('mkName').value.trim();
-    var cat = document.getElementById('mkCat').value;
-    var know = document.getElementById('mkKnow').value.trim();
-    var price = document.getElementById('mkPrice').value.trim();
-    var turn = document.getElementById('mkTurn').value.trim();
+  if (btn) {
+    if (standalone) btn.hidden = true;
+    btn.addEventListener('click', tryInstall);
+  }
+  if (footLink) footLink.addEventListener('click', function (e) { e.preventDefault(); tryInstall(); });
+  if (closeBtn) closeBtn.addEventListener('click', closeSheet);
+  if (sheet) sheet.addEventListener('click', function (e) { if (e.target === sheet) closeSheet(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeSheet(); });
 
-    if (!name || !know) {
-      preview.innerHTML = '<p class="mp-k">Preview · 내 분신 카드</p><p class="mk-empty"><b>이름과 노하우 요약이 필요합니다.</b><br>두 칸만 채우면 카드가 만들어집니다.</p>';
-      return;
-    }
-
-    var initial = name.charAt(0).toUpperCase();
-    var priceText = price || '가격 미정';
-    var turnText = turn || '24시간 내';
-    preview.innerHTML =
-      '<p class="mp-k">Preview · 내 분신 카드</p>' +
-      '<div class="mp-top"><span class="mp-ava">' + esc(initial) + '</span>' +
-      '<div><div class="mp-name">' + esc(name) + '</div><div class="mp-cat">' + esc(cat) + '</div></div>' +
-      '<span class="mp-state">24시간 응대</span></div>' +
-      '<p class="mp-know">' + esc(know) + '</p>' +
-      '<p class="mp-price">' + esc(priceText) + '<small>1차 AI 진단 · ' + esc(turnText) + '</small></p>' +
-      '<div class="mp-badges"><span>1차 AI 진단</span><span>AI 분신 상담(PANC)</span><span>TRACE 검증(예정)</span></div>' +
-      '<div class="mp-foot"><a class="btn btn-light btn-sm" href="https://panc.krsys.net/" target="_blank" rel="noopener">PANC 명함 만들기</a>' +
-      '<a class="btn btn-ghost-light btn-sm" href="mailto:bitcard1@gmail.com?subject=PANC%20%EC%A0%84%EB%AC%B8%EA%B0%80%20%EB%A7%88%EC%BC%93%20%EC%9E%85%EC%A0%90%20%EB%AC%B8%EC%9D%98">입점 문의</a></div>' +
-      '<p class="mp-note">프로토타입 미리보기입니다. 이 화면은 저장·전송하지 않으며, 실제 명함·상품은 PANC에서 따로 만듭니다.</p>';
-  });
-
-  var resetBtn = document.getElementById('mkReset');
-  if (resetBtn) {
-    resetBtn.addEventListener('click', function () {
-      form.reset();
-      preview.innerHTML = EMPTY_HTML;
-      document.getElementById('mkName').focus();
+  if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
+    window.addEventListener('load', function () {
+      navigator.serviceWorker.register('/sw.js').catch(function () {});
     });
   }
 })();
