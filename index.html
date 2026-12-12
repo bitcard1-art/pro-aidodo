@@ -1242,6 +1242,23 @@
           <p class="mkt-honest" style="margin-top:10px;">위 요금은 구조를 보여 주는 예시입니다. 실제 요금은 전문가가 정하고, 1호 리노는 1차 소견 무료 · 진단 $149(건당)입니다.</p>
         </div>
 
+        <div class="money-card" id="settle" style="margin-top:16px;">
+          <p class="mk-k">정산 · 세무 — 실제로 어떻게 들어오나</p>
+          <h3>상담이 끝나면 명세서 한 장, 원천징수·부가세까지 자동 계산</h3>
+          <p>과금은 <b style="color:var(--navy);">10초 · 10분 단위</b>와 <b style="color:var(--navy);">건당</b>으로 원장에 기록되고, 플랫폼 수수료(기본 15%)를 뺀 수취인 몫에서 세무를 구분합니다.</p>
+          <ul style="margin:10px 0 0;padding-left:18px;font-size:13.5px;line-height:1.75;color:#33415c;">
+            <li><b>개인(사업자 없음)</b> — 소득세 3% + 지방소득세 0.3% = <b>3.3% 원천징수</b> 후 지급합니다.</li>
+            <li><b>사업자</b> — 부가세 10%를 더해 지급하고 <b>세금계산서 발행 대상</b>으로 기록합니다.</li>
+            <li><b>정산 계좌가 없으면</b> 명세서는 <b>보류</b>로 발행되고 지급하지 않습니다. 계좌를 등록하면 바로 지급 대상으로 돌아옵니다.</li>
+          </ul>
+          <p style="margin-top:12px;">명세서는 발행 시점 금액으로 고정되고, 전문가는 <a href="https://cloud.aidodo.kr/account/?tab=payouts" style="color:var(--accent);font-weight:650;">통합 회원 → 정산 명세서</a>에서 건별 배분·원천징수·실지급액을 확인하고 인쇄(PDF)·CSV로 내려받습니다. 지급 확정은 관리자 <a href="https://cloud.aidodo.kr/admin/" style="color:var(--accent);font-weight:650;">정산 관제</a>에서 이체 참조번호와 함께 기록됩니다.</p>
+          <div class="pay-cta" style="display:flex;gap:8px;flex-wrap:wrap;margin-top:14px;">
+            <a class="btn btn-primary btn-sm" href="https://cloud.aidodo.kr/account/?tab=payouts">내 정산 명세서 보기 →</a>
+            <a class="btn btn-outline btn-sm" href="https://cloud.aidodo.kr/account/?tab=settlement">정산 계좌 등록 →</a>
+          </div>
+          <p class="mkt-honest" style="margin-top:12px;">지금 실제로 동작하는 것은 <b>과금 기록 → 수수료 배분 → 세무(3.3% / 세금계산서) → 명세서 발급 → 지급 확정</b>까지의 정산 엔진입니다. 전문가 셀프 입점과 상담 자동 과금(통화·채팅 미터링)은 아직 열려 있지 않고, 1호 리노처럼 플랫폼이 직접 기록합니다.</p>
+        </div>
+
         <div class="cta-band" style="background:transparent;border-top:0;margin-top:26px;">
           <div class="container" style="padding-left:0;padding-right:0;">
             <p><b>먼저 시장을 보셨다면</b> 다음은 내 카드가 어떻게 보일지 확인하는 순서입니다.</p>
@@ -2756,6 +2773,6 @@
 })();
 </script>
 
-<script src="https://cloud.aidodo.kr/assets/account-widget.js?v=20261212bw2" defer></script>
+<script src="https://cloud.aidodo.kr/assets/account-widget.js?v=20261212w2" defer></script>
 </body>
 </html>
