@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>AI 분신 마켓 · 비서끼리 조율, 상담 시간만큼 수익 | AIDODO PRO</title>
+<title>AI 분신 마켓 · 사람도 AI 비서도, PANC 분신이 먼저 상담 | AIDODO PRO</title>
 <meta name="description" content="전문가의 노하우가 PANC AI 분신이 되어 24시간 상담·사전 조율하고, 상담한 시간만큼(10분 단위) 또는 건당으로 수익이 쌓이는 마켓. 자격·면허·경력 검증 후 게시. 1호 실증 작가 리노($149). 40·80·150만 원 패키지 신청은 메뉴에서.">
 <meta name="author" content="이영도(Lino)">
 <meta name="robots" content="index,follow">
@@ -14,15 +14,15 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="AIDODO PRO · AI 분신 마켓">
 <meta property="og:locale" content="ko_KR">
-<meta property="og:title" content="AI 분신 마켓 · 비서끼리 조율, 상담 시간만큼 수익">
-<meta property="og:description" content="고객의 AI 비서가 내 PANC 분신과 24시간 상담·사전 조율. 상담 10분 단위 또는 건당으로 과금, 나는 최종 확정만. 자격·면허 검증 후 게시.">
+<meta property="og:title" content="AI 분신 마켓 · 사람도 AI 비서도, PANC 분신이 먼저 상담">
+<meta property="og:description" content="사람 고객이 직접 묻든, 고객의 AI 비서가 대신 오든 내 PANC 분신이 24시간 먼저 상담·사전 조율. 상담 10분 단위 또는 건당으로 과금, 나는 최종 확정만. 자격·면허 검증 후 게시.">
 <meta property="og:url" content="https://pro.aidodo.kr/">
 <meta property="og:image" content="https://pro.aidodo.kr/assets/og-aidodo.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="AI 분신 마켓 · 비서끼리 조율 · AIDODO PRO">
-<meta name="twitter:description" content="노하우만 올리면 비서끼리 조율해 수익이 쌓입니다. 상담 10분 단위·건당 과금, 자격·면허 검증.">
+<meta name="twitter:title" content="AI 분신 마켓 · 사람도 AI 비서도 · AIDODO PRO">
+<meta name="twitter:description" content="노하우만 올리면 내 PANC 분신이 사람 고객과 AI 비서를 24시간 먼저 상담합니다. 상담 10분 단위·건당 과금, 자격·면허 검증.">
 <meta name="twitter:image" content="https://pro.aidodo.kr/assets/og-aidodo.jpg">
 <meta name="theme-color" content="#0F172A">
 <!-- PWA -->
@@ -104,7 +104,7 @@
   .cat-tab:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
   @media (max-width:720px){.cat-tabs{margin:0 -20px;padding:10px 20px 4px;} .cat-tab{min-width:68px;font-size:11px;padding:9px 7px 8px;gap:5px;} .cat-tab .cat-ico{width:34px;height:34px;border-radius:11px;} .cat-tab .cat-ico svg{width:18px;height:18px;}}
 
-  /* 비서끼리 조율 흐름 */
+  /* 사람·AI 비서 조율 흐름 */
   .flow-strip{background:var(--navy);color:#fff;border-radius:16px;padding:16px 18px 14px;margin:12px 0 0;box-shadow:0 24px 50px -34px rgba(15,23,42,.6);}
   .fs-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;}
   .fs-k{margin:0;display:inline-flex;align-items:center;gap:8px;font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#D8B689;}
@@ -303,6 +303,11 @@
   .demo-foot{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;}
   .demo-foot .btn{flex:1 1 160px;padding:12px 16px;font-size:14px;}
   .demo-note{margin:10px 0 0;font-size:10.8px;line-height:1.6;color:var(--muted-2);}
+  .demo-by{display:flex;flex-wrap:wrap;align-items:center;gap:6px;flex:1 1 100%;margin-top:10px;}
+  .demo-by-k{font-size:10.5px;font-weight:800;letter-spacing:.04em;color:var(--muted-2);margin-right:2px;}
+  .demo-by-btn{font:inherit;font-size:11.5px;font-weight:750;color:var(--navy);background:#F1F5FA;border:1px solid #E2E9F2;border-radius:999px;padding:6px 11px;line-height:1.2;cursor:pointer;transition:background .15s,border-color .15s,color .15s;}
+  .demo-by-btn.is-on{background:var(--navy);border-color:var(--navy);color:#fff;}
+  .demo-by-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
   @media (min-width:561px){.demo-sheet{align-items:center;padding:24px;} .demo-box{border-radius:18px;}}
 
   /* 과금 예시 표 */
@@ -584,8 +589,8 @@
       <div class="container">
         <div class="mh-copy">
           <p class="mh-kicker">AI 분신 마켓 · 1호 리노 판매 중</p>
-          <h1>노하우만 올리면,<br><em>비서끼리 조율해</em> 돈을 벌어옵니다</h1>
-          <p class="mh-lead">고객의 AI 비서가 내 PANC 분신과 24시간 상담하고 범위·일정·견적을 먼저 맞춥니다. <b>나는 최종 확정만.</b> 상담한 시간만큼 요금이 쌓입니다.</p>
+          <h1>노하우만 올리면,<br><em>PANC 분신이 24시간</em> 돈을 벌어옵니다</h1>
+          <p class="mh-lead">사람 고객이 직접 묻든, 고객의 AI 비서가 대신 오든 내 PANC 분신이 먼저 상담하고 범위·일정·견적을 맞춥니다. <b>나는 최종 확정만.</b> 상담한 시간만큼 요금이 쌓입니다.</p>
         </div>
         <div class="mh-side">
           <form class="mkt-search" id="mktSearchForm" role="search">
@@ -638,13 +643,13 @@
           </button>
         </div>
 
-        <div class="flow-strip" aria-label="비서끼리 사전 조율 흐름">
+        <div class="flow-strip" aria-label="사람 고객 또는 AI 비서와 PANC 분신의 사전 조율 흐름">
           <div class="fs-head">
-            <p class="fs-k">PANC의 차이 · 비서끼리 사전 조율</p>
+            <p class="fs-k">PANC의 차이 · 사람도 AI 비서도, 분신이 먼저</p>
             <p class="fs-note">흐름 예시 · 실제 연결은 1호 리노</p>
           </div>
           <ol class="fs-steps">
-            <li><span class="fs-n">1</span><b>고객의 AI 비서</b><span class="fs-d">사람 대신 조건을 물어봅니다</span></li>
+            <li><span class="fs-n">1</span><b>고객 (사람 또는 AI 비서)</b><span class="fs-d">사람이 직접 묻거나, AI 비서가 대신 묻습니다</span></li>
             <li><span class="fs-n">2</span><b>내 PANC 분신</b><span class="fs-d">24시간 응답·범위 확인</span></li>
             <li><span class="fs-n">3</span><b>사전 조율</b><span class="fs-d">범위·일정·견적을 맞춤</span></li>
             <li><span class="fs-n">4</span><b>전문가 최종 확정</b><span class="fs-d">누르면 계약·정산</span></li>
@@ -749,7 +754,7 @@
         <div class="section-head">
           <p class="eyebrow">그럼 나는?</p>
           <h2>나는 노하우만 올리면 끝입니다</h2>
-          <p class="section-lead simple-lead">비서끼리 조율하고, 상담한 시간만큼 요금이 쌓이고, 확정만 하면 됩니다. 상담·견적·일정 응대는 분신이 합니다.</p>
+          <p class="section-lead simple-lead">사람이 직접 묻든 AI 비서가 대신 묻든, 분신이 먼저 조율하고 상담한 시간만큼 요금이 쌓입니다. 확정만 하면 됩니다. 상담·견적·일정 응대는 분신이 합니다.</p>
         </div>
 
         <ol class="steps3">
@@ -761,8 +766,8 @@
           </li>
           <li>
             <span class="s3n">2</span>
-            <h3>비서끼리 24시간 사전 조율·상담</h3>
-            <p>고객의 AI 비서가 내 분신과 범위·일정·견적을 맞춥니다. 상담은 <b style="color:var(--navy);">10분 단위</b> 또는 <b style="color:var(--navy);">건당</b>으로 요금이 쌓입니다.</p>
+            <h3>사람도 AI 비서도, 24시간 사전 조율·상담</h3>
+            <p>사람 고객이 직접 묻든, 고객의 AI 비서가 대신 오든 내 분신이 범위·일정·견적을 맞춥니다. 상담은 <b style="color:var(--navy);">10분 단위</b> 또는 <b style="color:var(--navy);">건당</b>으로 요금이 쌓입니다.</p>
             <em>자동</em>
           </li>
           <li>
@@ -836,7 +841,7 @@
       <div class="container">
         <p class="eyebrow">어떻게 돈이 되나?</p>
         <h1>상담한 시간만큼,<br>수익이 쌓입니다</h1>
-        <p>고객의 AI 비서가 내 PANC 분신과 상담·사전 조율을 합니다. 상담은 <strong style="color:#fff;">10분 단위</strong> 또는 <strong style="color:#fff;">건당</strong>으로 과금되고, 필요하면 1차 진단 문서·본계약으로 이어집니다. 전문가는 최종 확정만 합니다.</p>
+        <p>사람 고객이 직접 묻든, 고객의 AI 비서가 대신 오든 내 PANC 분신이 상담·사전 조율을 합니다. 상담은 <strong style="color:#fff;">10분 단위</strong> 또는 <strong style="color:#fff;">건당</strong>으로 과금되고, 필요하면 1차 진단 문서·본계약으로 이어집니다. 전문가는 최종 확정만 합니다.</p>
       </div>
     </div>
 
@@ -861,9 +866,9 @@
               </thead>
               <tbody>
                 <tr><th scope="row">첫 응답</th><td data-l="크몽 · 숨고">전문가가 접속해야 답장</td><td data-l="PANC 마켓" class="is-lino">AI 분신이 24시간 즉시 응답</td></tr>
-                <tr><th scope="row">상담 방식</th><td data-l="크몽 · 숨고">사람과 채팅·전화</td><td data-l="PANC 마켓" class="is-lino">AI 분신 상담 → 필요하면 사람이 확정</td></tr>
+                <tr><th scope="row">상담 방식</th><td data-l="크몽 · 숨고">사람과 채팅·전화</td><td data-l="PANC 마켓" class="is-lino">AI 분신 상담(사람·AI 비서 모두) → 사람은 확정만</td></tr>
                 <tr><th scope="row">1차 산출물</th><td data-l="크몽 · 숨고">대부분 견적서와 채팅 기록</td><td data-l="PANC 마켓" class="is-lino">1차 AI 진단(문서) · 자료 판매까지 자동</td></tr>
-                <tr><th scope="row">고객</th><td data-l="크몽 · 숨고">사람만</td><td data-l="PANC 마켓" class="is-lino">사람 + 외부 AI(MCP · x402 · 카드)</td></tr>
+                <tr><th scope="row">고객</th><td data-l="크몽 · 숨고">사람만</td><td data-l="PANC 마켓" class="is-lino">사람 + 사람의 AI 비서 + 외부 AI(MCP · x402)</td></tr>
                 <tr><th scope="row">전문가가 하는 일</th><td data-l="크몽 · 숨고">상담·견적·일정·응대 전부</td><td data-l="PANC 마켓" class="is-lino">노하우·경력 업로드와 최종 확정</td></tr>
                 <tr><th scope="row">신뢰</th><td data-l="크몽 · 숨고">리뷰·별점</td><td data-l="PANC 마켓" class="is-lino">TRACE 거래·검증 기록</td></tr>
                 <tr><th scope="row">과금</th><td data-l="크몽 · 숨고">건당 결제 · 에스크로</td><td data-l="PANC 마켓" class="is-lino">상담 10분/건당 초소액 정산 + 진단 문서·본계약</td></tr>
@@ -881,7 +886,7 @@
         <div class="section-head">
           <p class="eyebrow">입점 4단계 · 자격 검증 포함</p>
           <h2>검증을 통과해야,<br>마켓에 올라갑니다</h2>
-          <p class="section-lead">아무나 AI 분신을 만들 수는 없습니다. 자격증·면허·사업자·경력을 확인한 뒤 검증 배지가 붙고, 그때부터 비서끼리 조율이 시작됩니다.</p>
+          <p class="section-lead">아무나 AI 분신을 만들 수는 없습니다. 자격증·면허·사업자·경력을 확인한 뒤 검증 배지가 붙고, 그때부터 사람 고객과 AI 비서 모두 분신과 조율을 시작합니다.</p>
         </div>
         <ol class="mkt-steps">
           <li class="mkt-step">
@@ -901,8 +906,8 @@
           </li>
           <li class="mkt-step">
             <span class="ms-n">04</span>
-            <h3>비서끼리 조율 · 정산</h3>
-            <p>고객의 AI 비서가 분신과 <b>사전 조율</b>하고, 상담 시간만큼 초소액으로 정산됩니다. 결제·정산은 <a href="https://pay.aidodo.kr/" target="_blank" rel="noopener">pay.aidodo.kr</a>에서 이뤄집니다.</p>
+            <h3>사람·AI 비서 조율 · 정산</h3>
+            <p>사람 고객이 직접 묻든 AI 비서가 대신 오든 분신과 <b>사전 조율</b>하고, 상담 시간만큼 초소액으로 정산됩니다. 결제·정산은 <a href="https://pay.aidodo.kr/" target="_blank" rel="noopener">pay.aidodo.kr</a>에서 이뤄집니다.</p>
           </li>
         </ol>
         <p class="mkt-flow-note"><b>프로토타입 안내.</b> 02의 검증, 03의 자동 생성과 04의 정산은 설계된 흐름입니다. 지금 실제로 동작하는 것은 1호 리노의 분신·진단이고, 다른 전문가의 입점과 자동 정산은 아직 열려 있지 않습니다.</p>
@@ -937,8 +942,8 @@
         <div class="money-grid" style="grid-template-columns:repeat(2,minmax(0,1fr));">
           <div class="money-card">
             <p class="mk-k">01 · 상담 시간</p>
-            <h3>비서끼리 조율한 시간만큼 자동 과금</h3>
-            <p>고객 AI 비서와 상담한 시간을 <b style="color:var(--navy);">10분 단위</b>로 정산합니다. 전문가가 채팅창을 붙잡지 않아도 상담 자체가 수익이 됩니다.</p>
+            <h3>사람·AI 비서와 조율한 시간만큼 자동 과금</h3>
+            <p>사람 고객이 직접 묻든 AI 비서가 대신 오든, 상담한 시간을 <b style="color:var(--navy);">10분 단위</b>로 정산합니다. 전문가가 채팅창을 붙잡지 않아도 상담 자체가 수익이 됩니다.</p>
           </div>
           <div class="money-card">
             <p class="mk-k">02 · 1차 진단 문서</p>
@@ -962,7 +967,7 @@
           <table class="rate-table">
             <thead><tr><th>방식</th><th>예시 요금</th><th>어떻게 쌓이나</th></tr></thead>
             <tbody>
-              <tr><td>시간 단위</td><td>상담 10분 3,000원 · 30분 9,000원</td><td>고객 AI 비서와 상담한 시간만큼 자동 정산</td></tr>
+              <tr><td>시간 단위</td><td>상담 10분 3,000원 · 30분 9,000원</td><td>사람 고객·AI 비서와 상담한 시간만큼 자동 정산</td></tr>
               <tr><td>건당</td><td>1차 진단 3만 원 · $149</td><td>1건 납품 단위로 결제, 상담은 상품에 포함</td></tr>
             </tbody>
           </table>
@@ -1412,12 +1417,17 @@
   </div>
 </footer>
 
-<!-- 비서끼리 조율 데모 (예시) -->
+<!-- 사람·AI 비서 조율 데모 (예시) -->
 <div class="demo-sheet" id="demoSheet" hidden>
   <div class="demo-box" role="dialog" aria-modal="true" aria-labelledby="demoTitle">
     <div class="demo-head">
-      <p class="demo-k">비서끼리 사전 조율 중 · 예시</p>
-      <h3 id="demoTitle">고객 AI 비서 ↔ 전문가 PANC 분신</h3>
+      <p class="demo-k">사전 조율 중 · 예시</p>
+      <h3 id="demoTitle">고객(사람 또는 AI 비서) ↔ 전문가 PANC 분신</h3>
+      <div class="demo-by" id="demoBy" role="group" aria-label="묻는 쪽">
+        <span class="demo-by-k">묻는 쪽</span>
+        <button type="button" class="demo-by-btn is-on" data-by="person" aria-pressed="true">사람이 직접</button>
+        <button type="button" class="demo-by-btn" data-by="ai" aria-pressed="false">AI 비서가 대신</button>
+      </div>
     </div>
     <div class="demo-chat" id="demoChat"></div>
     <div class="demo-sum" id="demoSum"></div>
@@ -1425,7 +1435,7 @@
       <button class="btn btn-primary" type="button" id="demoCta">이 흐름으로 내 분신 만들기</button>
       <button class="btn btn-outline" type="button" id="demoClose">닫기</button>
     </div>
-    <p class="demo-note">예시 화면입니다. 실제 결제·전송은 없으며, 지금 실제로 연결된 분신은 1호 리노뿐입니다.</p>
+    <p class="demo-note">사람이 직접 묻든, AI 비서가 대신 묻든 같은 분신이 받습니다. 예시 화면이며 실제 결제·전송은 없고, 지금 실제로 연결된 분신은 1호 리노뿐입니다.</p>
   </div>
 </div>
 
@@ -1454,7 +1464,7 @@
     apply: 'packages', terms: 'packages', faq: 'packages'
   };
   var TITLES = {
-    market: 'AI 분신 마켓 · 비서끼리 조율, 상담 시간만큼 수익 | AIDODO PRO',
+    market: 'AI 분신 마켓 · 사람도 AI 비서도, PANC 분신이 먼저 상담 | AIDODO PRO',
     money: '어떻게 돈이 되나? · AI 분신 마켓 | AIDODO PRO',
     packages: '리노 패키지 신청 · 40만·80만·150만 원 | AIDODO PRO'
   };
@@ -1632,7 +1642,7 @@
     });
   });
 
-  /* ---------- 비서끼리 조율 데모 (예시) ---------- */
+  /* ---------- 사람·AI 비서 조율 데모 (예시) ---------- */
   var DEMO = {
     tax: {
       who: '세무·지방세 전문가',
@@ -1692,16 +1702,23 @@
   var titleEl = document.getElementById('demoTitle');
   var closeBtn = document.getElementById('demoClose');
   var ctaBtn = document.getElementById('demoCta');
+  var byWrap = document.getElementById('demoBy');
+  var demoKey = 'tax';
+  var demoBy = 'person'; /* person | ai */
 
-  function openDemo(key) {
-    var d = DEMO[key];
+  function renderDemo() {
+    var d = DEMO[demoKey];
     if (!d || !sheet) return;
-    if (titleEl) titleEl.textContent = '고객 AI 비서 ↔ ' + d.who + ' PANC 분신';
+    var isAi = demoBy === 'ai';
+    var whoLabel = isAi ? '고객 AI 비서' : '고객 (직접 문의)';
+    var whoAv = isAi ? 'AI' : '사';
+    if (titleEl) titleEl.textContent = '고객(사람 또는 AI 비서) ↔ ' + d.who + ' PANC 분신';
     if (chat) {
       chat.innerHTML = d.msgs.map(function (m) {
-        return '<div class="dc' + (m[0] === 'me' ? ' is-me' : '') + '">' +
-          '<span class="dc-av">' + (m[0] === 'me' ? 'P' : 'AI') + '</span>' +
-          '<div class="dc-body"><span class="dc-who">' + m[1] + '</span><p>' + m[2] + '</p></div></div>';
+        var mine = m[0] === 'me';
+        return '<div class="dc' + (mine ? ' is-me' : '') + '">' +
+          '<span class="dc-av">' + (mine ? 'P' : whoAv) + '</span>' +
+          '<div class="dc-body"><span class="dc-who">' + (mine ? m[1] : whoLabel) + '</span><p>' + m[2] + '</p></div></div>';
       }).join('');
     }
     if (sumEl) {
@@ -1709,6 +1726,19 @@
         return '<div><span>' + r[0] + '</span><b>' + r[1] + '</b></div>';
       }).join('');
     }
+    if (byWrap) {
+      [].slice.call(byWrap.querySelectorAll('button[data-by]')).forEach(function (b) {
+        var on = b.getAttribute('data-by') === demoBy;
+        b.classList.toggle('is-on', on);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+    }
+  }
+
+  function openDemo(key) {
+    if (!DEMO[key] || !sheet) return;
+    demoKey = key;
+    renderDemo();
     sheet.hidden = false;
     document.body.style.overflow = 'hidden';
   }
@@ -1716,6 +1746,15 @@
     if (!sheet) return;
     sheet.hidden = true;
     document.body.style.overflow = '';
+  }
+
+  if (byWrap) {
+    [].slice.call(byWrap.querySelectorAll('button[data-by]')).forEach(function (b) {
+      b.addEventListener('click', function () {
+        demoBy = b.getAttribute('data-by') === 'ai' ? 'ai' : 'person';
+        renderDemo();
+      });
+    });
   }
 
   [].slice.call(document.querySelectorAll('[data-demo]')).forEach(function (b) {
@@ -1791,8 +1830,8 @@
       '<span class="mp-state">24시간 조율</span></div>' +
       '<p class="mp-know">' + esc(know) + '</p>' +
       '<p class="mp-price">' + esc(priceText) + '<small>' + esc(small) + '</small></p>' +
-      '<div class="mp-bill"><span class="mc-bill-tag ' + (type === 'time' ? 'is-time' : 'is-case') + '">' + (type === 'time' ? '시간 과금' : '건당') + '</span><span>' + (type === 'time' ? '고객 AI 비서와 상담한 시간만큼' : '1건 납품 단위로 결제') + '</span></div>' +
-      '<div class="mp-badges"><span>자격·면허 검증 후 게시</span><span>비서끼리 사전 조율</span><span>TRACE 검증(예정)</span></div>' +
+      '<div class="mp-bill"><span class="mc-bill-tag ' + (type === 'time' ? 'is-time' : 'is-case') + '">' + (type === 'time' ? '시간 과금' : '건당') + '</span><span>' + (type === 'time' ? '사람 고객·AI 비서와 상담한 시간만큼' : '1건 납품 단위로 결제') + '</span></div>' +
+      '<div class="mp-badges"><span>자격·면허 검증 후 게시</span><span>사람·AI 비서 사전 조율</span><span>TRACE 검증(예정)</span></div>' +
       '<div class="mp-foot"><a class="btn btn-light btn-sm" href="https://panc.krsys.net/" target="_blank" rel="noopener">PANC 명함 만들기</a>' +
       '<a class="btn btn-ghost-light btn-sm" id="twinInquiry" href="#">이 내용으로 입점 문의</a></div>' +
       '<p class="mp-note">화면 예시입니다. 입력은 저장·전송되지 않고 이 브라우저 안에서만 그려집니다.</p>';
