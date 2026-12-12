@@ -39,6 +39,7 @@
 <link rel="stylesheet" href="assets/site.css?v=20261212d">
 <style>
   /* ---------- 보기 전환 (한 화면에 한 뷰) ---------- */
+  html{scroll-behavior:auto;} /* 부드러운 스크롤은 필요한 곳에서만 JS로 */
   .view[hidden]{display:none !important;}
   .nav-links a[aria-current="page"]{background:var(--soft-2);color:var(--navy);font-weight:700;}
   .nav-install{
