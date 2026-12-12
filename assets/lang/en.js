@@ -232,7 +232,7 @@ window.AIDODO_I18N.en = {
   "검색": "Search",
   "검색 결과가 없습니다.": "No results.",
   "검증 배지": "the verification badge",
-  "검증 배지가 붙습니다.": "Once it passes, the verification badge is attached.",
+  "검증 배지가 붙습니다.": "the verification badge is attached once they pass.",
   "검증 예시 · 경력·기술 자격 확인 단계": "verification example · career and technical credentials",
   "검증 예시 · 변리사 자격 확인 단계": "verification example · patent attorney credentials",
   "검증 예시 · 사업자·경력 확인 단계": "verification example · business and career",
