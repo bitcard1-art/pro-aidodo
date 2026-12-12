@@ -40,6 +40,7 @@
 <style>
   /* ---------- 보기 전환 (한 화면에 한 뷰) ---------- */
   html{scroll-behavior:auto;} /* 부드러운 스크롤은 필요한 곳에서만 JS로 */
+  body{overflow-anchor:none;}
   .view[hidden]{display:none !important;}
   .nav-links a[aria-current="page"]{background:var(--soft-2);color:var(--navy);font-weight:700;}
   .nav-install{
@@ -1486,7 +1487,8 @@
     var view = VIEW_OF[h] || 'market';
     var target = (h && h !== view) ? h : null;
     show(view, target);
-    /* 이동 후 해시가 뷰 이름이 아니면, 다시 새로고침해도 그 섹션이 보이게 유지 */
+    /* 브라우저가 해시를 늦게 처리해 화면이 밀리는 경우를 한 번 더 바로잡음 */
+    if (!target) setTimeout(function () { window.scrollTo(0, 0); }, 260);
   }
 
   function go(hash) {
