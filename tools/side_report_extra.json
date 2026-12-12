@@ -1,0 +1,119 @@
+{
+ "initial": {
+  "open": false,
+  "a11y": "true",
+  "role": "dialog",
+  "modal": "true",
+  "mainInert": false,
+  "headerInert": false,
+  "focus": "BODY",
+  "bodyOverflow": "",
+  "hash": "",
+  "view": "view-market"
+ },
+ "kbd_open": {
+  "open": true,
+  "a11y": "false",
+  "role": "dialog",
+  "modal": "true",
+  "mainInert": true,
+  "headerInert": true,
+  "focus": "side-link",
+  "bodyOverflow": "hidden",
+  "hash": "",
+  "view": "view-market"
+ },
+ "tab_end": {
+  "open": true,
+  "a11y": "false",
+  "role": "dialog",
+  "modal": "true",
+  "mainInert": true,
+  "headerInert": true,
+  "focus": "side-link",
+  "bodyOverflow": "hidden",
+  "hash": "",
+  "view": "view-market"
+ },
+ "tab_wrap": {
+  "open": true,
+  "a11y": "false",
+  "role": "dialog",
+  "modal": "true",
+  "mainInert": true,
+  "headerInert": true,
+  "focus": "side-link",
+  "bodyOverflow": "hidden",
+  "hash": "",
+  "view": "view-market"
+ },
+ "kbd_close": {
+  "open": false,
+  "a11y": "true",
+  "role": "dialog",
+  "modal": "true",
+  "mainInert": false,
+  "headerInert": false,
+  "focus": "sideToggle",
+  "bodyOverflow": "",
+  "hash": "",
+  "view": "view-market"
+ },
+ "repeat": {
+  "open": false,
+  "a11y": "true",
+  "role": "dialog",
+  "modal": "true",
+  "mainInert": false,
+  "headerInert": false,
+  "focus": "sideToggle",
+  "bodyOverflow": "",
+  "hash": "",
+  "view": "view-market"
+ },
+ "navigate": {
+  "open": false,
+  "a11y": "true",
+  "role": "dialog",
+  "modal": "true",
+  "mainInert": false,
+  "headerInert": false,
+  "focus": "BODY",
+  "bodyOverflow": "",
+  "hash": "#money",
+  "view": "view-money"
+ },
+ "back": {
+  "open": false,
+  "a11y": "true",
+  "role": "dialog",
+  "modal": "true",
+  "mainInert": false,
+  "headerInert": false,
+  "focus": "BODY",
+  "bodyOverflow": "",
+  "hash": "",
+  "view": "view-market"
+ },
+ "brand": {
+  "open": false,
+  "a11y": "true",
+  "role": "dialog",
+  "modal": "true",
+  "mainInert": false,
+  "headerInert": false,
+  "focus": "BODY",
+  "bodyOverflow": "",
+  "hash": "#market",
+  "view": "view-market"
+ },
+ "http": {
+  "/": 200,
+  "/manifest.webmanifest": 200,
+  "/sw.js": 200,
+  "/assets/site.css": 200,
+  "/assets/lang/en.js": 200,
+  "/llms.txt": 200
+ },
+ "errors": []
+}

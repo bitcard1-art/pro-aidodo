@@ -1,0 +1,320 @@
+{
+ "일본 고객 (일본어로)": {
+  "en": "Japanese customer (in Japanese)",
+  "ja": "日本の顧客（日本語で）",
+  "vi": "Khách Nhật (bằng tiếng Nhật)",
+  "zh": "日本客户（用日语）"
+ },
+ "세무 분신": {
+  "en": "tax twin",
+  "ja": "税務分身",
+  "vi": "bản sao thuế",
+  "zh": "税务分身"
+ },
+ "무역 분신": {
+  "en": "trade twin",
+  "ja": "貿易分身",
+  "vi": "bản sao thương mại",
+  "zh": "贸易分身"
+ },
+ "특허 분신": {
+  "en": "patent twin",
+  "ja": "特許分身",
+  "vi": "bản sao sáng chế",
+  "zh": "专利分身"
+ },
+ "IT 분신": {
+  "en": "IT twin",
+  "ja": "IT分身",
+  "vi": "bản sao IT",
+  "zh": "IT 分身"
+ },
+ "SNS 분신": {
+  "en": "social twin",
+  "ja": "SNS分身",
+  "vi": "bản sao SNS",
+  "zh": "SNS 分身"
+ },
+ "문화 분신": {
+  "en": "culture twin",
+  "ja": "文化分身",
+  "vi": "bản sao văn hóa",
+  "zh": "文化分身"
+ },
+ "매장 지방세·종합소득세 신고 전 점검이 필요합니다. 연매출 3.2억, 직원 2명입니다.": {
+  "en": "We need a pre-filing check for local tax and corporate income tax. Annual sales 320 million won, two employees.",
+  "ja": "店舗の地方税・総合所得税の申告前チェックが必要です。年商3.2億ウォン、従業員2名です。",
+  "vi": "Cửa hàng cần kiểm tra trước khi khai thuế địa phương và thuế thu nhập. Doanh thu năm 320 triệu won, 2 nhân viên.",
+  "zh": "门店需要做地方税和综合所得税的申报前检查。年销售额 3.2 亿韩元，员工 2 人。"
+ },
+ "확인했습니다. 점검표와 확인 질문지로 3만 원, 24시간 안에 드립니다. 상담은 10분 단위 3,000원입니다.": {
+  "en": "Understood. Checklist and verification questionnaire for KRW 30,000, delivered within 24 hours. Consultation is KRW 3,000 per 10 minutes.",
+  "ja": "承知しました。チェックリストと確認質問票で3万ウォン、24時間以内にお渡しします。相談は10分単位3,000ウォンです。",
+  "vi": "Đã rõ. Checklist và bảng câu hỏi xác nhận giá 30.000 KRW, giao trong 24 giờ. Tư vấn 3.000 KRW mỗi 10 phút.",
+  "zh": "明白。检查表和确认问卷 3 万韩元，24 小时内交付。咨询每 10 分钟 3,000 韩元。"
+ },
+ "이번 주 금요일까지 받을 수 있을까요?": {
+  "en": "Can we have it by this Friday?",
+  "ja": "今週金曜日までに受け取れますか？",
+  "vi": "Có thể nhận trước thứ Sáu tuần này không?",
+  "zh": "本周五之前能收到吗？"
+ },
+ "가능합니다. 범위·일정·견적을 맞춰 전문가 확정을 요청했습니다.": {
+  "en": "Yes. Scope, schedule and quote are lined up; the expert’s approval has been requested.",
+  "ja": "可能です。範囲・日程・見積をすり合わせ、専門家の確定を依頼しました。",
+  "vi": "Được. Phạm vi, lịch và báo giá đã khớp; đã xin chuyên gia xác nhận.",
+  "zh": "可以。范围、排期与报价已对齐，已请专家确认。"
+ },
+ "스킨케어를 캐나다로 수출하려 합니다. MoCRA 서류와 CFS가 필요한지 확인 부탁드립니다.": {
+  "en": "We want to export skincare to Canada. Please check whether MoCRA documents and a CFS are needed.",
+  "ja": "スキンケアをカナダへ輸出したい。MoCRAの書類とCFSが必要か確認してください。",
+  "vi": "Chúng tôi muốn xuất mỹ phẩm dưỡng da sang Canada. Hãy kiểm tra có cần giấy tờ MoCRA và CFS không.",
+  "zh": "我们想把护肤品出口到加拿大，请确认是否需要 MoCRA 文件和 CFS。"
+ },
+ "도착국 규제와 필요한 서류(CoA·CFS)를 먼저 확인하겠습니다. 상담은 10분 단위 $3, 빠진 서류 목록 진단은 $149입니다.": {
+  "en": "We check destination rules and the required documents (CoA, CFS) first. Consultation is $3 per 10 minutes; the list of missing documents is $149.",
+  "ja": "到着国の規制と必要な書類（CoA・CFS）を先に確認します。相談は10分単位$3、不足書類一覧の診断は$149です。",
+  "vi": "Chúng tôi kiểm tra quy định nước đến và giấy tờ cần thiết (CoA, CFS) trước. Tư vấn $3 mỗi 10 phút; danh sách giấy tờ thiếu là $149.",
+  "zh": "先确认到货国法规与所需文件（CoA、CFS）。咨询每 10 分钟 $3，缺少文件清单 $149。"
+ },
+ "영업일 2일 안에 목록만 받을 수 있나요?": {
+  "en": "Can we get just the list within two business days?",
+  "ja": "営業日2日以内に一覧だけ受け取れますか？",
+  "vi": "Có thể nhận riêng danh sách trong 2 ngày làm việc không?",
+  "zh": "两个工作日内只拿到清単可以吗？"
+ },
+ "가능합니다. 준비 순서까지 붙여 정리하고 전문가 확정을 요청했습니다.": {
+  "en": "Yes. It is summarised with the order of preparation, and the expert’s approval has been requested.",
+  "ja": "可能です。準備順序まで添えて整理し、専門家の確定を依頼しました。",
+  "vi": "Được. Đã tóm tắt kèm thứ tự chuẩn bị và xin chuyên gia xác nhận.",
+  "zh": "可以。已连同准备顺序整理，并请专家确认。"
+ },
+ "특허 출원 전에 선행기술 조사 항목과 명세서 목차를 정리하고 싶습니다.": {
+  "en": "Before filing, we want the prior-art search items and the specification outline organised.",
+  "ja": "特許出願の前に、先行技術調査の項目と明細書の目次を整理したい。",
+  "vi": "Trước khi nộp đơn, chúng tôi muốn sắp xếp các mục tra cứu kỹ thuật trước và mục lục bản mô tả.",
+  "zh": "申请专利前，想把现有技术检索项和说明书目录整理好。"
+ },
+ "아이디어 요약을 주시면 선행기술 조사 항목과 명세서 초안 목차를 만듭니다. 건당 9만 원, 영업일 2일입니다.": {
+  "en": "Send an idea summary and we produce the prior-art items and a draft specification outline. KRW 90,000 per case, two business days.",
+  "ja": "アイデアの要約をいただければ、先行技術調査項目と明細書草案の目次を作ります。1件9万ウォン、営業日2日です。",
+  "vi": "Gửi bản tóm tắt ý tưởng, chúng tôi làm mục tra cứu kỹ thuật trước và mục lục bản mô tả. 90.000 KRW mỗi đầu việc, 2 ngày làm việc.",
+  "zh": "提供创意摘要，我们整理现有技术检索项和说明书草案目录。每件 9 万韩元，两个工作日。"
+ },
+ "상담료는 따로 있나요?": {
+  "en": "Is there a separate consultation fee?",
+  "ja": "相談料は別にありますか？",
+  "vi": "Có phí tư vấn riêng không?",
+  "zh": "咨询费另收吗？"
+ },
+ "이 상품은 건당이라 상담은 포함입니다. 범위·일정을 맞춰 전문가 확정을 요청했습니다.": {
+  "en": "This product is per case, so consultation is included. Scope and schedule are lined up; the expert’s approval has been requested.",
+  "ja": "この商品は1件単位なので相談は含まれます。範囲・日程をすり合わせ、専門家の確定を依頼しました。",
+  "vi": "Sản phẩm này tính theo đầu việc nên tư vấn đã gồm. Phạm vi và lịch đã khớp; đã xin chuyên gia xác nhận.",
+  "zh": "本商品按件计费，咨询已包含。范围与排期已对齐，已请专家确认。"
+ },
+ "쇼핑몰·ERP·택배 연동이 자주 끊깁니다. 어디부터 손대야 할까요?": {
+  "en": "Our shop, ERP and courier integrations keep dropping. Where should we start?",
+  "ja": "ショップ・ERP・宅配の連携がよく切れます。どこから手を付けるべきでしょうか？",
+  "vi": "Kết nối shop, ERP và vận chuyển hay bị ngắt. Nên bắt đầu từ đâu?",
+  "zh": "商城、ERP 和快递的对接经常断。应该从哪里开始？"
+ },
+ "연동 지점을 표로 정리하고 먼저 터질 곳을 짚겠습니다. 상담 10분 8,000원, 연동 지점 표 진단은 15만 원부터입니다.": {
+  "en": "We put the integration points in a table and mark what breaks first. Consultation KRW 8,000 per 10 minutes; the integration table triage from KRW 150,000.",
+  "ja": "連携点を表にまとめ、先に壊れるところを指摘します。相談10分8,000ウォン、連携点表の診断は15万ウォンからです。",
+  "vi": "Chúng tôi đưa các điểm tích hợp vào bảng và chỉ ra chỗ hỏng trước. Tư vấn 8.000 KRW mỗi 10 phút; chẩn đoán bảng tích hợp từ 150.000 KRW.",
+  "zh": "把集成点整理成表，并指出最先会坏的地方。咨询每 10 分钟 8,000 韩元，集成点表诊断 15 万韩元起。"
+ },
+ "이번 주 안에 상담 30분 가능할까요?": {
+  "en": "Can we get 30 minutes of consultation this week?",
+  "ja": "今週中に30分の相談は可能ですか？",
+  "vi": "Tuần này có thể tư vấn 30 phút không?",
+  "zh": "本周内能安排 30 分钟咨询吗？"
+ },
+ "가능합니다. 30분 상담으로 범위를 잡고 진단 범위를 확정하겠습니다. 전문가 확정을 요청했습니다.": {
+  "en": "Yes. A 30-minute consultation sets the scope and confirms what the triage covers. The expert’s approval has been requested.",
+  "ja": "可能です。30分の相談で範囲を定め、診断範囲を確定します。専門家の確定を依頼しました。",
+  "vi": "Được. Tư vấn 30 phút sẽ chốt phạm vi và xác định phạm vi chẩn đoán. Đã xin chuyên gia xác nhận.",
+  "zh": "可以。用 30 分钟咨询确定范围与诊断边界，已请专家确认。"
+ },
+ "매장 오픈 홍보물과 인스타 게시물 초안이 필요합니다. 메뉴와 가격은 정리되어 있습니다.": {
+  "en": "We need opening promo material and Instagram post drafts. The menu and prices are ready.",
+  "ja": "店舗オープンの販促物とインスタ投稿の下書きが必要です。メニューと価格は整理済みです。",
+  "vi": "Cần ấn phẩm khai trương và bản nháp bài Instagram. Thực đơn và giá đã sẵn.",
+  "zh": "需要开业宣传物和 Instagram 帖子草稿。菜单和价格已整理好。"
+ },
+ "게시물 초안 3개와 업로드 시간표로 2만 원, 파일로 드립니다. 이 상품은 건당입니다.": {
+  "en": "Three post drafts and an upload schedule for KRW 20,000, delivered as files. This product is per case.",
+  "ja": "投稿の下書き3本とアップロード時間表で2万ウォン、ファイルでお渡しします。この商品は1件単位です。",
+  "vi": "Ba bản nháp bài và lịch đăng giá 20.000 KRW, giao dạng tệp. Sản phẩm này tính theo đầu việc.",
+  "zh": "三条帖子草稿加发布时刻表 2 万韩元，以文件交付。本商品按件计费。"
+ },
+ "사진은 매장에서 찍은 걸 쓰면 되나요?": {
+  "en": "Can we use photos taken in the shop?",
+  "ja": "写真は店舗で撮ったものを使えばよいですか？",
+  "vi": "Dùng ảnh chụp tại cửa hàng được không?",
+  "zh": "照片用店里拍的吗？"
+ },
+ "네, 가능합니다. 필요한 컷 목록도 함께 정리해 전문가 확정을 요청했습니다.": {
+  "en": "Yes, that works. A list of the shots needed is included, and the expert’s approval has been requested.",
+  "ja": "はい、可能です。必要なカット一覧も併せて整理し、専門家の確定を依頼しました。",
+  "vi": "Được. Danh sách ảnh cần cũng được ghi kèm, và đã xin chuyên gia xác nhận.",
+  "zh": "可以。需要的画面清单也一并整理，并已请专家确认。"
+ },
+ "「韓国ドラマのロケ地と、近くのおいしい食堂を教えてください」 — 드라마 촬영지와 근처 맛집을 일본어로 묻습니다.": {
+  "en": "“Please tell me K-drama filming spots and a good restaurant nearby” — a Japanese customer asks in Japanese.",
+  "ja": "「韓国ドラマのロケ地と、近くのおいしい食堂を教えてください」— 日本の方が日本語で聞きます。",
+  "vi": "“Cho tôi biết điểm quay phim Hàn và quán ăn ngon gần đây” — khách Nhật hỏi bằng tiếng Nhật.",
+  "zh": "“请告诉我韩剧取景地和附近好吃的食堂” —— 日本客户用日语提问。"
+ },
+ "「はい、近い順に3か所です」 — 일본어로 답하고 지도 링크를 붙였습니다. 지금 40초, 400원입니다.": {
+  "en": "“はい、近い順に3か所です” — answered in Japanese with map links. 40 seconds so far, KRW 400.",
+  "ja": "「はい、近い順に3か所です」— 日本語で答え、地図リンクを添えました。いま40秒、400ウォンです。",
+  "vi": "“はい、近い順に3か所です” — trả lời bằng tiếng Nhật kèm liên kết bản đồ. Hiện 40 giây, 400 KRW.",
+  "zh": "“はい、近い順に3か所です” —— 用日语回答并附上地图链接。现在 40 秒，400 韩元。"
+ },
+ "「ソウル駅から歩けますか?」 — 역에서 걸어갈 수 있는지 한 마디 더 묻습니다.": {
+  "en": "“Can I walk from Seoul Station?” — one more line, asking about the walk.",
+  "ja": "「ソウル駅から歩けますか?」— 駅から歩けるかを一言追加で聞きます。",
+  "vi": "“Từ ga Seoul đi bộ được không?” — hỏi thêm một câu về việc đi bộ.",
+  "zh": "“从首尔站能走过去吗？” —— 再追问一句。"
+ },
+ "「歩いて12分です」 — 일본어로 답하고 정산을 마쳤습니다. 필요하면 정리 카드로 저장됩니다.": {
+  "en": "“It’s a 12-minute walk” — answered in Japanese and settled. It can be saved as a summary card.",
+  "ja": "「歩いて12分です」— 日本語で答え、精算を終えました。必要なら整理カードとして保存されます。",
+  "vi": "“Đi bộ 12 phút” — trả lời bằng tiếng Nhật và đã quyết toán. Có thể lưu thành thẻ tóm tắt.",
+  "zh": "“步行 12 分钟” —— 用日语回答并完成结算，需要时可保存为整理卡。"
+ },
+ "상담 시간": {
+  "en": "Consultation time",
+  "ja": "相談時間",
+  "vi": "Thời gian tư vấn",
+  "zh": "咨询时间"
+ },
+ "상담 과금": {
+  "en": "Consultation billed",
+  "ja": "相談課金",
+  "vi": "Phí tư vấn",
+  "zh": "咨询计费"
+ },
+ "전문가 확정 뒤": {
+  "en": "After the expert approves",
+  "ja": "専門家確定後",
+  "vi": "Sau khi chuyên gia duyệt",
+  "zh": "专家确认后"
+ },
+ "6분": {
+  "en": "6 min",
+  "ja": "6分",
+  "vi": "6 phút",
+  "zh": "6 分钟"
+ },
+ "8분": {
+  "en": "8 min",
+  "ja": "8分",
+  "vi": "8 phút",
+  "zh": "8 分钟"
+ },
+ "12분": {
+  "en": "12 min",
+  "ja": "12分",
+  "vi": "12 phút",
+  "zh": "12 分钟"
+ },
+ "14분": {
+  "en": "14 min",
+  "ja": "14分",
+  "vi": "14 phút",
+  "zh": "14 分钟"
+ },
+ "7분": {
+  "en": "7 min",
+  "ja": "7分",
+  "vi": "7 phút",
+  "zh": "7 分钟"
+ },
+ "40초": {
+  "en": "40 s",
+  "ja": "40秒",
+  "vi": "40 giây",
+  "zh": "40 秒"
+ },
+ "1,800원 (10분 3,000원 기준)": {
+  "en": "KRW 1,800 (based on KRW 3,000 per 10 min)",
+  "ja": "1,800ウォン（10分3,000ウォン基準）",
+  "vi": "1.800 KRW (theo 3.000 KRW / 10 phút)",
+  "zh": "1,800 韩元（以每 10 分钟 3,000 韩元计）"
+ },
+ "$2.40 (10분 $3 기준)": {
+  "en": "$2.40 (based on $3 per 10 min)",
+  "ja": "$2.40（10分$3基準）",
+  "vi": "$2.40 (theo $3 / 10 phút)",
+  "zh": "$2.40（以每 10 分钟 $3 计）"
+ },
+ "포함 (건당 상품)": {
+  "en": "included (per-case product)",
+  "ja": "込み（1件商品）",
+  "vi": "đã gồm (sản phẩm theo đầu việc)",
+  "zh": "含（按件商品）"
+ },
+ "점검표 3만 원": {
+  "en": "checklist KRW 30,000",
+  "ja": "チェックリスト3万ウォン",
+  "vi": "checklist 30.000 KRW",
+  "zh": "检查表 3 万韩元"
+ },
+ "서류 목록 진단 $149": {
+  "en": "document list triage $149",
+  "ja": "書類一覧の診断 $149",
+  "vi": "chẩn đoán danh sách giấy tờ $149",
+  "zh": "文件清单诊断 $149"
+ },
+ "11,200원 (10분 8,000원 기준)": {
+  "en": "KRW 11,200 (based on KRW 8,000 per 10 min)",
+  "ja": "11,200ウォン（10分8,000ウォン基準）",
+  "vi": "11.200 KRW (theo 8.000 KRW / 10 phút)",
+  "zh": "11,200 韩元（以每 10 分钟 8,000 韩元计）"
+ },
+ "연동 지점 표 15만 원~": {
+  "en": "integration table from KRW 150,000",
+  "ja": "連携点表15万ウォン〜",
+  "vi": "bảng tích hợp từ 150.000 KRW",
+  "zh": "集成点表 15 万韩元起"
+ },
+ "400원 (10초 100원)": {
+  "en": "KRW 400 (KRW 100 per 10 s)",
+  "ja": "400ウォン（10秒100ウォン）",
+  "vi": "400 KRW (100 KRW / 10 giây)",
+  "zh": "400 韩元（每 10 秒 100 韩元）"
+ },
+ "400원 정산 · 정리 카드": {
+  "en": "KRW 400 settled · summary card",
+  "ja": "400ウォン精算 · 整理カード",
+  "vi": "quyết toán 400 KRW · thẻ tóm tắt",
+  "zh": "结算 400 韩元 · 整理卡"
+ },
+ "비동기 AX 심화 리포트 (40만 원)": {
+  "en": "Asynchronous AX deep-dive report (KRW 400k)",
+  "ja": "非同期AX深化レポート（40万ウォン）",
+  "vi": "Báo cáo chuyên sâu AX không đồng thời (400.000 KRW)",
+  "zh": "异步 AX 深化报告（40 万韩元）"
+ },
+ "AI 리노 런치 패키지 (80만 원)": {
+  "en": "AI Lino launch package (KRW 800k)",
+  "ja": "AI Lino ローンチパッケージ（80万ウォン）",
+  "vi": "Gói ra mắt AI Lino (800.000 KRW)",
+  "zh": "AI Lino 上线套餐（80 万韩元）"
+ },
+ "경영진 60분 라이브 특강 (150만 원)": {
+  "en": "60-minute executive live lecture (KRW 1.5M)",
+  "ja": "経営層60分ライブ講演（150万ウォン）",
+  "vi": "Buổi nói chuyện 60 phút cho lãnh đạo (1,5 triệu KRW)",
+  "zh": "高管 60 分钟直播讲座（150 万韩元）"
+ },
+ "한국 문화·로컬 가이드": {
+  "en": "Korean culture and local guide",
+  "ja": "韓国文化・ローカルガイド",
+  "vi": "Hướng dẫn văn hóa và địa phương Hàn Quốc",
+  "zh": "韩国文化与本地指南"
+ }
+}

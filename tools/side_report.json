@@ -1,0 +1,916 @@
+{
+ "desktop": {
+  "header": {
+   "headerH": 67,
+   "toggleVisible": true,
+   "pillsVisible": true,
+   "selectVisible": false,
+   "brandProVisible": true,
+   "headerNavCount": 0,
+   "headerInstall": false,
+   "rects": {
+    "toggle": [
+     168,
+     206,
+     14,
+     52
+    ],
+    "brand": [
+     228,
+     501,
+     18,
+     48
+    ],
+    "pro": [
+     342,
+     380,
+     25,
+     45
+    ],
+    "pills": [
+     1103,
+     1272,
+     18,
+     49
+    ],
+    "select": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "langButtons": 5
+  },
+  "closed": {
+   "open": false,
+   "ariaHidden": "true",
+   "inert": true,
+   "expanded": "false",
+   "toggleLabel": "Open menu",
+   "left": -333,
+   "width": 330,
+   "items": [
+    {
+     "nav": "market",
+     "t": "PANC Twin Market",
+     "d": "See the twins selling now",
+     "cur": "page"
+    },
+    {
+     "nav": "preview",
+     "t": "List my twin",
+     "d": "Preview a card from one line of know-how",
+     "cur": null
+    },
+    {
+     "nav": "money",
+     "t": "How does it earn?",
+     "d": "Traffic, settlement and earnings",
+     "cur": null
+    },
+    {
+     "nav": "packages",
+     "t": "Lino packages",
+     "d": "KRW 400k · 800k · 1.5M",
+     "cur": null
+    }
+   ],
+   "install": true,
+   "activeView": "view-market",
+   "hash": "",
+   "sheetOpen": false,
+   "bodyOverflow": "",
+   "scrollY": 0
+  },
+  "ovf_closed": {
+   "scrollW": 1440,
+   "clientW": 1440,
+   "wide": []
+  },
+  "opened": {
+   "open": true,
+   "ariaHidden": "false",
+   "inert": false,
+   "expanded": "true",
+   "toggleLabel": "Close",
+   "left": 0,
+   "width": 330,
+   "items": [
+    {
+     "nav": "market",
+     "t": "PANC Twin Market",
+     "d": "See the twins selling now",
+     "cur": "page"
+    },
+    {
+     "nav": "preview",
+     "t": "List my twin",
+     "d": "Preview a card from one line of know-how",
+     "cur": null
+    },
+    {
+     "nav": "money",
+     "t": "How does it earn?",
+     "d": "Traffic, settlement and earnings",
+     "cur": null
+    },
+    {
+     "nav": "packages",
+     "t": "Lino packages",
+     "d": "KRW 400k · 800k · 1.5M",
+     "cur": null
+    }
+   ],
+   "install": true,
+   "activeView": "view-market",
+   "hash": "",
+   "sheetOpen": false,
+   "bodyOverflow": "hidden",
+   "scrollY": 0
+  },
+  "ovf_open": {
+   "scrollW": 1440,
+   "clientW": 1440,
+   "wide": []
+  },
+  "nav_preview": {
+   "open": false,
+   "ariaHidden": "true",
+   "inert": true,
+   "expanded": "false",
+   "toggleLabel": "Open menu",
+   "left": -333,
+   "width": 330,
+   "items": [
+    {
+     "nav": "market",
+     "t": "PANC Twin Market",
+     "d": "See the twins selling now",
+     "cur": null
+    },
+    {
+     "nav": "preview",
+     "t": "List my twin",
+     "d": "Preview a card from one line of know-how",
+     "cur": "page"
+    },
+    {
+     "nav": "money",
+     "t": "How does it earn?",
+     "d": "Traffic, settlement and earnings",
+     "cur": null
+    },
+    {
+     "nav": "packages",
+     "t": "Lino packages",
+     "d": "KRW 400k · 800k · 1.5M",
+     "cur": null
+    }
+   ],
+   "install": true,
+   "activeView": "view-market",
+   "hash": "#preview",
+   "sheetOpen": false,
+   "bodyOverflow": "",
+   "scrollY": 2603,
+   "previewTop": 78
+  },
+  "nav_money": {
+   "open": false,
+   "ariaHidden": "true",
+   "inert": true,
+   "expanded": "false",
+   "toggleLabel": "Open menu",
+   "left": -333,
+   "width": 330,
+   "items": [
+    {
+     "nav": "market",
+     "t": "PANC Twin Market",
+     "d": "See the twins selling now",
+     "cur": null
+    },
+    {
+     "nav": "preview",
+     "t": "List my twin",
+     "d": "Preview a card from one line of know-how",
+     "cur": null
+    },
+    {
+     "nav": "money",
+     "t": "How does it earn?",
+     "d": "Traffic, settlement and earnings",
+     "cur": "page"
+    },
+    {
+     "nav": "packages",
+     "t": "Lino packages",
+     "d": "KRW 400k · 800k · 1.5M",
+     "cur": null
+    }
+   ],
+   "install": true,
+   "activeView": "view-money",
+   "hash": "#money",
+   "sheetOpen": false,
+   "bodyOverflow": "",
+   "scrollY": 0
+  },
+  "nav_packages": {
+   "open": false,
+   "ariaHidden": "true",
+   "inert": true,
+   "expanded": "false",
+   "toggleLabel": "Open menu",
+   "left": -333,
+   "width": 330,
+   "items": [
+    {
+     "nav": "market",
+     "t": "PANC Twin Market",
+     "d": "See the twins selling now",
+     "cur": null
+    },
+    {
+     "nav": "preview",
+     "t": "List my twin",
+     "d": "Preview a card from one line of know-how",
+     "cur": null
+    },
+    {
+     "nav": "money",
+     "t": "How does it earn?",
+     "d": "Traffic, settlement and earnings",
+     "cur": null
+    },
+    {
+     "nav": "packages",
+     "t": "Lino packages",
+     "d": "KRW 400k · 800k · 1.5M",
+     "cur": "page"
+    }
+   ],
+   "install": true,
+   "activeView": "view-packages",
+   "hash": "#packages",
+   "sheetOpen": false,
+   "bodyOverflow": "",
+   "scrollY": 0
+  },
+  "install": {
+   "open": false,
+   "ariaHidden": "true",
+   "inert": true,
+   "expanded": "false",
+   "toggleLabel": "Open menu",
+   "left": -333,
+   "width": 330,
+   "items": [
+    {
+     "nav": "market",
+     "t": "PANC Twin Market",
+     "d": "See the twins selling now",
+     "cur": null
+    },
+    {
+     "nav": "preview",
+     "t": "List my twin",
+     "d": "Preview a card from one line of know-how",
+     "cur": null
+    },
+    {
+     "nav": "money",
+     "t": "How does it earn?",
+     "d": "Traffic, settlement and earnings",
+     "cur": null
+    },
+    {
+     "nav": "packages",
+     "t": "Lino packages",
+     "d": "KRW 400k · 800k · 1.5M",
+     "cur": "page"
+    }
+   ],
+   "install": true,
+   "activeView": "view-packages",
+   "hash": "#packages",
+   "sheetOpen": true,
+   "bodyOverflow": "hidden",
+   "scrollY": 0
+  },
+  "escape": {
+   "open": false,
+   "ariaHidden": "true",
+   "inert": true,
+   "expanded": "false",
+   "toggleLabel": "Open menu",
+   "left": -333,
+   "width": 330,
+   "items": [
+    {
+     "nav": "market",
+     "t": "PANC Twin Market",
+     "d": "See the twins selling now",
+     "cur": null
+    },
+    {
+     "nav": "preview",
+     "t": "List my twin",
+     "d": "Preview a card from one line of know-how",
+     "cur": null
+    },
+    {
+     "nav": "money",
+     "t": "How does it earn?",
+     "d": "Traffic, settlement and earnings",
+     "cur": null
+    },
+    {
+     "nav": "packages",
+     "t": "Lino packages",
+     "d": "KRW 400k · 800k · 1.5M",
+     "cur": "page"
+    }
+   ],
+   "install": true,
+   "activeView": "view-packages",
+   "hash": "#packages",
+   "sheetOpen": false,
+   "bodyOverflow": "",
+   "scrollY": 0
+  },
+  "market": {
+   "cats": 8,
+   "cards": 7,
+   "search": true,
+   "flow": 4,
+   "search_shown": 1
+  },
+  "demo": {
+   "open": true,
+   "msgs": 4
+  },
+  "preview_form": {
+   "card": true,
+   "cardName": "AX · management diagnosis (AI twin card)",
+   "text": "Preview · your twin cardAAX · management diagnosis (AI twin card)AX · management diagnosis"
+  },
+  "console": [],
+  "http400": []
+ },
+ "mobile": {
+  "header": {
+   "headerH": 61,
+   "toggleVisible": true,
+   "pillsVisible": false,
+   "selectVisible": true,
+   "brandProVisible": true,
+   "headerNavCount": 0,
+   "headerInstall": false,
+   "rects": {
+    "toggle": [
+     20,
+     58,
+     11,
+     49
+    ],
+    "brand": [
+     70,
+     222,
+     15,
+     45
+    ],
+    "pro": [
+     184,
+     222,
+     22,
+     42
+    ],
+    "pills": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "select": [
+     313,
+     370,
+     13,
+     47
+    ]
+   },
+   "langButtons": 5
+  },
+  "ovf_closed": {
+   "scrollW": 390,
+   "clientW": 390,
+   "wide": []
+  },
+  "opened": {
+   "open": true,
+   "ariaHidden": "false",
+   "inert": false,
+   "expanded": "true",
+   "toggleLabel": "Close",
+   "left": 0,
+   "width": 330,
+   "items": [
+    {
+     "nav": "market",
+     "t": "PANC Twin Market",
+     "d": "See the twins selling now",
+     "cur": "page"
+    },
+    {
+     "nav": "preview",
+     "t": "List my twin",
+     "d": "Preview a card from one line of know-how",
+     "cur": null
+    },
+    {
+     "nav": "money",
+     "t": "How does it earn?",
+     "d": "Traffic, settlement and earnings",
+     "cur": null
+    },
+    {
+     "nav": "packages",
+     "t": "Lino packages",
+     "d": "KRW 400k · 800k · 1.5M",
+     "cur": null
+    }
+   ],
+   "install": true,
+   "activeView": "view-market",
+   "hash": "",
+   "sheetOpen": false,
+   "bodyOverflow": "hidden",
+   "scrollY": 0
+  },
+  "ovf_open": {
+   "scrollW": 390,
+   "clientW": 390,
+   "wide": []
+  },
+  "nav_packages": {
+   "open": false,
+   "ariaHidden": "true",
+   "inert": true,
+   "expanded": "false",
+   "toggleLabel": "Open menu",
+   "left": -333,
+   "width": 330,
+   "items": [
+    {
+     "nav": "market",
+     "t": "PANC Twin Market",
+     "d": "See the twins selling now",
+     "cur": null
+    },
+    {
+     "nav": "preview",
+     "t": "List my twin",
+     "d": "Preview a card from one line of know-how",
+     "cur": null
+    },
+    {
+     "nav": "money",
+     "t": "How does it earn?",
+     "d": "Traffic, settlement and earnings",
+     "cur": null
+    },
+    {
+     "nav": "packages",
+     "t": "Lino packages",
+     "d": "KRW 400k · 800k · 1.5M",
+     "cur": "page"
+    }
+   ],
+   "install": true,
+   "activeView": "view-packages",
+   "hash": "#packages",
+   "sheetOpen": false,
+   "bodyOverflow": "",
+   "scrollY": 0
+  },
+  "scrim_close": {
+   "open": false,
+   "ariaHidden": "true",
+   "inert": true,
+   "expanded": "false",
+   "toggleLabel": "Open menu",
+   "left": -333,
+   "width": 330,
+   "items": [
+    {
+     "nav": "market",
+     "t": "PANC Twin Market",
+     "d": "See the twins selling now",
+     "cur": null
+    },
+    {
+     "nav": "preview",
+     "t": "List my twin",
+     "d": "Preview a card from one line of know-how",
+     "cur": null
+    },
+    {
+     "nav": "money",
+     "t": "How does it earn?",
+     "d": "Traffic, settlement and earnings",
+     "cur": null
+    },
+    {
+     "nav": "packages",
+     "t": "Lino packages",
+     "d": "KRW 400k · 800k · 1.5M",
+     "cur": "page"
+    }
+   ],
+   "install": true,
+   "activeView": "view-packages",
+   "hash": "#packages",
+   "sheetOpen": false,
+   "bodyOverflow": "",
+   "scrollY": 0
+  },
+  "ja": {
+   "open": true,
+   "ariaHidden": "false",
+   "inert": false,
+   "expanded": "true",
+   "toggleLabel": "閉じる",
+   "left": 0,
+   "width": 330,
+   "items": [
+    {
+     "nav": "market",
+     "t": "PANC分身マーケット",
+     "d": "いま売れている分身を見る",
+     "cur": null
+    },
+    {
+     "nav": "preview",
+     "t": "自分の分身を登録",
+     "d": "ノウハウ一行でカードをプレビュー",
+     "cur": null
+    },
+    {
+     "nav": "money",
+     "t": "どう稼ぐか",
+     "d": "流入・精算の仕組みと収益",
+     "cur": null
+    },
+    {
+     "nav": "packages",
+     "t": "Linoパッケージ申込",
+     "d": "40万・80万・150万ウォン",
+     "cur": "page"
+    }
+   ],
+   "install": true,
+   "activeView": "view-packages",
+   "hash": "#packages",
+   "sheetOpen": false,
+   "bodyOverflow": "hidden",
+   "scrollY": 0,
+   "hangul": {
+    "n": 0,
+    "sample": []
+   },
+   "ovf": {
+    "scrollW": 390,
+    "clientW": 390,
+    "wide": [
+     "div.hp -9999..-9998",
+     "label. -9999..-9943",
+     "input. -9999..-9773"
+    ]
+   }
+  },
+  "console": [],
+  "narrow320": {
+   "header": {
+    "headerH": 61,
+    "toggleVisible": true,
+    "pillsVisible": false,
+    "selectVisible": true,
+    "brandProVisible": true,
+    "headerNavCount": 0,
+    "headerInstall": false,
+    "rects": {
+     "toggle": [
+      20,
+      58,
+      11,
+      49
+     ],
+     "brand": [
+      70,
+      222,
+      15,
+      45
+     ],
+     "pro": [
+      184,
+      222,
+      22,
+      42
+     ],
+     "pills": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "select": [
+      243,
+      300,
+      13,
+      47
+     ]
+    },
+    "langButtons": 5
+   },
+   "ovf": {
+    "scrollW": 320,
+    "clientW": 320,
+    "wide": []
+   }
+  }
+ },
+ "langs": {
+  "ko": {
+   "open": true,
+   "ariaHidden": "false",
+   "inert": false,
+   "expanded": "true",
+   "toggleLabel": "닫기",
+   "left": 0,
+   "width": 330,
+   "items": [
+    {
+     "nav": "market",
+     "t": "AI 분신 마켓",
+     "d": "지금 팔리는 분신 보기",
+     "cur": "page"
+    },
+    {
+     "nav": "preview",
+     "t": "내 분신 올리기",
+     "d": "노하우 한 줄로 카드 미리보기",
+     "cur": null
+    },
+    {
+     "nav": "money",
+     "t": "어떻게 돈이 되나?",
+     "d": "유입·정산 구조와 수익",
+     "cur": null
+    },
+    {
+     "nav": "packages",
+     "t": "리노 패키지 신청",
+     "d": "40·80·150만 원",
+     "cur": null
+    }
+   ],
+   "install": true,
+   "activeView": "view-market",
+   "hash": "",
+   "sheetOpen": false,
+   "bodyOverflow": "hidden",
+   "scrollY": 0,
+   "hangul": {
+    "n": 638,
+    "sample": [
+     "AI 분신 마켓",
+     "한국어",
+     "메뉴",
+     "AI 분신 마켓",
+     "지금 팔리는 분신 보기",
+     "내 분신 올리기",
+     "노하우 한 줄로 카드 미리보기",
+     "어떻게 돈이 되나?",
+     "유입·정산 구조와 수익",
+     "리노 패키지 신청"
+    ]
+   },
+   "ovf": {
+    "scrollW": 1440,
+    "clientW": 1440,
+    "wide": []
+   },
+   "console": [],
+   "docLang": "ko"
+  },
+  "en": {
+   "open": true,
+   "ariaHidden": "false",
+   "inert": false,
+   "expanded": "true",
+   "toggleLabel": "Close",
+   "left": 0,
+   "width": 330,
+   "items": [
+    {
+     "nav": "market",
+     "t": "PANC Twin Market",
+     "d": "See the twins selling now",
+     "cur": "page"
+    },
+    {
+     "nav": "preview",
+     "t": "List my twin",
+     "d": "Preview a card from one line of know-how",
+     "cur": null
+    },
+    {
+     "nav": "money",
+     "t": "How does it earn?",
+     "d": "Traffic, settlement and earnings",
+     "cur": null
+    },
+    {
+     "nav": "packages",
+     "t": "Lino packages",
+     "d": "KRW 400k · 800k · 1.5M",
+     "cur": null
+    }
+   ],
+   "install": true,
+   "activeView": "view-market",
+   "hash": "",
+   "sheetOpen": false,
+   "bodyOverflow": "hidden",
+   "scrollY": 0,
+   "hangul": {
+    "n": 0,
+    "sample": []
+   },
+   "ovf": {
+    "scrollW": 1440,
+    "clientW": 1440,
+    "wide": []
+   },
+   "console": [],
+   "docLang": "en"
+  },
+  "vi": {
+   "open": true,
+   "ariaHidden": "false",
+   "inert": false,
+   "expanded": "true",
+   "toggleLabel": "Đóng",
+   "left": 0,
+   "width": 330,
+   "items": [
+    {
+     "nav": "market",
+     "t": "Chợ bản sao PANC",
+     "d": "Xem các bản sao đang bán",
+     "cur": "page"
+    },
+    {
+     "nav": "preview",
+     "t": "Đăng bản sao của tôi",
+     "d": "Xem trước thẻ từ một dòng bí quyết",
+     "cur": null
+    },
+    {
+     "nav": "money",
+     "t": "Kiếm tiền thế nào?",
+     "d": "Lưu lượng, đối soát và thu nhập",
+     "cur": null
+    },
+    {
+     "nav": "packages",
+     "t": "Gói của Lino",
+     "d": "400k · 800k · 1,5 triệu KRW",
+     "cur": null
+    }
+   ],
+   "install": true,
+   "activeView": "view-market",
+   "hash": "",
+   "sheetOpen": false,
+   "bodyOverflow": "hidden",
+   "scrollY": 0,
+   "hangul": {
+    "n": 0,
+    "sample": []
+   },
+   "ovf": {
+    "scrollW": 1440,
+    "clientW": 1440,
+    "wide": []
+   },
+   "console": [],
+   "docLang": "vi"
+  },
+  "ja": {
+   "open": true,
+   "ariaHidden": "false",
+   "inert": false,
+   "expanded": "true",
+   "toggleLabel": "閉じる",
+   "left": 0,
+   "width": 330,
+   "items": [
+    {
+     "nav": "market",
+     "t": "PANC分身マーケット",
+     "d": "いま売れている分身を見る",
+     "cur": "page"
+    },
+    {
+     "nav": "preview",
+     "t": "自分の分身を登録",
+     "d": "ノウハウ一行でカードをプレビュー",
+     "cur": null
+    },
+    {
+     "nav": "money",
+     "t": "どう稼ぐか",
+     "d": "流入・精算の仕組みと収益",
+     "cur": null
+    },
+    {
+     "nav": "packages",
+     "t": "Linoパッケージ申込",
+     "d": "40万・80万・150万ウォン",
+     "cur": null
+    }
+   ],
+   "install": true,
+   "activeView": "view-market",
+   "hash": "",
+   "sheetOpen": false,
+   "bodyOverflow": "hidden",
+   "scrollY": 0,
+   "hangul": {
+    "n": 0,
+    "sample": []
+   },
+   "ovf": {
+    "scrollW": 1440,
+    "clientW": 1440,
+    "wide": []
+   },
+   "console": [],
+   "docLang": "ja"
+  },
+  "zh": {
+   "open": true,
+   "ariaHidden": "false",
+   "inert": false,
+   "expanded": "true",
+   "toggleLabel": "关闭",
+   "left": 0,
+   "width": 330,
+   "items": [
+    {
+     "nav": "market",
+     "t": "PANC 数字分身市场",
+     "d": "查看正在出售的分身",
+     "cur": "page"
+    },
+    {
+     "nav": "preview",
+     "t": "上传我的分身",
+     "d": "一行经验即可预览卡片",
+     "cur": null
+    },
+    {
+     "nav": "money",
+     "t": "如何赚钱？",
+     "d": "流量、结算结构与收益",
+     "cur": null
+    },
+    {
+     "nav": "packages",
+     "t": "Lino 套餐申请",
+     "d": "40万・80万・150万韩元",
+     "cur": null
+    }
+   ],
+   "install": true,
+   "activeView": "view-market",
+   "hash": "",
+   "sheetOpen": false,
+   "bodyOverflow": "hidden",
+   "scrollY": 0,
+   "hangul": {
+    "n": 0,
+    "sample": []
+   },
+   "ovf": {
+    "scrollW": 1440,
+    "clientW": 1440,
+    "wide": []
+   },
+   "console": [],
+   "docLang": "zh-Hans"
+  }
+ }
+}

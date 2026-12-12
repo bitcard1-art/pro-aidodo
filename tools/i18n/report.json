@@ -1,0 +1,248 @@
+{
+ "ko_langfiles": [
+  "en.js?v=20261212c"
+ ],
+ "ko": {
+  "title": "PANC Twin Market · People and AI assistants get answered first | AIDODO PRO",
+  "scan": {
+   "n": 0,
+   "sample": []
+  },
+  "ovf": {
+   "scrollW": 1440,
+   "clientW": 1440,
+   "wide": []
+  }
+ },
+ "en": {
+  "lang": "en",
+  "title": "PANC Twin Market · People and AI assistants get answered first | AIDODO PRO",
+  "pressed": "EN",
+  "url": "",
+  "desc": "Your know-how becomes a PANC AI twin that answers customers ",
+  "scan": {
+   "n": 0,
+   "sample": []
+  },
+  "ovf": {
+   "scrollW": 1440,
+   "clientW": 1440,
+   "wide": []
+  }
+ },
+ "ja": {
+  "lang": "ja",
+  "title": "PANC分身マーケット · 人もAI秘書も、まず分身が対応 | AIDODO PRO",
+  "pressed": "JA",
+  "url": "?lang=ja",
+  "desc": "専門家のノウハウがPANC AI分身になり、お客様とお客様のAI秘書に24時間対応し、秒単位・10分単位・件単位で課金さ",
+  "scan": {
+   "n": 0,
+   "sample": []
+  },
+  "ovf": {
+   "scrollW": 1440,
+   "clientW": 1440,
+   "wide": []
+  }
+ },
+ "vi": {
+  "lang": "vi",
+  "title": "Chợ bản sao PANC · Người hay trợ lý AI đều được trả lời trước | AIDODO PRO",
+  "pressed": "VI",
+  "url": "?lang=vi",
+  "desc": "Kinh nghiệm của bạn trở thành bản sao AI PANC, trả lời khách",
+  "scan": {
+   "n": 0,
+   "sample": []
+  },
+  "ovf": {
+   "scrollW": 1440,
+   "clientW": 1440,
+   "wide": []
+  }
+ },
+ "zh": {
+  "lang": "zh-Hans",
+  "title": "PANC 数字分身市场 · 无论是人还是 AI 助手，先由分身接待 | AIDODO PRO",
+  "pressed": "ZH",
+  "url": "?lang=zh",
+  "desc": "把你的经验做成 PANC AI 分身，7×24 小时接待客户及其 AI 助手，按秒、按 10 分钟或按件计费。资质、执照",
+  "scan": {
+   "n": 0,
+   "sample": []
+  },
+  "ovf": {
+   "scrollW": 1440,
+   "clientW": 1440,
+   "wide": []
+  }
+ },
+ "en_money": {
+  "n": 0,
+  "sample": [],
+  "ovf": {
+   "scrollW": 1440,
+   "clientW": 1440,
+   "wide": []
+  }
+ },
+ "ja_demo": {
+  "n": 0,
+  "sample": []
+ },
+ "vi_preview": {
+  "n": 0,
+  "sample": []
+ },
+ "zh_packages": {
+  "n": 0,
+  "sample": [],
+  "ovf": {
+   "scrollW": 1440,
+   "clientW": 1440,
+   "wide": [
+    "div.hp -9999..-9998",
+    "label. -9999..-9939",
+    "input. -9999..-9773"
+   ]
+  }
+ },
+ "langfiles_after_switch": [
+  "en.js?v=20261212c",
+  "ja.js?v=20261212c",
+  "vi.js?v=20261212c",
+  "zh.js?v=20261212c",
+  "en.js?v=20261212c",
+  "ja.js?v=20261212c",
+  "vi.js?v=20261212c",
+  "zh.js?v=20261212c"
+ ],
+ "desktop_console": [],
+ "desktop_400": [],
+ "m_ko": {
+  "ovf": {
+   "scrollW": 390,
+   "clientW": 390,
+   "wide": [
+    "button.cat-tab 323..444",
+    "span.cat-ico 367..401",
+    "svg.[object 375..393",
+    "span. 331..436",
+    "button.cat-tab 450..563",
+    "span.cat-ico 490..524",
+    "svg.[object 498..516",
+    "path.[object 501..512"
+   ]
+  },
+  "hdr": {
+   "selectRight": 203,
+   "pillsRight": 0,
+   "menuRight": 370,
+   "brandRight": 0,
+   "selectVisible": true,
+   "pillsVisible": false
+  },
+  "console": []
+ },
+ "m_en": {
+  "ovf": {
+   "scrollW": 390,
+   "clientW": 390,
+   "wide": [
+    "button.cat-tab 323..444",
+    "span.cat-ico 367..401",
+    "svg.[object 375..393",
+    "span. 331..436",
+    "button.cat-tab 450..563",
+    "span.cat-ico 490..524",
+    "svg.[object 498..516",
+    "path.[object 501..512"
+   ]
+  },
+  "hdr": {
+   "selectRight": 203,
+   "pillsRight": 0,
+   "menuRight": 370,
+   "brandRight": 0,
+   "selectVisible": true,
+   "pillsVisible": false
+  },
+  "console": []
+ },
+ "m_ja": {
+  "ovf": {
+   "scrollW": 390,
+   "clientW": 390,
+   "wide": [
+    "button.cat-tab 394..464",
+    "span.cat-ico 412..446",
+    "svg.[object 420..438",
+    "path.[object 424..434",
+    "path.[object 424..428",
+    "path.[object 430..434",
+    "path.[object 426..432",
+    "span. 402..456"
+   ]
+  },
+  "hdr": {
+   "selectRight": 202,
+   "pillsRight": 0,
+   "menuRight": 370,
+   "brandRight": 0,
+   "selectVisible": true,
+   "pillsVisible": false
+  },
+  "console": []
+ },
+ "m_vi": {
+  "ovf": {
+   "scrollW": 390,
+   "clientW": 390,
+   "wide": [
+    "button.cat-tab 351..497",
+    "span.cat-ico 407..441",
+    "svg.[object 415..433",
+    "path.[object 417..429",
+    "path.[object 417..431",
+    "path.[object 421..424",
+    "span. 359..489",
+    "button.cat-tab 503..657"
+   ]
+  },
+  "hdr": {
+   "selectRight": 199,
+   "pillsRight": 0,
+   "menuRight": 370,
+   "brandRight": 0,
+   "selectVisible": true,
+   "pillsVisible": false
+  },
+  "console": []
+ },
+ "m_zh": {
+  "ovf": {
+   "scrollW": 390,
+   "clientW": 390,
+   "wide": [
+    "button.cat-tab 362..433",
+    "span.cat-ico 381..415",
+    "svg.[object 389..407",
+    "path.[object 392..403",
+    "path.[object 392..397",
+    "path.[object 398..403",
+    "path.[object 395..401",
+    "span. 370..425"
+   ]
+  },
+  "hdr": {
+   "selectRight": 204,
+   "pillsRight": 0,
+   "menuRight": 370,
+   "brandRight": 0,
+   "selectVisible": true,
+   "pillsVisible": false
+  },
+  "console": []
+ }
+}

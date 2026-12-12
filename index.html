@@ -571,6 +571,48 @@
   .field .bill-choice small{display:block;margin-top:2px;font-size:10.8px;line-height:1.4;color:var(--muted-2);}
   @media (max-width:420px){.field .bill-choice{grid-template-columns:1fr;}}
 
+
+  /* ---------- 실제 마켓 · AI 분신 상담 ---------- */
+  .mkt-flag.is-live{color:#0F766E;border-color:#BBE7DF;background:#F0FBF8;}
+  .consult-sheet{position:fixed;inset:0;z-index:220;display:flex;align-items:flex-end;justify-content:center;background:rgba(6,10,20,.6);}
+  .consult-sheet[hidden]{display:none;}
+  .consult-box{width:100%;max-width:560px;max-height:94vh;display:flex;flex-direction:column;background:#fff;border-radius:18px 18px 0 0;box-shadow:0 -30px 60px -30px rgba(0,0,0,.55);overflow:hidden;}
+  .consult-head{padding:18px 18px 12px;border-bottom:1px solid var(--line-2);background:#FBFCFE;}
+  .consult-top{display:flex;align-items:flex-start;gap:10px;}
+  .consult-ava{display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:12px;background:var(--navy);color:#fff;font-size:13px;font-weight:800;flex:0 0 auto;}
+  .consult-id{flex:1 1 auto;min-width:0;}
+  .consult-name{margin:0;font-size:15.5px;font-weight:800;letter-spacing:-.03em;color:var(--navy);line-height:1.35;}
+  .consult-role{margin:2px 0 0;font-size:11.8px;color:var(--muted);line-height:1.45;}
+  .consult-x{font:inherit;font-size:18px;line-height:1;color:var(--muted-2);background:none;border:0;cursor:pointer;padding:4px;}
+  .consult-meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;}
+  .consult-badge{display:inline-flex;align-items:center;gap:5px;font-size:10.5px;font-weight:800;letter-spacing:.03em;border-radius:999px;padding:4px 9px;border:1px solid #DCE6F3;background:#F1F5FA;color:var(--navy);}
+  .consult-badge.is-bill{border-color:#BBE7DF;background:#F0FBF8;color:#0F766E;}
+  .consult-badge.is-demo{border-color:#E7D6C1;background:#FBF7F1;color:#7A5A22;}
+  .consult-timer{margin:10px 0 0;font-size:11.5px;color:var(--muted);line-height:1.5;}
+  .consult-timer b{color:var(--navy);font-variant-numeric:tabular-nums;}
+  .consult-msgs{flex:1 1 auto;overflow:auto;padding:16px 18px;display:grid;gap:10px;align-content:start;background:#fff;min-height:180px;}
+  .consult-msg{display:grid;grid-template-columns:30px 1fr;gap:8px;align-items:start;}
+  .consult-msg .av{display:flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:9px;font-size:10px;font-weight:800;background:#F1F5FA;border:1px solid #E2E9F2;color:var(--navy);}
+  .consult-msg.is-me{grid-template-columns:1fr 30px;}
+  .consult-msg.is-me .av{order:2;background:var(--navy);border-color:var(--navy);color:#fff;}
+  .consult-msg .bub{background:#F5F8FB;border:1px solid var(--line-2);border-radius:3px 12px 12px 12px;padding:9px 11px;}
+  .consult-msg.is-me .bub{order:1;background:#F7F9FC;border-color:#DCE6F3;border-radius:12px 3px 12px 12px;}
+  .consult-msg .bub p{margin:0;font-size:12.8px;line-height:1.65;color:var(--slate);white-space:pre-wrap;word-break:break-word;}
+  .consult-msg.is-me .bub p{color:var(--navy);}
+  .consult-msg.is-sys{grid-template-columns:1fr;}
+  .consult-msg.is-sys .bub{background:#FBF7F1;border-color:#E7D6C1;border-radius:10px;}
+  .consult-msg.is-sys .bub p{color:#6B5527;font-size:12px;}
+  .consult-form{padding:12px 18px calc(16px + env(safe-area-inset-bottom));border-top:1px solid var(--line-2);background:#FBFCFE;}
+  .consult-inputrow{display:flex;gap:8px;align-items:flex-end;}
+  .consult-inputrow textarea{flex:1 1 auto;min-height:44px;max-height:120px;resize:vertical;font:inherit;font-size:13px;line-height:1.5;border:1px solid #D5DDE7;border-radius:10px;padding:10px 12px;color:var(--navy);background:#fff;}
+  .consult-inputrow textarea:focus{outline:2px solid var(--accent);outline-offset:1px;}
+  .consult-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:9px;align-items:center;}
+  .consult-actions .btn{flex:1 1 140px;padding:11px 14px;font-size:13px;}
+  .consult-status{margin:8px 0 0;font-size:11px;line-height:1.5;color:var(--muted-2);}
+  .consult-status.is-err{color:#B42318;}
+  .consult-status.is-ok{color:#0F766E;}
+  @media (min-width:561px){.consult-sheet{align-items:center;padding:24px;} .consult-box{border-radius:18px;}}
+
   /* ---------- 인쇄/모션 ---------- */
   @media (prefers-reduced-motion:reduce){ *{scroll-behavior:auto;} }
 </style>
@@ -991,6 +1033,10 @@
               </select>
             </div>
             <div class="field">
+              <label for="twinName">카드에 표시할 이름</label>
+              <input id="twinName" maxlength="60" placeholder="예: 작가 리노(Lino) · 이영도" autocomplete="name">
+            </div>
+            <div class="field">
               <label for="twinPrice" id="twinPriceLabel">상담 10분 요금</label>
               <input id="twinPrice" maxlength="20" placeholder="예: 3,000원 / $3" autocomplete="off">
             </div>
@@ -1010,8 +1056,11 @@
             </div>
             <div class="mk-actions field--full">
               <button class="btn btn-primary" type="submit">내 AI 분신 카드 미리보기</button>
+              <button class="btn btn-outline" type="button" id="twinApply">이 내용으로 실제 마켓에 등록 신청</button>
+              <label style="display:flex;gap:8px;align-items:flex-start;font-size:11.5px;line-height:1.55;color:var(--muted);margin-top:4px;"><input type="checkbox" id="twinAgree" style="margin-top:3px;accent-color:var(--navy);"><span>입점 신청 내용이 실제이며, 확인에 필요한 서류(본인인증·사업자등록증·면허)를 제출하고 이용약관·개인정보처리방침에 동의합니다. 관리자 승인 뒤 마켓에 게시됩니다.</span></label>
               <button class="mk-reset" type="button" id="twinReset">처음부터 다시</button>
             </div>
+            <p class="mk-hint field--full" id="twinApplyMsg" role="status" aria-live="polite"></p>
           </form>
 
           <aside class="mk-preview" id="twinPreview" aria-live="polite">
@@ -1761,6 +1810,35 @@
   </div>
 </div>
 
+<!-- 실제 AI 분신 상담 (마켓 승인 전문가) -->
+<div class="consult-sheet" id="consultSheet" hidden>
+  <div class="consult-box" role="dialog" aria-modal="true" aria-labelledby="consultName">
+    <div class="consult-head">
+      <div class="consult-top">
+        <span class="consult-ava" id="consultAva">AI</span>
+        <div class="consult-id">
+          <p class="consult-name" id="consultName">AI 분신 상담</p>
+          <p class="consult-role" id="consultRole">—</p>
+        </div>
+        <button class="consult-x" type="button" id="consultX" aria-label="닫기">✕</button>
+      </div>
+      <div class="consult-meta" id="consultMeta"></div>
+      <p class="consult-timer" id="consultTimer">경과 00:00 · 예상 —</p>
+    </div>
+    <div class="consult-msgs" id="consultMsgs" aria-live="polite"></div>
+    <div class="consult-form">
+      <div class="consult-inputrow">
+        <textarea id="consultInput" rows="2" maxlength="2000" placeholder="범위·기한·자료를 적어 보내세요. 예: 24평 도배, 다음 주 화요일까지, 현장 사진 4장 있습니다."></textarea>
+        <button class="btn btn-primary btn-sm" type="button" id="consultSend">보내기</button>
+      </div>
+      <div class="consult-actions">
+        <button class="btn btn-outline" type="button" id="consultEnd">상담 종료 및 정산 기록</button>
+      </div>
+      <p class="consult-status" id="consultStatus"></p>
+    </div>
+  </div>
+</div>
+
 <!-- 앱 설치 안내 시트 -->
 <div class="sheet" id="installSheet" hidden>
   <div class="sheet-box" role="dialog" aria-modal="true" aria-labelledby="installTitle">
@@ -2037,6 +2115,7 @@
   });
 
   document.addEventListener('aidodo:lang', apply);
+  window.AIDODO_MARKET_REFRESH = function () { cards = [].slice.call(document.querySelectorAll('#mktGrid .mkt-card')); apply(); };
 
   [].slice.call(document.querySelectorAll('.mh-pop button[data-q]')).forEach(function (b) {
     b.addEventListener('click', function () {
@@ -2773,6 +2852,378 @@
 })();
 </script>
 
+<script>
+/* ============ 실제 마켓 카드 · AI 분신 상담 · 입점 신청 (API 연동) ============ */
+(function () {
+  "use strict";
+  var API = (window.AIDODO_PRO_API || "https://api.aidodo.kr").replace(/\/+$/, "");
+  var grid = document.getElementById("mktGrid");
+  if (!grid) return;
+
+  function esc(v) {
+    return String(v == null ? "" : v).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+  function money(n, cur) {
+    var v = Math.max(0, Math.round(Number(n) || 0));
+    if (String(cur || "KRW").toUpperCase() === "KRW") return "₩" + v.toLocaleString("ko-KR");
+    return v.toLocaleString("en-US") + " " + String(cur).toUpperCase();
+  }
+  function curLang() {
+    var l = (document.documentElement.getAttribute("lang") || "ko").slice(0, 2).toLowerCase();
+    return ["ko", "en", "vi", "ja", "zh"].indexOf(l) >= 0 ? l : "ko";
+  }
+  function fmtClock(sec) {
+    var m = Math.floor(sec / 60), s = sec % 60;
+    return (m < 10 ? "0" : "") + m + ":" + (s < 10 ? "0" : "") + s;
+  }
+
+  var CAT_TAB = { marketing: "sns" };
+  var RATE_LABEL = { sec: "초 단위", time: "시간 과금", case: "건당" };
+  var RATE_CLS = { sec: "is-second", time: "is-time", case: "is-case" };
+
+  function cardHTML(e) {
+    return '<article class="mkt-card is-live" data-live="1" data-cat="' + esc(CAT_TAB[e.category] || e.category) + '" data-name="' + esc([e.displayName, e.roleTitle, e.categoryLabel, e.bio].join(" ")) + '">' +
+      '<div class="mc-top"><span class="mc-ava">' + esc((e.displayName || "AI").slice(0, 2)) + '</span><span class="mc-tag is-live">승인 · 실제 게시</span></div>' +
+      '<h3>' + esc(e.displayName) + '</h3>' +
+      '<p class="mc-role">' + esc(e.roleTitle || e.categoryLabel) + '</p>' +
+      '<p class="mc-d">' + esc(e.bio) + '</p>' +
+      (e.summary ? '<p class="mc-out"><b>1차 안내</b> ' + esc(e.summary) + '</p>' : '') +
+      '<div class="mc-bill"><span class="mc-bill-tag ' + (RATE_CLS[e.rateMode] || "is-time") + '">' + esc(RATE_LABEL[e.rateMode] || "시간 과금") + '</span><span>' + esc(e.rateText) + '</span></div>' +
+      '<p class="mc-price">' + esc(e.rateText) + '<small>' + esc(e.rateModeLabel) + ' · AI 분신 상담</small></p>' +
+      '<div class="mc-badges"><span class="' + (e.verifyType === "business" ? "is-biz" : e.verifyType === "license" ? "is-license" : "is-personal") + '">' + esc(e.verifyLabel) + '</span><span>AI 분신 상담(PANC)</span><span class="is-trace">실제 게시</span></div>' +
+      '<div class="mc-verify is-real"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.2c0 4.3-2.9 7.6-7 9.3-4.1-1.7-7-5-7-9.3V6z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg>' + esc(e.verifyLabel) + ' 확인 · 마켓 게시</div>' +
+      '<div class="mc-foot"><button class="btn btn-primary btn-sm" type="button" data-consult="' + esc(e.slug) + '">AI 분신 상담하기 →</button></div>' +
+      '</article>';
+  }
+
+  fetch(API + "/v1/pro/experts", { credentials: "include", headers: { Accept: "application/json" } })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (d) {
+      if (!d || !d.ok || !d.experts || !d.experts.length) return;
+      grid.insertAdjacentHTML("afterbegin", d.experts.map(cardHTML).join(""));
+      if (window.AIDODO_MARKET_REFRESH) window.AIDODO_MARKET_REFRESH();
+      var n = d.experts.length;
+      var flag = document.querySelector(".mkt-flag");
+      if (flag) {
+        flag.classList.add("is-live");
+        flag.textContent = "실제 게시 " + n + "명 · 나머지는 화면 예시";
+      }
+      var honest = document.querySelector(".mkt-honest");
+      if (honest) {
+        honest.innerHTML = "지금 마켓에 <b>실제 게시된 전문가 " + n + "명</b>은 관리자 승인을 통과한 카드이며, 상담·종료·정산이 실제로 기록됩니다. 나머지 카드는 마켓이 어떻게 보일지 보여 주는 <b>가상 예시</b>입니다. 배지에는 확인한 범위만 적고, 확인을 통과하기 전에는 게시하지 않습니다.";
+      }
+    })
+    .catch(function () { /* API 실패 시 정적 카드만 유지 */ });
+
+  // ── AI 분신 상담 ─────────────────────────────────
+  var sheet = document.getElementById("consultSheet");
+  var msgsEl = document.getElementById("consultMsgs");
+  var inputEl = document.getElementById("consultInput");
+  var sendBtn = document.getElementById("consultSend");
+  var endBtn = document.getElementById("consultEnd");
+  var closeBtn = document.getElementById("consultX");
+  var statusEl = document.getElementById("consultStatus");
+  var timerEl = document.getElementById("consultTimer");
+  if (!sheet) return;
+
+  var st = { id: null, token: null, expert: null, started: 0, rateMode: "time", rateAmount: 0, currency: "KRW", mode: null, ended: true, timer: null, busy: false };
+
+  function setStatus(text, kind) {
+    statusEl.textContent = text || "";
+    statusEl.className = "consult-status" + (kind === "err" ? " is-err" : kind === "ok" ? " is-ok" : "");
+  }
+  function setBusy(v) {
+    st.busy = !!v;
+    if (sendBtn) sendBtn.disabled = !!v || st.ended;
+    if (endBtn) endBtn.disabled = !!v || st.ended;
+    if (inputEl) inputEl.disabled = !!v || st.ended;
+  }
+  function scrollMsgs() { msgsEl.scrollTop = msgsEl.scrollHeight; }
+  function addMessage(role, text) {
+    var wrap = document.createElement("div");
+    var mine = role === "customer";
+    var sys = role === "system";
+    wrap.className = "consult-msg" + (mine ? " is-me" : "") + (sys ? " is-sys" : "");
+    if (!sys) {
+      var av = document.createElement("span");
+      av.className = "av";
+      av.textContent = mine ? "나" : "AI";
+      wrap.appendChild(av);
+    }
+    var bub = document.createElement("div");
+    bub.className = "bub";
+    var p = document.createElement("p");
+    p.textContent = text;
+    bub.appendChild(p);
+    wrap.appendChild(bub);
+    msgsEl.appendChild(wrap);
+    scrollMsgs();
+  }
+  function charge() {
+    var elapsed = Math.max(0, Math.floor((Date.now() - st.started) / 1000));
+    var unit = st.rateMode === "sec" ? 10 : st.rateMode === "time" ? 600 : 0;
+    var units = unit ? Math.max(1, Math.ceil(elapsed / unit)) : 1;
+    return { elapsed: elapsed, units: units, gross: units * st.rateAmount };
+  }
+  function paintTimer() {
+    if (!timerEl) return;
+    if (!st.id) return;
+    var c = charge();
+    var unitTxt = st.rateMode === "sec" ? "10초" : st.rateMode === "time" ? "10분" : "건";
+    if (st.ended) {
+      timerEl.innerHTML = "종료됨 · 경과 <b>" + fmtClock(c.elapsed) + "</b>";
+      return;
+    }
+    timerEl.innerHTML = "경과 <b>" + fmtClock(c.elapsed) + "</b> · 예상 <b>" + c.units + unitTxt + " · " + money(c.gross, st.currency) + "</b>" + (st.mode === "billable" ? " (정산 기록 대상)" : " (체험 · 과금 없음)");
+  }
+  function resetSheet() {
+    if (st.timer) clearInterval(st.timer);
+    st = { id: null, token: null, expert: null, started: 0, rateMode: "time", rateAmount: 0, currency: "KRW", mode: null, ended: true, timer: null, busy: false };
+    msgsEl.innerHTML = "";
+    inputEl.value = "";
+    inputEl.disabled = false;
+    sendBtn.disabled = false;
+    endBtn.disabled = false;
+    setStatus("");
+    timerEl.textContent = "경과 00:00 · 예상 —";
+    document.getElementById("consultName").textContent = "AI 분신 상담";
+    document.getElementById("consultRole").textContent = "—";
+    document.getElementById("consultAva").textContent = "AI";
+    document.getElementById("consultMeta").innerHTML = "";
+  }
+  function closeSheet() {
+    if (st.timer) clearInterval(st.timer);
+    sheet.hidden = true;
+    document.body.style.overflow = "";
+  }
+  function errText(res) {
+    var d = res.d || {};
+    if (res.status === 404) return "이 전문가 카드는 지금 마켓에 없습니다. 새로고침해 주세요.";
+    if (res.status === 401) return "로그인이 필요합니다. 통합 로그인(cloud.aidodo.kr/account/) 후 다시 시도해 주세요.";
+    if (res.status === 429) return "잠시 요청이 많습니다. 1분 뒤 다시 시도해 주세요.";
+    if (d.error === "message_limit_reached") return "체험 상담 메시지 한도에 닿았습니다. 상담을 종료하고 새로 시작해 주세요.";
+    return "요청을 처리하지 못했습니다. (" + (d.error || res.status) + ")";
+  }
+
+  function openConsult(slug) {
+    resetSheet();
+    sheet.hidden = false;
+    document.body.style.overflow = "hidden";
+    setStatus("AI 분신을 깨우는 중…");
+    setBusy(true);
+    fetch(API + "/v1/pro/consultations", {
+      method: "POST",
+      credentials: "include",
+      headers: { "Content-Type": "application/json", Accept: "application/json" },
+      body: JSON.stringify({ expertSlug: slug, lang: curLang() }),
+    })
+      .then(function (r) { return r.json().then(function (d) { return { status: r.status, d: d }; }).catch(function () { return { status: r.status, d: {} }; }); })
+      .then(function (res) {
+        if (res.status !== 201 || !res.d || !res.d.ok) { setStatus(errText(res), "err"); setBusy(false); return; }
+        var c = res.d.consultation, e = res.d.expert;
+        st.id = c.id;
+        st.token = res.d.token || null;
+        st.expert = e;
+        st.started = new Date(c.startedAt).getTime();
+        st.rateMode = c.rateMode;
+        st.rateAmount = c.rateAmount;
+        st.currency = c.currency;
+        st.mode = c.mode;
+        st.ended = false;
+        document.getElementById("consultName").textContent = e.displayName;
+        document.getElementById("consultRole").textContent = (e.roleTitle || e.categoryLabel) + " · " + (e.verifyLabel || "");
+        document.getElementById("consultAva").textContent = (e.displayName || "AI").slice(0, 2);
+        document.getElementById("consultMeta").innerHTML =
+          '<span class="consult-badge ' + (c.mode === "billable" ? "is-bill" : "is-demo") + '">' + (c.mode === "billable" ? "정산 기록 상담" : "체험 상담 · 과금 없음") + '</span>' +
+          '<span class="consult-badge">' + esc(e.rateText) + '</span>' +
+          '<span class="consult-badge">' + (c.mode === "billable" ? "로그인 회원" : "게스트") + '</span>';
+        (res.d.messages || []).forEach(function (m) { addMessage(m.role, m.content); });
+        setStatus(res.d.notice || "", c.mode === "billable" ? "ok" : "");
+        if (st.timer) clearInterval(st.timer);
+        st.timer = setInterval(paintTimer, 1000);
+        paintTimer();
+        setBusy(false);
+        setTimeout(function () { inputEl.focus(); }, 80);
+      })
+      .catch(function () { setStatus("API에 연결하지 못했습니다. 잠시 뒤 다시 시도해 주세요.", "err"); setBusy(false); });
+  }
+
+  function sendMessage() {
+    if (!st.id || st.ended || st.busy) return;
+    var text = (inputEl.value || "").trim();
+    if (!text) { inputEl.focus(); return; }
+    inputEl.value = "";
+    addMessage("customer", text);
+    setBusy(true);
+    setStatus("분신이 답하는 중…");
+    var headers = { "Content-Type": "application/json", Accept: "application/json" };
+    if (st.token) headers["X-Consult-Token"] = st.token;
+    fetch(API + "/v1/pro/consultations/" + encodeURIComponent(st.id) + "/messages", {
+      method: "POST", credentials: "include", headers: headers, body: JSON.stringify({ message: text }),
+    })
+      .then(function (r) { return r.json().then(function (d) { return { status: r.status, d: d }; }).catch(function () { return { status: r.status, d: {} }; }); })
+      .then(function (res) {
+        setBusy(false);
+        if (res.status !== 200 || !res.d || !res.d.ok) {
+          setStatus(errText(res), "err");
+          return;
+        }
+        (res.d.messages || []).forEach(function (m) { if (m.role === "expert") addMessage("expert", m.content); });
+        if (res.d.notice) setStatus(res.d.notice, "ok");
+        else setStatus(res.d.replySource === "gemini" ? "AI 분신 · Gemini 응답" : "AI 분신 · 등록한 노하우 기반 응답", "ok");
+        paintTimer();
+        inputEl.focus();
+      })
+      .catch(function () { setBusy(false); setStatus("메시지를 보내지 못했습니다. 잠시 뒤 다시 시도해 주세요.", "err"); });
+  }
+
+  function summaryLine(s) {
+    var unit = s.unitLabel || "";
+    var line = "상담 종료 · 경과 " + fmtClock(s.elapsedSeconds || 0) + " · " + (s.units || 0) + unit + " × " + money(s.unitPrice || 0, s.currency) + " = " + money(s.grossAmount || 0, s.currency);
+    if (s.billingStatus === "recorded") line += "\n정산 원장 기록 완료 · 수수료 " + money(s.feeAmount || 0, s.currency) + " 제외 수취인 몫 " + money(s.netAmount || 0, s.currency);
+    else if (s.billingStatus === "skipped") line += "\n정산 기록 없음 (" + (s.billingNote === "free_consultation" ? "무료 상담" : s.billingNote === "expert_member_unlinked" ? "수취인 미연결" : s.billingNote || "사유 있음") + ")";
+    else if (s.billingStatus === "failed") line += "\n정산 기록 실패 — 관리자 확인이 필요합니다.";
+    else line += "\n체험 상담이라 과금·정산 기록이 없습니다.";
+    return line;
+  }
+
+  function completeConsult(closeAfter) {
+    if (!st.id) { closeSheet(); return; }
+    if (st.ended) { if (closeAfter) closeSheet(); return; }
+    if (st.mode === "billable") {
+      var ok = window.confirm("상담을 종료하면 지금까지의 경과 시간으로 정산 기록이 만들어집니다.\n종료할까요?");
+      if (!ok) return;
+    }
+    setBusy(true);
+    setStatus("상담을 정리하는 중…");
+    var headers = { "Content-Type": "application/json", Accept: "application/json" };
+    if (st.token) headers["X-Consult-Token"] = st.token;
+    fetch(API + "/v1/pro/consultations/" + encodeURIComponent(st.id) + "/complete", {
+      method: "POST", credentials: "include", headers: headers, body: JSON.stringify({}),
+    })
+      .then(function (r) { return r.json().then(function (d) { return { status: r.status, d: d }; }).catch(function () { return { status: r.status, d: {} }; }); })
+      .then(function (res) {
+        if (res.status !== 200 || !res.d || !res.d.ok) { setBusy(false); setStatus(errText(res), "err"); return; }
+        st.ended = true;
+        if (st.timer) clearInterval(st.timer);
+        var s = res.d.summary || {};
+        addMessage("system", summaryLine(s));
+        setStatus(res.d.notice || "", s.billingStatus === "failed" ? "err" : "ok");
+        setBusy(false);
+        sendBtn.disabled = true;
+        endBtn.disabled = true;
+        inputEl.disabled = true;
+        timerEl.innerHTML = "종료됨 · 경과 <b>" + fmtClock(s.elapsedSeconds || 0) + "</b>";
+        if (closeAfter) setTimeout(closeSheet, 1400);
+      })
+      .catch(function () { setBusy(false); setStatus("종료하지 못했습니다. 다시 시도해 주세요.", "err"); });
+  }
+
+  grid.addEventListener("click", function (ev) {
+    var b = ev.target && ev.target.closest ? ev.target.closest("[data-consult]") : null;
+    if (b) openConsult(b.getAttribute("data-consult"));
+  });
+  sendBtn.addEventListener("click", sendMessage);
+  endBtn.addEventListener("click", function () { completeConsult(false); });
+  closeBtn.addEventListener("click", function () { completeConsult(true); });
+  inputEl.addEventListener("keydown", function (ev) {
+    if (ev.key === "Enter" && !ev.shiftKey) { ev.preventDefault(); sendMessage(); }
+  });
+  document.addEventListener("keydown", function (ev) { if (ev.key === "Escape" && !sheet.hidden) completeConsult(true); });
+
+  // ── 미리보기 → 실제 마켓 등록 신청 ────────────────
+  var CAT_MAP = {
+    "AX · 경영진단": "ax", "세무 · 지방세": "tax", "K-뷰티 · 무역": "trade", "법무 · 특허": "legal",
+    "노무 · 인사": "labor", "IT · 아키텍처": "it", "마케팅 · SNS": "marketing",
+    "크리에이티브 · 번역": "creative", "생활 · 시공(도배·장판)": "field", "철거 · 폐기 · 설비": "field",
+  };
+  var WHO_MAP = { person: "personal", biz: "business", license: "license" };
+  var applyBtn = document.getElementById("twinApply");
+  var applyMsg = document.getElementById("twinApplyMsg");
+  function sayApply(text, kind) {
+    if (!applyMsg) return;
+    applyMsg.textContent = text;
+    applyMsg.style.color = kind === "err" ? "#B42318" : kind === "ok" ? "#0F766E" : "var(--muted-2)";
+  }
+  function parsePrice(raw) {
+    var s = String(raw || "").trim();
+    if (!s) return null;
+    var currency = /[$]|usd|달러/i.test(s) ? "USD" : "KRW";
+    var m = s.replace(/,/g, "").match(/(\d+(?:\.\d+)?)/);
+    if (!m) return null;
+    var n = Number(m[1]);
+    if (/만/.test(s)) n = n * 10000;
+    if (!isFinite(n) || n <= 0) return null;
+    return { amount: Math.round(n), currency: currency };
+  }
+  if (applyBtn) {
+    applyBtn.addEventListener("click", function () {
+      var agree = document.getElementById("twinAgree");
+      var name = (document.getElementById("twinName").value || "").trim();
+      var catLabel = document.getElementById("twinCat").value;
+      var know = (document.getElementById("twinKnow").value || "").trim();
+      var price = parsePrice(document.getElementById("twinPrice").value);
+      var picked = document.querySelector('input[name="twinBill"]:checked');
+      var rateMode = picked ? picked.value : "time";
+      var whoPicked = document.querySelector('input[name="twinWho"]:checked');
+      var who = whoPicked ? whoPicked.value : "person";
+
+      if (!agree || !agree.checked) { sayApply("아래 동의 항목을 확인해 주세요.", "err"); return; }
+      if (!name) { sayApply("카드에 표시할 이름을 적어 주세요.", "err"); document.getElementById("twinName").focus(); return; }
+      if (!know) { sayApply("내 노하우 한 줄을 적어 주세요.", "err"); document.getElementById("twinKnow").focus(); return; }
+      if (!price) { sayApply("요금을 숫자로 적어 주세요. 예: 3,000원 / $3 / 3만 원", "err"); document.getElementById("twinPrice").focus(); return; }
+      var modeLabel = rateMode === "sec" ? "10초" : rateMode === "time" ? "10분" : "1건";
+
+      sayApply("신청 내용을 보내는 중…");
+      applyBtn.disabled = true;
+      fetch(API + "/v1/pro/experts/apply", {
+        method: "POST",
+        credentials: "include",
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify({
+          displayName: name,
+          roleTitle: catLabel,
+          category: CAT_MAP[catLabel] || "ax",
+          bio: know,
+          knowledgeSummary: know,
+          verifyType: WHO_MAP[who] || "personal",
+          rateMode: rateMode,
+          rateAmount: price.amount,
+          currency: price.currency,
+          agree: true,
+        }),
+      })
+        .then(function (r) { return r.json().then(function (d) { return { status: r.status, d: d }; }).catch(function () { return { status: r.status, d: {} }; }); })
+        .then(function (res) {
+          applyBtn.disabled = false;
+          if (res.status === 201 && res.d && res.d.ok) {
+            var ex = res.d.expert || {};
+            sayApply("입점 신청이 접수되었습니다 — " + name + " · " + catLabel + " · " + modeLabel + " " + money(price.amount, price.currency) + ". 관리자 승인 뒤 마켓에 게시됩니다. (신청 " + (ex.slug || "") + ")", "ok");
+            applyBtn.textContent = "신청 접수됨 · 관리자 승인 대기";
+            return;
+          }
+          if (res.status === 401) {
+            sayApply("로그인 후 신청할 수 있습니다. cloud.aidodo.kr/account/ 에서 통합 로그인한 뒤 다시 눌러 주세요.", "err");
+            return;
+          }
+          if (res.status === 409 && res.d && res.d.error === "expert_application_pending") {
+            sayApply("이미 심사 중인 신청이 있습니다. 관리자 승인을 기다려 주세요.", "ok");
+            return;
+          }
+          if (res.status === 409 && res.d && res.d.error === "expert_already_listed") {
+            sayApply("이미 마켓에 게시된 전문가입니다. 수정은 관리자에게 요청해 주세요.", "ok");
+            return;
+          }
+          var f = res.d && res.d.fields ? " (" + res.d.fields.join(", ") + ")" : "";
+          sayApply("신청을 접수하지 못했습니다. " + (res.d && res.d.error ? res.d.error : res.status) + f, "err");
+        })
+        .catch(function () { applyBtn.disabled = false; sayApply("API에 연결하지 못했습니다. 잠시 뒤 다시 시도해 주세요.", "err"); });
+    });
+  }
+})();
+</script>
 <script src="https://cloud.aidodo.kr/assets/account-widget.js?v=20261212w2" defer></script>
 </body>
 </html>
