@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>AI 분신 마켓 · 사람도 AI 비서도, PANC 분신이 먼저 상담 | AIDODO PRO</title>
-<meta name="description" content="전문가의 노하우가 PANC AI 분신이 되어 24시간 상담·사전 조율하고, 상담한 시간만큼(10분 단위) 또는 건당으로 수익이 쌓이는 마켓. 자격·면허·경력 검증 후 게시. 1호 실증 작가 리노($149). 40·80·150만 원 패키지 신청은 메뉴에서.">
+<meta name="description" content="전문가의 노하우가 PANC AI 분신이 되어 24시간 상담·사전 조율하고, 상담한 시간만큼(10초·10분 단위) 또는 건당으로 수익이 쌓이는 마켓. 사업자 없이도 입점 — 개인 프리랜서·도배·장판·철거·디자인·번역은 본인인증과 작업물로, 세무·법무·노무는 면허·등록증을 확인해 게시합니다. 1호 실증 작가 리노($149). 40·80·150만 원 패키지 신청은 메뉴에서.">
 <meta name="author" content="이영도(Lino)">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://pro.aidodo.kr/">
@@ -19,14 +19,14 @@
 <meta property="og:site_name" content="AIDODO PRO · AI 분신 마켓">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:title" content="AI 분신 마켓 · 사람도 AI 비서도, PANC 분신이 먼저 상담">
-<meta property="og:description" content="사람 고객이 직접 묻든, 고객의 AI 비서가 대신 오든 내 PANC 분신이 24시간 먼저 상담·사전 조율. 상담 10분 단위 또는 건당으로 과금, 나는 최종 확정만. 자격·면허 검증 후 게시.">
+<meta property="og:description" content="사람 고객이 직접 묻든, 고객의 AI 비서가 대신 오든 내 PANC 분신이 24시간 먼저 상담·사전 조율. 상담 10초·10분 단위 또는 건당으로 과금, 나는 최종 확정만. 사업자 없이도 입점 — 개인은 본인인증·작업물, 사업자는 사업자등록증, 법정 자격 업종은 면허·등록증을 확인합니다.">
 <meta property="og:url" content="https://pro.aidodo.kr/">
 <meta property="og:image" content="https://pro.aidodo.kr/assets/og-aidodo.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="AI 분신 마켓 · 사람도 AI 비서도 · AIDODO PRO">
-<meta name="twitter:description" content="노하우만 올리면 내 PANC 분신이 사람 고객과 AI 비서를 24시간 먼저 상담합니다. 상담 10분 단위·건당 과금, 자격·면허 검증.">
+<meta name="twitter:description" content="노하우만 올리면 내 PANC 분신이 사람 고객과 AI 비서를 24시간 먼저 상담합니다. 상담 10초·10분 단위·건당 과금. 사업자 없이도 입점 — 개인은 본인인증·작업물, 법정 자격 업종은 면허·등록증.">
 <meta name="twitter:image" content="https://pro.aidodo.kr/assets/og-aidodo.jpg">
 <meta name="theme-color" content="#0F172A">
 <!-- PWA -->
@@ -90,6 +90,10 @@
   .mh-pop b{font-weight:700;color:var(--muted);}
   .mh-pop button{appearance:none;cursor:pointer;font-family:inherit;font-size:11.5px;font-weight:650;color:var(--slate);background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 10px;}
   .mh-pop button:hover{border-color:#B9C5D4;color:var(--navy);}
+  .mh-free{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px;margin:12px 0 0;padding:9px 12px;background:#EEF7F1;border:1px solid #CADFCF;border-radius:10px;font-size:12px;line-height:1.6;color:#195A32;max-width:44em;word-break:keep-all;}
+  .mh-free b{font-weight:800;color:#0B4A27;}
+  .mh-free a{color:#0B4A27;font-weight:750;text-decoration:underline;text-underline-offset:2px;}
+  @media (max-width:720px){.mh-free{font-size:11.4px;margin-top:10px;padding:8px 10px;}}
 
   /* 카테고리 아이콘 탭 */
   .cat-tabs{display:flex;gap:6px;margin:0;padding:10px 0 2px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;}
@@ -249,12 +253,38 @@
   .mc-verify svg{width:13px;height:13px;flex:0 0 auto;margin-top:1px;}
   .mc-verify.is-real{background:#E9F7F4;border:1px solid #B9E6DD;color:#0B6157;}
   .mc-verify.is-example{background:#FBF7F1;border:1px solid #E7D6C1;color:#8A5B12;}
-  .verify-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:20px;}
+  .verify-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:20px;}
   .verify-step{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 16px 14px;box-shadow:var(--shadow-sm);}
   .verify-step .vs-k{display:inline-flex;align-items:center;gap:6px;font-size:9.5px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:var(--gold);}
   .verify-step h4{margin:7px 0 0;font-size:14px;font-weight:750;letter-spacing:-.02em;color:var(--navy);line-height:1.45;word-break:keep-all;}
   .verify-step p{margin:6px 0 0;font-size:12px;line-height:1.62;color:var(--muted);word-break:keep-all;}
   @media (max-width:900px){.verify-steps{grid-template-columns:1fr;}}
+
+  /* 활동 유형 배지 — 개인 전문가 · 사업자 인증 · 면허 인증 */
+  .mc-badges .is-personal{background:#EAF6EF;border-color:#BFE3CC;color:#0B6A3A;}
+  .mc-badges .is-biz{background:#EEF2FB;border-color:#D6E0F2;color:#28457A;}
+  .mc-badges .is-license{background:#FBF1E3;border-color:#E7D6C1;color:#8A5B12;}
+
+  /* 입점 자격 — 개인(무사업자) vs 사업자·면허 */
+  .who-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:24px;align-items:stretch;}
+  .who-card{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px 20px 20px;box-shadow:var(--shadow-sm);min-width:0;}
+  .who-card.is-main{border:1.5px solid var(--navy);box-shadow:0 24px 48px -30px rgba(15,23,42,.45);}
+  .who-tag{align-self:flex-start;font-size:10px;font-weight:800;letter-spacing:.06em;padding:4px 9px;border-radius:999px;white-space:nowrap;}
+  .who-tag.is-personal{background:#EAF6EF;border:1px solid #BFE3CC;color:#0B6A3A;}
+  .who-tag.is-biz{background:#EEF2FB;border:1px solid #D6E0F2;color:#28457A;}
+  .who-tag.is-license{background:#FBF1E3;border:1px solid #E7D6C1;color:#8A5B12;}
+  .who-card h3{margin:12px 0 0;font-size:16px;font-weight:750;letter-spacing:-.028em;color:var(--navy);line-height:1.42;word-break:keep-all;}
+  .who-card .who-d{margin:8px 0 0;font-size:12.8px;line-height:1.66;color:var(--muted);word-break:keep-all;}
+  .who-check{margin:13px 0 0;padding:11px 13px;list-style:none;background:#F8FAFD;border:1px solid var(--line-2);border-radius:10px;display:grid;gap:5px;}
+  .who-check li{position:relative;padding-left:15px;font-size:11.6px;line-height:1.55;color:var(--slate);word-break:keep-all;}
+  .who-check li::before{content:"";position:absolute;left:0;top:6px;width:5px;height:5px;border-radius:50%;background:var(--gold);}
+  .who-card .who-foot{margin:auto 0 0;padding-top:13px;font-size:11.5px;line-height:1.55;color:var(--muted-2);word-break:keep-all;}
+  .who-legal{margin:18px 0 0;padding:15px 17px;background:#FBF7F1;border:1px solid #E7D6C1;border-radius:12px;}
+  .who-legal p{margin:0;font-size:11.8px;line-height:1.7;color:#6B5527;word-break:keep-all;}
+  .who-legal p + p{margin-top:7px;}
+  .who-legal b{color:#3F2610;font-weight:750;}
+  .who-cta{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;}
+  @media (max-width:1080px){.who-grid{grid-template-columns:1fr;gap:12px;}}
   .mc-wait{display:block;text-align:center;font-size:11.5px;color:var(--muted-2);padding:10px 0;border:1px dashed var(--line);border-radius:9px;}
   .mkt-honest{margin:18px 0 0;font-size:12.3px;line-height:1.72;color:var(--muted-2);}
   .mkt-honest b{color:var(--slate);}
@@ -365,6 +395,9 @@
   .mp-price small{display:block;margin-top:4px;font-size:11.5px;font-weight:600;color:#9FB0C6;}
   .mp-badges{margin:13px 0 0;display:flex;flex-wrap:wrap;gap:6px;}
   .mp-badges span{max-width:100%;overflow-wrap:anywhere;font-size:10.5px;font-weight:700;padding:4px 8px;border-radius:6px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);color:#DCE4EF;}
+  .mp-badges .is-personal{background:rgba(63,185,120,.18);border-color:rgba(120,220,160,.45);color:#D6F5E2;}
+  .mp-badges .is-biz{background:rgba(90,140,220,.22);border-color:rgba(140,180,240,.45);color:#DCE8FB;}
+  .mp-badges .is-license{background:rgba(216,182,137,.2);border-color:rgba(232,200,160,.5);color:#F6E7CE;}
   .mp-foot{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;}
   .mp-foot .btn{flex:1 1 150px;}
   .mp-note{margin:11px 0 0;font-size:10.8px;line-height:1.6;color:#8C9AAE;}
@@ -548,7 +581,7 @@
   "name": "AIDODO PRO · AI 분신 마켓",
   "url": "https://pro.aidodo.kr/",
   "inLanguage": "ko",
-  "description": "전문가의 노하우가 PANC AI 분신이 되어 24시간 상담·사전 조율하고, 상담 시간(10분 단위) 또는 건당으로 과금되는 AI 분신 마켓. 자격·면허·경력 검증 후 게시. 1호 실증 작가 리노($149).",
+  "description": "전문가의 노하우가 PANC AI 분신이 되어 24시간 상담·사전 조율하고, 상담 시간(10초·10분 단위) 또는 건당으로 과금되는 AI 분신 마켓. 사업자 없이도 입점 — 개인 프리랜서·생활시공·디자인·번역은 본인인증·작업물로, 세무·법무·노무는 면허·등록증 확인 후 게시. 1호 실증 작가 리노($149).",
   "isPartOf": {"@type": "WebSite", "name": "AIDODO · 무인 AX 경영진단", "url": "https://aidodo.kr/"},
   "publisher": {"@type": "Organization", "name": "AIDODO", "founder": {"@type": "Person", "name": "이영도", "alternateName": "Lino"}},
   "offers": [
@@ -558,7 +591,7 @@
   ]
 }
 </script>
-<script src="assets/i18n.js?v=20261212h"></script>
+<script src="assets/i18n.js?v=20261213a"></script>
 </head>
 <body>
 <header class="site-header">
@@ -616,6 +649,10 @@
       <span class="sl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="15" rx="2.4"/><path d="M7.5 9.5h9"/><path d="M7.5 14.5h5"/><path d="M17 14.5h.01"/></svg></span>
       <span class="sl-body"><span class="sl-t">내 분신 올리기</span><span class="sl-d">노하우 한 줄로 카드 미리보기</span></span>
     </a>
+    <a class="side-link" href="#who" data-nav="who">
+      <span class="sl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.4"/><circle cx="9" cy="10.8" r="2"/><path d="M6 16.2c.5-1.4 1.7-2 3-2s2.5.6 3 2"/><path d="M15.5 10h2.8"/><path d="M15.5 13.6h2.2"/></svg></span>
+      <span class="sl-body"><span class="sl-t">입점 자격</span><span class="sl-d">개인·사업자·면허 배지</span></span>
+    </a>
     <a class="side-link" href="#money" data-nav="money">
       <span class="sl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V9"/><path d="M10 19V5"/><path d="M16 19v-7"/><path d="M21 19H3"/></svg></span>
       <span class="sl-body"><span class="sl-t">어떻게 돈이 되나?</span><span class="sl-d">유입·정산 구조와 수익</span></span>
@@ -645,6 +682,7 @@
           <p class="mh-kicker">AI 분신 마켓 · 1호 리노 판매 중</p>
           <h1>노하우만 올리면,<br><em>PANC 분신이 24시간</em> 돈을 벌어옵니다</h1>
           <p class="mh-lead">사람 고객이 직접 묻든, 고객의 AI 비서가 대신 오든 내 PANC 분신이 먼저 상담하고 범위·일정·견적을 맞춥니다. <b>나는 최종 확정만.</b> 상담한 시간만큼 요금이 쌓입니다.</p>
+          <p class="mh-free"><b>사업자 없이도 됩니다</b> — 도배·장판·철거(소규모)·디자인·번역은 본인인증과 작업물·경력으로 바로 입점. 세무·법무·노무·전문건설업은 면허·등록증을 확인합니다. <a href="#who" data-nav="who">입점 자격 보기 →</a></p>
           <p class="mh-global"><b>5개국어</b>
             <span class="lg-pills"><span>한국어</span><span>English</span><span>Tiếng Việt</span><span>日本語</span><span>中文</span></span>
             일본·베트남 고객이 자기 나라 말로 두세 마디 묻고, <b>초 단위</b>로 계산합니다.
@@ -660,8 +698,10 @@
           </form>
           <p class="mh-pop"><b>많이 찾는 것</b>
             <button type="button" data-q="지방세">지방세 점검</button>
+            <button type="button" data-q="도배">도배·장판</button>
             <button type="button" data-q="수출">수출 서류</button>
             <button type="button" data-q="특허">특허 명세서</button>
+            <button type="button" data-q="번역">디자인·번역</button>
             <button type="button" data-q="AX">AX 진단</button>
             <button type="button" data-q="드라마">K-드라마·로컬</button>
           </p>
@@ -674,7 +714,7 @@
         <div class="cat-tabs" role="group" aria-label="전문가 분야">
           <button class="cat-tab" type="button" data-cat="all" aria-pressed="true">
             <span class="cat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.6"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.6"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg></span>
-            <span>전체 7</span>
+            <span>전체 11</span>
           </button>
           <button class="cat-tab" type="button" data-cat="ax" aria-pressed="false">
             <span class="cat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V9"/><path d="M10 19V5"/><path d="M16 19v-7"/><path d="M21 19H3"/></svg></span>
@@ -692,6 +732,10 @@
             <span class="cat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18"/><path d="M5 7h14"/><path d="M8 7 5 14h6z"/><path d="M16 7l-3 7h6z"/><path d="M8 21h8"/></svg></span>
             <span>법무·특허</span>
           </button>
+          <button class="cat-tab" type="button" data-cat="labor" aria-pressed="false">
+            <span class="cat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="7.5" width="17" height="12.5" rx="2"/><path d="M9 7.5V6a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v1.5"/><path d="M3.5 12.5h17"/><path d="M11 12.5v2h2v-2"/></svg></span>
+            <span>노무·인사</span>
+          </button>
           <button class="cat-tab" type="button" data-cat="it" aria-pressed="false">
             <span class="cat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/><path d="m9 8-2 2 2 2M15 8l2 2-2 2"/></svg></span>
             <span>IT·아키텍처</span>
@@ -699,6 +743,14 @@
           <button class="cat-tab" type="button" data-cat="sns" aria-pressed="false">
             <span class="cat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V10M10 19V5M16 19v-6"/><circle cx="19.5" cy="6" r="2"/></svg></span>
             <span>마케팅·SNS</span>
+          </button>
+          <button class="cat-tab" type="button" data-cat="creative" aria-pressed="false">
+            <span class="cat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l4.6-1 8.9-8.9a2.1 2.1 0 0 0-3-3L5.6 16z"/><path d="M14.4 6.6l3 3"/><path d="M4 20l1-4.6"/></svg></span>
+            <span>크리에이티브</span>
+          </button>
+          <button class="cat-tab" type="button" data-cat="field" aria-pressed="false">
+            <span class="cat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="4" width="12.5" height="6" rx="1.6"/><path d="M16 7h3.5v4.5H11.5v3"/><rect x="10" y="14.5" width="3.2" height="6" rx="1.2"/></svg></span>
+            <span>생활·시공</span>
           </button>
           <button class="cat-tab" type="button" data-cat="global" aria-pressed="false">
             <span class="cat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17"/><path d="M12 3.5c2.4 2.3 3.7 5.3 3.7 8.5s-1.3 6.2-3.7 8.5c-2.4-2.3-3.7-5.3-3.7-8.5S9.6 5.8 12 3.5z"/></svg></span>
@@ -721,9 +773,9 @@
         </div>
 
         <div class="mkt-res">
-            <h2>AI 분신 <span id="mktCount">7</span>명</h2>
+            <h2>AI 분신 <span id="mktCount">11</span>명</h2>
             <p id="mktQueryNote">분야를 고르거나 검색해 보세요.</p>
-            <p class="mkt-flag">리노만 실제 연결 · 나머지 6명은 가상 예시</p>
+            <p class="mkt-flag">리노만 실제 연결 · 나머지 10명은 가상 예시</p>
         </div>
 
         <div class="mkt-grid" id="mktGrid">
@@ -735,7 +787,7 @@
             <p class="mc-out"><b>1차 산출물</b> 4쪽 진단서(PDF) — 병목 1건 · 개선 순서 · 개입의 문</p>
             <div class="mc-bill"><span class="mc-bill-tag is-case">건당</span><span>1차 소견 무료 · 진단 $149</span></div>
             <p class="mc-price">$149<small>4쪽 진단서 · 24시간 내 이메일 납품</small></p>
-            <div class="mc-badges"><span>AI 분신 상담(PANC)</span><span class="is-trace">TRACE 실거래 검증</span></div>
+            <div class="mc-badges"><span class="is-biz">사업자 인증</span><span>AI 분신 상담(PANC)</span><span class="is-trace">TRACE 실거래 검증</span></div>
             <div class="mc-verify is-real"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.2c0 4.3-2.9 7.6-7 9.3-4.1-1.7-7-5-7-9.3V6z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg>사업자 · 저서 · 특허 검증 <b>실증</b></div>
             <div class="mc-foot"><a class="btn btn-primary btn-sm" href="https://panc.krsys.net/c/cmxb4crzj011d8pn7jvjchriw" target="_blank" rel="noopener">AI 분신과 바로 조율 →</a></div>
           </article>
@@ -748,8 +800,8 @@
             <p class="mc-out"><b>1차 산출물</b> 신고 전 점검표 + 확인 질문지</p>
             <div class="mc-bill"><span class="mc-bill-tag is-time">시간 과금</span><span>상담 10분 3,000원</span></div>
             <p class="mc-price">3만 원~<small>1차 AI 진단 · 서면</small></p>
-            <div class="mc-badges"><span>AI 분신 상담(PANC)</span><span class="is-trace">TRACE 검증(예정)</span></div>
-            <div class="mc-verify is-example"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.2c0 4.3-2.9 7.6-7 9.3-4.1-1.7-7-5-7-9.3V6z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg>검증 예시 · 세무사 자격·경력 확인 단계</div>
+            <div class="mc-badges"><span class="is-license">면허 인증</span><span>AI 분신 상담(PANC)</span><span class="is-trace">TRACE 검증(예정)</span></div>
+            <div class="mc-verify is-example"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.2c0 4.3-2.9 7.6-7 9.3-4.1-1.7-7-5-7-9.3V6z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg>검증 예시 · 면허 인증 · 세무사 자격·경력 확인 단계</div>
             <div class="mc-foot"><button class="btn btn-outline btn-sm" type="button" data-demo="tax">AI 분신과 바로 조율 →</button></div>
           </article>
 
@@ -761,8 +813,8 @@
             <p class="mc-out"><b>1차 산출물</b> 빠진 서류 목록 + 준비 순서</p>
             <div class="mc-bill"><span class="mc-bill-tag is-time">시간 과금</span><span>상담 10분 $3</span></div>
             <p class="mc-price">$149<small>1차 AI 진단 · 영문·국문</small></p>
-            <div class="mc-badges"><span>AI 분신 상담(PANC)</span><span class="is-trace">TRACE 검증(예정)</span></div>
-            <div class="mc-verify is-example"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.2c0 4.3-2.9 7.6-7 9.3-4.1-1.7-7-5-7-9.3V6z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg>검증 예시 · 사업자·수출 경력 확인 단계</div>
+            <div class="mc-badges"><span class="is-biz">사업자 인증</span><span>AI 분신 상담(PANC)</span><span class="is-trace">TRACE 검증(예정)</span></div>
+            <div class="mc-verify is-example"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.2c0 4.3-2.9 7.6-7 9.3-4.1-1.7-7-5-7-9.3V6z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg>검증 예시 · 사업자 인증 · 사업자등록·수출 경력 확인 단계</div>
             <div class="mc-foot"><button class="btn btn-outline btn-sm" type="button" data-demo="trade">AI 분신과 바로 조율 →</button></div>
           </article>
 
@@ -774,9 +826,22 @@
             <p class="mc-out"><b>1차 산출물</b> 선행기술 조사 항목 + 명세서 목차</p>
             <div class="mc-bill"><span class="mc-bill-tag is-case">건당</span><span>명세서 점검 9만 원~</span></div>
             <p class="mc-price">9만 원~<small>1차 AI 진단 · 서면</small></p>
-            <div class="mc-badges"><span>AI 분신 상담(PANC)</span><span class="is-trace">TRACE 검증(예정)</span></div>
-            <div class="mc-verify is-example"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.2c0 4.3-2.9 7.6-7 9.3-4.1-1.7-7-5-7-9.3V6z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg>검증 예시 · 변리사 자격 확인 단계</div>
+            <div class="mc-badges"><span class="is-license">면허 인증</span><span>AI 분신 상담(PANC)</span><span class="is-trace">TRACE 검증(예정)</span></div>
+            <div class="mc-verify is-example"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.2c0 4.3-2.9 7.6-7 9.3-4.1-1.7-7-5-7-9.3V6z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg>검증 예시 · 면허 인증 · 변리사 자격 확인 단계</div>
             <div class="mc-foot"><button class="btn btn-outline btn-sm" type="button" data-demo="legal">AI 분신과 바로 조율 →</button></div>
+          </article>
+
+          <article class="mkt-card" data-cat="labor" data-name="노무 인사 근로계약 4대보험 급여 점검" data-rate="상담 10분 4,000원">
+            <div class="mc-top"><span class="mc-ava">노</span><span class="mc-tag is-example">예시</span></div>
+            <h3>노무·인사 전문가</h3>
+            <p class="mc-role">근로계약 · 4대보험 · 급여 1차 점검</p>
+            <p class="mc-d">근로계약서와 급여대장을 읽고 빠진 항목과 위험한 조항을 목록으로 돌려드립니다. 최종 판단과 대리는 공인노무사가 확인합니다.</p>
+            <p class="mc-out"><b>1차 산출물</b> 근로계약 점검 목록 + 고칠 조항 3개</p>
+            <div class="mc-bill"><span class="mc-bill-tag is-time">시간 과금</span><span>상담 10분 4,000원</span></div>
+            <p class="mc-price">4만 원~<small>1차 AI 진단 · 서면</small></p>
+            <div class="mc-badges"><span class="is-license">면허 인증</span><span>AI 분신 상담(PANC)</span><span class="is-trace">TRACE 검증(예정)</span></div>
+            <div class="mc-verify is-example"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.2c0 4.3-2.9 7.6-7 9.3-4.1-1.7-7-5-7-9.3V6z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg>검증 예시 · 면허 인증 · 공인노무사 자격·등록 확인 단계</div>
+            <div class="mc-foot"><button class="btn btn-outline btn-sm" type="button" data-demo="labor">AI 분신과 바로 조율 →</button></div>
           </article>
 
           <article class="mkt-card" data-cat="it" data-name="IT 아키텍처 시스템 연동 리스크" data-rate="상담 10분 8,000원">
@@ -787,8 +852,8 @@
             <p class="mc-out"><b>1차 산출물</b> 연동 지점 표 + 리스크 순서</p>
             <div class="mc-bill"><span class="mc-bill-tag is-time">시간 과금</span><span>상담 10분 8,000원</span></div>
             <p class="mc-price">15만 원~<small>1차 AI 진단 · 서면</small></p>
-            <div class="mc-badges"><span>AI 분신 상담(PANC)</span><span class="is-trace">TRACE 검증(예정)</span></div>
-            <div class="mc-verify is-example"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.2c0 4.3-2.9 7.6-7 9.3-4.1-1.7-7-5-7-9.3V6z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg>검증 예시 · 경력·기술 자격 확인 단계</div>
+            <div class="mc-badges"><span class="is-personal">개인 전문가</span><span>AI 분신 상담(PANC)</span><span class="is-trace">TRACE 검증(예정)</span></div>
+            <div class="mc-verify is-example"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.2c0 4.3-2.9 7.6-7 9.3-4.1-1.7-7-5-7-9.3V6z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg>검증 예시 · 개인 전문가 가능 · 경력·기술 자격 확인 단계</div>
             <div class="mc-foot"><button class="btn btn-outline btn-sm" type="button" data-demo="it">AI 분신과 바로 조율 →</button></div>
           </article>
 
@@ -800,9 +865,48 @@
             <p class="mc-out"><b>1차 산출물</b> 게시물 초안 3개 + 업로드 시간표</p>
             <div class="mc-bill"><span class="mc-bill-tag is-case">건당</span><span>홍보물 1건 2만 원~</span></div>
             <p class="mc-price">2만 원~<small>1차 AI 진단 · 파일</small></p>
-            <div class="mc-badges"><span>AI 분신 상담(PANC)</span><span class="is-trace">TRACE 검증(예정)</span></div>
-            <div class="mc-verify is-example"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.2c0 4.3-2.9 7.6-7 9.3-4.1-1.7-7-5-7-9.3V6z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg>검증 예시 · 사업자·경력 확인 단계</div>
+            <div class="mc-badges"><span class="is-personal">개인 전문가</span><span>AI 분신 상담(PANC)</span><span class="is-trace">TRACE 검증(예정)</span></div>
+            <div class="mc-verify is-example"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.2c0 4.3-2.9 7.6-7 9.3-4.1-1.7-7-5-7-9.3V6z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg>검증 예시 · 개인 전문가 · 포트폴리오·경력 확인 단계</div>
             <div class="mc-foot"><button class="btn btn-outline btn-sm" type="button" data-demo="sns">AI 분신과 바로 조율 →</button></div>
+          </article>
+
+          <article class="mkt-card" data-cat="creative" data-name="디자인 로고 영상 번역 크리에이티브 프리랜서" data-rate="로고 12만 원~">
+            <div class="mc-top"><span class="mc-ava">디</span><span class="mc-tag is-example">예시</span></div>
+            <h3>크리에이티브 프리랜서</h3>
+            <p class="mc-role">디자인 · 영상 · 번역 1차 조율</p>
+            <p class="mc-d">로고·썸네일·짧은 영상·번역처럼 파일로 끝나는 일을 맡습니다. 작업물과 일정, 수정 횟수를 먼저 맞추고 사업자 없이도 활동합니다.</p>
+            <p class="mc-out"><b>1차 산출물</b> 로고 시안 3종 + 사용 가이드 1장</p>
+            <div class="mc-bill"><span class="mc-bill-tag is-case">건당</span><span>로고 12만 원~</span></div>
+            <p class="mc-price">12만 원~<small>파일 납품 · 수정 2회 포함</small></p>
+            <div class="mc-badges"><span class="is-personal">개인 전문가</span><span>AI 분신 상담(PANC)</span><span class="is-trace">TRACE 검증(예정)</span></div>
+            <div class="mc-verify is-example"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.2c0 4.3-2.9 7.6-7 9.3-4.1-1.7-7-5-7-9.3V6z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg>검증 예시 · 개인 전문가 · 작업물·경력 확인 단계</div>
+            <div class="mc-foot"><button class="btn btn-outline btn-sm" type="button" data-demo="creative">AI 분신과 바로 조율 →</button></div>
+          </article>
+
+          <article class="mkt-card" data-cat="field" data-name="도배 장판 타일 인테리어 시공 평수 견적 현장" data-rate="현장 방문 견적 3만 원">
+            <div class="mc-top"><span class="mc-ava">시</span><span class="mc-tag is-example">예시</span></div>
+            <h3>도배·장판·타일 기술자</h3>
+            <p class="mc-role">24평 기준 · 평수·자재·일정 먼저 조율</p>
+            <p class="mc-d">현장에서 시공 중일 때도 고객과 고객의 AI가 평수·현장 사진·일정·견적 범위를 먼저 맞춥니다. 시공은 사람이 하고, 분신은 그 앞의 조율을 합니다.</p>
+            <p class="mc-out"><b>1차 산출물</b> 현장 사진 6장 기준 견적표 + 일정 2안</p>
+            <div class="mc-bill"><span class="mc-bill-tag is-case">건당</span><span>현장 방문 견적 3만 원</span></div>
+            <p class="mc-price">3만 원~<small>방문 견적 · 상담 포함</small></p>
+            <div class="mc-badges"><span class="is-personal">개인 전문가</span><span>시공 경력 12년</span><span class="is-trace">TRACE 검증(예정)</span></div>
+            <div class="mc-verify is-example"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.2c0 4.3-2.9 7.6-7 9.3-4.1-1.7-7-5-7-9.3V6z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg>검증 예시 · 개인 전문가 · 경력·시공 사진 확인 단계</div>
+            <div class="mc-foot"><button class="btn btn-outline btn-sm" type="button" data-demo="field">AI 분신과 바로 조율 →</button></div>
+          </article>
+
+          <article class="mkt-card" data-cat="field" data-name="철거 폐기물 반출 설비 수리 누수 청소 소규모" data-rate="철거 견적 5만 원~">
+            <div class="mc-top"><span class="mc-ava">철</span><span class="mc-tag is-example">예시</span></div>
+            <h3>철거·폐기·설비 수리</h3>
+            <p class="mc-role">소규모 철거 · 폐기물 반출 · 누수·수전 수리</p>
+            <p class="mc-d">원룸·매장 소규모 철거와 폐기물 반출, 누수·수전·조명 수리를 맡습니다. 폐기물 처리업 등록이 필요한 건은 등록증을 확인한 뒤 게시합니다.</p>
+            <p class="mc-out"><b>1차 산출물</b> 작업 사진 기준 견적 + 반출·처리 항목 목록</p>
+            <div class="mc-bill"><span class="mc-bill-tag is-case">건당</span><span>철거 견적 5만 원~</span></div>
+            <p class="mc-price">5만 원~<small>견적 · 처리 항목 포함</small></p>
+            <div class="mc-badges"><span class="is-personal">개인 전문가</span><span>사업자·등록 확인(해당 시)</span><span class="is-trace">TRACE 검증(예정)</span></div>
+            <div class="mc-verify is-example"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.2c0 4.3-2.9 7.6-7 9.3-4.1-1.7-7-5-7-9.3V6z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg>검증 예시 · 개인 전문가 · 소규모는 사업자 없이 신청 단계</div>
+            <div class="mc-foot"><button class="btn btn-outline btn-sm" type="button" data-demo="field">AI 분신과 바로 조율 →</button></div>
           </article>
 
           <article class="mkt-card" data-cat="global" data-name="한국 문화 로컬 가이드 글로벌 자국어 상담 초 단위 K-drama K-pop Korea culture local guide Japanese Vietnamese Korean drama 韓国 文化 韓国ドラマ ベトナム Hàn Quốc văn hóa phim Hàn 韩国 文化 韩剧">
@@ -813,15 +917,15 @@
             <p class="mc-out"><b>1차 산출물</b> 대화 답변 + 지도·링크가 붙은 짧은 정리 카드</p>
             <div class="mc-bill"><span class="mc-bill-tag is-second">초 단위</span><span>10초 100원 · 두세 마디면 몇백 원</span></div>
             <p class="mc-price">100원~<small>10초 단위 정산 · 일본어·베트남어·영어 응대</small></p>
-            <div class="mc-badges"><span>자국어 응대</span><span>초 단위 초소액</span><span class="is-trace">TRACE 검증(예정)</span></div>
-            <div class="mc-verify is-example"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.2c0 4.3-2.9 7.6-7 9.3-4.1-1.7-7-5-7-9.3V6z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg>검증 예시 · 한국어 원어민·경력 확인 단계</div>
+            <div class="mc-badges"><span class="is-personal">개인 전문가</span><span>자국어 응대</span><span>초 단위 초소액</span><span class="is-trace">TRACE 검증(예정)</span></div>
+            <div class="mc-verify is-example"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.2c0 4.3-2.9 7.6-7 9.3-4.1-1.7-7-5-7-9.3V6z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg>검증 예시 · 개인 전문가 · 한국어 원어민·경력 확인 단계</div>
             <div class="mc-foot"><button class="btn btn-outline btn-sm" type="button" data-demo="global">AI 분신과 바로 조율 →</button></div>
           </article>
         </div>
 
         <p class="mkt-empty" id="mktEmpty" hidden><b>검색 결과가 없습니다.</b>다른 말로 찾거나 분야를 바꿔 보세요. <button type="button" id="mktReset">전체 보기</button></p>
 
-        <p class="mkt-honest">리노 카드만 실제 PANC 명함과 $149 진단 상품에 연결되어 있습니다. 나머지 여섯 장은 마켓이 어떻게 보일지 보여 주는 <b>가상 예시</b>이며, 실존 전문가나 실제 가격이 아닙니다. 카드의 ‘초 단위·시간 과금·건당’은 전문가가 올릴 때 고르는 과금 방식의 예시입니다. 실제 입점 시에는 <b>자격증·면허·사업자·경력을 확인한 뒤</b> 검증 배지가 붙습니다.</p>
+        <p class="mkt-honest">리노 카드만 실제 PANC 명함과 $149 진단 상품에 연결되어 있습니다. 나머지 열 장은 마켓이 어떻게 보일지 보여 주는 <b>가상 예시</b>이며, 실존 전문가나 실제 가격이 아닙니다. 카드의 ‘초 단위·시간 과금·건당’은 전문가가 올릴 때 고르는 과금 방식의 예시입니다. 배지에는 확인한 범위만 적습니다 — 개인 전문가(본인인증·작업물·경력), 사업자 인증(사업자등록증), 면허 인증(법정 자격·등록증). 확인을 통과하기 전에는 마켓에 게시하지 않습니다.</p>
       </div>
     </section>
 
@@ -837,7 +941,7 @@
           <li>
             <span class="s3n">1</span>
             <h3>내 노하우 한 줄·문서 올리기</h3>
-            <p>경력, 사례, 자주 받는 질문, 쓰던 양식. <b style="color:var(--navy);">자격증·면허 확인</b>을 거쳐 검증 배지가 붙습니다.</p>
+            <p>경력, 사례, 자주 받는 질문, 쓰던 양식. 개인은 본인인증·작업물, 사업자는 사업자등록증, 법정 자격 업종은 면허·등록증을 확인해 배지가 붙습니다.</p>
             <em>10분</em>
           </li>
           <li>
@@ -856,6 +960,15 @@
 
         <div class="mk-wrap">
           <form class="mk-form" id="twinForm" novalidate>
+            <div class="field field--full">
+              <label id="twinWhoLabel">활동 유형</label>
+              <div class="bill-choice" id="twinWhoChoice" role="radiogroup" aria-labelledby="twinWhoLabel">
+                <label><input type="radio" name="twinWho" value="person" checked><span><b>개인 프리랜서(무사업자)</b><small>본인인증 + 작업물·경력으로 등록</small></span></label>
+                <label><input type="radio" name="twinWho" value="biz"><span><b>사업자 전문가</b><small>사업자등록증 확인</small></span></label>
+                <label><input type="radio" name="twinWho" value="license"><span><b>면허·등록 전문가</b><small>법정 면허·등록증 확인</small></span></label>
+              </div>
+              <p class="mk-hint">도배·장판·철거(소규모)·디자인·번역은 사업자 없이 신청합니다. 세무·법무·노무·전문건설업처럼 법이 자격을 정한 일은 면허·등록증을 확인합니다.</p>
+            </div>
             <div class="field">
               <label for="twinCat">분야</label>
               <select id="twinCat">
@@ -863,8 +976,12 @@
                 <option>세무 · 지방세</option>
                 <option>K-뷰티 · 무역</option>
                 <option>법무 · 특허</option>
+                <option>노무 · 인사</option>
                 <option>IT · 아키텍처</option>
                 <option>마케팅 · SNS</option>
+                <option>크리에이티브 · 번역</option>
+                <option>생활 · 시공(도배·장판)</option>
+                <option>철거 · 폐기 · 설비</option>
               </select>
             </div>
             <div class="field">
@@ -883,7 +1000,7 @@
                 <label><input type="radio" name="twinBill" value="time" checked><span><b>시간 단위</b><small>상담 10분마다 요금</small></span></label>
                 <label><input type="radio" name="twinBill" value="case"><span><b>건당</b><small>1건 진단·검토 요금</small></span></label>
               </div>
-              <p class="mk-hint">입점 시 자격증·면허·사업자·경력을 확인한 뒤 검증 배지가 붙습니다. 통과 전에는 마켓에 게시되지 않습니다.</p>
+              <p class="mk-hint">활동 유형에 맞는 서류(본인인증·사업자등록증·면허·등록증)를 확인한 뒤 배지가 붙습니다. 통과 전에는 마켓에 게시되지 않습니다.</p>
             </div>
             <div class="mk-actions field--full">
               <button class="btn btn-primary" type="submit">내 AI 분신 카드 미리보기</button>
@@ -895,6 +1012,60 @@
             <p class="mp-k">Preview · 내 분신 카드</p>
             <p class="mk-empty"><b>아직 카드가 없습니다.</b><br>분야·노하우·과금 방식을 채우고 <b>미리보기</b>를 누르면, 이 자리에 24시간 조율하는 분신 카드가 그려집니다. 입력한 내용은 서버로 보내지 않습니다.</p>
           </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="who">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">입점 자격 · 개인도, 사업자도</p>
+          <h2>사업자등록증이 없어도,<br>올릴 수 있습니다</h2>
+          <p class="section-lead">법이 자격을 정한 일이 아니면 사업자 없이 시작합니다. 도배·장판·철거(소규모)·청소·수리·디자인·번역은 본인인증과 작업물·경력으로 등록하고, 세무·법무·노무처럼 면허가 필요한 일은 면허·등록증을 확인한 뒤 게시합니다.</p>
+        </div>
+        <div class="who-grid">
+          <div class="who-card is-main">
+            <span class="who-tag is-personal">개인 전문가</span>
+            <h3>개인 프리랜서 (무사업자)</h3>
+            <p class="who-d">사업자등록증 없이 신청합니다. 본인인증과 작업물·경력만 있으면 카드가 만들어지고, 세금계산서가 필요할 때만 사업자등록번호를 나중에 더합니다.</p>
+            <ul class="who-check">
+              <li>휴대폰 본인인증 · 정산 계좌 예금주 일치</li>
+              <li>작업물·현장 사진·포트폴리오, 경력 연수</li>
+              <li>카드·명함에 표시할 성명·연락처</li>
+            </ul>
+            <p class="who-foot">도배·장판·타일, 소규모 철거·폐기, 설비·수리·청소, 디자인·영상·번역, 마케팅, IT·경영 자문</p>
+          </div>
+          <div class="who-card">
+            <span class="who-tag is-biz">사업자 인증</span>
+            <h3>사업자 전문가</h3>
+            <p class="who-d">사업자등록증을 확인합니다. 국세청 진위확인으로 사업자 상태와 대표자·업태·종목이 카드와 같은지 봅니다.</p>
+            <ul class="who-check">
+              <li>사업자등록증 · 국세청 진위확인</li>
+              <li>대표자 성명 · 사업장 주소</li>
+              <li>세금계산서 발행 정보(사업자등록번호·수취 메일)</li>
+            </ul>
+            <p class="who-foot">전문건설업(1,500만 원 이상 도급), 폐기물 처리, 시공·납품처럼 사업자·등록이 필요한 현장</p>
+          </div>
+          <div class="who-card">
+            <span class="who-tag is-license">면허 인증</span>
+            <h3>면허·등록 전문가</h3>
+            <p class="who-d">법이 자격을 정한 업종만 면허·등록증을 확인합니다. 자격증 원본과 등록번호를 대조하고, 확인한 범위만 배지에 적습니다.</p>
+            <ul class="who-check">
+              <li>세무사 · 변리사 · 법무사 · 공인노무사</li>
+              <li>의사·약사·감정평가사 등 법정 자격</li>
+              <li>전문건설업 · 폐기물 처리업 등록증</li>
+            </ul>
+            <p class="who-foot">자격 없이 표시하면 안 되는 업무는 배지 없이 게시하지 않습니다. 자격 범위를 넘는 판단·대리는 받지 않습니다.</p>
+          </div>
+        </div>
+        <div class="who-legal">
+          <p><b>전자상거래법 기준.</b> 사이버몰에서 판매하는 사람은 상호·성명, 주소, 연락처, 이메일, 사업자등록번호(사업자인 경우) 같은 신원 정보를 표시해야 합니다. 입점 신청서에서 이 정보를 함께 받고, 카드·명함에 표시할 값을 확인합니다.</p>
+          <p><b>사업자 없이 되는 일.</b> 도배·장판·철거(소규모)·청소·수리·디자인·번역처럼 법정 자격이 없는 일은 사업자등록 없이 활동할 수 있습니다. 사업자등록·통신판매업 신고 의무는 업종과 거래 규모에 따라 다르므로, 필요해지는 시점에 함께 확인합니다.</p>
+          <p><b>등록이 필요한 일.</b> 전문건설업(1,500만 원 이상 도급), 폐기물 처리업, 세무·법무·노무 같은 법정 자격 업종은 등록증·면허를 확인한 뒤 게시합니다. 해당되는지 애매하면 신청서에 적어 주시면 확인해서 안내합니다.</p>
+        </div>
+        <div class="who-cta">
+          <a class="btn btn-primary btn-sm" href="#preview" data-nav="preview">내 분신 카드 미리보기</a>
+          <a class="btn btn-outline btn-sm" href="mailto:bitcard1@gmail.com?subject=%5BAIDODO%20PRO%5D%20%EC%9E%85%EC%A0%90%20%EC%9E%90%EA%B2%A9%20%EB%AC%B8%EC%9D%98">입점 자격 문의</a>
         </div>
       </div>
     </section>
@@ -962,9 +1133,10 @@
     <section class="section section--navy" id="join">
       <div class="container">
         <div class="section-head">
-          <p class="eyebrow">입점 4단계 · 자격 검증 포함</p>
+          <p class="eyebrow">입점 4단계 · 활동 유형별 검증</p>
           <h2>검증을 통과해야,<br>마켓에 올라갑니다</h2>
-          <p class="section-lead">아무나 AI 분신을 만들 수는 없습니다. 자격증·면허·사업자·경력을 확인한 뒤 검증 배지가 붙고, 그때부터 사람 고객과 AI 비서 모두 분신과 조율을 시작합니다.</p>
+          <p class="section-lead">아무나 AI 분신을 만들 수는 없습니다. 다만 사업자등록증이 필요한 것은 아닙니다 — 개인은 본인인증·작업물·경력, 사업자는 사업자등록증, 법정 자격 업종은 면허·등록증을 확인해 배지가 붙고, 그때부터 사람 고객과 AI 비서 모두 분신과 조율을 시작합니다.</p>
+          <p class="section-lead" style="margin-top:10px;"><a href="#who" data-nav="who" style="color:#E3C89E;font-weight:650;">입점 자격 자세히 →</a></p>
         </div>
         <ol class="mkt-steps">
           <li class="mkt-step">
@@ -974,8 +1146,8 @@
           </li>
           <li class="mkt-step">
             <span class="ms-n">02</span>
-            <h3>자격증 · 면허 · 경력 검증</h3>
-            <p>세무사·변리사·의사 면허 같은 <b>전문 자격증</b>, 사업자등록, 경력·저서·특허를 확인합니다. 통과하면 <b>검증 배지</b>가 붙습니다.</p>
+            <h3>활동 유형에 맞는 검증</h3>
+            <p>개인은 본인인증·작업물·경력, 사업자는 사업자등록증, 법정 자격 업종은 면허·등록증을 확인합니다. 통과하면 그 범위가 배지에 붙습니다.</p>
           </li>
           <li class="mkt-step">
             <span class="ms-n">03</span>
@@ -992,19 +1164,24 @@
 
         <div class="verify-steps" style="margin-top:16px;">
           <div class="verify-step" style="background:rgba(255,255,255,.045);border-color:rgba(255,255,255,.14);">
-            <p class="vs-k" style="color:#D8B689;">자격 · 면허</p>
-            <h4 style="color:#fff;">전문 자격증 원본 확인</h4>
-            <p style="color:#A9B6C9;">세무사·변리사·의사 면허 등 해당 분야 자격증을 확인합니다.</p>
+            <p class="vs-k" style="color:#9BE0B8;">개인 전문가</p>
+            <h4 style="color:#fff;">개인 프리랜서(무사업자)</h4>
+            <p style="color:#A9B6C9;">휴대폰 본인인증과 작업물·현장 사진·경력만 확인합니다. 사업자등록증 없이 게시됩니다.</p>
           </div>
           <div class="verify-step" style="background:rgba(255,255,255,.045);border-color:rgba(255,255,255,.14);">
-            <p class="vs-k" style="color:#D8B689;">사업자 · 경력</p>
-            <h4 style="color:#fff;">사업자등록·경력·저서·특허</h4>
-            <p style="color:#A9B6C9;">사업자 상태와 실제 수행 경력, 저서·특허 같은 공개 근거를 확인합니다.</p>
+            <p class="vs-k" style="color:#A9C6F2;">사업자 인증</p>
+            <h4 style="color:#fff;">사업자등록증 · 진위확인</h4>
+            <p style="color:#A9B6C9;">국세청 진위확인으로 사업자 상태와 대표자·업태·종목이 카드와 같은지 봅니다.</p>
+          </div>
+          <div class="verify-step" style="background:rgba(255,255,255,.045);border-color:rgba(255,255,255,.14);">
+            <p class="vs-k" style="color:#D8B689;">면허 인증</p>
+            <h4 style="color:#fff;">법정 면허 · 등록증</h4>
+            <p style="color:#A9B6C9;">세무사·변리사·법무사·공인노무사, 전문건설업·폐기물 처리업 등록증을 확인합니다.</p>
           </div>
           <div class="verify-step" style="background:rgba(255,255,255,.045);border-color:rgba(255,255,255,.14);">
             <p class="vs-k" style="color:#D8B689;">배지 · 비공개</p>
-            <h4 style="color:#fff;">통과 전에는 마켓에 비공개</h4>
-            <p style="color:#A9B6C9;">검증을 통과해야 카드가 게시되고, 배지에 확인 범위를 적습니다.</p>
+            <h4 style="color:#fff;">확인한 범위만 배지에</h4>
+            <p style="color:#A9B6C9;">확인을 통과해야 카드가 게시되고, 배지에는 확인한 범위만 적습니다.</p>
           </div>
         </div>
       </div>
@@ -1285,10 +1462,29 @@
               </div>
             </fieldset>
 
+            <fieldset style="border:0;padding:0;margin:18px 0 0;">
+              <legend style="font-size:12px;font-weight:660;letter-spacing:.02em;color:var(--slate);padding:0;">활동 유형 <span class="opt">(선택 · 전문가로 입점하는 경우)</span></legend>
+              <div class="choice" id="whoChoice">
+                <label>
+                  <input type="radio" name="actType" value="person">
+                  <span><span class="cl-t">개인 프리랜서(무사업자)</span><span class="cl-d">본인인증 + 작업물·경력으로 등록 · 개인 전문가 배지</span></span>
+                </label>
+                <label>
+                  <input type="radio" name="actType" value="biz">
+                  <span><span class="cl-t">사업자 전문가</span><span class="cl-d">사업자등록증 확인 · 사업자 인증 배지</span></span>
+                </label>
+                <label>
+                  <input type="radio" name="actType" value="license">
+                  <span><span class="cl-t">면허·등록 전문가</span><span class="cl-d">법정 면허·등록증 확인 · 면허 인증 배지</span></span>
+                </label>
+              </div>
+              <p style="margin:7px 0 0;font-size:11.5px;line-height:1.6;color:#5B6675;word-break:keep-all;">패키지만 신청하시면 비워 두셔도 됩니다. 도배·장판·철거(소규모)·디자인·번역은 사업자 없이 신청하고, 세무·법무·노무·전문건설업(1,500만 원 이상 도급)은 면허·등록증을 확인합니다.</p>
+            </fieldset>
+
             <div class="form-row">
               <div class="field">
-                <label for="f_company">회사명 <span class="req">*</span></label>
-                <input id="f_company" name="company" type="text" maxlength="200" autocomplete="organization" placeholder="(주)회사명">
+                <label for="f_company">회사명 / 활동명 <span class="req">*</span></label>
+                <input id="f_company" name="company" type="text" maxlength="200" autocomplete="organization" placeholder="(주)회사명 또는 활동명">
               </div>
               <div class="field">
                 <label for="f_name">담당자 <span class="req">*</span></label>
@@ -1311,13 +1507,19 @@
               <div class="field">
                 <label for="f_biz">사업자등록번호 <span class="opt">(선택)</span></label>
                 <input id="f_biz" name="biz" type="text" maxlength="40" placeholder="000-00-00000" inputmode="numeric">
-                <span class="hint">세금계산서 발행용입니다. 회신 때 확인합니다.</span>
+                <span class="hint" id="f_biz_hint">세금계산서 발행용입니다. 회신 때 확인합니다.</span>
               </div>
               <div class="field">
                 <label for="f_tax">세금계산서 수취 이메일 <span class="opt">(선택)</span></label>
                 <input id="f_tax" name="tax_email" type="email" maxlength="320" placeholder="tax@company.co.kr" inputmode="email">
                 <span class="hint">담당자 이메일과 같으면 비워 두세요.</span>
               </div>
+            </div>
+
+            <div class="field field--full" style="margin-top:14px;">
+              <label for="f_license">면허·등록증 <span class="opt">(선택)</span></label>
+              <input id="f_license" name="license" type="text" maxlength="160" placeholder="예: 세무사 등록번호 / 전문건설업(도장·습식·방수) 등록번호 / 없음">
+              <span class="hint">면허·등록이 필요한 업종만 확인합니다. 개인 프리랜서는 비워 두셔도 됩니다.</span>
             </div>
 
             <div class="field field--full" style="margin-top:14px;">
@@ -1489,6 +1691,7 @@
         <div class="foot-col">
           <b>바로가기</b>
           <a href="#market" data-nav="market">AI 분신 마켓</a>
+          <a href="#who" data-nav="who">입점 자격 (개인·사업자·면허)</a>
           <a href="#money" data-nav="money">어떻게 돈이 되나?</a>
           <a href="#packages" data-nav="packages">리노 패키지 신청</a>
           <a href="#terms" data-nav="packages">조건·환불</a>
@@ -1546,7 +1749,7 @@
   var VIEW_OF = {
     market: 'market', money: 'money', packages: 'packages',
     /* 뷰 안의 섹션 해시 → 뷰 */
-    experts: 'market', preview: 'market', join: 'money',
+    experts: 'market', preview: 'market', who: 'market', join: 'money',
     products: 'packages', process: 'packages', run: 'packages',
     apply: 'packages', terms: 'packages', faq: 'packages'
   };
@@ -1863,6 +2066,36 @@
       ],
       sum: [['상담 시간', '7분'], ['상담 과금', '포함 (건당 상품)'], ['전문가 확정 뒤', '홍보물 1건 2만 원~']]
     },
+    labor: {
+      who: '노무·인사 전문가',
+      msgs: [
+        ['bot', '고객 AI 비서', '직원 3명 근로계약서와 급여대장을 점검받고 싶습니다. 주휴수당이 빠진 것 같습니다.'],
+        ['me', '노무 분신', '급여대장과 계약서를 주시면 빠진 항목과 위험한 조항을 목록으로 드립니다. 상담은 10분 4,000원, 점검 목록은 4만 원입니다.'],
+        ['bot', '고객 AI 비서', '다음 주 월요일까지 받을 수 있나요?'],
+        ['me', '노무 분신', '가능합니다. 고칠 조항 3개로 정리해 전문가 확정을 요청했습니다. 최종 판단은 공인노무사가 확인합니다.']
+      ],
+      sum: [['상담 시간', '7분'], ['상담 과금', '2,800원 (10분 4,000원 기준)'], ['전문가 확정 뒤', '점검 목록 4만 원']]
+    },
+    creative: {
+      who: '크리에이티브 프리랜서',
+      msgs: [
+        ['bot', '고객 AI 비서', '카페 로고와 인스타 프로필용 이미지가 필요합니다. 예산은 15만 원 정도입니다.'],
+        ['me', '디자인 분신', '로고 시안 3종과 사용 가이드 1장으로 12만 원, 수정 2회 포함입니다. 영상·번역은 별도 상품입니다.'],
+        ['bot', '고객 AI 비서', '폰트는 상업용으로 써도 되나요?'],
+        ['me', '디자인 분신', '상업용 라이선스 범위를 정리해 견적에 붙였습니다. 전문가 확정을 요청했습니다.']
+      ],
+      sum: [['상담 시간', '6분'], ['상담 과금', '포함 (건당 상품)'], ['전문가 확정 뒤', '로고 시안 3종 12만 원']]
+    },
+    field: {
+      who: '도배·장판·타일 기술자',
+      msgs: [
+        ['bot', '고객 AI 비서', '24평 아파트 거실과 방 2개 도배·장판 견적이 필요합니다. 다음 주 화요일 시공 가능한가요?'],
+        ['me', '시공 분신', '현장 사진 4장과 평수만 주시면 견적 범위를 잡겠습니다. 현장 방문 견적은 3만 원이고 상담은 포함입니다.'],
+        ['bot', '고객 AI 비서', '사진 올렸습니다. 오전에만 작업할 수 있는데요.'],
+        ['me', '시공 분신', '오전 8시 시작으로 일정 2안을 잡았습니다. 자재 등급과 철거 포함 여부만 확정해 주시면 전문가 확정으로 넘깁니다.']
+      ],
+      sum: [['상담 시간', '5분'], ['상담 과금', '포함 (방문 견적 3만 원)'], ['전문가 확정 뒤', '방문 견적 3만 원 · 일정 2안']]
+    },
     global: {
       who: '한국 문화·로컬 가이드',
       msgs: [
@@ -1996,9 +2229,17 @@
     return { cls: 'is-case', tag: T('건당'), note: T('1건 납품 단위로 결제'), small: T('1건 기준 · 상담 포함'), unset: T('건당 요금 미정'), mail: T('건당') };
   }
 
+  /* 활동 유형 — 개인 전문가 / 사업자 인증 / 면허 인증 */
+  function whoMeta(who) {
+    if (who === 'biz') return { cls: 'is-biz', tag: T('사업자 인증'), small: T('사업자등록증 · 진위확인'), mail: T('사업자 전문가') };
+    if (who === 'license') return { cls: 'is-license', tag: T('면허 인증'), small: T('법정 면허·등록증 확인'), mail: T('면허·등록 전문가') };
+    return { cls: 'is-personal', tag: T('개인 전문가'), small: T('본인인증 · 작업물·경력 확인'), mail: T('개인 프리랜서(무사업자)') };
+  }
+
   function renderTwin(state) {
-    var cat = state.cat, know = state.know, price = state.price, type = state.type;
+    var cat = state.cat, know = state.know, price = state.price, type = state.type, who = state.who || 'person';
     var m = billMeta(type);
+    var wm = whoMeta(who);
     var priceText = price || m.unset;
     var nameText = cat + ' (' + T('AI 분신 카드') + ')';
     var initial = cat.charAt(0);
@@ -2011,12 +2252,12 @@
       '<p class="mp-know">' + esc(know) + '</p>' +
       '<p class="mp-price">' + esc(priceText) + '<small>' + esc(m.small) + '</small></p>' +
       '<div class="mp-bill"><span class="mc-bill-tag ' + m.cls + '">' + m.tag + '</span><span>' + m.note + '</span></div>' +
-      '<div class="mp-badges"><span>' + T('자격·면허 검증 후 게시') + '</span><span>' + T('사람·AI 비서 사전 조율') + '</span><span>' + T('TRACE 검증(예정)') + '</span></div>' +
+      '<div class="mp-badges"><span class="' + wm.cls + '">' + wm.tag + '</span><span>' + wm.small + '</span><span>' + T('사람·AI 비서 사전 조율') + '</span><span>' + T('TRACE 검증(예정)') + '</span></div>' +
       '<div class="mp-foot"><a class="btn btn-light btn-sm" href="https://panc.krsys.net/" target="_blank" rel="noopener">' + T('PANC 명함 만들기') + '</a>' +
       '<a class="btn btn-ghost-light btn-sm" id="twinInquiry" href="#">' + T('이 내용으로 입점 문의') + '</a></div>' +
       '<p class="mp-note">' + T('화면 예시입니다. 입력은 저장·전송되지 않고 이 브라우저 안에서만 그려집니다.') + '</p>';
 
-    var body = T('PANC AI 분신 마켓 입점 문의') + '\n\n' + T('분야') + ': ' + cat + '\n' + T('노하우') + ': ' + know +
+    var body = T('PANC AI 분신 마켓 입점 문의') + '\n\n' + T('활동 유형') + ': ' + wm.mail + '\n' + T('분야') + ': ' + cat + '\n' + T('노하우') + ': ' + know +
       '\n' + T('과금 방식') + ': ' + m.mail +
       '\n' + T('요금') + ': ' + (price || T('미정')) + '\n\n(pro.aidodo.kr ' + T('미리보기 카드에서 보냄') + ')';
     var inq = document.getElementById('twinInquiry');
@@ -2029,6 +2270,8 @@
     var know = document.getElementById('twinKnow').value.trim();
     var price = document.getElementById('twinPrice').value.trim();
     var type = billType();
+    var whoPicked = form.querySelector('input[name="twinWho"]:checked');
+    var who = whoPicked ? whoPicked.value : 'person';
 
     if (!know) {
       preview.innerHTML = '<p class="mp-k">' + T('Preview · 내 분신 카드') + '</p><p class="mk-empty"><b>' + T('노하우 한 줄만 있으면 됩니다.') + '</b><br>' + T('무엇을, 어디까지 해 주는지 한 문장으로 적어 보세요.') + '</p>';
@@ -2036,7 +2279,7 @@
       return;
     }
 
-    twinState = { cat: cat, know: know, price: price, type: type };
+    twinState = { cat: cat, know: know, price: price, type: type, who: who };
     renderTwin(twinState);
   });
 
@@ -2084,6 +2327,13 @@
     p150: { label: "150만 원 · 경영진 60분 라이브 특강",          short: "경영진 60분 라이브 특강 (150만 원)" }
   };
 
+  /* 활동 유형 — 개인(무사업자) · 사업자 · 면허·등록 */
+  var ACTS = {
+    person:  { label: "개인 프리랜서(무사업자)", badge: "개인 전문가", docs: "본인인증 · 작업물·경력" },
+    biz:     { label: "사업자 전문가",           badge: "사업자 인증", docs: "사업자등록증 · 진위확인" },
+    license: { label: "면허·등록 전문가",         badge: "면허 인증",   docs: "법정 면허·등록증" }
+  };
+
   var form = document.getElementById("proForm");
   if (!form) return;
 
@@ -2096,6 +2346,8 @@
   var copyBtn = document.getElementById("copyBtn");
   var mailBtn = document.getElementById("mailBtn");
   var choiceWrap = document.getElementById("productChoice");
+  var whoWrap = document.getElementById("whoChoice");
+  var bizHint = document.getElementById("f_biz_hint");
   var lastSummary = "";
 
   function paint() {
@@ -2104,6 +2356,30 @@
       var input = labels[i].querySelector("input");
       labels[i].classList.toggle("is-picked", !!(input && input.checked));
     }
+  }
+
+  function actType() {
+    var picked = form.querySelector('input[name="actType"]:checked');
+    return picked ? picked.value : "";
+  }
+
+  function paintWho() {
+    if (!whoWrap) return;
+    var t = actType();
+    var labels = whoWrap.querySelectorAll("label");
+    for (var i = 0; i < labels.length; i++) {
+      var input = labels[i].querySelector("input");
+      labels[i].classList.toggle("is-picked", !!(input && input.checked));
+    }
+    if (bizHint) {
+      bizHint.textContent = (t === "person")
+        ? T("개인 프리랜서는 비워 두셔도 됩니다. 세금계산서가 필요할 때만 적어 주세요.")
+        : T("세금계산서 발행용입니다. 회신 때 확인합니다.");
+    }
+  }
+  if (whoWrap) {
+    whoWrap.addEventListener("change", paintWho);
+    paintWho();
   }
 
   choiceWrap.addEventListener("change", function () {
@@ -2152,11 +2428,13 @@
     var picked = form.querySelector('input[name="product"]:checked');
     return {
       product: picked ? picked.value : "",
+      actType: actType(),
       company: val("f_company"),
       name: val("f_name"),
       email: val("f_email"),
       phone: val("f_phone"),
       biz: val("f_biz"),
+      license: val("f_license"),
       taxEmail: val("f_tax"),
       task: val("f_task"),
       when: val("f_when"),
@@ -2179,7 +2457,7 @@
   function validate(d) {
     var bad = [];
     if (!d.product) bad.push(["product", T("신청할 상품을 하나 골라 주세요.")]);
-    if (!d.company) bad.push(["f_company", T("회사명을 적어 주세요.")]);
+    if (!d.company) bad.push(["f_company", T("회사명 또는 활동명을 적어 주세요.")]);
     if (!d.name) bad.push(["f_name", T("담당자 이름을 적어 주세요.")]);
     if (!d.email || !EMAIL_RE.test(d.email)) bad.push(["f_email", T("이메일 주소를 확인해 주세요.")]);
     if (!d.phone || String(d.phone).replace(/[^0-9]/g, "").length < 8) bad.push(["f_phone", T("연락처를 확인해 주세요 (숫자 8자리 이상).")]);
@@ -2196,10 +2474,13 @@
 
   function apiMessage(d) {
     var p = PRODUCTS[d.product];
+    var a = ACTS[d.actType];
     return [
       "■ 신청 상품: " + (p ? p.label : "-"),
+      "■ 활동 유형: " + (a ? (T(a.label) + " (" + T(a.badge) + " 배지 · 확인: " + T(a.docs) + ")") : T("패키지 신청만")),
       "■ 연락처: " + d.phone,
       "■ 사업자등록번호: " + (d.biz || "미입력"),
+      "■ 면허·등록증: " + (d.license || "미입력"),
       "■ 세금계산서 수취 이메일: " + (d.taxEmail || "담당자 이메일과 동일"),
       "■ 희망 일정: " + (d.when || "미정 — 회신으로 조정"),
       "",
@@ -2210,15 +2491,18 @@
 
   function readableSummary(d) {
     var p = PRODUCTS[d.product];
+    var a = ACTS[d.actType];
     return [
       T("[AIDODO 2단계 패키지 신청]"),
       T("신청 시각") + " : " + d.at,
       T("상품") + "      : " + (p ? p.label : "-"),
+      T("활동 유형") + " : " + (a ? (T(a.label) + " · " + T(a.badge) + " " + T("배지")) : T("패키지 신청만")),
       T("회사명") + "    : " + d.company,
       T("담당자") + "    : " + d.name,
       T("이메일") + "    : " + d.email,
       T("연락처") + "    : " + d.phone,
       T("사업자번호") + ": " + (d.biz || "—"),
+      T("면허·등록증") + " : " + (d.license || "—"),
       T("세금계산서") + ": " + (d.taxEmail || T("담당자 이메일과 동일")),
       T("희망 일정") + " : " + (d.when || T("미정")),
       "",
@@ -2364,6 +2648,7 @@
   });
 
   document.addEventListener("aidodo:lang", function () {
+    paintWho();
     if (!lastPaint || resultEl.hidden) return;
     if (lastPaint.kind === "ok") showSuccess(lastPaint.d, lastPaint.id, lastPaint.mailOk);
     else showFallback(lastPaint.d, lastPaint.why);

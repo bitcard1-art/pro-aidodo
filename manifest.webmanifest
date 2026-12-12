@@ -1,7 +1,7 @@
 {
   "name": "AIDODO PRO — AI 분신 마켓",
   "short_name": "AIDODO PRO",
-  "description": "고객 AI 비서와 내 PANC 분신이 24시간 조율하고, 상담 10분 단위 또는 건당으로 수익이 쌓이는 마켓. 노하우만 올리고 최종 확정만 하세요.",
+  "description": "고객 AI 비서와 내 PANC 분신이 24시간 조율하고, 상담 10초·10분 단위 또는 건당으로 수익이 쌓이는 마켓. 사업자 없이도 입점 — 개인은 본인인증·작업물, 법정 자격 업종은 면허·등록증 확인 후 게시합니다.",
   "lang": "ko",
   "dir": "ltr",
   "start_url": "/?src=pwa",
@@ -21,6 +21,7 @@
   "shortcuts": [
     { "name": "AI 분신 마켓", "short_name": "마켓", "url": "/#market", "description": "지금 팔리고 있는 AI 분신 보기" },
     { "name": "내 분신 미리보기", "short_name": "미리보기", "url": "/#preview", "description": "세 칸으로 내 AI 분신 카드 만들기" },
+    { "name": "입점 자격", "short_name": "입점 자격", "url": "/#who", "description": "개인(무사업자)·사업자·면허 검증 기준" },
     { "name": "리노 패키지 신청", "short_name": "패키지", "url": "/#packages", "description": "40·80·150만 원 심화 진단 신청" }
   ]
 }
