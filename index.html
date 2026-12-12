@@ -1472,7 +1472,12 @@
       var t = document.getElementById(target);
       if (t) { setTimeout(function () { t.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 30); return; }
     }
+    /* 뷰를 바꾸면 항상 맨 위부터 — CSS smooth를 잠깐 꺼서 즉시 이동 */
+    var root = document.documentElement;
+    var prev = root.style.scrollBehavior;
+    root.style.scrollBehavior = 'auto';
     window.scrollTo(0, 0);
+    root.style.scrollBehavior = prev;
   }
 
   function route() {
