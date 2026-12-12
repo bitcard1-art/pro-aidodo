@@ -3,9 +3,10 @@
 > AIDODO PRO는 작가 리노(Lino, 이영도 / 케이알시스 창업자·의장)가 운영하는 「PANC AI 분신 마켓」입니다. 전문가는 노하우만 올리고, 사람 고객이 직접 묻든 고객의 AI 비서가 대신 오든 전문가의 PANC 분신이 24시간 먼저 상담·사전 조율(범위·일정·견적)을 끝냅니다. 전문가는 최종 확정만 하고, 상담한 시간만큼(10초·10분 단위) 또는 건당으로 수익이 쌓입니다. 입점은 활동 유형에 맞는 검증을 통과해야 게시됩니다 — 개인 프리랜서(무사업자)는 본인인증·작업물·경력, 사업자는 사업자등록증, 법정 자격 업종은 면허·등록증. 폰에서 홈 화면 앱(PWA)으로 설치할 수 있습니다.
 
 - 사이트: https://pro.aidodo.kr/
-- 상단 헤더: ☰(사이드 메뉴) · 브랜드(AIDODO PRO) · 언어(KO·EN·VI·JA·ZH)만 남기고, 메뉴 항목은 ☰ 슬라이드 드로어로 옮겼습니다: **AI 분신 마켓**(첫 화면) · **내 분신 올리기**(`#preview` 미리보기) · **입점 자격**(`#who`, 개인·사업자·면허) · **어떻게 돈이 되나?** · **리노 패키지 신청** · **앱 설치(홈 화면에 추가)**.
+- 상단 헤더: ☰(사이드 메뉴) · 브랜드(AIDODO PRO) · 언어(KO·EN·VI·JA·ZH) · **내 계정**(AIDODO 통합 회원, https://cloud.aidodo.kr/account/)만 남기고, 메뉴 항목은 ☰ 슬라이드 드로어로 옮겼습니다: **AI 분신 마켓**(첫 화면) · **내 분신 올리기**(`#preview` 미리보기) · **입점 자격**(`#who`, 개인·사업자·면허) · **어떻게 돈이 되나?** · **리노 패키지 신청** · **내 계정** · **앱 설치(홈 화면에 추가)**.
 - 언어: 한국어(KO) · English(EN) · Tiếng Việt(VI) · 日本語(JA) · 中文(ZH) 5개국어. `https://pro.aidodo.kr/?lang=en|vi|ja|zh` 로 바로 열 수 있고, 헤더의 KO·EN·VI·JA·ZH 토글로 페이지 안에서 즉시 전환됩니다(번역본은 별도 URL이 아니라 같은 페이지의 언어 버전).
 - 운영: AIDODO / 주식회사 케이알시스 (https://www.krsys.net) · 이영도(Lino)
+- 통합 회원: AIDODO 8대 플랫폼(aidodo.kr · cloud · bpo · b2b · pay · kamf · pro · showcase) 공통 계정 — 가입·로그인, 내 접수 내역, 프로필 수정, 포인트 지갑·정산 현황은 https://cloud.aidodo.kr/account/ 에서 본인 이메일로만 조회됩니다. 이 사이트의 상단 내 계정 버튼·드로어·푸터가 같은 주소로 연결됩니다.
 - 문의: bitcard1@gmail.com
 - AIDODO 생태계(같은 사람·같은 엔진): https://aidodo.kr/ · https://showcase.aidodo.kr/ · https://b2b.aidodo.kr/ · https://cloud.aidodo.kr/ · https://bpo.aidodo.kr/ · https://pay.aidodo.kr/ · https://kamf.aidodo.kr/
 - 짝 사이트: https://showcase.aidodo.kr/ — AIDODO Showcase, 메모 한 줄을 정리해 판단 사례·시장조사·채용 매칭으로 잇는 쇼케이스(5개국어·PWA). pro는 전문가의 시간을 팔고, showcase는 지난 경험을 기록으로 쌓습니다.

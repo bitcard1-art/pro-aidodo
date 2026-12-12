@@ -847,4 +847,7 @@ window.AIDODO_I18N.en = {
   "폰트는 상업용으로 써도 되나요?": "Can the fonts be used commercially?",
   "포함 (방문 견적 3만 원)": "included (on-site quote KRW 30,000)",
   "현장 사진 4장과 평수만 주시면 견적 범위를 잡겠습니다. 현장 방문 견적은 3만 원이고 상담은 포함입니다.": "Send four site photos and the floor area and I'll set the quote range. The on-site visit quote is KRW 30,000 and consultation is included.",
+  "내 계정": "My account",
+  "통합 회원 · 접수 내역": "One account · my requests",
+  "AIDODO 통합 회원 · 내 계정": "AIDODO one account · my account",
 };

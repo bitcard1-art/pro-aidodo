@@ -847,4 +847,7 @@ window.AIDODO_I18N.vi = {
   "폰트는 상업용으로 써도 되나요?": "Phông chữ có được dùng thương mại không?",
   "포함 (방문 견적 3만 원)": "gồm (báo giá tại nhà 30.000 KRW)",
   "현장 사진 4장과 평수만 주시면 견적 범위를 잡겠습니다. 현장 방문 견적은 3만 원이고 상담은 포함입니다.": "Chỉ cần 4 ảnh hiện trường và diện tích, tôi sẽ xác định phạm vi báo giá. Báo giá tại nhà 30.000 KRW, đã gồm tư vấn.",
+  "내 계정": "Tài khoản của tôi",
+  "통합 회원 · 접수 내역": "Tài khoản hợp nhất · yêu cầu của tôi",
+  "AIDODO 통합 회원 · 내 계정": "AIDODO tài khoản hợp nhất · tài khoản của tôi",
 };
