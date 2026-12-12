@@ -686,4 +686,11 @@ window.AIDODO_I18N.vi = {
   "경영진 60분 라이브 특강 (150만 원)": "Buổi nói chuyện 60 phút cho lãnh đạo (1,5 triệu KRW)",
   "한국 문화·로컬 가이드": "Hướng dẫn văn hóa và địa phương Hàn Quốc",
   "AI 분신 카드": "thẻ bản sao AI",
+  "메뉴 열기": "Mở menu",
+  "앱 설치 (홈 화면에 추가)": "Cài ứng dụng (thêm vào màn hình chính)",
+  "내 분신 올리기": "Đăng bản sao của tôi",
+  "지금 팔리는 분신 보기": "Xem các bản sao đang bán",
+  "노하우 한 줄로 카드 미리보기": "Xem trước thẻ từ một dòng bí quyết",
+  "유입·정산 구조와 수익": "Lưu lượng, đối soát và thu nhập",
+  "40·80·150만 원": "400k · 800k · 1,5 triệu KRW",
 };

@@ -686,4 +686,11 @@ window.AIDODO_I18N.en = {
   "경영진 60분 라이브 특강 (150만 원)": "60-minute executive live lecture (KRW 1.5M)",
   "한국 문화·로컬 가이드": "Korean culture and local guide",
   "AI 분신 카드": "AI twin card",
+  "메뉴 열기": "Open menu",
+  "앱 설치 (홈 화면에 추가)": "Install app (add to Home Screen)",
+  "내 분신 올리기": "List my twin",
+  "지금 팔리는 분신 보기": "See the twins selling now",
+  "노하우 한 줄로 카드 미리보기": "Preview a card from one line of know-how",
+  "유입·정산 구조와 수익": "Traffic, settlement and earnings",
+  "40·80·150만 원": "KRW 400k · 800k · 1.5M",
 };

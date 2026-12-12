@@ -3,7 +3,7 @@
 > AIDODO PRO는 작가 리노(Lino, 이영도 / 케이알시스 창업자·의장)가 운영하는 「PANC AI 분신 마켓」입니다. 전문가는 노하우만 올리고, 사람 고객이 직접 묻든 고객의 AI 비서가 대신 오든 전문가의 PANC 분신이 24시간 먼저 상담·사전 조율(범위·일정·견적)을 끝냅니다. 전문가는 최종 확정만 하고, 상담한 시간만큼(10분 단위) 또는 건당으로 수익이 쌓입니다. 입점은 자격증·면허·사업자·경력 검증을 통과해야 게시됩니다. 폰에서 홈 화면 앱(PWA)으로 설치할 수 있습니다.
 
 - 사이트: https://pro.aidodo.kr/
-- 언어: 한국어(KO) · English(EN) · Tiếng Việt(VI) · 日本語(JA) · 中文(ZH) 5개국어. `https://pro.aidodo.kr/?lang=en|vi|ja|zh` 로 바로 열 수 있고, 헤더의 KO·EN·VI·JA·ZH 토글로 페이지 안에서 즉시 전환됩니다(번역본은 별도 URL이 아니라 같은 페이지의 언어 버전).
+- 상단 헤더: ☰(사이드 메뉴) · 브랜드(AIDODO PRO) · 언어(KO·EN·VI·JA·ZH)만 남기고, 메뉴 항목은 ☰ 슬라이드 드로어로 옮겼습니다: **AI 분신 마켓**(첫 화면) · **내 분신 올리기**(`#preview` 미리보기 섹션) · **어떻게 돈이 되나?** · **리노 패키지 신청** · **앱 설치(홈 화면에 추가)**.- 언어: 한국어(KO) · English(EN) · Tiếng Việt(VI) · 日本語(JA) · 中文(ZH) 5개국어. `https://pro.aidodo.kr/?lang=en|vi|ja|zh` 로 바로 열 수 있고, 헤더의 KO·EN·VI·JA·ZH 토글로 페이지 안에서 즉시 전환됩니다(번역본은 별도 URL이 아니라 같은 페이지의 언어 버전).
 - 운영: AIDODO / 주식회사 케이알시스 (https://www.krsys.net) · 이영도(Lino)
 - 문의: bitcard1@gmail.com
 - 모(母)사이트: https://aidodo.kr/ (무인 AX 경영진단) · 원본 페이지 https://aidodo.kr/pro/

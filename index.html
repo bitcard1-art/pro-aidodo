@@ -40,25 +40,12 @@
 <meta name="application-name" content="AIDODO PRO">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/site.css?v=20261212f">
+<link rel="stylesheet" href="assets/site.css?v=20261212g">
 <style>
   /* ---------- 보기 전환 (한 화면에 한 뷰) ---------- */
   html{scroll-behavior:auto;} /* 부드러운 스크롤은 필요한 곳에서만 JS로 */
   body{overflow-anchor:none;}
   .view[hidden]{display:none !important;}
-  .nav-links a[aria-current="page"]{background:var(--soft-2);color:var(--navy);font-weight:700;}
-  .nav-install{
-    display:inline-flex;align-items:center;gap:6px;flex:0 0 auto;white-space:nowrap;
-    appearance:none;cursor:pointer;font-family:inherit;font-size:12.5px;font-weight:750;line-height:1;
-    color:#0B1220;background:#F0D9BC;border:1px solid #E0C29A;border-radius:999px;padding:9px 13px;
-    box-shadow:var(--shadow-sm);transition:background .15s ease,transform .12s ease;
-  }
-  .nav-install:hover{background:#EACDA6;}
-  .nav-install:active{transform:translateY(1px);}
-  .nav-install svg{width:13px;height:13px;flex:0 0 auto;}
-  .nav-install[hidden]{display:none;}
-  @media (max-width:1000px){.nav-install{margin-left:auto;}}
-  @media (max-width:420px){.nav-install span{display:none;} .nav-install{padding:9px 10px;}}
 
   /* ---------- 다국어(i18n) 준비 전 깜빡임 방지 ---------- */
   html.i18n-hide body{visibility:hidden;}
@@ -571,21 +558,20 @@
   ]
 }
 </script>
-<script src="assets/i18n.js?v=20261212e"></script>
+<script src="assets/i18n.js?v=20261212g"></script>
 </head>
 <body>
 <header class="site-header">
   <div class="nav-inner">
+    <button class="side-toggle" id="sideToggle" type="button" aria-expanded="false" aria-controls="sideDrawer" aria-label="메뉴 열기">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></svg>
+    </button>
     <a class="brand" href="#market" data-nav="market" aria-label="AIDODO PRO · AI 분신 마켓">
       <span class="brand-dot" aria-hidden="true"></span>
       <span class="brand-name">AIDODO</span>
-      <span class="brand-sub">PRO · AI 분신 마켓</span>
+      <span class="brand-pro">PRO</span>
+      <span class="brand-sub">AI 분신 마켓</span>
     </a>
-    <nav class="nav-links" id="navLinks" aria-label="주요 메뉴">
-      <a href="#market" data-nav="market" aria-current="page">AI 분신 마켓</a>
-      <a href="#money" data-nav="money">어떻게 돈이 되나?</a>
-      <a href="#packages" data-nav="packages">리노 패키지 신청</a>
-    </nav>
     <div class="lang-switch" role="group" aria-label="언어 선택 · Language · Ngôn ngữ · 言語 · 语言">
       <button type="button" data-lang="ko" lang="ko" aria-pressed="true">KO</button>
       <button type="button" data-lang="en" lang="en" aria-pressed="false">EN</button>
@@ -604,13 +590,49 @@
         <option value="zh">中文</option>
       </select>
     </label>
-    <button class="nav-install" id="installBtn" type="button" aria-label="앱으로 설치">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v11"/><path d="M7.5 10.5 12 15l4.5-4.5"/><path d="M4.5 17.5v1.8a1.7 1.7 0 0 0 1.7 1.7h11.6a1.7 1.7 0 0 0 1.7-1.7v-1.8"/></svg>
-      <span>앱 설치</span>
-    </button>
-    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks">메뉴</button>
   </div>
 </header>
+
+<!-- ==================== 사이드 메뉴 (☰ 슬라이드 드로어) ==================== -->
+<div class="side-scrim" id="sideScrim" hidden></div>
+<aside class="side-drawer" id="sideDrawer" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="sideDrawerTitle" inert>
+  <div class="sd-head">
+    <p class="sd-brand">
+      <span class="brand-dot" aria-hidden="true"></span>
+      <span class="sd-brand-name">AIDODO</span>
+      <span class="brand-pro">PRO</span>
+    </p>
+    <button class="sd-close" id="sideClose" type="button" aria-label="닫기">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12"/><path d="M18 6 6 18"/></svg>
+    </button>
+  </div>
+  <p class="sd-title" id="sideDrawerTitle">메뉴</p>
+  <nav class="side-nav" aria-label="주요 메뉴">
+    <a class="side-link" href="#market" data-nav="market" aria-current="page">
+      <span class="sl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.6"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.6"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg></span>
+      <span class="sl-body"><span class="sl-t">AI 분신 마켓</span><span class="sl-d">지금 팔리는 분신 보기</span></span>
+    </a>
+    <a class="side-link" href="#preview" data-nav="preview">
+      <span class="sl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="15" rx="2.4"/><path d="M7.5 9.5h9"/><path d="M7.5 14.5h5"/><path d="M17 14.5h.01"/></svg></span>
+      <span class="sl-body"><span class="sl-t">내 분신 올리기</span><span class="sl-d">노하우 한 줄로 카드 미리보기</span></span>
+    </a>
+    <a class="side-link" href="#money" data-nav="money">
+      <span class="sl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V9"/><path d="M10 19V5"/><path d="M16 19v-7"/><path d="M21 19H3"/></svg></span>
+      <span class="sl-body"><span class="sl-t">어떻게 돈이 되나?</span><span class="sl-d">유입·정산 구조와 수익</span></span>
+    </a>
+    <a class="side-link" href="#packages" data-nav="packages">
+      <span class="sl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 7.5 12 3 3.5 7.5v9L12 21l8.5-4.5z"/><path d="M3.5 7.5 12 12l8.5-4.5"/><path d="M12 12v9"/></svg></span>
+      <span class="sl-body"><span class="sl-t">리노 패키지 신청</span><span class="sl-d">40·80·150만 원</span></span>
+    </a>
+  </nav>
+  <div class="sd-foot">
+    <button class="side-link side-install" id="installBtn" type="button" aria-label="앱 설치 (홈 화면에 추가)">
+      <span class="sl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v11"/><path d="M7.5 10.5 12 15l4.5-4.5"/><path d="M4.5 17.5v1.8a1.7 1.7 0 0 0 1.7 1.7h11.6a1.7 1.7 0 0 0 1.7-1.7v-1.8"/></svg></span>
+      <span class="sl-body"><span class="sl-t">앱 설치</span><span class="sl-d">홈 화면에 추가</span></span>
+    </button>
+    <p class="sd-note">주소창 없이 전체 화면으로 열리고, 홈 화면 아이콘으로 바로 시작합니다. 설치비는 없습니다.</p>
+  </div>
+</aside>
 
 <main id="top">
 
@@ -1531,17 +1553,24 @@
     money: '어떻게 돈이 되나? · AI 분신 마켓 | AIDODO PRO',
     packages: '리노 패키지 신청 · 40만·80만·150만 원 | AIDODO PRO'
   };
-  var links = [].slice.call(document.querySelectorAll('.nav-links a[data-nav]'));
+  var links = [].slice.call(document.querySelectorAll('.side-nav a[data-nav]'));
+
+  /* 사이드 메뉴 현재 위치 표시 — 뷰 항목이 있으면 그 항목, 없으면(#terms 등) 뷰 항목 */
+  function markActive(view, target) {
+    var hasTargetItem = !!target && links.some(function (a) { return a.getAttribute('data-nav') === target; });
+    links.forEach(function (a) {
+      var on = hasTargetItem ? a.getAttribute('data-nav') === target : a.getAttribute('data-nav') === view;
+      if (on) a.setAttribute('aria-current', 'page');
+      else a.removeAttribute('aria-current');
+    });
+  }
 
   function show(view, target) {
     ['market', 'money', 'packages'].forEach(function (v) {
       var el = document.getElementById('view-' + v);
       if (el) el.hidden = (v !== view);
     });
-    links.forEach(function (a) {
-      if (a.getAttribute('data-nav') === view) a.setAttribute('aria-current', 'page');
-      else a.removeAttribute('aria-current');
-    });
+    markActive(view, target);
     var ttl = window.AIDODO_TITLE ? window.AIDODO_TITLE(view) : null;
     document.title = ttl || TITLES[view] || TITLES.market;
     if (target) {
@@ -1579,7 +1608,7 @@
       e.preventDefault();
       var href = a.getAttribute('href') || '';
       go(href.replace('#', '') || 'market');
-      closeMenu();
+      closeSide(false);
     } else if (prod) {
       e.preventDefault();
       go('apply');
@@ -1589,34 +1618,98 @@
         var t = document.getElementById('apply');
         if (t) t.scrollIntoView({ behavior: 'smooth', block: 'start' });
       }, 60);
-      closeMenu();
+      closeSide(false);
     }
   });
 
   window.addEventListener('hashchange', route);
 
-  /* 메뉴 (모바일) */
-  var menuBtn = document.getElementById('menuBtn');
-  var navLinks = document.getElementById('navLinks');
-  function closeMenu() {
-    if (!navLinks || !menuBtn) return;
-    navLinks.classList.remove('open');
-    menuBtn.setAttribute('aria-expanded', 'false');
-    menuBtn.textContent = MENU('메뉴');
-  }
+  /* ============ 사이드 메뉴 (☰ 슬라이드 드로어) ============ */
+  var sideToggle = document.getElementById('sideToggle');
+  var sideDrawer = document.getElementById('sideDrawer');
+  var sideScrim = document.getElementById('sideScrim');
+  var sideCloseBtn = document.getElementById('sideClose');
+  var sideOpen = false;
+  var sideLastFocus = null;
   function MENU(key) { return window.AIDODO_T ? window.AIDODO_T(key) : key; }
-  if (menuBtn && navLinks) {
-    menuBtn.addEventListener('click', function () {
-      var open = navLinks.classList.toggle('open');
-      menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
-      menuBtn.textContent = MENU(open ? '닫기' : '메뉴');
-    });
-    document.addEventListener('aidodo:lang', function () {
-      var open = navLinks.classList.contains('open');
-      menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
-      menuBtn.textContent = MENU(open ? '닫기' : '메뉴');
+
+  function sheetIsOpen() {
+    var sh = document.getElementById('installSheet');
+    return !!(sh && !sh.hidden);
+  }
+  function lockScroll(on) {
+    if (on) document.body.style.overflow = 'hidden';
+    else if (!sheetIsOpen()) document.body.style.overflow = '';
+  }
+  function sideLabel() {
+    if (sideToggle) sideToggle.setAttribute('aria-label', MENU(sideOpen ? '닫기' : '메뉴 열기'));
+  }
+  /* 드로어가 열린 동안 뒤 화면은 키보드·포인터에서 제외 */
+  function backgroundInert(on) {
+    ['main#top', '.site-header', 'footer.site'].forEach(function (sel) {
+      var el = document.querySelector(sel);
+      if (!el) return;
+      try { if (on) el.setAttribute('inert', ''); else el.removeAttribute('inert'); } catch (e) {}
     });
   }
+  function closeSide(back) {
+    if (!sideOpen) return;
+    sideOpen = false;
+    sideDrawer.classList.remove('is-open');
+    sideDrawer.setAttribute('aria-hidden', 'true');
+    try { sideDrawer.setAttribute('inert', ''); } catch (e) {}
+    if (sideScrim) sideScrim.classList.remove('is-on');
+    if (sideToggle) sideToggle.setAttribute('aria-expanded', 'false');
+    sideLabel();
+    lockScroll(false);
+    backgroundInert(false);
+    if (back !== false && sideLastFocus && sideLastFocus.focus) {
+      try { sideLastFocus.focus({ preventScroll: true }); } catch (e) {}
+    }
+    setTimeout(function () { if (!sideOpen && sideScrim) sideScrim.hidden = true; }, 320);
+  }
+  function openSide() {
+    if (sideOpen || !sideDrawer) return;
+    sideOpen = true;
+    sideLastFocus = document.activeElement;
+    if (sideScrim) sideScrim.hidden = false;
+    sideDrawer.removeAttribute('inert');
+    sideDrawer.setAttribute('aria-hidden', 'false');
+    if (sideToggle) sideToggle.setAttribute('aria-expanded', 'true');
+    sideLabel();
+    lockScroll(true);
+    backgroundInert(true);
+    var raf = window.requestAnimationFrame || function (f) { return setTimeout(f, 16); };
+    raf(function () {
+      sideDrawer.classList.add('is-open');
+      if (sideScrim) sideScrim.classList.add('is-on');
+    });
+    var first = sideDrawer.querySelector('.side-link');
+    if (first) setTimeout(function () { try { first.focus({ preventScroll: true }); } catch (e) {} }, 80);
+  }
+  if (sideToggle && sideDrawer) {
+    sideToggle.addEventListener('click', function () { if (sideOpen) closeSide(); else openSide(); });
+  }
+  var sdInstall = document.getElementById('installBtn');
+  if (sideCloseBtn) sideCloseBtn.addEventListener('click', function () { closeSide(); });
+  if (sideScrim) sideScrim.addEventListener('click', function () { closeSide(); });
+  /* 사이드 메뉴에서 앱 설치를 누르면 메뉴는 닫고 설치 안내로 */
+  if (sdInstall) sdInstall.addEventListener('click', function () { closeSide(false); });
+
+  document.addEventListener('keydown', function (e) {
+    if (!sideOpen) return;
+    if (e.key === 'Escape') { e.preventDefault(); closeSide(); return; }
+    if (e.key === 'Tab') {
+      var items = [].slice.call(sideDrawer.querySelectorAll('a[href], button:not([disabled])')).filter(function (el) {
+        return el.offsetParent !== null;
+      });
+      if (!items.length) return;
+      var i = items.indexOf(document.activeElement);
+      if (e.shiftKey && (i <= 0)) { e.preventDefault(); items[items.length - 1].focus(); }
+      else if (!e.shiftKey && (i === items.length - 1 || i < 0)) { e.preventDefault(); items[0].focus(); }
+    }
+  });
+  document.addEventListener('aidodo:lang', sideLabel);
 
   /* 상품 선택 표시 (신청서) */
   function paintChoices() {
