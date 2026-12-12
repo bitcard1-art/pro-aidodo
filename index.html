@@ -2981,7 +2981,7 @@
       timerEl.innerHTML = "종료됨 · 경과 <b>" + fmtClock(c.elapsed) + "</b>";
       return;
     }
-    timerEl.innerHTML = "경과 <b>" + fmtClock(c.elapsed) + "</b> · 예상 <b>" + c.units + unitTxt + " · " + money(c.gross, st.currency) + "</b>" + (st.mode === "billable" ? " (정산 기록 대상)" : " (체험 · 과금 없음)");
+    timerEl.innerHTML = "경과 <b>" + fmtClock(c.elapsed) + "</b> · 예상 <b>" + c.units + " " + unitTxt + " · " + money(c.gross, st.currency) + "</b>" + (st.mode === "billable" ? " (정산 기록 대상)" : " (체험 · 과금 없음)");
   }
   function resetSheet() {
     if (st.timer) clearInterval(st.timer);
