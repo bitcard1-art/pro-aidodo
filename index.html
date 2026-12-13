@@ -652,6 +652,128 @@
   .consult-status.is-err{color:#B42318;}
   .consult-status.is-ok{color:#0F766E;}
   @media (min-width:561px){.consult-sheet{align-items:center;padding:24px;} .consult-box{border-radius:18px;}}
+  @media (max-width:560px){
+    .consult-head{padding:14px 14px 10px;}
+    .consult-msgs{min-height:0;padding:12px 14px;gap:9px;}
+    .consult-start{padding:10px 14px 11px;max-height:43vh;overflow:auto;-webkit-overflow-scrolling:touch;}
+    .consult-form{padding:10px 14px calc(12px + env(safe-area-inset-bottom));}
+    .consult-fee span{font-size:10.2px;}
+    .cs-pay ol{max-height:24vh;overflow:auto;-webkit-overflow-scrolling:touch;}
+    .cs-chips{gap:5px;}
+    .cs-chip{font-size:11px;padding:7px 9px;}
+  }
+
+  /* ---------- 상담 시작 전 요금·상한 고지 ---------- */
+  .consult-fee{margin:10px 0 0;padding:9px 11px;border:1.5px solid #BBE7DF;border-radius:10px;background:#F0FBF8;}
+  .consult-fee b{display:block;font-size:11.7px;font-weight:800;color:#0B5A54;letter-spacing:-.015em;line-height:1.4;}
+  .consult-fee span{display:block;margin-top:3px;font-size:10.8px;line-height:1.58;color:#245E58;word-break:keep-all;}
+  .consult-fee em{font-style:normal;font-weight:800;color:#0B5A54;}
+
+  /* ---------- 첫 상담 · 선택 칩 ---------- */
+  .consult-start{padding:11px 18px 12px;border-bottom:1px solid var(--line-2);background:#fff;}
+  .consult-start[hidden]{display:none;}
+  .cs-h{margin:0;font-size:13.2px;font-weight:800;letter-spacing:-.03em;color:var(--navy);line-height:1.4;}
+  .cs-sub{margin:3px 0 0;font-size:10.9px;line-height:1.5;color:var(--muted-2);word-break:keep-all;}
+  .cs-chips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-top:9px;}
+  .cs-chip{appearance:none;cursor:pointer;font:inherit;text-align:left;min-width:0;font-size:11.5px;font-weight:700;letter-spacing:-.02em;color:var(--navy);background:#fff;border:1.2px solid #D5DDE7;border-radius:9px;padding:8px 10px;line-height:1.35;word-break:keep-all;transition:border-color .13s,background .13s,color .13s;}
+  .cs-chip:hover{border-color:var(--navy);background:var(--soft);}
+  .cs-chip:focus-visible{outline:2px solid var(--accent);outline-offset:1px;}
+  .cs-chip.is-on{border-color:var(--navy);background:var(--navy);color:#fff;}
+  @media (min-width:561px){.cs-chips{grid-template-columns:repeat(3,minmax(0,1fr));}}
+  .cs-pay{margin-top:9px;}
+  .cs-pay summary{cursor:pointer;font-size:11px;font-weight:750;color:var(--muted);list-style:none;}
+  .cs-pay summary::-webkit-details-marker{display:none;}
+  .cs-pay summary::after{content:"▾";margin-left:5px;font-size:9.5px;}
+  .cs-pay[open] summary::after{content:"▴";}
+  .cs-pay ol{margin:7px 0 0;padding:0;list-style:none;display:grid;gap:5px;}
+  .cs-pay li{padding:6px 9px;border:1px solid var(--line-2);border-radius:8px;background:#FBFCFE;font-size:10.8px;line-height:1.5;color:var(--slate);word-break:keep-all;}
+  .cs-pay li b{font-weight:800;color:var(--navy);margin-right:5px;}
+  .cs-pay li em{font-style:normal;display:block;color:var(--muted);font-size:10.4px;margin-top:1px;}
+  .cs-note{margin:8px 0 0;font-size:10.3px;line-height:1.5;color:var(--muted-2);word-break:keep-all;}
+
+  /* ---------- 상담 안 · 1차 소견 카드 ---------- */
+  .cc{border:1.5px solid #DCE6F3;border-radius:12px;background:linear-gradient(180deg,#F8FAFD 0%,#FFFFFF 60%);padding:12px 13px 13px;}
+  .cc-k{margin:0;display:inline-flex;align-items:center;gap:6px;font-size:9.6px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#0F766E;}
+  .cc-k::before{content:"";width:5px;height:5px;border-radius:50%;background:#0F766E;}
+  .cc-h{margin:6px 0 0;font-size:14px;font-weight:800;letter-spacing:-.03em;color:var(--navy);line-height:1.35;word-break:keep-all;}
+  .cc-b{margin:6px 0 0;font-size:12.2px;line-height:1.68;color:var(--slate);word-break:keep-all;}
+  .cc-case{margin:8px 0 0;padding:8px 10px;border-left:3px solid var(--gold);background:#FDF9F3;border-radius:0 8px 8px 0;font-size:11.2px;line-height:1.62;color:#5A4526;word-break:keep-all;}
+  .cc-case b{display:block;font-size:9.8px;font-weight:800;letter-spacing:.04em;color:#8A4E10;margin-bottom:2px;}
+  .cc-qh{margin:10px 0 0;font-size:11.6px;font-weight:800;color:var(--navy);}
+  .cc-q{margin:4px 0 0;padding-left:17px;list-style:decimal;font-size:11.8px;line-height:1.62;color:var(--slate);word-break:keep-all;}
+  .cc-q li{margin:1px 0;}
+  .cc-ans{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;}
+  .cc-ans button{appearance:none;cursor:pointer;font:inherit;min-width:0;font-size:10.8px;font-weight:650;color:var(--navy);background:#fff;border:1px dashed #B9C5D4;border-radius:999px;padding:6px 10px;line-height:1.35;text-align:left;word-break:keep-all;}
+  .cc-ans button:hover{border-style:solid;border-color:var(--navy);background:var(--soft);}
+  .cc-ans button:focus-visible{outline:2px solid var(--accent);outline-offset:1px;}
+  .cc-next{margin-top:10px;padding-top:9px;border-top:1px dashed var(--line);}
+  .cc-next p{margin:0;font-size:11.1px;line-height:1.6;color:var(--muted);word-break:keep-all;}
+  .cc-next p b{color:var(--navy);font-weight:800;}
+  .cc-btns{display:flex;flex-wrap:wrap;gap:6px;margin-top:7px;}
+  .cc-btns a{flex:1 1 auto;justify-content:center;padding:8px 10px;font-size:11.4px;text-align:center;}
+  .cc-note{margin:7px 0 0;font-size:10.2px;line-height:1.55;color:var(--muted-2);word-break:keep-all;}
+
+  /* ---------- 범용 AI와의 차이 (짧은 스트립 / 긴 카드) ---------- */
+  .diff-strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;margin:12px 0 0;}
+  .diff-strip .di{padding:8px 10px;border:1px solid #E4EBF3;border-radius:10px;background:#fff;min-width:0;}
+  .diff-strip .di b{display:block;font-size:11px;font-weight:800;color:var(--navy);letter-spacing:-.02em;line-height:1.35;}
+  .diff-strip .di span{display:block;margin-top:2px;font-size:10.1px;line-height:1.45;color:var(--muted);word-break:keep-all;}
+  @media (max-width:860px){.diff-strip{grid-template-columns:repeat(2,minmax(0,1fr));}}
+  .diff-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:14px;}
+  .diff-grid .di{padding:13px 14px;border:1px solid var(--line);border-radius:12px;background:#fff;box-shadow:var(--shadow-sm);min-width:0;}
+  .diff-grid .di b{display:block;font-size:13px;font-weight:800;color:var(--navy);letter-spacing:-.02em;}
+  .diff-grid .di span{display:block;margin-top:4px;font-size:11.8px;line-height:1.62;color:var(--muted);word-break:keep-all;}
+  .diff-grid .di em{font-style:normal;display:inline-block;margin-bottom:6px;font-size:9.8px;font-weight:800;letter-spacing:.08em;color:var(--gold);}
+  @media (max-width:720px){.diff-grid{grid-template-columns:1fr;gap:8px;}}
+  .diff-line{margin:9px 0 0;font-size:11.6px;line-height:1.62;color:var(--muted-2);word-break:keep-all;}
+  .diff-line b{color:var(--slate);font-weight:750;}
+  @media (max-width:860px){.diff-top{margin-top:2px;}}
+
+  /* ---------- 상품 비교표 (한눈) ---------- */
+  .cmp-wrap{margin-top:15px;border:1px solid var(--line);border-radius:14px;background:#fff;overflow:hidden;box-shadow:var(--shadow-sm);}
+  table.prod-cmp{width:100%;border-collapse:collapse;}
+  table.prod-cmp caption{display:table-caption;padding:9px 12px;border-bottom:1px solid var(--line);background:#fff;font-size:11.2px;font-weight:750;color:var(--muted);text-align:left;letter-spacing:-.01em;}
+  .prod-cmp thead th{padding:10px 12px;background:#F5F8FB;border-bottom:1px solid var(--line);font-size:10.6px;font-weight:800;letter-spacing:.04em;text-align:left;color:var(--muted);white-space:nowrap;}
+  .prod-cmp thead th.is-main{background:#EDF3FB;color:var(--navy);}
+  .prod-cmp tbody th{padding:11px 12px;text-align:left;border-bottom:1px solid var(--line-2);vertical-align:top;font-size:12.4px;font-weight:800;color:var(--navy);line-height:1.45;word-break:keep-all;}
+  .prod-cmp tbody th span{display:block;margin-top:2px;font-size:11px;font-weight:800;color:var(--gold);letter-spacing:-.01em;}
+  .prod-cmp tbody th small{display:block;margin-top:1px;font-size:10.2px;font-weight:600;color:var(--muted-2);}
+  .prod-cmp tbody td{padding:11px 12px;border-bottom:1px solid var(--line-2);vertical-align:top;font-size:11.6px;line-height:1.62;color:var(--slate);word-break:keep-all;}
+  .prod-cmp tbody td.is-main{background:#F7FAFE;}
+  .prod-cmp tbody tr:last-child th,.prod-cmp tbody tr:last-child td{border-bottom:0;}
+  .prod-cmp tbody td b{color:var(--navy);font-weight:750;}
+  @media (max-width:860px){
+    .cmp-wrap{border:0;background:transparent;box-shadow:none;border-radius:0;margin-top:12px;}
+    table.prod-cmp thead{display:none;}
+    table.prod-cmp caption{position:absolute;width:1px;height:1px;margin:-1px;padding:0;border:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+    table.prod-cmp,table.prod-cmp tbody,table.prod-cmp tr,table.prod-cmp th,table.prod-cmp td{display:block;width:auto;}
+    table.prod-cmp tr{margin:0 0 8px;border:1px solid var(--line);border-radius:12px;background:#fff;padding:10px 12px;box-shadow:var(--shadow-sm);}
+    .prod-cmp tbody th{border:0;padding:0;font-size:13.2px;}
+    .prod-cmp tbody td{border:0;padding:0;margin-top:4px;display:grid;grid-template-columns:58px minmax(0,1fr);gap:3px 8px;font-size:11.4px;background:transparent;}
+    .prod-cmp tbody td::before{content:attr(data-l);font-size:10.2px;font-weight:800;color:var(--muted-2);letter-spacing:.02em;padding-top:1px;}
+  }
+
+  /* ---------- 쇼케이스에서 이어온 입구 ---------- */
+  .sc-in{border-bottom:1px solid #1C2B47;background:linear-gradient(120deg,#0F172A 0%,#1B2C4A 100%);color:#fff;padding:13px 0 14px;}
+  .sc-in[hidden]{display:none;}
+  .sc-in .container{display:flex;flex-wrap:wrap;align-items:center;gap:9px 20px;}
+  .sc-in .sc-body{flex:1 1 340px;min-width:0;}
+  .sc-k{margin:0;display:inline-flex;align-items:center;gap:7px;font-size:9.8px;font-weight:800;letter-spacing:.11em;text-transform:uppercase;color:#E5C79B;}
+  .sc-k::before{content:"";width:6px;height:6px;border-radius:2px;background:#E5C79B;}
+  .sc-in h2{margin:5px 0 0;font-size:15.5px;font-weight:800;letter-spacing:-.03em;color:#fff;line-height:1.4;word-break:keep-all;}
+  .sc-in p{margin:4px 0 0;font-size:11.6px;line-height:1.6;color:#B4C3D8;word-break:keep-all;}
+  .sc-in .sc-act{display:flex;flex-wrap:wrap;gap:7px;flex:0 0 auto;}
+  .sc-in .sc-act a{font-size:12.2px;padding:9px 13px;}
+  .sc-status{margin:6px 0 0;font-size:10.6px;color:#8FA1BC;}
+  @media (max-width:720px){.sc-in{padding:11px 0 12px;} .sc-in h2{font-size:14px;} .sc-in .sc-act{flex:1 1 100%;} .sc-in .sc-act a{flex:1 1 auto;text-align:center;justify-content:center;font-size:11.8px;padding:8px 11px;}}
+  .sc-card{margin-top:14px;padding:13px 15px;border:1.5px solid #DCE6F3;border-radius:12px;background:#F4F8FE;}
+  .sc-card[hidden]{display:none;}
+  .sc-card h3{margin:0;font-size:13.4px;font-weight:800;letter-spacing:-.03em;color:var(--navy);}
+  .sc-card p{margin:4px 0 0;font-size:11.8px;line-height:1.62;color:#2A4364;word-break:keep-all;}
+  .sc-card .sc-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:9px;}
+  .sc-card .sc-row .btn{font-size:12px;padding:9px 13px;}
+  .sc-say{margin:8px 0 0;font-size:11px;line-height:1.55;color:#0F766E;word-break:keep-all;}
+  .sc-say[hidden]{display:none;}
 
   /* ---------- 인쇄/모션 ---------- */
   @media (prefers-reduced-motion:reduce){ *{scroll-behavior:auto;} }
@@ -673,7 +795,7 @@
   ]
 }
 </script>
-<script src="assets/i18n.js?v=20261213b"></script>
+<script src="assets/i18n.js?v=20261213c"></script>
 <link rel="stylesheet" href="/assets/legal.css?v=20261212a">
 </head>
 <body>
@@ -745,6 +867,10 @@
       <span class="sl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 7.5 12 3 3.5 7.5v9L12 21l8.5-4.5z"/><path d="M3.5 7.5 12 12l8.5-4.5"/><path d="M12 12v9"/></svg></span>
       <span class="sl-body"><span class="sl-t">리노 패키지 신청</span><span class="sl-d">40·80·150만 원</span></span>
     </a>
+    <a class="side-link" href="#compare" data-nav="compare">
+      <span class="sl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4" width="17" height="16" rx="2"/><path d="M3.5 9.5h17"/><path d="M9.5 9.5V20"/></svg></span>
+      <span class="sl-body"><span class="sl-t">상품 비교표</span><span class="sl-d">무료 소견부터 한눈에</span></span>
+    </a>
   </nav>
   <div class="sd-foot">
     <a class="side-link" id="sideAccount" href="https://cloud.aidodo.kr/account/" target="_blank" rel="noopener" data-aidodo-drawer-link>
@@ -763,6 +889,21 @@
 
   <!-- ==================== 뷰 1 · AI 분신 마켓 ==================== -->
   <section class="view" id="view-market" data-view="market">
+
+    <div class="sc-in" id="scIn" hidden>
+      <div class="container">
+        <div class="sc-body">
+          <p class="sc-k">쇼케이스에서 이어왔습니다</p>
+          <h2 id="scInTitle">쌓아 둔 판단 사례가, AI 분신의 초안이 됩니다</h2>
+          <p>쇼케이스에 남긴 판단 사례와 PPR로 입점 초안(분야·노하우·상담 기준)을 채웁니다. 지금은 초안 채우기까지 연결되어 있고, 자동 동기화는 준비 중입니다.</p>
+          <p class="sc-status" id="scInStatus">쇼케이스 연결 정보가 없습니다 — 초안을 빈칸으로 시작합니다.</p>
+        </div>
+        <div class="sc-act">
+          <a class="btn btn-light" href="#preview" data-nav="preview" id="scInFill">판단 사례·PPR로 초안 채우기</a>
+          <a class="btn btn-ghost-light" href="#market" id="scInTalk">먼저 리노 분신과 상담하기</a>
+        </div>
+      </div>
+    </div>
 
     <section class="mkt-hero">
       <div class="container">
@@ -815,6 +956,16 @@
 
     <section class="mkt-section" id="market">
       <div class="container">
+        <div class="diff-top">
+        <div class="diff-strip" role="list" aria-label="범용 AI와 다른 점">
+          <div class="di" role="listitem"><b>케이알시스 실사례</b><span>판크·PPR·KAMF·공전소·EDC 파일럿 — 직접 만든 사례만 씁니다</span></div>
+          <div class="di" role="listitem"><b>바로 쓰는 검증 템플릿</b><span>5단계 일 나누기 표 · 개입의 문 기준표 · 실행 키트 3종</span></div>
+          <div class="di" role="listitem"><b>금액·계약은 대표 승인</b><span>AI가 정한 금액으로 결제되지 않습니다</span></div>
+          <div class="di" role="listitem"><b>상담·정산 기록</b><span>정산 원장은 지금 동작 · TRACE 검증 연동은 준비 중</span></div>
+        </div>
+        <p class="diff-line">범용 AI(ChatGPT 등)는 답만 줍니다. 여기서는 진단서와 5단계 일 나누기 표, 승인 경계선까지 결재에 붙일 수 있는 문서로 남기고, 금액·일정·계약은 사람이 승인합니다.</p>
+        </div>
+
         <div class="cat-tabs" role="group" aria-label="전문가 분야">
           <button class="cat-tab" type="button" data-cat="all" aria-pressed="true">
             <span class="cat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.6"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.6"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg></span>
@@ -1067,6 +1218,16 @@
             <em>확정만</em>
           </li>
         </ol>
+
+        <div class="sc-card" id="scCard" hidden>
+          <h3>쇼케이스에서 이어받기</h3>
+          <p>쇼케이스에 쌓은 판단 사례·PPR을 바탕으로 아래 입점 초안(분야·노하우·상담 기준)을 채울 수 있습니다. 지금은 초안 채우기까지 연결되어 있고, 자동 동기화는 준비 중입니다.</p>
+          <div class="sc-row">
+            <button class="btn btn-primary btn-sm" type="button" id="scFillBtn">판단 사례·PPR로 초안 채우기</button>
+            <button class="btn btn-outline btn-sm" type="button" id="scClearBtn">초안 지우기</button>
+          </div>
+          <p class="sc-say" id="scSay" hidden></p>
+        </div>
 
         <div class="mk-wrap">
           <form class="mk-form" id="twinForm" novalidate>
@@ -1403,6 +1564,84 @@
         <span>진행은 AI 리노 · 결정과 승인은 대표</span>
       </div>
     </div>
+
+    <section class="section section--tight" id="compare">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">상품 비교 · 한눈에</p>
+          <h2>무료 소견부터 150만 원까지,<br>무엇을 얼마에 받는지</h2>
+          <p class="section-lead">무엇이 포함되고, 얼마나 걸리고, 사람이 어디까지 확인하는지 한 표에 적었습니다. 범용 AI와 다른 점은 표 아래 네 가지입니다. 원화 금액은 부가세 별도입니다.</p>
+        </div>
+
+        <div class="cmp-wrap">
+          <table class="prod-cmp">
+            <caption>무료 1차 소견 · $149 리포트 · 40만·80만·150만 원 패키지 비교</caption>
+            <thead>
+              <tr>
+                <th scope="col">상품</th>
+                <th scope="col">제공 범위</th>
+                <th scope="col">소요·형식</th>
+                <th scope="col">사람 검토</th>
+                <th scope="col">신청</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">무료 1차 소견<span>0원</span><small>상담창에서 바로</small></th>
+                <td data-l="제공 범위">답답한 업무 1건의 병목 가설 + 다음에 확인할 질문 2개</td>
+                <td data-l="소요·형식">상담 중 · 채팅</td>
+                <td data-l="사람 검토">AI 리노 · 대표 확인 없음</td>
+                <td data-l="신청">상담창에서</td>
+              </tr>
+              <tr>
+                <th scope="row">$149 AI 경영진단 리포트<span>$149</span><small>4쪽 · 병목 1건</small></th>
+                <td data-l="제공 범위">병목 1건 · 개선 순서 · 개입의 문(사람이 받는 예외) 기준 · 케이알시스 자체 사례</td>
+                <td data-l="소요·형식">24시간 내 · 이메일 PDF</td>
+                <td data-l="사람 검토">AI 작성 · 납품 전 전액 환불</td>
+                <td data-l="신청">Gumroad 결제</td>
+              </tr>
+              <tr>
+                <th scope="row">40만 원 서면 심화 진단<span>40만 원</span><small>비동기 · 문서</small></th>
+                <td data-l="제공 범위">네 축(고객·사람·자원·비용) 전체 · 서류 1~3종 반영 · 5단계 일 나누기 표 · 수정 1회</td>
+                <td data-l="소요·형식">문서 · 일정은 회신으로 확정</td>
+                <td data-l="사람 검토">AI 리노 작성 · 금액·일정은 대표 승인</td>
+                <td data-l="신청">신청서 → 회신</td>
+              </tr>
+              <tr>
+                <th scope="row">80만 원 런치 패키지<span>80만 원</span><small>40만 원 전량 포함</small></th>
+                <td data-l="제공 범위">40만 원 리포트 전량 + 온라인 워크숍 90분 + 실행 키트 3종 + 2주 서면 보정 2회</td>
+                <td data-l="소요·형식">90분 워크숍 + 2주 보정</td>
+                <td data-l="사람 검토">AI 리노 진행 · 대표 직접 미팅 없음</td>
+                <td data-l="신청">신청서 → 회신</td>
+              </tr>
+              <tr>
+                <th scope="row">150만 원 60분 라이브 특강<span>150만 원</span><small>정가 200만 원 · 2건 한정</small></th>
+                <td data-l="제공 범위">경영진 60분 라이브 + AX 심화 진단보고서 포함 · 사내 교육용 녹화 가능</td>
+                <td data-l="소요·형식">60분 · 온라인 1회</td>
+                <td data-l="사람 검토">AI 리노 진행 · 녹화 범위 내 사용</td>
+                <td data-l="신청">신청서 → 회신</td>
+              </tr>
+              <tr>
+                <th scope="row">오프라인 전면 진단<span>2,000만 원</span><small>별도 트랙</small></th>
+                <td data-l="제공 범위">이영도 직접 방문 · 현장 진단 · 대면 출강</td>
+                <td data-l="소요·형식">일정·범위 협의</td>
+                <td data-l="사람 검토">사람(이영도) 직접</td>
+                <td data-l="신청">상담으로 협의</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="diff-grid">
+          <div class="di"><em>01</em><b>케이알시스 실사례</b><span>판크·PPR·KAMF·공전소·EDC 콜센터 파일럿을 직접 만들며 쓴 사례만 씁니다. 남의 회사 사례를 우리 실적처럼 쓰지 않습니다.</span></div>
+          <div class="di"><em>02</em><b>검증된 템플릿</b><span>5단계 일 나누기 표, ‘개입의 문’ 기준표, 실행 키트 3종처럼 그대로 복사해 쓰는 양식으로 드립니다.</span></div>
+          <div class="di"><em>03</em><b>금액·계약은 대표 승인</b><span>금액·일정·계약은 사람(이영도)이 승인합니다. AI가 정한 금액으로 결제되지 않습니다.</span></div>
+          <div class="di"><em>04</em><b>상담·정산 기록</b><span>상담·정산은 기록이 남는 구조입니다. 정산 원장은 지금 동작하고, TRACE 검증 연동은 준비 중입니다.</span></div>
+        </div>
+
+        <p class="mkt-honest"><b>사람 검토 칸은 사실대로 적었습니다.</b> AI가 쓴 초안을 사람이 내용까지 최종 검수하지 않는 상품이 있고, 그 사실은 회신 첫 줄에 다시 적습니다. 이영도 님이 직접 하는 것은 2,000만 원 오프라인 트랙입니다. TRACE는 상담·정산을 기록으로 남기는 케이알시스 제품명입니다.</p>
+      </div>
+    </section>
 
     <section class="section section--tight" id="products">
       <div class="container">
@@ -1891,7 +2130,34 @@
       </div>
       <div class="consult-meta" id="consultMeta"></div>
       <p class="consult-hint" id="consultHint">AI 분신이 먼저 답합니다. 답변은 전문가의 기준 자료를 바탕으로 하며, 최종 판단은 전문가 확인 후 안내될 수 있습니다.</p>
+      <div class="consult-fee" id="consultFee">
+        <b>1차 소견 무료 · 이 상담에는 결제가 없습니다</b>
+        <span>유료로 넘어갈 때만 10초 단위 · 10분 단위 · 건당으로 요금을 매기고, 상한(최대 금액)을 먼저 글로 적어 드립니다.</span>
+        <span>동의 없이는 과금하지 않고, 이 화면에서는 카드·계좌 결제가 일어나지 않습니다.</span>
+      </div>
       <p class="consult-timer" id="consultTimer">경과 00:00 · 예상 —</p>
+    </div>
+    <div class="consult-start" id="consultStart">
+      <p class="cs-h">가장 답답한 업무가 무엇인가요?</p>
+      <p class="cs-sub">하나만 골라 주세요. 고르면 바로 1차 소견과, 다음에 확인할 두 가지를 드립니다. 짧게 한 줄만 써도 됩니다.</p>
+      <div class="cs-chips" id="csChips" role="group" aria-label="가장 답답한 업무 고르기">
+        <button class="cs-chip" type="button" data-chip="quote">① 견적 작성</button>
+        <button class="cs-chip" type="button" data-chip="client">② 거래처 관리</button>
+        <button class="cs-chip" type="button" data-chip="delivery">③ 납기·생산관리</button>
+        <button class="cs-chip" type="button" data-chip="accounting">④ 회계·증빙</button>
+        <button class="cs-chip" type="button" data-chip="handover">⑤ 인수인계</button>
+        <button class="cs-chip" type="button" data-chip="unknown">⑥ 잘 모르겠음</button>
+      </div>
+      <details class="cs-pay" id="csPay">
+        <summary>요금·상한 미리 보기</summary>
+        <ol>
+          <li><b>$149 · AI 경영진단 리포트</b><em>4쪽 · 병목 1건 · 24시간 내 이메일 · 납품 전 전액 환불</em></li>
+          <li><b>40만 원 · 서면 심화 진단</b><em>네 축 전체 · 문서로 진행 · 수정 1회 · 부가세 별도</em></li>
+          <li><b>80만 원 · 런치 패키지(90분)</b><em>40만 원 리포트 전량 + 온라인 워크숍 90분 + 실행 키트 3종</em></li>
+          <li><b>150만 원 · 60분 라이브 특강</b><em>정가 200만 원 · 런치 2건 한정 · 진단보고서 포함</em></li>
+        </ol>
+        <p class="cs-note">모두 AI 리노가 진행하고, 금액·일정·계약은 대표(이영도)가 승인합니다. 상담 중에는 결제하지 않습니다.</p>
+      </details>
     </div>
     <div class="consult-msgs" id="consultMsgs" aria-live="polite"></div>
     <div class="consult-form">
@@ -1929,7 +2195,7 @@
     /* 뷰 안의 섹션 해시 → 뷰 */
     experts: 'market', preview: 'market', who: 'market', join: 'money',
     products: 'packages', process: 'packages', run: 'packages',
-    apply: 'packages', terms: 'packages', faq: 'packages'
+    apply: 'packages', terms: 'packages', faq: 'packages', compare: 'packages'
   };
   var TITLES = {
     market: 'AI 분신 마켓 · 사람도 AI 비서도, PANC 분신이 먼저 상담 | AIDODO PRO',
@@ -2996,15 +3262,15 @@
     var feeText = Number(e.rateAmount) > 0 ? (T("1차 소견 무료") + " · " + e.rateText) : T("1차 소견 무료 · 상담 무료");
     return '<article class="mkt-card is-live" data-live="1" data-cat="' + esc(CAT_TAB[e.category] || e.category) + '" data-name="' + esc([e.displayName, e.roleTitle, e.categoryLabel, e.bio].join(" ")) + '">' +
       '<div class="mc-top"><span class="mc-ava">' + esc((e.displayName || "AI").slice(0, 2)) + '</span><span class="mc-tag is-live">' + T("상담 가능") + '</span></div>' +
-      '<h3>' + esc(e.displayName) + '</h3>' +
-      '<p class="mc-role">' + esc(e.roleTitle || e.categoryLabel) + '</p>' +
-      '<p class="mc-d">' + esc(e.bio) + '</p>' +
-      (e.summary ? '<p class="mc-out"><b>1차 안내</b> ' + esc(e.summary) + '</p>' : '') +
-      '<div class="mc-bill"><span class="mc-bill-tag ' + (RATE_CLS[e.rateMode] || "is-time") + '">' + esc(RATE_LABEL[e.rateMode] || "시간 과금") + '</span><span>' + esc(feeText) + '</span></div>' +
-      '<p class="mc-price">' + esc(e.rateText) + '<small>' + esc(e.rateModeLabel) + ' · AI 분신 상담</small></p>' +
-      '<div class="mc-badges"><span class="' + (e.verifyType === "business" ? "is-biz" : e.verifyType === "license" ? "is-license" : "is-personal") + '">' + esc(e.verifyLabel) + '</span><span>AI 분신 상담(PANC)</span><span class="is-trace">실제 게시</span></div>' +
-      '<div class="mc-verify is-real"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.2c0 4.3-2.9 7.6-7 9.3-4.1-1.7-7-5-7-9.3V6z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg>' + esc(e.verifyLabel) + ' 확인 · 마켓 게시</div>' +
-      '<div class="mc-foot"><button class="btn btn-primary btn-sm" type="button" data-consult="' + esc(e.slug) + '">AI 분신 상담하기 →</button></div>' +
+      '<h3>' + esc(T(e.displayName)) + '</h3>' +
+      '<p class="mc-role">' + esc(T(e.roleTitle || e.categoryLabel)) + '</p>' +
+      '<p class="mc-d">' + esc(T(e.bio)) + '</p>' +
+      (e.summary ? '<p class="mc-out"><b>' + T("1차 안내") + '</b> ' + esc(T(e.summary)) + '</p>' : '') +
+      '<div class="mc-bill"><span class="mc-bill-tag ' + (RATE_CLS[e.rateMode] || "is-time") + '">' + esc(T(RATE_LABEL[e.rateMode] || "시간 과금")) + '</span><span>' + esc(feeText) + '</span></div>' +
+      '<p class="mc-price">' + esc(T(e.rateText)) + '<small>' + esc(T(e.rateModeLabel)) + ' · ' + T("AI 분신 상담") + '</small></p>' +
+      '<div class="mc-badges"><span class="' + (e.verifyType === "business" ? "is-biz" : e.verifyType === "license" ? "is-license" : "is-personal") + '">' + esc(T(e.verifyLabel)) + '</span><span>' + T("AI 분신 상담(PANC)") + '</span><span class="is-trace">' + T("실제 게시") + '</span></div>' +
+      '<div class="mc-verify is-real"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.2c0 4.3-2.9 7.6-7 9.3-4.1-1.7-7-5-7-9.3V6z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg>' + esc(T(e.verifyLabel)) + ' ' + T("확인 · 마켓 게시") + '</div>' +
+      '<div class="mc-foot"><button class="btn btn-primary btn-sm" type="button" data-consult="' + esc(e.slug) + '">' + T("AI 분신 상담하기 →") + '</button></div>' +
       '</article>';
   }
 
@@ -3040,7 +3306,173 @@
   var timerEl = document.getElementById("consultTimer");
   if (!sheet) return;
 
-  var st = { id: null, token: null, expert: null, started: 0, rateMode: "time", rateAmount: 0, currency: "KRW", mode: null, ended: true, timer: null, busy: false };
+  var st = { id: null, token: null, expert: null, started: 0, rateMode: "time", rateAmount: 0, currency: "KRW", mode: null, ended: true, timer: null, busy: false, chip: null, chipLabel: "", chipSent: false, cardKey: null };
+
+  /* ---------- 첫 상담 개편 : 선택 칩 → 1차 소견 → 유료 단계 ---------- */
+  var startEl = document.getElementById("consultStart");
+  var chipsEl = document.getElementById("csChips");
+  var payEl = document.getElementById("csPay");
+
+  /* 스크립트가 만든 막대기 — 6개 업무의 1차 진단·확인 질문·케이알시스 사례 */
+  var DIAG = {
+    quote: {
+      h: "1차 소견 · 견적 작성",
+      b: "견적이 느린 이유는 대개 계산이 아니라, 무엇을 넣고 무엇을 빼는지를 매번 다시 정하기 때문입니다. 품목·수량·단가 기준을 표 한 장으로 고정하면 초안은 AI가 만들고, 사람은 마지막 확인만 하면 됩니다.",
+      c: "케이알시스가 자사 영업에 붙인 견적 AI를 ‘품목 입력 → 초안 → 담당자 승인’으로 나눈 실증이 있고, 60분 특강 5장도 그 장면으로 시작합니다.",
+      q1: "견적은 한 달에 몇 건쯤 만드세요?",
+      q2: "지금은 무엇으로 만드세요? (엑셀·한글·수기·기존 ERP)",
+      a1: "한 달 20건 정도, 엑셀로 만들어요.",
+      a2: "한글 문서로 손으로 쓰고 있어요.",
+      n: "$149 리포트로 병목 1건을 4쪽으로 정리하거나, 40만 원 문서 진단에서 네 축 전체를 봅니다."
+    },
+    client: {
+      h: "1차 소견 · 거래처 관리",
+      b: "거래처 정보가 기억과 메신저에 흩어져 있으면 사람이 바뀔 때마다 처음부터 다시 시작합니다. 접수·1차 응대를 분신이 맡고 예외만 사람이 받는 구조로 나누면, 놓치는 문의가 줄어듭니다.",
+      c: "케이알시스가 운영하는 판크 명함의 대화 57건을 분류해 45건이 데모·스팸이고 실제 문의는 6건임을 확인한 뒤, ‘접수는 AI, 예외는 사람’으로 나눴습니다.",
+      q1: "거래처가 몇 곳쯤이고, 연락은 주로 어디로 오나요?",
+      q2: "지금 담당자가 바뀌면 인수인계가 되나요?",
+      a1: "거래처 40곳, 대부분 카톡과 전화로 옵니다.",
+      a2: "담당자 한 명이 다 기억하고 있어서 인수인계가 안 됩니다.",
+      n: "$149 리포트는 놓치는 문의 1건을, 40만 원 문서는 접수·응대·예외를 네 축으로 정리합니다."
+    },
+    delivery: {
+      h: "1차 소견 · 납기·생산관리",
+      b: "납기가 밀리는 곳은 대개 지금 어디서 멈춰 있는지가 한 화면에 없습니다. 공정을 다섯 단계로 쪼개 사람·AI·멈춤 지점을 나누면 확인 전화가 줄고, 약속한 날짜가 지켜집니다.",
+      c: "케이알시스 EDC 콜센터 파일럿에서 하루 1,200건 중복보류를 상담사 8명이 처리하던 일을 네 역할(1차 자동·배분 원장·예외 확인·감사 기록)로 나누는 안을 만들었습니다.",
+      q1: "한 달에 몇 건을 만들고, 어느 단계에서 가장 자주 멈추나요?",
+      q2: "진행 상황은 지금 무엇으로 확인하세요? (엑셀·작업판·구두)",
+      a1: "한 달 60건 정도, 후가공에서 자주 멈춥니다.",
+      a2: "작업판에 손으로 적고, 전화로 확인합니다.",
+      n: "$149 리포트로 멈추는 지점 1개를, 40만 원 문서로 5단계 일 나누기 표를 만듭니다."
+    },
+    accounting: {
+      h: "1차 소견 · 회계·증빙",
+      b: "증빙은 금액보다 누가 무엇을 승인했는지가 안 남는 것이 문제입니다. 발행·수취·보관을 한 흐름으로 묶고 예외만 사람이 보게 하면, 마감 때 다시 뒤지지 않아도 됩니다.",
+      c: "케이알시스는 공전소(공인전자문서센터)를 구축해 증빙을 원본과 이력으로 남기는 구조를 만들었고, 리노 상품도 세금계산서·선금 50% 흐름을 같은 원칙으로 적습니다.",
+      q1: "증빙은 한 달에 몇 건이고, 누가 정리하나요?",
+      q2: "세금계산서는 지금 어떻게 발행하세요?",
+      a1: "한 달 60건, 경리 한 분이 하십니다.",
+      a2: "홈택스에서 직접 발행합니다.",
+      n: "$149 리포트로 마감 때 다시 뒤지는 일 1건을 정리하거나, 40만 원 문서에서 발행·보관 흐름을 정리합니다."
+    },
+    handover: {
+      h: "1차 소견 · 인수인계",
+      b: "인수인계가 안 되는 이유는 사람이 게울러서가 아니라, 판단 기준이 머릿속에만 있기 때문입니다. 왜 이렇게 처리했는지를 남기는 형식이 있으면, 새 사람이 같은 판단을 합니다.",
+      c: "케이알시스 판크 명함에 PPR(업무 맥락)을 붙여 판단을 넘기는 구조를 쓰고, 리노 명함에는 세 권 878쪽을 색인해 ‘이 사람이 어떻게 판단하는지’를 AI가 이어받게 했습니다.",
+      q1: "지금 인수인계는 무엇으로 하세요? (구두·엑셀·문서)",
+      q2: "새로 온 사람이 가장 먼저 헷갈리는 일은 무엇인가요?",
+      a1: "구두로 하고, 문서는 거의 없습니다.",
+      a2: "견적에서 어디까지 깎아 줄 수 있는지 늘 헷갈립니다.",
+      n: "$149 리포트로 인수인계 1건을, 40만 원 문서로 판단 기준표(개입의 문)를 만듭니다."
+    },
+    unknown: {
+      h: "1차 소견 · 잘 모르겠음",
+      b: "어디가 답답한지 모르는 게 가장 흔한 시작입니다. 세 가지만 물으면 병목 하나는 거의 항상 나옵니다 — 하루에 반복되는 일, 사람이 꼭 해야 하는 일, 자주 틀리는 일.",
+      c: "케이알시스 진단은 항상 업무 하나를 골라 다섯 단계로 쪼개는 데서 시작합니다. $149 리포트도 병목 1건만 다룹니다.",
+      q1: "하루에 가장 자주 반복하는 일은 무엇인가요?",
+      q2: "그 일에서 자주 틀리거나 다시 하는 부분이 있나요?",
+      a1: "주문 받아서 엑셀에 옮기는 일을 하루 종일 합니다.",
+      a2: "금액을 잘못 적어서 다시 보낸 적이 있습니다.",
+      n: "$149 리포트(4쪽·24시간)로 병목 1건부터 확인합니다."
+    }
+  };
+
+  function mk(tag, cls, text) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text != null) e.textContent = text;
+    return e;
+  }
+
+  function renderDiagCard(key) {
+    var d = DIAG[key] || DIAG.unknown;
+    var live = !!st.id && !st.ended;
+    var box = mk("div", "cc");
+    box.setAttribute("data-card", key);
+    box.appendChild(mk("p", "cc-k", T("무료 1차 소견")));
+    box.appendChild(mk("h4", "cc-h", T(d.h)));
+    box.appendChild(mk("p", "cc-b", T(d.b)));
+    var cs = mk("p", "cc-case");
+    cs.appendChild(mk("b", null, T("케이알시스 사례")));
+    cs.appendChild(document.createTextNode(T(d.c)));
+    box.appendChild(cs);
+    box.appendChild(mk("p", "cc-qh", T("먼저 두 가지만 알려 주세요")));
+    var q = mk("ol", "cc-q");
+    q.appendChild(mk("li", null, T(d.q1)));
+    q.appendChild(mk("li", null, T(d.q2)));
+    box.appendChild(q);
+    var ans = mk("div", "cc-ans");
+    [d.a1, d.a2].forEach(function (a) {
+      var b = mk("button", null, T(a));
+      b.type = "button";
+      b.setAttribute("data-ans", a);
+      if (!live) b.disabled = true;
+      ans.appendChild(b);
+    });
+    box.appendChild(ans);
+    var nx = mk("div", "cc-next");
+    var np = mk("p");
+    np.appendChild(mk("b", null, T("다음 단계")));
+    np.appendChild(document.createTextNode(" " + T(d.n)));
+    nx.appendChild(np);
+    var btns = mk("div", "cc-btns");
+    var a1 = mk("a", "btn btn-outline", T("상품 비교표 보기"));
+    a1.href = "#compare";
+    a1.setAttribute("data-nav", "compare");
+    a1.setAttribute("data-consult-goto", "1");
+    var a2 = mk("a", "btn btn-primary", T("$149 진단서 보기"));
+    a2.href = "https://bitcard.gumroad.com/l/lino-ai-triage";
+    a2.target = "_blank";
+    a2.rel = "noopener";
+    a2.setAttribute("data-consult-goto", "1");
+    btns.appendChild(a1);
+    btns.appendChild(a2);
+    nx.appendChild(btns);
+    nx.appendChild(mk("p", "cc-note", live
+      ? T("이 소견은 AI가 쓴 초안입니다. 금액·일정·계약은 대표 승인 뒤에 확정됩니다.")
+      : T("지금은 상담 서버에 연결하지 못해 1차 소견만 보여 드립니다. 잠시 뒤 상담을 다시 열어 주세요.")));
+    box.appendChild(nx);
+    return box;
+  }
+
+  function chooseChip(key) {
+    if (st.busy) return;
+    if (st.ended && st.id) return;
+    var chip = chipsEl ? chipsEl.querySelector('[data-chip="' + key + '"]') : null;
+    if (!chip) return;
+    var label = (chip.textContent || "").replace(/^[①-⑥\s]+/, "").trim();
+    [].forEach.call(chipsEl.querySelectorAll(".cs-chip"), function (b) { b.classList.toggle("is-on", b === chip); });
+    st.chip = key;
+    st.chipLabel = label;
+    st.chipSent = false;
+    st.cardKey = key;
+    addMessage("customer", label);
+    var card = renderDiagCard(key);
+    msgsEl.appendChild(card);
+    var top = card.getBoundingClientRect().top - msgsEl.getBoundingClientRect().top + msgsEl.scrollTop;
+    msgsEl.scrollTop = Math.max(0, top - 6);
+    if (startEl) startEl.hidden = true;
+    setStatus(st.id
+      ? T("아래 예시를 누르거나, 직접 한 줄만 더 써 주세요. 그대로 이어서 범위·일정을 맞추겠습니다.")
+      : T("지금은 상담 서버에 연결하지 못해 1차 소견만 보여 드립니다. 잠시 뒤 상담을 다시 열어 주세요."));
+    if (inputEl) inputEl.focus();
+  }
+
+  function wireStart() {
+    if (!chipsEl) return;
+    chipsEl.addEventListener("click", function (ev) {
+      var b = ev.target && ev.target.closest ? ev.target.closest(".cs-chip") : null;
+      if (b) chooseChip(b.getAttribute("data-chip"));
+    });
+    msgsEl.addEventListener("click", function (ev) {
+      var t = ev.target;
+      if (!t || !t.closest) return;
+      var ans = t.closest("[data-ans]");
+      if (ans) { sendMessage(T(ans.getAttribute("data-ans"))); return; }
+      var go = t.closest("[data-consult-goto]");
+      if (go && st.id && !st.ended) completeConsult(true);
+    });
+  }
 
   /* 분야별 상담 질문 예시 — 도배 문구가 모든 분야에 고정되던 문제를 고친다(T07) */
   var PH = {
@@ -3071,6 +3503,7 @@
     if (sendBtn) sendBtn.disabled = !!v || st.ended;
     if (endBtn) endBtn.disabled = !!v || st.ended;
     if (inputEl) inputEl.disabled = !!v || st.ended;
+    if (chipsEl) [].forEach.call(chipsEl.querySelectorAll(".cs-chip"), function (b) { b.disabled = !!v; });
   }
   function scrollMsgs() { msgsEl.scrollTop = msgsEl.scrollHeight; }
   function addMessage(role, text) {
@@ -3118,13 +3551,16 @@
   }
   function resetSheet() {
     if (st.timer) clearInterval(st.timer);
-    st = { id: null, token: null, expert: null, started: 0, rateMode: "time", rateAmount: 0, currency: "KRW", mode: null, ended: true, timer: null, busy: false };
+    st = { id: null, token: null, expert: null, started: 0, rateMode: "time", rateAmount: 0, currency: "KRW", mode: null, ended: true, timer: null, busy: false, chip: null, chipLabel: "", chipSent: false, cardKey: null };
     msgsEl.innerHTML = "";
     inputEl.value = "";
     setPlaceholder();
     inputEl.disabled = false;
     sendBtn.disabled = false;
     endBtn.disabled = false;
+    if (startEl) startEl.hidden = false;
+    if (payEl) payEl.open = false;
+    if (chipsEl) [].forEach.call(chipsEl.querySelectorAll(".cs-chip"), function (b) { b.classList.remove("is-on"); b.disabled = false; });
     setStatus("");
     timerEl.textContent = "경과 00:00 · 예상 —";
     document.getElementById("consultName").textContent = "AI 분신 상담";
@@ -3179,7 +3615,17 @@
           '<span class="consult-badge ' + (c.mode === "billable" ? "is-bill" : "is-demo") + '">' + (c.mode === "billable" ? "정산 기록 상담" : "체험 상담 · 과금 없음") + '</span>' +
           '<span class="consult-badge">' + esc(e.rateText) + '</span>' +
           '<span class="consult-badge">' + (c.mode === "billable" ? "로그인 회원" : "게스트") + '</span>';
-        (res.d.messages || []).forEach(function (m) { addMessage(m.role, m.content); });
+        (res.d.messages || []).forEach(function (m) {
+          if (m.role === "expert" && !st.introShown) {
+            st.introShown = true;
+            var nm = e.displayName || T("이 전문가");
+            addMessage("expert", window.AIDODO_T2
+              ? window.AIDODO_T2("안녕하세요, {name}의 AI 분신입니다. 1차 소견은 무료이고, 4쪽 진단서는 24시간 안에 이메일로 드립니다. 먼저 가장 답답한 업무 하나만 알려 주세요 — 아래에서 고르셔도 됩니다.", { name: nm })
+              : ("안녕하세요, " + nm + "의 AI 분신입니다. 먼저 가장 답답한 업무 하나만 알려 주세요."));
+            return;
+          }
+          addMessage(m.role, m.content);
+        });
         setStatus(res.d.notice || "", c.mode === "billable" ? "ok" : "");
         if (st.timer) clearInterval(st.timer);
         st.timer = setInterval(paintTimer, 1000);
@@ -3192,18 +3638,21 @@
 
   window.AIDODO_OPEN_CONSULT = openConsult;
 
-  function sendMessage() {
+  function sendMessage(preset) {
     if (!st.id || st.ended || st.busy) return;
-    var text = (inputEl.value || "").trim();
+    var text = (preset != null ? String(preset) : (inputEl.value || "")).trim();
     if (!text) { inputEl.focus(); return; }
     inputEl.value = "";
+    var sendText = text;
+    if (st.chip && !st.chipSent && st.chipLabel) { sendText = st.chipLabel + " — " + text; st.chipSent = true; }
     addMessage("customer", text);
+    if (startEl) startEl.hidden = true;
     setBusy(true);
     setStatus("분신이 답하는 중…");
     var headers = { "Content-Type": "application/json", Accept: "application/json" };
     if (st.token) headers["X-Consult-Token"] = st.token;
     fetch(API + "/v1/pro/consultations/" + encodeURIComponent(st.id) + "/messages", {
-      method: "POST", credentials: "include", headers: headers, body: JSON.stringify({ message: text }),
+      method: "POST", credentials: "include", headers: headers, body: JSON.stringify({ message: sendText }),
     })
       .then(function (r) { return r.json().then(function (d) { return { status: r.status, d: d }; }).catch(function () { return { status: r.status, d: {} }; }); })
       .then(function (res) {
@@ -3267,14 +3716,21 @@
     var b = ev.target && ev.target.closest ? ev.target.closest("[data-consult]") : null;
     if (b) openConsult(b.getAttribute("data-consult"));
   });
-  sendBtn.addEventListener("click", sendMessage);
+  sendBtn.addEventListener("click", function () { sendMessage(); });
   endBtn.addEventListener("click", function () { completeConsult(false); });
   closeBtn.addEventListener("click", function () { completeConsult(true); });
   inputEl.addEventListener("keydown", function (ev) {
     if (ev.key === "Enter" && !ev.shiftKey) { ev.preventDefault(); sendMessage(); }
   });
   document.addEventListener("keydown", function (ev) { if (ev.key === "Escape" && !sheet.hidden) completeConsult(true); });
-  document.addEventListener("aidodo:lang", function () { setPlaceholder(st.expert ? st.expert.category : ""); });
+  document.addEventListener("aidodo:lang", function () {
+    setPlaceholder(st.expert ? st.expert.category : "");
+    if (st.cardKey) {
+      var old = msgsEl.querySelector(".cc[data-card]");
+      if (old) old.parentNode.replaceChild(renderDiagCard(st.cardKey), old);
+    }
+  });
+  wireStart();
 
   // ── 미리보기 → 실제 마켓 등록 신청 ────────────────
   var CAT_MAP = {
@@ -3390,6 +3846,105 @@
     }
     if (tries++ < 80) setTimeout(paint, 100);
   })();
+})();
+</script>
+<script>
+/* ============ Showcase → PRO 연결 입구 (?from=showcase) ============ */
+(function () {
+  var q;
+  try { q = new URLSearchParams(location.search); } catch (e) { q = null; }
+  if (!q) return;
+  var from = (q.get("from") || "").toLowerCase();
+  if (!(from === "showcase" || from === "show-case" || q.get("sc") === "1")) return;
+
+  var T = function (k) { return window.AIDODO_T ? window.AIDODO_T(k) : k; };
+  var T2 = function (k, v) { return window.AIDODO_T2 ? window.AIDODO_T2(k, v) : k; };
+  var cases = parseInt(q.get("cases") || "", 10);
+  var ppr = parseInt(q.get("ppr") || "", 10);
+  if (isNaN(cases) || cases < 0) cases = 0;
+  if (isNaN(ppr) || ppr < 0) ppr = 0;
+  var name = (q.get("name") || "").trim();
+  var field = (q.get("field") || "").trim();
+  var know = (q.get("know") || "").trim();
+  var hasData = cases > 0 || ppr > 0 || !!name || !!field || !!know;
+
+  var scIn = document.getElementById("scIn");
+  var scCard = document.getElementById("scCard");
+  var scStatus = document.getElementById("scInStatus");
+  var scSay = document.getElementById("scSay");
+  if (scIn) scIn.hidden = false;
+  if (scCard) scCard.hidden = false;
+  if (scStatus && hasData) {
+    scStatus.textContent = T2("쇼케이스에서 판단 사례 {cases}건 · PPR {ppr}건을 가져올 준비가 되었습니다.", { cases: cases, ppr: ppr });
+  }
+
+  var TEMPLATE = "저는 (분야)에서 (경험 기간) 동안 쌓은 판단으로 (고객)의 (문제)를 봅니다. 상담은 (여기까지) 하고, 그 뒤는 (이렇게) 진행합니다.";
+  var TPL_FIELD = "AX · 경영진단";
+  var filled = { name: null, know: null };
+
+  function matchOption(sel, value) {
+    if (!sel || !value) return false;
+    var key = value.replace(/[\s·]/g, "");
+    var opt = [].slice.call(sel.options).filter(function (o) {
+      var txt = (o.textContent || "").replace(/[\s·]/g, "");
+      return txt && (txt.indexOf(key) >= 0 || key.indexOf(txt.split("·")[0]) >= 0);
+    })[0];
+    if (!opt) return false;
+    sel.value = opt.value || opt.textContent;
+    return true;
+  }
+
+  function say(text) {
+    if (!scSay) return;
+    scSay.textContent = text;
+    scSay.hidden = false;
+  }
+
+  function fillDraft() {
+    var nameEl = document.getElementById("twinName");
+    var catEl = document.getElementById("twinCat");
+    var knowEl = document.getElementById("twinKnow");
+    var did = [];
+    if (nameEl && name) { nameEl.value = name.slice(0, 60); filled.name = nameEl.value; did.push(T("이름")); }
+    if (catEl) {
+      if (matchOption(catEl, field || "")) did.push(T("분야"));
+      else if (!field && !catEl.value) { /* 기본값 유지 */ }
+    }
+    if (knowEl) {
+      knowEl.value = (know || T(TEMPLATE)).slice(0, 120);
+      filled.know = knowEl.value;
+      did.push(T("노하우 한 줄"));
+    }
+    if (did.length) {
+      say(T2("쇼케이스에서 {list}을(를) 채웠습니다. 내용을 확인하고 [미리보기]를 눌러 주세요. 자동 동기화는 준비 중입니다.", { list: did.join(" · ") }));
+    } else {
+      say(T("채울 칸을 찾지 못했습니다. 아래 입력란에 직접 적어 주세요."));
+    }
+    var box = document.getElementById("preview");
+    if (box) setTimeout(function () { try { box.scrollIntoView({ behavior: "smooth", block: "start" }); } catch (e) { box.scrollIntoView(); } }, 30);
+    if (knowEl) setTimeout(function () { try { knowEl.focus({ preventScroll: true }); } catch (e) {} }, 380);
+  }
+
+  function clearDraft() {
+    var nameEl = document.getElementById("twinName");
+    var knowEl = document.getElementById("twinKnow");
+    if (nameEl && filled.name && nameEl.value === filled.name) nameEl.value = "";
+    if (knowEl && filled.know && knowEl.value === filled.know) knowEl.value = "";
+    filled.name = null; filled.know = null;
+    say(T("쇼케이스에서 채운 초안을 지웠습니다. 직접 적어도 됩니다."));
+  }
+
+  var fill1 = document.getElementById("scFillBtn");
+  var fill2 = document.getElementById("scInFill");
+  var clr = document.getElementById("scClearBtn");
+  if (fill1) fill1.addEventListener("click", fillDraft);
+  if (fill2) fill2.addEventListener("click", function () { setTimeout(fillDraft, 60); });
+  if (clr) clr.addEventListener("click", clearDraft);
+
+  document.addEventListener("aidodo:lang", function () {
+    if (scStatus && hasData) scStatus.textContent = T2("쇼케이스에서 판단 사례 {cases}건 · PPR {ppr}건을 가져올 준비가 되었습니다.", { cases: cases, ppr: ppr });
+    if (scSay && !scSay.hidden) scSay.textContent = T("초안 상태는 아래 버튼으로 다시 채우거나 지울 수 있습니다.");
+  });
 })();
 </script>
 </body>
