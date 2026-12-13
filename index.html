@@ -3261,7 +3261,7 @@
   function cardHTML(e) {
     var feeText = Number(e.rateAmount) > 0 ? (T("1차 소견 무료") + " · " + e.rateText) : T("1차 소견 무료 · 상담 무료");
     return '<article class="mkt-card is-live" data-live="1" data-cat="' + esc(CAT_TAB[e.category] || e.category) + '" data-name="' + esc([e.displayName, e.roleTitle, e.categoryLabel, e.bio].join(" ")) + '">' +
-      '<div class="mc-top"><span class="mc-ava">' + esc((e.displayName || "AI").slice(0, 2)) + '</span><span class="mc-tag is-live">' + T("상담 가능") + '</span></div>' +
+      '<div class="mc-top"><span class="mc-ava">' + esc(T(e.displayName || "AI").slice(0, 2)) + '</span><span class="mc-tag is-live">' + T("상담 가능") + '</span></div>' +
       '<h3>' + esc(T(e.displayName)) + '</h3>' +
       '<p class="mc-role">' + esc(T(e.roleTitle || e.categoryLabel)) + '</p>' +
       '<p class="mc-d">' + esc(T(e.bio)) + '</p>' +
