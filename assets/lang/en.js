@@ -176,7 +176,7 @@ window.AIDODO_I18N.en = {
   "K-뷰티·무역": "K-beauty and trade",
   "K-뷰티·무역 전문가": "K-beauty and trade expert",
   "KAMF · 매장 AI 매니저": "KAMF · in-store AI manager",
-  "KR AX Cloud — 일 나누기 표를 우리 회사 테넌트에": "KR AX Cloud — the task split table in your own tenant",
+  "AX Cloud — 일 나누기 표를 우리 회사 테넌트에": "AX Cloud — the task split table in your own tenant",
   "PANC AI 분신 마켓": "PANC AI twin market",
   "PANC AI 분신 마켓 입점 문의": "PANC AI Twin Market listing enquiry",
   "PANC 명함 만들기": "Create a PANC card",

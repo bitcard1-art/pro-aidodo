@@ -176,7 +176,7 @@ window.AIDODO_I18N.zh = {
   "K-뷰티·무역": "K-美妆与贸易",
   "K-뷰티·무역 전문가": "K-美妆与贸易专家",
   "KAMF · 매장 AI 매니저": "KAMF · 门店 AI 经理",
-  "KR AX Cloud — 일 나누기 표를 우리 회사 테넌트에": "KR AX Cloud —— 把工作拆分表放进自家租户",
+  "AX Cloud — 일 나누기 표를 우리 회사 테넌트에": "AX Cloud —— 把工作拆分表放进自家租户",
   "PANC AI 분신 마켓": "PANC AI 分身市场",
   "PANC AI 분신 마켓 입점 문의": "PANC AI 分身市场入驻咨询",
   "PANC 명함 만들기": "制作 PANC 名片",
