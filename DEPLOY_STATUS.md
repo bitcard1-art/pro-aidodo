@@ -54,3 +54,10 @@
   - 없는 주소 → **404 상태 + 브랜드 404.html**(홈/마켓/자가진단/문의). `/404.html` 직접 접근도 정상.
   - EN·JA 모드에서 신규 문구 번역 노출 확인.
 - 스크린샷: `screenshots/qa-live-ko/`.
+
+## 2026-12-13 — AI 고객센터 임베드 챗봇 (cs.aidodo.kr)
+
+- `index.html` 끝에 한 줄: `<script src="https://cs.aidodo.kr/widget.js" data-site="pro" defer></script>` — 우측 하단 「AI 상담」 → PRO 상담 AI(07) 인사 → 상담 접수·전체 화면(`https://cs.aidodo.kr/?site=pro`).
+- 라이브 검증(Playwright 1440×900 · 390×844): 위젯 노출·전담 에이전트 인사말·콘솔 에러 0·페이지 오류 0·가로 넘침 0px(`scrollWidth == innerWidth`).
+- `sw.js` 캐시 이름 갱신(셸 캐시에 `/index.html` 포함).
+- 스크린샷: `work/cs-aidodo/.qa/embed8/pro-*.png`
