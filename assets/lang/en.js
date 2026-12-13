@@ -1098,4 +1098,10 @@ window.AIDODO_I18N.en = {
   "정산 기록 상담": "Settlement-recorded consultation",
   "로그인 회원": "Signed-in member",
   "종료됨": "Ended",
+  "정산됩니다": "it gets settled",
+  "— 10초·10분 단위 또는 건당 초소액 정산, 필요하면 1차 진단 문서·본계약으로 연결합니다. 정산은 실제 상담이 끝난 건부터 발생하며 금액은 보장되지 않습니다.": "— billed per 10 seconds or 10 minutes, or per case, and linked to a first diagnostic document or the main contract if needed. Settlement starts only from sessions actually completed; the amount is not guaranteed.",
+  "사람이 직접 묻든 AI 비서가 대신 묻든, 분신이 먼저 조율하고 상담한 시간만큼 정산 대상이 됩니다. 확정만 하면 됩니다. 상담·견적·일정 응대는 분신이 합니다.": "Whether a person asks or their AI assistant asks, the twin aligns first and the time consulted becomes billable. You only confirm. The twin handles the consultation, quotation and scheduling.",
+  "으로 과금되고, 필요하면 1차 진단 문서·본계약으로 이어집니다. 수익은 실제 상담과 정산이 끝난 건부터 발생하며, 금액은 보장되지 않습니다. 일본·베트남 고객은 자기 나라 말로 묻습니다. 전문가는 최종 확정만 합니다.": "is billed and leads to a first diagnostic document or the main contract if needed. Revenue starts from sessions and settlements actually completed; the amount is not guaranteed. Japanese and Vietnamese customers ask in their own language. The expert only confirms.",
+  "상담한 시간만큼 정산됩니다": "Settled for the time consulted",
+  "로 정산합니다. 두세 마디로 끝나는 짧은 질문도 정산 대상이 되고, 전문가가 채팅창을 붙잡지 않아도 상담 기록이 남습니다. 실제 수익은 상담·정산이 완료된 건부터 발생합니다.": "is settled. Even a two-line question is billable, and a record remains even when the expert is not sitting in the chat. Actual revenue starts from sessions and settlements completed.",
 };
