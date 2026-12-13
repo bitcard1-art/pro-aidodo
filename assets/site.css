@@ -171,9 +171,9 @@
   .lang-switch button[aria-pressed="true"]{background:var(--navy);color:#fff;}
   .lang-switch button[aria-pressed="true"]:hover{background:var(--navy);color:#fff;}
   .lang-switch button:focus-visible{outline:2px solid var(--accent);outline-offset:1px;}
-  /* 좁은 화면용 컴팩트 선택기 */
+  /* 언어 선택 — 전 화면 공통 컴팩트 드롭다운 */
   .lang-select{
-    display:none;align-items:center;gap:5px;flex:0 0 auto;position:relative;
+    display:inline-flex;align-items:center;gap:5px;flex:0 0 auto;position:relative;
     padding:7px 10px;border:1px solid var(--line);border-radius:999px;background:#fff;box-shadow:var(--shadow-sm);
   }
   .lang-select svg{width:13px;height:13px;flex:0 0 auto;color:var(--muted);}

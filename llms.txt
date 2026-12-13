@@ -6,7 +6,7 @@
 - 상단 헤더: ☰(사이드 메뉴) · 브랜드(AIDODO PRO) · 언어(KO·EN·VI·JA·ZH) · **내 계정**(AIDODO 통합 회원, https://cloud.aidodo.kr/account/)만 남기고, 메뉴 항목은 ☰ 슬라이드 드로어로 옮겼습니다: **AI 분신 마켓**(첫 화면) · **내 분신 올리기**(`#preview` 미리보기) · **입점 자격**(`#who`, 개인·사업자·면허) · **어떻게 돈이 되나?** · **리노 패키지 신청** · **내 계정** · **앱 설치(홈 화면에 추가)**.
 - 언어: 한국어(KO) · English(EN) · Tiếng Việt(VI) · 日本語(JA) · 中文(ZH) 5개국어. `https://pro.aidodo.kr/?lang=en|vi|ja|zh` 로 바로 열 수 있고, 헤더의 KO·EN·VI·JA·ZH 토글로 페이지 안에서 즉시 전환됩니다(번역본은 별도 URL이 아니라 같은 페이지의 언어 버전).
 - 운영: AIDODO / 주식회사 케이알시스 (https://www.krsys.net) · 이영도(Lino)
-- 통합 회원: AIDODO 8개 사이트(aidodo.kr · cloud · bpo · b2b · pay · kamf · pro · showcase) 공통 계정 — 가입·로그인, 내 접수 내역, 프로필 수정, 포인트 지갑·정산 현황은 https://cloud.aidodo.kr/account/ 에서 본인 이메일로만 조회됩니다. 이 사이트의 상단 내 계정 버튼·드로어·푸터가 같은 주소로 연결됩니다.
+- 통합 회원: AIDODO 열 개 사이트(aidodo.kr · axc · cloud · bpo · b2b · pay · kamf · pro · showcase · geo) 공통 계정 — 가입·로그인, 내 접수 내역, 프로필 수정, 포인트 지갑·정산 현황은 https://cloud.aidodo.kr/account/ 에서 본인 이메일로만 조회됩니다. 이 사이트의 상단 내 계정 버튼·드로어·푸터가 같은 주소로 연결됩니다.
 - 문의: ydlee@krsys.net
 - AIDODO 생태계(같은 사람·같은 엔진): https://aidodo.kr/ · https://showcase.aidodo.kr/ · https://b2b.aidodo.kr/ · https://cloud.aidodo.kr/ · https://bpo.aidodo.kr/ · https://pay.aidodo.kr/ · https://kamf.aidodo.kr/
 - 짝 사이트: https://showcase.aidodo.kr/ — AIDODO Showcase, 메모 한 줄을 정리해 판단 사례·시장조사·채용 매칭으로 잇는 쇼케이스(5개국어·PWA). pro는 전문가의 시간을 팔고, showcase는 지난 경험을 기록으로 쌓습니다.
