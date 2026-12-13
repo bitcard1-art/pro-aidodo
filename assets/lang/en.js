@@ -143,7 +143,7 @@ window.AIDODO_I18N.en = {
   "AI 리노 실시간 온라인 워크숍 90분": "90-minute live online workshop with AI Lino",
   "AI 리노가 고민 업무를 읽고 범위·일정·세금계산서 정보를 회신합니다.": "AI Lino reads the task you are stuck on and replies with scope, schedule and invoice details.",
   "AI 리노가 진행": "run by AI Lino",
-  "AI 분신 마켓 · 1호 리노 판매 중": "PANC Twin Market · Lino is live and selling",
+  "AI 분신 마켓 · PANC(판크) 1호 리노 판매 중": "PANC Twin Market · Lino is live and selling",
   "AI 분신 마켓 · 사람도 AI 비서도, PANC 분신이 먼저 상담 | AIDODO PRO": "PANC Twin Market · people and AI assistants both get answered first | AIDODO PRO",
   "AI 분신 마켓 · 실전 AX 컨설팅": "PANC Twin Market · hands-on AX consulting",
   "AI 분신 상담(사람·AI 비서 모두) → 사람은 확정만": "twin consultation (person or AI assistant) → the human only approves",
