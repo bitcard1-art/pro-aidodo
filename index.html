@@ -3514,7 +3514,7 @@
     if (!sys) {
       var av = document.createElement("span");
       av.className = "av";
-      av.textContent = mine ? "나" : "AI";
+      av.textContent = mine ? T("나") : "AI";
       wrap.appendChild(av);
     }
     var bub = document.createElement("div");
@@ -3539,12 +3539,12 @@
     var unitTxt = st.rateMode === "sec" ? "10초" : st.rateMode === "time" ? "10분" : "건";
     if (!st.rateAmount) {
       timerEl.innerHTML = st.ended
-        ? "종료됨 · 경과 <b>" + fmtClock(c.elapsed) + "</b>"
-        : "경과 <b>" + fmtClock(c.elapsed) + "</b> · 무료 상담 (과금 없음)";
+        ? T("종료됨") + " · " + T("경과") + " <b>" + fmtClock(c.elapsed) + "</b>"
+        : T("경과") + " <b>" + fmtClock(c.elapsed) + "</b> " + T("· 무료 상담 (과금 없음)");
       return;
     }
     if (st.ended) {
-      timerEl.innerHTML = "종료됨 · 경과 <b>" + fmtClock(c.elapsed) + "</b>";
+      timerEl.innerHTML = T("종료됨") + " · " + T("경과") + " <b>" + fmtClock(c.elapsed) + "</b>";
       return;
     }
     timerEl.innerHTML = "경과 <b>" + fmtClock(c.elapsed) + "</b> · 예상 <b>" + c.units + " " + unitTxt + " · " + money(c.gross, st.currency) + "</b>" + (st.mode === "billable" ? " (정산 기록 대상)" : " (체험 · 과금 없음)");
@@ -3608,17 +3608,17 @@
         st.mode = c.mode;
         st.ended = false;
         setPlaceholder(e.category);
-        document.getElementById("consultName").textContent = e.displayName;
-        document.getElementById("consultRole").textContent = (e.roleTitle || e.categoryLabel) + " · " + (e.verifyLabel || "");
-        document.getElementById("consultAva").textContent = (e.displayName || "AI").slice(0, 2);
+        document.getElementById("consultName").textContent = T(e.displayName);
+        document.getElementById("consultRole").textContent = T(e.roleTitle || e.categoryLabel) + " · " + T(e.verifyLabel || "");
+        document.getElementById("consultAva").textContent = T(e.displayName || "AI").slice(0, 2);
         document.getElementById("consultMeta").innerHTML =
-          '<span class="consult-badge ' + (c.mode === "billable" ? "is-bill" : "is-demo") + '">' + (c.mode === "billable" ? "정산 기록 상담" : "체험 상담 · 과금 없음") + '</span>' +
-          '<span class="consult-badge">' + esc(e.rateText) + '</span>' +
-          '<span class="consult-badge">' + (c.mode === "billable" ? "로그인 회원" : "게스트") + '</span>';
+          '<span class="consult-badge ' + (c.mode === "billable" ? "is-bill" : "is-demo") + '">' + T(c.mode === "billable" ? "정산 기록 상담" : "체험 상담 · 과금 없음") + '</span>' +
+          '<span class="consult-badge">' + esc(T(e.rateText)) + '</span>' +
+          '<span class="consult-badge">' + T(c.mode === "billable" ? "로그인 회원" : "게스트") + '</span>';
         (res.d.messages || []).forEach(function (m) {
           if (m.role === "expert" && !st.introShown) {
             st.introShown = true;
-            var nm = e.displayName || T("이 전문가");
+            var nm = T(e.displayName || "이 전문가");
             addMessage("expert", window.AIDODO_T2
               ? window.AIDODO_T2("안녕하세요, {name}의 AI 분신입니다. 1차 소견은 무료이고, 4쪽 진단서는 24시간 안에 이메일로 드립니다. 먼저 가장 답답한 업무 하나만 알려 주세요 — 아래에서 고르셔도 됩니다.", { name: nm })
               : ("안녕하세요, " + nm + "의 AI 분신입니다. 먼저 가장 답답한 업무 하나만 알려 주세요."));

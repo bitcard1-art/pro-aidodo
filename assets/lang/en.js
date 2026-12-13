@@ -1090,4 +1090,7 @@ window.AIDODO_I18N.en = {
   "카드에 표시할 이름": "Name shown on the card",
   "이 내용으로 실제 마켓에 등록 신청": "Apply to list this on the market",
   "입점 신청 내용이 실제이며, 확인에 필요한 서류(본인인증·사업자등록증·면허)를 제출하고 이용약관·개인정보처리방침에 동의합니다. 관리자 승인 뒤 마켓에 게시됩니다.": "The listing details are true, I will submit the documents needed for verification (identity, business registration, licence) and I agree to the terms of use and privacy policy. The card is listed after admin approval.",
+  "정산 기록 상담": "Settlement-recorded consultation",
+  "로그인 회원": "Signed-in member",
+  "종료됨": "Ended",
 };

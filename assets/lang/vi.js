@@ -1090,4 +1090,7 @@ window.AIDODO_I18N.vi = {
   "카드에 표시할 이름": "Tên hiển thị trên thẻ",
   "이 내용으로 실제 마켓에 등록 신청": "Đăng ký nội dung này lên chợ",
   "입점 신청 내용이 실제이며, 확인에 필요한 서류(본인인증·사업자등록증·면허)를 제출하고 이용약관·개인정보처리방침에 동의합니다. 관리자 승인 뒤 마켓에 게시됩니다.": "Thông tin đăng ký là đúng thật, tôi sẽ nộp giấy tờ cần để xác minh (danh tính, giấy phép kinh doanh, chứng chỉ hành nghề) và đồng ý điều khoản sử dụng, chính sách quyền riêng tư. Thẻ được đăng sau khi quản trị viên phê duyệt.",
+  "정산 기록 상담": "Tư vấn có ghi quyết toán",
+  "로그인 회원": "Thành viên đã đăng nhập",
+  "종료됨": "Đã kết thúc",
 };
