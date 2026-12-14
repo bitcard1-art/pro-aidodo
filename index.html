@@ -1412,8 +1412,8 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     font-size:13.5px;font-weight:750;white-space:nowrap;
   }
   .sheet-box.fchat-box .fchat-inputrow .btn{width:auto;margin:0;}
-  .consult-status{margin:6px 0 0;font-size:10.8px;line-height:1.45;text-align:center;color:var(--muted-2);}
-  .consult-status:empty,.consult-status.is-ok{display:none;}
+  .consult-status{display:none;}
+  .consult-status.is-err,#demoWaitNote{display:block;margin:6px 0 0;font-size:10.8px;line-height:1.45;text-align:center;color:var(--muted-2);}
   /* 대화 중 기본 토스트는 머리를 가리지 않게 아래로 */
   body[data-sheet="1"] .toast-wrap{top:auto;bottom:calc(84px + env(safe-area-inset-bottom));}
 
