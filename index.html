@@ -4835,7 +4835,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     var tags = startersOf(p).slice(0, 2);
     return '<article class="am-card" data-am-card="' + esc(p.id) + '">' +
       '<div class="am-card-top">' +
-        '<span class="am-ava" aria-hidden="true">' + esc(p.emoji || '🌍') + '</span>' +
+        '<span class="am-ava" aria-hidden="true">' + esc(String(p.name || 'A').replace(/[^0-9A-Za-z가-힣]/g, '').slice(0, 1) || 'A') + '</span>' +
         '<div class="am-id"><p class="am-name">' + esc(p.name) + '</p>' +
         '<p class="am-loc">' + esc(meta) + '</p></div>' +
       '</div>' +
