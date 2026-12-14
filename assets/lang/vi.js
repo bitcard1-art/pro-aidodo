@@ -1839,4 +1839,7 @@ window.AIDODO_I18N.vi = {
   "메시지를 입력하세요": "Nhập tin nhắn",
   "예시 대화입니다": "Đây là cuộc trò chuyện ví dụ",
   "이름·직함으로 찾기": "Tìm theo tên hoặc chức danh",
+  "내 서랍에 저장했습니다. 계정에도 저장되어 다른 기기에서도 그대로 열립니다.": "Đã lưu vào Ngăn của tôi. Cũng đã lưu vào tài khoản nên mở được y như vậy trên thiết bị khác.",
+  "{name} AI 모델과 대화 기록을 지울까요? 계정에 저장된 모델도 함께 지워집니다. 되돌릴 수 없습니다.": "Xóa mô hình AI {name} và lịch sử trò chuyện? Mô hình đã lưu trong tài khoản cũng bị xóa. Không thể hoàn tác.",
+  "계정에는 저장하지 못했습니다. 이 브라우저에만 저장되었습니다.": "Không lưu được vào tài khoản. Chỉ lưu trong trình duyệt này.",
 };

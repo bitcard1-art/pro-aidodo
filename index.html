@@ -5684,7 +5684,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
   function now() { return Date.now(); }
 
   /* ---------- 저장소 (이 브라우저에만) ---------- */
-  function blank() { return { v: 1, demo: false, families: [], chats: {}, recent: [], letters: [] }; }
+  function blank() { return { v: 1, demo: false, families: [], famSynced: [], chats: {}, recent: [], letters: [] }; }
   var S = blank();
   try {
     var raw = localStorage.getItem(KEY);
@@ -5693,6 +5693,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
       if (o && typeof o === 'object') {
         S.demo = !!o.demo;
         S.families = Array.isArray(o.families) ? o.families : [];
+        S.famSynced = Array.isArray(o.famSynced) ? o.famSynced : [];
         S.chats = (o.chats && typeof o.chats === 'object') ? o.chats : {};
         S.recent = Array.isArray(o.recent) ? o.recent : [];
         S.letters = Array.isArray(o.letters) ? o.letters : [];
@@ -5715,6 +5716,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
   document.addEventListener('aidodo:account', function (ev) {
     acct = (ev && ev.detail) ? ev.detail.session : null;
     paintAuth();
+    syncFamiliesFromServer();
   });
 
   /* ---------- 토스트 ---------- */
@@ -5799,6 +5801,108 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     var unlocked = isAuthed();
     if (shelfLocked) shelfLocked.hidden = unlocked;
     if (shelfBody) shelfBody.hidden = !unlocked;
+    syncFamiliesFromServer();
+  }
+
+  /* ---------- 가족·반려동물 모델 — 계정(서버)에 영구 저장 ----------
+     브라우저 localStorage 만 쓰면 앱 재설치·기기 변경 때 모델이 사라진다(2026-12-14 '탄이' 유실).
+     로그인 상태면 서버(/v1/pro/me/families)가 원본이 되고, 이 브라우저는 사본을 들고 있는다. */
+  var FAMAPI = (window.AIDODO_PRO_API || 'https://api.aidodo.kr').replace(/\/+$/, '');
+  var famLoadedFor = '';
+  var famSyncing = false;
+
+  function memId() {
+    var u = (acct && acct.user) || {};
+    return String(u.id || '');
+  }
+  function famSyncCall(path, opts) {
+    var o = opts || {};
+    o.credentials = 'include';
+    o.cache = 'no-store';
+    o.headers = Object.assign({ Accept: 'application/json' }, o.headers || {});
+    if (o.body && typeof o.body !== 'string') {
+      o.headers['Content-Type'] = 'application/json';
+      o.body = JSON.stringify(o.body);
+    }
+    return fetch(FAMAPI + '/v1/pro/me/families' + (path || ''), o).then(function (r) {
+      return r.text().then(function (t) {
+        var d = null;
+        try { d = t ? JSON.parse(t) : null; } catch (e) { d = null; }
+        return { status: r.status, ok: r.ok, data: d };
+      });
+    });
+  }
+  function famMarkSynced(id) {
+    if (!Array.isArray(S.famSynced)) S.famSynced = [];
+    if (id && S.famSynced.indexOf(id) < 0) S.famSynced.push(id);
+  }
+  function famUnmarkSynced(id) {
+    if (!Array.isArray(S.famSynced)) return;
+    S.famSynced = S.famSynced.filter(function (x) { return x !== id; });
+  }
+  function isFamSynced(id) { return !!(Array.isArray(S.famSynced) && S.famSynced.indexOf(id) >= 0); }
+
+  /* 서버 목록 반영 — 서버가 원본. 다른 기기에서 지운 모델은 여기서도 사라지고,
+     이 브라우저에만 있고 아직 못 올린 모델은 남겨 두고 아래에서 올린다. */
+  function applyServerFamilies(rows) {
+    var server = {};
+    (Array.isArray(rows) ? rows : []).forEach(function (f) { if (f && f.id) server[f.id] = f; });
+    var out = [];
+    Object.keys(server).forEach(function (id) { out.push(server[id]); famMarkSynced(id); });
+    S.families.forEach(function (f) {
+      if (f && f.id && !server[f.id] && !isFamSynced(f.id)) out.push(f);
+    });
+    S.families = out;
+    save();
+    renderFamilies();
+  }
+
+  function syncFamiliesFromServer(force) {
+    if (!member() || famSyncing) return;
+    var who = memId();
+    if (!who) return;
+    if (!force && famLoadedFor === who) return;
+    famSyncing = true;
+    famSyncCall('')
+      .then(function (res) {
+        if (res.status === 401) { famLoadedFor = ''; return null; }
+        if (!res.ok || !res.data || !res.data.ok) return null;
+        if (memId() !== who) return null;
+        var rows = Array.isArray(res.data.families) ? res.data.families : [];
+        applyServerFamilies(rows);
+        famLoadedFor = who;
+        var onServer = {};
+        rows.forEach(function (f) { if (f && f.id) onServer[f.id] = 1; });
+        var pending = S.families.filter(function (f) { return f && f.id && !onServer[f.id] && !isFamSynced(f.id); });
+        if (!pending.length) return null;
+        return famSyncCall('/sync', { method: 'POST', body: { families: pending } }).then(function (r2) {
+          if (r2.ok && r2.data && r2.data.ok) {
+            (r2.data.families || []).forEach(function (f) { famMarkSynced(f.id); });
+            save();
+          }
+        });
+      })
+      .catch(function () { /* 오프라인·서버 오류 — 다음 로그인/새로고침 때 다시 시도한다 */ })
+      .then(function () { famSyncing = false; });
+  }
+
+  /* 새 모델을 서버에도 저장(실패해도 이 브라우저 저장은 유지하고 조용히 알린다). */
+  function famPushToServer(f, onDone) {
+    if (!member()) return;
+    famSyncCall('', { method: 'POST', body: f }).then(function (res) {
+      if (res.ok && res.data && res.data.ok) {
+        famMarkSynced(f.id);
+        save();
+        if (onDone) onDone(true);
+      } else if (onDone) onDone(false);
+    }).catch(function () { if (onDone) onDone(false); });
+  }
+  function famDeleteOnServer(id, onDone) {
+    if (!member()) return;
+    famSyncCall('/' + encodeURIComponent(id), { method: 'DELETE' }).then(function (res) {
+      if (res.ok || res.status === 404) { famUnmarkSynced(id); save(); if (onDone) onDone(true); }
+      else if (onDone) onDone(false);
+    }).catch(function () { if (onDone) onDone(false); });
   }
 
   document.addEventListener('click', function (e) {
@@ -5937,10 +6041,14 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     var id = t.getAttribute('data-fam-del');
     var f = famById(id);
     if (!f) return;
-    if (!window.confirm(TV('{name} AI 모델과 대화 기록을 이 브라우저에서 지울까요? 되돌릴 수 없습니다.', { name: f.name || '' }))) return;
+    var ask = member()
+      ? TV('{name} AI 모델과 대화 기록을 지울까요? 계정에 저장된 모델도 함께 지워집니다. 되돌릴 수 없습니다.', { name: f.name || '' })
+      : TV('{name} AI 모델과 대화 기록을 이 브라우저에서 지울까요? 되돌릴 수 없습니다.', { name: f.name || '' });
+    if (!window.confirm(ask)) return;
     S.families = S.families.filter(function (x) { return x.id !== id; });
     delete S.chats[id];
     S.recent = S.recent.filter(function (r) { return r.key !== 'fam:' + id; });
+    famDeleteOnServer(id);
     save();
     renderFamilies();
     renderRecent();
@@ -6072,8 +6180,16 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     S.chats[f.id] = [];
     save();
     renderFamilies();
-    if (famStatus) { famStatus.className = 'fam-status is-ok'; famStatus.textContent = T('내 서랍(비공개)에 저장했습니다. 이제 대화를 시작합니다.'); }
+    if (famStatus) {
+      famStatus.className = 'fam-status is-ok';
+      famStatus.textContent = member()
+        ? T('내 서랍에 저장했습니다. 계정에도 저장되어 다른 기기에서도 그대로 열립니다.')
+        : T('내 서랍(비공개)에 저장했습니다. 이제 대화를 시작합니다.');
+    }
     toast(TV('{name} AI 모델을 내 서랍에 만들었습니다.', { name: name }), true);
+    famPushToServer(f, function (ok) {
+      if (!ok) toast(T('계정에는 저장하지 못했습니다. 이 브라우저에만 저장되었습니다.'), false);
+    });
     setTimeout(function () { closeSheet('famSheet'); openFamChat(f.id); }, 300);
   });
 
@@ -6335,6 +6451,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
   paintAuth();
   renderFamilies();
   renderRecent();
+  syncFamiliesFromServer();
   document.addEventListener('aidodo:lang', function () {
     paintAuth();
     renderFamilies();
@@ -6348,7 +6465,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     }
   });
   /* 위젯이 늦게 준비되면 한 번 더 확인 */
-  setTimeout(function () { syncAccount(); paintAuth(); }, 1400);
+  setTimeout(function () { syncAccount(); paintAuth(); syncFamiliesFromServer(); }, 1400);
 
   /* 서랍 메뉴의 두 트랙 항목 중 지금 트랙만 현재 위치로 표시한다 */
   function paintNavTrack() {

@@ -1839,4 +1839,7 @@ window.AIDODO_I18N.en = {
   "메시지를 입력하세요": "Type a message",
   "예시 대화입니다": "This is an example chat",
   "이름·직함으로 찾기": "Search by name or title",
+  "내 서랍에 저장했습니다. 계정에도 저장되어 다른 기기에서도 그대로 열립니다.": "Saved to My Drawer. It is also saved to your account, so it opens the same on any device.",
+  "{name} AI 모델과 대화 기록을 지울까요? 계정에 저장된 모델도 함께 지워집니다. 되돌릴 수 없습니다.": "Delete the {name} AI model and its chat history? The copy saved in your account is deleted too. This cannot be undone.",
+  "계정에는 저장하지 못했습니다. 이 브라우저에만 저장되었습니다.": "Could not save to your account. It is saved in this browser only.",
 };
