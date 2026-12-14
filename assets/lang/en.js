@@ -1706,4 +1706,8 @@ window.AIDODO_I18N.en = {
   "지금은 AI에 연결하지 못해 적어 둔 말투로만 답했습니다.": "Couldn't reach the AI, so this reply uses only the tone you wrote down.",
   "{rel} · 내 서랍(비공개) · AI 모델 · 과금 없음": "{rel} · My Drawer (private) · AI model · no charge",
   "지금은 무료 체험 · AI 가상 인물": "Free to try now · AI fictional character",
+  /* 2026-12-14 판크 원문 고지 */
+  "명함의 이름·직함·소개는 명함 주인이 쓴": "Card names, titles and intros are shown",
+  "원문 그대로": "exactly as written",
+  "보입니다. 그래서 한국어 명함은 다른 언어 화면에서도 한국어로 보입니다.": " by the card owner — Korean cards stay in Korean on other language screens.",
 };

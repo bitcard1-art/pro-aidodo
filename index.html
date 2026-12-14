@@ -1076,6 +1076,7 @@
 @media (max-width:560px){ .sv-row3{grid-template-columns:1fr;} }
 
 @media (max-width:640px){ .am-cards{grid-template-columns:1fr;} .am-hero h1{font-size:22px;} }
+body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
 </style>
 </head>
 <body>
@@ -1700,6 +1701,7 @@
           <button class="btn btn-primary" type="submit">판크에서 찾기</button>
         </form>
         <p class="am-status" id="pancStatus" role="status" aria-live="polite"></p>
+        <p class="am-status">명함의 이름·직함·소개는 명함 주인이 쓴 <b>원문 그대로</b> 보입니다. 그래서 한국어 명함은 다른 언어 화면에서도 한국어로 보입니다.</p>
         <div class="am-cards" id="pancResults"></div>
         <details class="am-direct">
           <summary>명함 주소나 명함 ID로 직접 불러오기</summary>
@@ -5086,7 +5088,7 @@
     addMsg('expert', loc(p, 'greet') || T('안녕하세요! 편하게 말 걸어 주세요.'));
     if (inputEl) { inputEl.value = ''; inputEl.disabled = false; }
     if (sendBtn) sendBtn.disabled = false;
-    if (sheet) { sheet.hidden = false; document.body.style.overflow = 'hidden'; }
+    if (sheet) { sheet.hidden = false; document.body.style.overflow = 'hidden'; document.body.setAttribute('data-sheet', '1'); }
     setTimeout(function () { if (inputEl) inputEl.focus(); }, 80);
   }
 
@@ -5104,14 +5106,15 @@
     addMsg('expert', TV('{name} 님의 판크(PANC) 명함 AI입니다. 편하게 물어보세요. 실제 연락·미팅은 명함에서 본인 확인 뒤에 이어집니다.', { name: card.displayName || '' }));
     if (inputEl) { inputEl.value = ''; inputEl.disabled = false; }
     if (sendBtn) sendBtn.disabled = false;
-    if (sheet) { sheet.hidden = false; document.body.style.overflow = 'hidden'; }
+    if (sheet) { sheet.hidden = false; document.body.style.overflow = 'hidden'; document.body.setAttribute('data-sheet', '1'); }
     setTimeout(function () { if (inputEl) inputEl.focus(); }, 80);
   }
 
   function closeChat() {
     if (!sheet) return;
     sheet.hidden = true;
-    document.body.style.overflow = '';
+    var any = [].slice.call(document.querySelectorAll('.sheet, .demo-sheet, .consult-sheet')).some(function (x) { return !x.hidden; });
+    if (!any) { document.body.style.overflow = ''; document.body.removeAttribute('data-sheet'); }
   }
   var closeBtn = document.getElementById('amChatClose');
   if (closeBtn) closeBtn.addEventListener('click', closeChat);
@@ -5273,13 +5276,14 @@
     if (!el) return;
     el.hidden = false;
     document.body.style.overflow = 'hidden';
+    document.body.setAttribute('data-sheet', '1');
   }
   function closeSheet(id) {
     var el = document.getElementById(id);
     if (!el) return;
     el.hidden = true;
     var any = [].slice.call(document.querySelectorAll('.sheet, .demo-sheet, .consult-sheet')).some(function (s) { return !s.hidden; });
-    if (!any) document.body.style.overflow = '';
+    if (!any) { document.body.style.overflow = ''; document.body.removeAttribute('data-sheet'); }
   }
   function sheetClickBind(id) {
     var el = document.getElementById(id);

@@ -1706,4 +1706,8 @@ window.AIDODO_I18N.vi = {
   "지금은 AI에 연결하지 못해 적어 둔 말투로만 답했습니다.": "Không kết nối được AI nên chỉ trả lời theo giọng đã ghi.",
   "{rel} · 내 서랍(비공개) · AI 모델 · 과금 없음": "{rel} · Ngăn của tôi (riêng tư) · mô hình AI · miễn phí",
   "지금은 무료 체험 · AI 가상 인물": "Miễn phí hiện tại · nhân vật hư cấu AI",
+  /* 2026-12-14 판크 원문 고지 */
+  "명함의 이름·직함·소개는 명함 주인이 쓴": "Tên, chức danh, giới thiệu trên danh thiếp là",
+  "원문 그대로": "nguyên văn",
+  "보입니다. 그래서 한국어 명함은 다른 언어 화면에서도 한국어로 보입니다.": "do chủ danh thiếp viết — thẻ tiếng Hàn vẫn hiện tiếng Hàn ở ngôn ngữ khác.",
 };
