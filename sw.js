@@ -1,6 +1,6 @@
 /* AIDODO PRO (pro.aidodo.kr) — 홈 화면 앱(PWA) 서비스 워커
    화면(shell)은 캐시에서 먼저 열고, 페이지 이동은 네트워크를 먼저 시도합니다. */
-const CACHE = 'aidodo-pro-v12-20261214micro';
+const CACHE = 'aidodo-pro-v13-20261214shelf';
 const SHELL = [
   '/',
   '/index.html',

@@ -160,6 +160,12 @@
   .demo-wait-note{margin:8px 0 0;font-size:10.8px;line-height:1.6;color:var(--muted-2);}
   .demo-wait-note a{color:var(--navy);font-weight:700;}
 
+  .sd-group{margin:12px 12px 3px;font-size:10px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--muted-2);}
+  .sd-group:first-child{margin-top:4px;}
+  .cat-tab{position:relative;}
+  .cat-tab .cat-n{position:absolute;top:5px;right:6px;font-size:9px;font-weight:800;line-height:1.35;color:var(--muted-2);background:#F1F5FA;border-radius:999px;padding:0 5px;font-variant-numeric:tabular-nums;}
+  .cat-tab[aria-pressed="true"] .cat-n{background:var(--navy);color:#fff;}
+  .cat-tab[hidden]{display:none;}
   /* 카테고리 아이콘 탭 */
   .cat-tabs{display:flex;gap:6px;margin:0;padding:10px 0 2px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;}
   .cat-tabs::-webkit-scrollbar{display:none;}
@@ -810,6 +816,156 @@
   .sc-say{margin:8px 0 0;font-size:11px;line-height:1.55;color:#0F766E;word-break:keep-all;}
   .sc-say[hidden]{display:none;}
 
+  /* ---------- 2대 트랙 (💼 일·전문가 / ☕ 일상·친구·마음) ---------- */
+  .track-block{margin:0 0 2px;}
+  .track-tabs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0;}
+  .track-tab{position:relative;display:flex;align-items:flex-start;gap:10px;text-align:left;font:inherit;cursor:pointer;background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;min-width:0;transition:border-color .15s,box-shadow .15s,background .15s;}
+  .track-tab:hover{border-color:#B9C5D4;}
+  .track-tab[aria-selected="true"]{border-color:var(--navy);background:linear-gradient(180deg,#F7F9FC 0%,#FFFFFF 72%);box-shadow:0 16px 34px -26px rgba(15,23,42,.55);}
+  .track-tab:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+  .tt-ico{display:flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:11px;background:#F1F5FA;border:1px solid #E4EBF3;font-size:17px;flex:0 0 auto;line-height:1;}
+  .track-tab[aria-selected="true"] .tt-ico{background:var(--navy);border-color:var(--navy);}
+  .tt-body{min-width:0;display:block;flex:1 1 auto;}
+  .tt-t{display:block;font-size:14px;font-weight:800;letter-spacing:-.03em;color:var(--navy);line-height:1.35;word-break:normal;overflow-wrap:anywhere;}
+  .tt-d{display:block;margin-top:3px;font-size:11px;font-weight:600;line-height:1.5;color:var(--muted);word-break:normal;overflow-wrap:anywhere;}
+  .tt-n{flex:0 0 auto;align-self:flex-start;font-size:10.5px;font-weight:800;color:var(--muted-2);border:1px solid var(--line);border-radius:999px;padding:3px 8px;background:#fff;white-space:nowrap;font-variant-numeric:tabular-nums;}
+  .track-tab[aria-selected="true"] .tt-n{color:var(--navy);border-color:#C7D4E4;}
+  .track-note{margin:9px 0 0;font-size:11.4px;line-height:1.62;color:var(--muted-2);word-break:normal;overflow-wrap:anywhere;}
+  .track-note b{color:var(--slate);font-weight:750;}
+  .track-note .tn-chip{display:inline-block;margin:0 4px 0 0;padding:2px 7px;border:1px solid #E4EBF3;border-radius:999px;background:#fff;font-size:10.4px;font-weight:750;color:#28457A;}
+  @media (max-width:640px){ .track-tabs{grid-template-columns:1fr;gap:8px;} .track-tab{padding:10px 12px;gap:8px;} .tt-ico{width:32px;height:32px;border-radius:10px;font-size:15px;} .tt-t{font-size:13px;} .tt-d{font-size:10.5px;margin-top:2px;} }
+
+  /* 쌍방 통합 로그인 · 과금 원칙 고지 */
+  .login-rule{display:flex;flex-wrap:wrap;align-items:center;gap:7px 12px;margin:10px 0 0;padding:10px 12px;border:1px solid #DCE6F3;border-left:3px solid var(--navy);border-radius:10px;background:#F7FAFE;}
+  .lr-k{display:inline-flex;align-items:center;gap:6px;font-size:9.8px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:#28457A;white-space:nowrap;}
+  .lr-k::before{content:"";width:6px;height:6px;border-radius:50%;background:#28457A;flex:0 0 auto;}
+  .lr-p{margin:0;flex:1 1 300px;min-width:0;font-size:11.6px;line-height:1.62;color:#2A4364;word-break:normal;overflow-wrap:anywhere;}
+  .lr-p b{color:var(--navy);font-weight:800;}
+  .lr-act{display:flex;flex-wrap:wrap;gap:6px;flex:0 0 auto;}
+  .lr-act .btn{font-size:11.4px;padding:7px 11px;}
+  .login-rule.is-member{border-left-color:#0F766E;border-color:#BBE7DF;background:#F0FBF8;}
+  .login-rule.is-member .lr-k{color:#0B6157;}
+  .login-rule.is-member .lr-k::before{background:#0F766E;}
+  .login-rule.is-member .lr-p{color:#245E58;}
+  .login-rule.is-member .lr-p b{color:#0B5A54;}
+  @media (max-width:560px){ .login-rule{padding:9px 10px;} .lr-p{font-size:11px;} .lr-act{flex:1 1 100%;} .lr-act .btn{flex:1 1 auto;justify-content:center;} }
+
+  /* ---------- 로그인 안내 시트 ---------- */
+  .auth-lead{margin:9px 0 0;font-size:12.6px;line-height:1.66;color:var(--muted);word-break:normal;overflow-wrap:anywhere;}
+  .auth-list{margin:12px 0 0;padding:12px 13px;list-style:none;background:#F7FAFE;border:1px solid #DCE6F3;border-radius:10px;display:grid;gap:7px;}
+  .auth-list li{position:relative;padding-left:17px;font-size:11.7px;line-height:1.6;color:#2A4364;word-break:normal;overflow-wrap:anywhere;}
+  .auth-list li::before{content:"";position:absolute;left:0;top:6px;width:6px;height:6px;border-radius:50%;background:var(--navy);}
+  .auth-list li b{color:var(--navy);font-weight:800;}
+  .auth-foot{display:grid;gap:7px;margin-top:14px;}
+  .auth-foot .btn{width:100%;justify-content:center;}
+  .auth-note{margin:9px 0 0;font-size:10.6px;line-height:1.55;color:var(--muted-2);word-break:normal;overflow-wrap:anywhere;}
+
+  /* ---------- 내 서랍 · 가족 보관함 ---------- */
+  .shelf-head{padding:26px 0 18px;background:linear-gradient(180deg,#F7F9FC 0%,#FFFFFF 100%);border-bottom:1px solid var(--line-2);}
+  .shelf-head h1{margin:8px 0 0;font-size:clamp(23px,2.6vw,32px);font-weight:800;letter-spacing:-.04em;line-height:1.26;color:var(--navy);word-break:keep-all;}
+  .shelf-head h1 em{font-style:normal;background:linear-gradient(180deg,transparent 62%, rgba(176,131,68,.28) 62%);padding-bottom:2px;}
+  .shelf-lead{margin:9px 0 0;max-width:52em;font-size:13.4px;line-height:1.68;color:var(--muted);word-break:normal;overflow-wrap:anywhere;}
+  .shelf-bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:13px;}
+  .shelf-who{display:inline-flex;align-items:center;gap:7px;padding:6px 11px;border:1px solid var(--line);border-radius:999px;background:#fff;font-size:11.2px;font-weight:750;color:var(--slate);}
+  .shelf-who::before{content:"";width:7px;height:7px;border-radius:50%;background:#B9C5D4;flex:0 0 auto;}
+  .shelf-who.is-on{border-color:#BBE7DF;background:#F0FBF8;color:#0B6157;}
+  .shelf-who.is-on::before{background:#0F766E;}
+  .shelf-who.is-demo{border-color:#E7D6C1;background:#FBF7F1;color:#7A5A22;}
+  .shelf-who.is-demo::before{background:var(--gold);}
+  .shelf-bar .btn{font-size:11.8px;padding:8px 12px;}
+  .shelf-locked{max-width:620px;margin:18px auto 0;padding:16px 17px;border:1px solid #DCE6F3;border-radius:14px;background:#fff;box-shadow:var(--shadow-sm);}
+  .shelf-locked h2{margin:0;font-size:15.5px;font-weight:800;letter-spacing:-.03em;color:var(--navy);}
+  .shelf-locked p{margin:7px 0 0;font-size:12.2px;line-height:1.64;color:var(--muted);word-break:normal;overflow-wrap:anywhere;}
+  .shelf-locked .auth-foot{margin-top:13px;}
+  .shelf-sec{padding:20px 0 0;}
+  .shelf-sec-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px;}
+  .shelf-sec-head h2{margin:0;font-size:17.5px;font-weight:800;letter-spacing:-.03em;color:var(--navy);word-break:keep-all;}
+  .shelf-sec-head p{margin:0;font-size:11.6px;line-height:1.55;color:var(--muted-2);word-break:normal;overflow-wrap:anywhere;}
+  .priv-badge{display:inline-flex;align-items:center;gap:5px;margin-left:auto;padding:4px 9px;border:1px solid #0F172A;border-radius:999px;background:#0F172A;color:#F0D9BC;font-size:10px;font-weight:800;letter-spacing:.02em;white-space:nowrap;}
+  .fam-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:13px;}
+  .fam-card{display:flex;flex-direction:column;gap:7px;padding:15px 15px 13px;border:1px solid var(--line);border-radius:14px;background:#fff;box-shadow:var(--shadow-sm);min-width:0;}
+  .fam-top{display:flex;align-items:center;gap:9px;}
+  .fam-ava{display:flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:12px;background:#0F172A;color:#F0D9BC;font-size:14px;font-weight:800;flex:0 0 auto;}
+  .fam-rel{font-size:10px;font-weight:800;letter-spacing:.04em;color:var(--gold);}
+  .fam-name{margin:0;font-size:14.5px;font-weight:750;letter-spacing:-.025em;color:var(--navy);line-height:1.35;word-break:normal;overflow-wrap:anywhere;}
+  .fam-meta{font-size:11px;line-height:1.55;color:var(--muted-2);word-break:normal;overflow-wrap:anywhere;}
+  .fam-acts{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:8px;}
+  .fam-acts .btn{flex:1 1 auto;justify-content:center;font-size:11.6px;padding:8px 10px;}
+  .fam-acts .fam-del{flex:0 0 auto;width:auto;background:#fff;border:1px solid var(--line);color:var(--muted-2);}
+  .fam-new{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:6px;min-height:150px;padding:16px;border:1.5px dashed #C9D7E8;border-radius:14px;background:#F9FBFE;font:inherit;text-align:left;cursor:pointer;color:var(--navy);}
+  .fam-new:hover{border-color:var(--navy);background:#F4F8FE;}
+  .fam-new:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+  .fam-new b{font-size:13.6px;font-weight:800;letter-spacing:-.02em;}
+  .fam-new span{font-size:11.2px;line-height:1.55;color:var(--muted);word-break:normal;overflow-wrap:anywhere;}
+  .fam-empty{margin:12px 0 0;padding:12px 14px;border:1px solid var(--line-2);border-radius:10px;background:#F8FAFD;font-size:11.8px;line-height:1.62;color:var(--muted);word-break:normal;overflow-wrap:anywhere;}
+  @media (max-width:900px){ .fam-grid{grid-template-columns:1fr 1fr;} }
+  @media (max-width:620px){ .fam-grid{grid-template-columns:1fr;} .fam-new{min-height:0;padding:13px 14px;} }
+  .recent-list{margin:12px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;}
+  .recent-item{display:flex;align-items:center;gap:9px;padding:10px 11px;border:1px solid var(--line);border-radius:11px;background:#fff;font:inherit;text-align:left;cursor:pointer;min-width:0;}
+  .recent-item:hover{border-color:#B9C5D4;}
+  .recent-item:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+  .recent-ava{display:flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:10px;background:#F1F5FA;border:1px solid #E2E9F2;color:var(--navy);font-size:11px;font-weight:800;flex:0 0 auto;}
+  .recent-item.is-fam .recent-ava{background:#0F172A;border-color:#0F172A;color:#F0D9BC;}
+  .recent-body{min-width:0;flex:1 1 auto;}
+  .recent-t{display:block;font-size:12.6px;font-weight:750;letter-spacing:-.02em;color:var(--navy);line-height:1.4;word-break:normal;overflow-wrap:anywhere;}
+  .recent-d{display:block;margin-top:1px;font-size:10.6px;color:var(--muted-2);line-height:1.45;word-break:normal;overflow-wrap:anywhere;}
+  @media (max-width:620px){ .recent-list{grid-template-columns:1fr;} }
+  .shelf-links{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0;}
+  .shelf-links .btn{font-size:12px;padding:9px 13px;}
+  .shelf-note{margin:18px 0 0;padding:12px 14px;border:1px solid #E7D6C1;border-radius:10px;background:#FBF7F1;font-size:11.5px;line-height:1.66;color:#6B5527;word-break:normal;overflow-wrap:anywhere;}
+  .shelf-note b{color:#3F2610;font-weight:800;}
+
+  /* 가족 분신 만들기 · 대화 · 판크 전달 시트 */
+  .fam-box{max-width:600px;}
+  .fam-form{margin-top:4px;display:grid;gap:11px;}
+  .fam-row{display:grid;gap:5px;}
+  .fam-row > label,.fam-row > .fam-lab{font-size:11.4px;font-weight:800;letter-spacing:.01em;color:var(--navy);}
+  .fam-row .fam-help{margin:0;font-size:10.6px;line-height:1.5;color:var(--muted-2);word-break:normal;overflow-wrap:anywhere;}
+  .fam-target{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;}
+  .fam-target label{display:flex;align-items:flex-start;gap:8px;padding:9px 10px;border:1px solid #D5DDE7;border-radius:10px;background:#fff;cursor:pointer;transition:border-color .14s,background .14s,box-shadow .14s;}
+  .fam-target label:hover{border-color:#B9C5D4;}
+  .fam-target input{width:15px;height:15px;margin:2px 0 0;flex:0 0 auto;accent-color:var(--navy);}
+  .fam-target b{display:block;font-size:12.2px;font-weight:750;color:var(--navy);line-height:1.35;}
+  .fam-target small{display:block;margin-top:2px;font-size:10.4px;line-height:1.4;color:var(--muted-2);}
+  .fam-target label:has(input:checked){border-color:var(--navy);background:#F7F9FC;box-shadow:inset 0 0 0 1px var(--navy);}
+  .fam-input,.fam-area{width:100%;font:inherit;font-size:13px;line-height:1.5;color:var(--navy);background:#fff;border:1px solid #D5DDE7;border-radius:10px;padding:10px 11px;}
+  .fam-area{min-height:66px;resize:vertical;}
+  .fam-input:focus,.fam-area:focus{outline:2px solid var(--accent);outline-offset:1px;}
+  .fam-status{margin:8px 0 0;font-size:11.2px;line-height:1.55;color:#B42318;}
+  .fam-status.is-ok{color:#0F766E;}
+  .fam-actions{display:grid;gap:7px;margin-top:12px;}
+  .fam-actions .btn{width:100%;justify-content:center;}
+  @media (min-width:561px){ .fam-actions{grid-template-columns:1fr 1fr;} .fam-actions .btn:first-child{grid-column:1 / -1;} }
+  .fchat-box{width:100%;max-width:600px;height:min(760px,90vh);max-height:92vh;display:flex;flex-direction:column;padding:0;overflow:hidden;}
+  .fchat-head{flex:0 0 auto;padding:16px 18px 11px;border-bottom:1px solid var(--line-2);background:#FBFCFE;}
+  .fchat-id{display:flex;align-items:flex-start;gap:10px;}
+  .fchat-ava{display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:12px;background:#0F172A;color:#F0D9BC;font-size:13px;font-weight:800;flex:0 0 auto;}
+  .fchat-name{margin:0;font-size:15.5px;font-weight:800;letter-spacing:-.03em;color:var(--navy);line-height:1.35;}
+  .fchat-sub{margin:2px 0 0;font-size:11.2px;line-height:1.45;color:var(--muted);}
+  .fchat-x{margin-left:auto;font:inherit;font-size:18px;line-height:1;color:var(--muted-2);background:none;border:0;cursor:pointer;padding:4px;}
+  .fchat-tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:9px;}
+  .fchat-tags span{font-size:10px;font-weight:750;padding:3px 8px;border-radius:999px;border:1px solid #DCE6F3;background:#F1F5FA;color:#28457A;}
+  .fchat-msgs{flex:1 1 auto;min-height:0;overflow:auto;padding:14px 18px;display:grid;gap:9px;align-content:start;}
+  .fchat-foot{flex:0 0 auto;padding:11px 18px calc(14px + env(safe-area-inset-bottom));border-top:1px solid var(--line-2);background:#FBFCFE;display:grid;gap:8px;}
+  .fchat-inputrow{display:flex;gap:8px;align-items:flex-end;}
+  .fchat-inputrow textarea{flex:1 1 auto;min-height:56px;max-height:110px;resize:vertical;font:inherit;font-size:13px;line-height:1.5;border:1px solid #D5DDE7;border-radius:10px;padding:9px 12px;color:var(--navy);background:#fff;}
+  .fchat-inputrow .btn{padding:11px 14px;font-size:13px;}
+  .fchat-foot .btn-panc{width:100%;justify-content:center;font-size:13px;padding:11px 14px;background:#0F172A;border-color:#0F172A;color:#F0D9BC;}
+  .fchat-note{margin:0;font-size:10.4px;line-height:1.5;color:var(--muted-2);word-break:normal;overflow-wrap:anywhere;}
+  @media (max-width:560px){ .fchat-box{height:90vh;border-radius:16px 16px 0 0;} .fchat-head{padding:13px 14px 10px;} .fchat-msgs{padding:12px 14px;} .fchat-foot{padding:10px 14px calc(12px + env(safe-area-inset-bottom));} }
+  .panc-sum{margin:10px 0 0;padding:11px 13px;border:1px solid #DCE6F3;border-radius:10px;background:#F7FAFE;}
+  .panc-sum h4{margin:0;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#28457A;}
+  .panc-sum ul{margin:5px 0 0;padding-left:16px;list-style:disc;font-size:11.6px;line-height:1.6;color:#2A4364;}
+  .panc-sum li{margin:1px 0;word-break:normal;overflow-wrap:anywhere;}
+  .panc-to{margin:10px 0 0;font-size:11.6px;line-height:1.55;color:var(--muted);word-break:normal;overflow-wrap:anywhere;}
+  .panc-to b{color:var(--navy);font-weight:800;}
+  .panc-letter{margin-top:10px;}
+  .toast-wrap{position:fixed;left:50%;top:calc(8px + env(safe-area-inset-top));transform:translateX(-50%);z-index:260;display:grid;gap:7px;width:min(92vw,440px);pointer-events:none;}
+  .toast{pointer-events:auto;padding:11px 13px;border-radius:11px;background:#0F172A;color:#fff;font-size:12.4px;line-height:1.55;box-shadow:0 18px 40px -22px rgba(0,0,0,.7);opacity:0;transform:translateY(-8px);transition:opacity .2s,transform .2s;word-break:normal;overflow-wrap:anywhere;}
+  .toast.is-on{opacity:1;transform:translateY(0);}
+  .toast b{color:#F0D9BC;}
+  .toast.is-ok{background:#0B5A54;}
+
   /* ---------- 인쇄/모션 ---------- */
   @media (prefers-reduced-motion:reduce){ *{scroll-behavior:auto;} }
 </style>
@@ -830,7 +986,7 @@
   ]
 }
 </script>
-<script src="assets/i18n.js?v=20261214micro"></script>
+<script src="assets/i18n.js?v=20261214shelf"></script>
 <link rel="stylesheet" href="/assets/legal.css?v=20261212a">
 </head>
 <body>
@@ -875,9 +1031,24 @@
   </div>
   <p class="sd-title" id="sideDrawerTitle">메뉴</p>
   <nav class="side-nav" aria-label="주요 메뉴">
-    <a class="side-link" href="#market" data-nav="market" aria-current="page">
+    <p class="sd-group">내 공간 · 로그인</p>
+    <a class="side-link" href="#drawer" data-nav="drawer">
+      <span class="sl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4" width="17" height="16" rx="2.2"/><path d="M3.5 9.5h17"/><path d="M9.5 9.5V20"/><path d="M13 13.5h4"/><path d="M13 16.5h2.5"/></svg></span>
+      <span class="sl-body"><span class="sl-t">내 서랍 · 가족 보관함</span><span class="sl-d">가족 분신 · 최근 대화 · 적립 (비공개)</span></span>
+    </a>
+    <a class="side-link" href="https://cloud.aidodo.kr/account/" target="_blank" rel="noopener">
+      <span class="sl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8.2" r="3.4"/><path d="M5 20c0-3.5 3.1-5.6 7-5.6s7 2.1 7 5.6"/></svg></span>
+      <span class="sl-body"><span class="sl-t">내 프로필 · 통합 계정</span><span class="sl-d">지갑 · 정산 · 접수 내역</span></span>
+    </a>
+
+    <p class="sd-group">공개 마켓</p>
+    <a class="side-link" href="#market" data-nav="market" data-track-go="work" aria-current="page">
       <span class="sl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.6"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.6"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg></span>
-      <span class="sl-body"><span class="sl-t">AI 분신 마켓</span><span class="sl-d">지금 팔리는 분신 보기</span></span>
+      <span class="sl-body"><span class="sl-t">💼 일 · 전문가</span><span class="sl-d">AX·세무·법무·개발 — 업무 자문·PANC 미팅</span></span>
+    </a>
+    <a class="side-link" href="#market" data-nav="market" data-track-go="life">
+      <span class="sl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6.2h16v10.3H9.6L5 20v-3.5H4z"/><path d="M8.5 10.5h.01M12 10.5h.01M15.5 10.5h.01"/></svg></span>
+      <span class="sl-body"><span class="sl-t">☕ 일상 · 친구 · 마음</span><span class="sl-d">수다·위로 · K-컬처 · 글로벌 메이트 (초당 1원)</span></span>
     </a>
     <a class="side-link" href="#preview" data-nav="preview">
       <span class="sl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="15" rx="2.4"/><path d="M7.5 9.5h9"/><path d="M7.5 14.5h5"/><path d="M17 14.5h.01"/></svg></span>
@@ -887,9 +1058,11 @@
       <span class="sl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.4"/><circle cx="9" cy="10.8" r="2"/><path d="M6 16.2c.5-1.4 1.7-2 3-2s2.5.6 3 2"/><path d="M15.5 10h2.8"/><path d="M15.5 13.6h2.2"/></svg></span>
       <span class="sl-body"><span class="sl-t">입점 자격</span><span class="sl-d">개인·사업자·면허 배지</span></span>
     </a>
+
+    <p class="sd-group">수익 · 정산</p>
     <a class="side-link" href="#money" data-nav="money">
       <span class="sl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V9"/><path d="M10 19V5"/><path d="M16 19v-7"/><path d="M21 19H3"/></svg></span>
-      <span class="sl-body"><span class="sl-t">어떻게 돈이 되나?</span><span class="sl-d">유입·정산 구조와 수익</span></span>
+      <span class="sl-body"><span class="sl-t">어떻게 돈이 되나?</span><span class="sl-d">초당 1원 적립·정산 구조</span></span>
     </a>
     <a class="side-link" href="#packages" data-nav="packages">
       <span class="sl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 7.5 12 3 3.5 7.5v9L12 21l8.5-4.5z"/><path d="M3.5 7.5 12 12l8.5-4.5"/><path d="M12 12v9"/></svg></span>
@@ -901,10 +1074,6 @@
     </a>
   </nav>
   <div class="sd-foot">
-    <a class="side-link" id="sideAccount" href="https://cloud.aidodo.kr/account/" target="_blank" rel="noopener" data-aidodo-drawer-link>
-      <span class="sl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8.2" r="3.4"/><path d="M5 20c0-3.5 3.1-5.6 7-5.6s7 2.1 7 5.6"/></svg></span>
-      <span class="sl-body"><span class="sl-t">내 계정</span><span class="sl-d">통합 회원 · 접수 내역</span></span>
-    </a>
     <button class="side-link side-install" id="installBtn" type="button" aria-label="앱 설치 (홈 화면에 추가)">
       <span class="sl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v11"/><path d="M7.5 10.5 12 15l4.5-4.5"/><path d="M4.5 17.5v1.8a1.7 1.7 0 0 0 1.7 1.7h11.6a1.7 1.7 0 0 0 1.7-1.7v-1.8"/></svg></span>
       <span class="sl-body"><span class="sl-t">앱 설치</span><span class="sl-d">홈 화면에 추가</span></span>
@@ -977,7 +1146,7 @@
             <button type="button" data-q="친구 대화">친구·대화</button>
             <button type="button" data-q="David">글로벌·로컬</button>
             <button type="button" data-q="이순신">역사·위인</button>
-            <button type="button" data-q="가족 기억">가족·기억</button>
+            <button type="button" data-q="말동무">수다·위로</button>
           </p>
         </div>
       </div>
@@ -986,52 +1155,114 @@
     <section class="micro-strip" aria-labelledby="microTitle">
       <div class="container">
         <div class="ms-copy">
-          <p class="ms-k">100원부터 · 일상 분신</p>
-          <h2 id="microTitle">오늘 심심할 때 100원, 내 사람 분신과</h2>
-          <p>K-뷰티 루틴 · K-드라마 수다 · 나트랑 로컬 코스 · 일상 말동무 — 실제 사람이 본인 인증으로 연결한 분신과 한 번에 100~300원. 40만·80만·150만 원 전문가 진단은 그대로 따로 있습니다.</p>
+          <p class="ms-k">☕ 일상·친구·마음 · 초당 1원 · 분당 60원</p>
+          <h2 id="microTitle">심심할 때 100원, 내 사람 분신과</h2>
+          <p>K-뷰티 루틴 · K-드라마 수다 · 나트랑 로컬 코스 · 일상 말동무 — 실제 사람이 본인 인증으로 연결한 분신과 한 번에 100원대. 초당 1원·분당 60원으로 짧게 묻고 끝낼 수도 있습니다. 40만·80만·150만 원 전문가 진단은 💼 일·전문가 트랙에 따로 있습니다.</p>
         </div>
         <div class="ms-acts">
-          <button type="button" data-micro="daily">일상·수다 100원~</button>
-          <button type="button" data-micro="culture">K-컬처·뷰티</button>
-          <button type="button" data-micro="travel">여행·로컬</button>
+          <button type="button" data-track="life" data-micro="culture">일상·수다 100원~</button>
+          <button type="button" data-track="life" data-micro="globalmate">글로벌 메이트</button>
+          <button type="button" data-track="life" data-micro="travel">여행·로컬</button>
+          <button type="button" data-track="work" data-micro="ax">일·전문가 보기</button>
         </div>
       </div>
     </section>
 
     <section class="mkt-section" id="market">
       <div class="container">
+        <div class="track-block">
+          <div class="track-tabs" role="tablist" aria-label="일·전문가 / 일상·친구·마음">
+            <button class="track-tab" type="button" role="tab" data-track="work" aria-selected="true" aria-controls="mktGrid">
+              <span class="tt-ico" aria-hidden="true">💼</span>
+              <span class="tt-body">
+                <span class="tt-t">일 · 전문가</span>
+                <span class="tt-d">AX 컨설팅·세무·법무·개발·번역 — 업무 자문과 PANC 실제 미팅</span>
+              </span>
+              <span class="tt-n" data-track-n="work">10</span>
+            </button>
+            <button class="track-tab" type="button" role="tab" data-track="life" aria-selected="false" aria-controls="mktGrid">
+              <span class="tt-ico" aria-hidden="true">☕</span>
+              <span class="tt-body">
+                <span class="tt-t">일상 · 친구 · 마음</span>
+                <span class="tt-d">수다·위로, K-컬처 친구, 글로벌 메이트, 역사 위인 — 초당 1원·100원대</span>
+              </span>
+              <span class="tt-n" data-track-n="life">8</span>
+            </button>
+          </div>
+          <p class="track-note" data-track-note="work">업무 해결용 분신만 모았습니다. 범위·일정·견적을 분신이 먼저 조율하고, <b>실제 자문·미팅은 PANC 명함</b>에서 확정합니다.</p>
+          <p class="track-note" data-track-note="life" hidden><span class="tn-chip">초당 1원</span><span class="tn-chip">분당 60원</span>심심할 때 수다·위로, K-컬처 친구, 글로벌 로컬 메이트, 역사 위인 멘토입니다. 한 번 대화 100원대 소액이고, 가족 분신은 <b>내 서랍(로그인)</b>에서만 열립니다.</p>
+
+          <div class="login-rule" id="loginRule" data-state="guest">
+            <span class="lr-k" id="loginRuleK">둘러보기만</span>
+            <p class="lr-p" id="loginRuleP"><b>비로그인 상태에서는 둘러보기(미리보기)만 가능합니다.</b> 실제 대화 시작·초당 1원/100원 과금·PANC 요청 연결은 말 거는 사람과 분신 주인 <b>모두 통합 로그인</b> 상태여야 지갑 차감과 정산이 함께 기록됩니다.</p>
+            <span class="lr-act" id="loginRuleAct">
+              <a class="btn btn-primary btn-sm" href="https://cloud.aidodo.kr/account/?next=https%3A%2F%2Fpro.aidodo.kr%2F" data-login-go>통합 로그인</a>
+              <button class="btn btn-outline btn-sm" type="button" data-shelf-demo>로그인 체험</button>
+            </span>
+          </div>
+        </div>
+
         <div class="cat-tabs" role="group" aria-label="분신 분야">
-          <button class="cat-tab" type="button" data-cat="all" aria-pressed="true">
+          <button class="cat-tab" type="button" data-cat="all" data-track="work" aria-pressed="true">
             <span class="cat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.6"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.6"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg></span>
-            <span>전체 19</span>
+            <span>전체</span>
           </button>
-          <button class="cat-tab" type="button" data-cat="daily" aria-pressed="false">
-            <span class="cat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6.2h16v10.3H9.6L5 20v-3.5H4z"/><path d="M8.5 10.5h.01M12 10.5h.01M15.5 10.5h.01"/></svg></span>
-            <span>일상·수다(100원~)</span>
+          <button class="cat-tab" type="button" data-cat="ax" data-track="work" aria-pressed="false">
+            <span class="cat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V9"/><path d="M10 19V5"/><path d="M16 19v-7"/><path d="M21 19H3"/></svg></span>
+            <span>AX·경영 컨설팅</span>
           </button>
-          <button class="cat-tab" type="button" data-cat="culture" aria-pressed="false">
+          <button class="cat-tab" type="button" data-cat="tax" data-track="work" aria-pressed="false">
+            <span class="cat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3.5h8.5L19 8v12.5H6z"/><path d="M14 3.5V8h5"/><path d="M9 12.5h7"/><path d="M9 16h4.5"/></svg></span>
+            <span>세무·회계</span>
+          </button>
+          <button class="cat-tab" type="button" data-cat="trade" data-track="work" aria-pressed="false">
+            <span class="cat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8.5h17l-1.6 11H5.1z"/><path d="M8.5 8.5 12 4l3.5 4.5"/></svg></span>
+            <span>무역·수출</span>
+          </button>
+          <button class="cat-tab" type="button" data-cat="legal" data-track="work" aria-pressed="false">
+            <span class="cat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.2c0 4.3-2.9 7.6-7 9.3-4.1-1.7-7-5-7-9.3V6z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg></span>
+            <span>법무·특허</span>
+          </button>
+          <button class="cat-tab" type="button" data-cat="labor" data-track="work" aria-pressed="false">
+            <span class="cat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8.5" r="3"/><path d="M3.5 19c0-3 2.6-4.8 5.5-4.8s5.5 1.8 5.5 4.8"/><circle cx="17.5" cy="10" r="2.4"/><path d="M16 19c0-2.2 1.5-3.4 3-3.4"/></svg></span>
+            <span>노무·인사</span>
+          </button>
+          <button class="cat-tab" type="button" data-cat="it" data-track="work" aria-pressed="false">
+            <span class="cat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M10 3.5v3.5M14 3.5v3.5M10 17v3.5M14 17v3.5M3.5 10h3.5M3.5 14h3.5M17 10h3.5M17 14h3.5"/></svg></span>
+            <span>IT·개발·보안</span>
+          </button>
+          <button class="cat-tab" type="button" data-cat="sns" data-track="work" aria-pressed="false">
+            <span class="cat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3l7-4v13l-7-4H4z"/><path d="M17.5 8.5a5 5 0 0 1 0 7"/></svg></span>
+            <span>마케팅·SNS</span>
+          </button>
+          <button class="cat-tab" type="button" data-cat="creative" data-track="work" aria-pressed="false">
+            <span class="cat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="7.2" r="1.2"/><circle cx="12" cy="16.8" r="1.2"/><circle cx="7.2" cy="12" r="1.2"/><circle cx="16.8" cy="12" r="1.2"/></svg></span>
+            <span>디자인·번역</span>
+          </button>
+          <button class="cat-tab" type="button" data-cat="field" data-track="work" aria-pressed="false">
+            <span class="cat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V9.5L12 4l8 5.5V20z"/><path d="M9.5 20v-5.5h5V20"/></svg></span>
+            <span>시공·현장</span>
+          </button>
+
+          <button class="cat-tab" type="button" data-cat="all" data-track="life" aria-pressed="false" hidden>
+            <span class="cat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.6"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.6"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg></span>
+            <span>전체</span>
+          </button>
+          <button class="cat-tab" type="button" data-cat="culture" data-track="life" aria-pressed="false" hidden>
             <span class="cat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3.5 2.3 5.2 5.7.6-4.3 3.9 1.2 5.7-4.9-2.9-4.9 2.9 1.2-5.7-4.3-3.9 5.7-.6z"/></svg></span>
-            <span>K-컬처·뷰티</span>
+            <span>K-컬처·친구</span>
           </button>
-          <button class="cat-tab" type="button" data-cat="travel" aria-pressed="false">
+          <button class="cat-tab" type="button" data-cat="globalmate" data-track="life" aria-pressed="false" hidden>
+            <span class="cat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17"/><path d="M12 3.5c2.4 2.3 3.7 5.3 3.7 8.5s-1.3 6.2-3.7 8.5c-2.4-2.3-3.7-5.3-3.7-8.5S9.6 5.8 12 3.5z"/></svg></span>
+            <span>글로벌 메이트</span>
+          </button>
+          <button class="cat-tab" type="button" data-cat="travel" data-track="life" aria-pressed="false" hidden>
             <span class="cat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.6"/><path d="m15.9 8.1-2.2 5.6-5.6 2.2 2.2-5.6z"/></svg></span>
             <span>여행·로컬</span>
           </button>
-          <button class="cat-tab" type="button" data-cat="globalmate" aria-pressed="false">
-            <span class="cat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17"/><path d="M12 3.5c2.4 2.3 3.7 5.3 3.7 8.5s-1.3 6.2-3.7 8.5c-2.4-2.3-3.7-5.3-3.7-8.5S9.6 5.8 12 3.5z"/></svg></span>
-            <span>글로벌·로컬</span>
-          </button>
-          <button class="cat-tab" type="button" data-cat="history" aria-pressed="false">
+          <button class="cat-tab" type="button" data-cat="history" data-track="life" aria-pressed="false" hidden>
             <span class="cat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6.5c2.6-1.6 5.4-1.6 8 0 2.6-1.6 5.4-1.6 8 0v11c-2.6-1.6-5.4-1.6-8 0-2.6-1.6-5.4-1.6-8 0z"/><path d="M12 6.5v11"/></svg></span>
-            <span>역사·위인·멘토</span>
-          </button>
-          <button class="cat-tab" type="button" data-cat="memory" aria-pressed="false">
-            <span class="cat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-6.5-3.9-6.5-8.4A3.9 3.9 0 0 1 12 8.6a3.9 3.9 0 0 1 6.5 3c0 4.5-6.5 8.4-6.5 8.4z"/></svg></span>
-            <span>가족·기억</span>
-          </button>
-          <button class="cat-tab" type="button" data-cat="pro" aria-pressed="false">
-            <span class="cat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V9"/><path d="M10 19V5"/><path d="M16 19v-7"/><path d="M21 19H3"/></svg></span>
-            <span>전문가·AX(고액)</span>
+            <span>역사·위인</span>
           </button>
         </div>
 
@@ -1196,20 +1427,7 @@
             </div>
           </article>
 
-          <article class="mkt-card" data-cat="memory" data-name="가족 메모리얼 분신 돌아가신 부모님 추모 기억 가족 기억" data-tags="가족 기억 추모 메모리얼 부모님" data-rate="준비 중">
-            <div class="mc-top"><span class="mc-ava">家</span><span class="mc-tag is-example">예시 프로필</span></div>
-            <h3>가족 메모리얼 분신 (돌아가신 부모님·가족)</h3>
-            <p class="mc-role">생전의 말씀과 추억을 담아 두는 가족 기억 PANC 디지털 자아</p>
-            <p class="mc-d">일반 AI 챗봇이 아닙니다. 가족이 직접 본인 인증을 거쳐 만들고, 생전의 음성·편지·사진과 가족이 기억하는 말투를 학습시켜 두는 <b>가족만의 프라이빗 기억 분신</b>입니다. 보고 싶은 날 말을 걸면 남겨 둔 말씀과 추억으로 위로를 나누고, 열람 범위는 가족이 정합니다. <b>판매·공개 게시하지 않으며</b>, 마켓 목록에 올라가지 않는 비공개 분신입니다. 지금은 설명 카드이고, 실제 제작은 가족 인증 뒤에 시작합니다.</p>
-            <p class="mc-out"><b>1차 산출물</b> 가족만 보는 기억 카드 + 추억 목록</p>
-            <div class="mc-bill"><span class="mc-bill-tag is-case">비공개</span><span>판매하지 않음 · 가족 인증 뒤 제작</span></div>
-            <p class="mc-price">프라이빗<small>가족만 열람 · 판매·게시 안 함</small></p>
-            <p class="mc-tags"><span>가족 기억</span><span>추모</span><span>메모리얼</span></p>
-            <div class="mc-badges"><span>가족만 열람</span><span>가족 본인 인증</span><span>공개 범위 설정</span><span class="is-trace">TRACE 검증(예정)</span></div>
-            <p class="mc-flow"><b>가족 인증 → 기억 학습 → 가족만 열람</b> 만드는 방법은 내 AI 분신 등록 안내에서 확인</p>
-            <div class="mc-verify is-example"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.2c0 4.3-2.9 7.6-7 9.3-4.1-1.7-7-5-7-9.3V6z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg>검증 예시 · 가족 본인 인증 · 공개 범위 설정 단계</div>
-            <div class="mc-foot mc-foot-2"><a class="btn btn-outline btn-sm" href="#preview" data-nav="preview">가족 분신 만드는 법 보기 →</a></div>
-          </article>
+          
 
           <article class="mkt-card" data-cat="tax" data-name="세무 지방세 종합소득세 점검표" data-rate="상담 10분 3,000원">
             <div class="mc-top"><span class="mc-ava">세</span><span class="mc-tag is-example">예시 프로필</span></div>
@@ -1345,7 +1563,7 @@
 
         <p class="mkt-empty" id="mktEmpty" hidden><b>검색 결과가 없습니다.</b>다른 말로 찾거나 분야를 바꿔 보세요. <button type="button" id="mktReset">전체 보기</button></p>
 
-        <p class="mkt-honest">리노 카드만 실제 PANC 명함과 $149 진단 상품에 연결되어 있습니다. 나머지 열여덟 장은 마켓이 어떻게 보일지 보여 주는 <b>가상 예시</b>이며, 실존 전문가나 실제 가격이 아닙니다. 카드의 ‘초 단위·시간 과금·건당’은 전문가가 올릴 때 고르는 과금 방식의 예시입니다. 배지에는 확인한 범위만 적습니다 — 개인 전문가(본인인증·작업물·경력), 사업자 인증(사업자등록증), 면허 인증(법정 자격·등록증). 확인을 통과하기 전에는 마켓에 게시하지 않습니다.</p>
+        <p class="mkt-honest">리노 카드만 실제 PANC 명함과 $149 진단 상품에 연결되어 있습니다. 나머지 열일곱 장은 마켓이 어떻게 보일지 보여 주는 <b>가상 예시</b>이며, 실존 전문가나 실제 가격이 아닙니다. 카드의 ‘초 단위·시간 과금·건당’은 전문가가 올릴 때 고르는 과금 방식의 예시입니다. 배지에는 확인한 범위만 적습니다 — 개인 전문가(본인인증·작업물·경력), 사업자 인증(사업자등록증), 면허 인증(법정 자격·등록증). 확인을 통과하기 전에는 마켓에 게시하지 않습니다.</p>
       </div>
     </section>
 
@@ -1526,6 +1744,71 @@
       </div>
     </div>
 
+  </section>
+
+  <!-- ==================== 뷰 · 내 서랍 (가족 보관함 · 완전 비공개) ==================== -->
+  <section class="view" id="view-drawer" data-view="drawer" hidden>
+
+    <div class="shelf-head">
+      <div class="container">
+        <p class="eyebrow">내 서랍 · My Family &amp; Private</p>
+        <h1>내 서랍 · <em>가족 보관함</em></h1>
+        <p class="shelf-lead">공개 마켓과 완전히 분리된 내 공간입니다. 가족 분신은 마켓에 절대 노출되지 않고, 나만 열 수 있습니다. 자식·부모님·개인 멘토의 말투와 추억을 적어 두면 1분 만에 내 가족 분신이 만들어지고, 그 대화에 마음이 담기면 실제 상대의 PANC로 안부를 전할 수 있습니다.</p>
+        <div class="shelf-bar">
+          <span class="shelf-who" id="shelfWho">비로그인 — 둘러보기만</span>
+          <button class="btn btn-outline btn-sm" type="button" id="shelfDemoBtn" data-shelf-demo aria-pressed="false">내 서랍 · 가족 보관함 (로그인 체험)</button>
+          <a class="btn btn-primary btn-sm" href="https://cloud.aidodo.kr/account/?next=https%3A%2F%2Fpro.aidodo.kr%2F%23drawer" data-login-go>통합 로그인</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="shelf-locked" id="shelfLocked">
+        <h2>내 서랍은 통합 로그인 후 열립니다</h2>
+        <p>가족 보관함과 최근 대화는 내 계정에만 남는 기록입니다. 통합 로그인(cloud.aidodo.kr)을 하면 어느 기기에서든 이어지고, 대화·과금·정산도 같은 계정으로 기록됩니다.</p>
+        <p>먼저 화면을 확인하려면 아래 <b>로그인 체험</b>을 눌러 주세요. 체험 기록은 이 브라우저에만 저장되고 서버로 보내지 않습니다.</p>
+        <div class="auth-foot">
+          <a class="btn btn-primary" href="https://cloud.aidodo.kr/account/?next=https%3A%2F%2Fpro.aidodo.kr%2F%23drawer" data-login-go>통합 로그인</a>
+          <button class="btn btn-outline" type="button" data-shelf-demo>로그인 체험으로 먼저 보기</button>
+        </div>
+        <p class="auth-note">체험 중에는 실제 결제·PANC 전송이 일어나지 않습니다.</p>
+      </div>
+
+      <div id="shelfBody" hidden>
+        <section class="shelf-sec" aria-labelledby="famTitle">
+          <div class="shelf-sec-head">
+            <h2 id="famTitle">👨‍👩‍👧 내 가족 보관함</h2>
+            <p>가족만 보는 프라이빗 공간 · 마켓 미노출</p>
+            <span class="priv-badge">완전 비공개 · 본인만 열람</span>
+          </div>
+          <p class="fam-empty" id="famEmpty">아직 만든 가족 분신이 없습니다. <b>+ 새 가족 분신 만들기</b>로 자식·부모님·개인 멘토를 1분 만에 만들 수 있습니다. 적어 둔 말투와 추억은 이 브라우저에만 저장되고 마켓에 올라가지 않습니다.</p>
+          <div class="fam-grid" id="famGrid"></div>
+        </section>
+
+        <section class="shelf-sec" aria-labelledby="recentTitle">
+          <div class="shelf-sec-head">
+            <h2 id="recentTitle">💬 최근 대화한 분신</h2>
+            <p>공개 분신과 가족 분신을 한 자리에서 이어갑니다</p>
+          </div>
+          <div class="recent-list" id="recentList"></div>
+          <p class="fam-empty" id="recentEmpty">아직 대화한 분신이 없습니다. <b>일상·친구·마음</b> 트랙에서 세종대왕·David·K-컬처 친구에게 말을 걸면 여기에 쌓입니다.</p>
+        </section>
+
+        <section class="shelf-sec" aria-labelledby="earnTitle">
+          <div class="shelf-sec-head">
+            <h2 id="earnTitle">내 분신 등록 · 수익 관리</h2>
+            <p>초당 1원 적립은 실제 상담·정산이 끝난 건부터</p>
+          </div>
+          <div class="shelf-links">
+            <a class="btn btn-primary btn-sm" href="#preview" data-nav="preview">내 분신 카드 만들기</a>
+            <a class="btn btn-outline btn-sm" href="https://cloud.aidodo.kr/account/?tab=payouts" target="_blank" rel="noopener">적립·정산 명세서</a>
+            <a class="btn btn-outline btn-sm" href="https://cloud.aidodo.kr/account/?tab=wallet" target="_blank" rel="noopener">내 지갑</a>
+            <a class="btn btn-outline btn-sm" href="https://cloud.aidodo.kr/account/?tab=inquiries" target="_blank" rel="noopener">내 문의·접수</a>
+          </div>
+          <p class="shelf-note"><b>과금·정산은 쌍방 로그인에서만.</b> 말 거는 사람의 지갑에서 초당 1원·분당 60원 또는 100원대 소액이 차감되고, 분신 주인 계정에도 같은 건이 정산으로 기록됩니다. 둘 중 한쪽이라도 로그인 상태가 아니면 대화·과금·PANC 전달이 시작되지 않습니다. 금액은 실제 상담이 끝난 건부터 발생하며 보장되지 않습니다.</p>
+        </section>
+      </div>
+    </div>
   </section>
 
   <!-- ==================== 뷰 2 · 어떻게 돈이 되나? ==================== -->
@@ -2356,6 +2639,122 @@
   </div>
 </div>
 
+<!-- 쌍방 통합 로그인 안내 시트 -->
+<div class="sheet" id="authSheet" hidden>
+  <div class="sheet-box auth-box" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+    <h3 id="authTitle">대화·결제·정산을 위해 통합 로그인이 필요합니다</h3>
+    <p class="auth-lead">지금은 분신 목록과 카드만 둘러볼 수 있습니다. 실제 대화를 시작하거나 초당 1원·100원 과금, PANC 요청을 보내려면 <b>말 거는 사람과 분신 주인 모두</b> 통합 로그인 상태여야 지갑 차감과 정산이 함께 기록됩니다.</p>
+    <ul class="auth-list">
+      <li><b>비로그인</b> — 어떤 분신이 있는지 미리보기만</li>
+      <li><b>내가 로그인</b> — 내 지갑에서 초당 1원·분당 60원 또는 100원대 차감</li>
+      <li><b>분신 주인도 로그인</b> — 같은 건이 상대 계정 정산으로 기록</li>
+    </ul>
+    <div class="auth-foot">
+      <a class="btn btn-primary" href="https://cloud.aidodo.kr/account/" data-login-go>통합 로그인 (cloud.aidodo.kr)</a>
+      <button class="btn btn-outline" type="button" data-auth-demo>로그인 체험으로 보기</button>
+      <button class="btn btn-outline" type="button" id="authClose">닫기</button>
+    </div>
+    <p class="auth-note">체험은 이 브라우저에만 저장되고 실제 결제·전송은 일어나지 않습니다. 약속한 요금·상한은 결제 전에 글로 먼저 적어 드립니다.</p>
+  </div>
+</div>
+
+<!-- 가족 분신 만들기 시트 -->
+<div class="sheet" id="famSheet" hidden>
+  <div class="sheet-box fam-box" role="dialog" aria-modal="true" aria-labelledby="famSheetTitle">
+    <h3 id="famSheetTitle">새 가족 분신 만들기 · 1분</h3>
+    <p class="auth-lead">적어 둔 말투와 추억으로 내 가족 분신이 만들어집니다. <b>마켓에 올라가지 않고 나만 봅니다.</b> 입력은 이 브라우저(localStorage)에만 저장되고 서버로 보내지 않습니다.</p>
+    <form class="fam-form" id="famForm">
+      <div class="fam-row">
+        <span class="fam-lab">누구를 만들까요?</span>
+        <div class="fam-target">
+          <label><input type="radio" name="famTarget" value="son" checked><span><b>자식 (아들)</b><small>성장한 아들과의 대화</small></span></label>
+          <label><input type="radio" name="famTarget" value="daughter"><span><b>자식 (딸)</b><small>성장한 딸과의 대화</small></span></label>
+          <label><input type="radio" name="famTarget" value="parent"><span><b>부모님 (기억·추모)</b><small>남겨 둔 말씀과 추억</small></span></label>
+          <label><input type="radio" name="famTarget" value="mentor"><span><b>개인 멘토</b><small>나를 키워 준 사람</small></span></label>
+        </div>
+      </div>
+      <div class="fam-row">
+        <label for="famName">호칭·이름</label>
+        <input class="fam-input" id="famName" type="text" maxlength="24" placeholder="예: 준호, 우리 아들, 어머니" autocomplete="off">
+      </div>
+      <div class="fam-row">
+        <label for="famTone">평소 말투·성향</label>
+        <textarea class="fam-area" id="famTone" maxlength="220" placeholder="예: 말수는 적지만 다정함. 걱정을 먼저 묻고, 결정은 미루지 말라고 함."></textarea>
+      </div>
+      <div class="fam-row">
+        <label for="famMemory">기억하고 싶은 추억·관심사</label>
+        <textarea class="fam-area" id="famMemory" maxlength="320" placeholder="예: 저녁에 같이 걷던 강변길, 김치찌개 이야기, 요즘 관심 있는 축구팀."></textarea>
+      </div>
+      <div class="fam-row">
+        <label for="famPanc">(선택) 실제 상대의 PANC ID 또는 연락처</label>
+        <input class="fam-input" id="famPanc" type="text" maxlength="64" placeholder="예: panc.krsys.net/c/… 또는 010-0000-0000" autocomplete="off">
+        <p class="fam-help">넣어 두면 대화 뒤에 <b>실제 판크(PANC)로 안부 전달</b>을 준비할 수 있습니다. 없어도 가족 분신은 만들 수 있습니다.</p>
+      </div>
+    </form>
+    <p class="fam-status" id="famStatus" role="status" aria-live="polite"></p>
+    <div class="fam-actions">
+      <button class="btn btn-primary" type="button" id="famSave">등록하고 바로 대화하기</button>
+      <button class="btn btn-outline" type="button" id="famCancel">취소</button>
+    </div>
+    <p class="auth-note">가족 분신은 판매·공개 게시하지 않습니다. 내가 지우면 이 브라우저에서 바로 사라집니다.</p>
+  </div>
+</div>
+
+<!-- 가족 분신 대화 시트 -->
+<div class="sheet" id="famChat" hidden>
+  <div class="sheet-box fchat-box" role="dialog" aria-modal="true" aria-labelledby="fchatName">
+    <div class="fchat-head">
+      <div class="fchat-id">
+        <span class="fchat-ava" id="fchatAva">家</span>
+        <div style="min-width:0;">
+          <h3 class="fchat-name" id="fchatName">가족 분신</h3>
+          <p class="fchat-sub" id="fchatSub">내 가족 보관함 · 비공개 · 과금 없음</p>
+        </div>
+        <button class="fchat-x" type="button" id="fchatX" aria-label="닫기">✕</button>
+      </div>
+      <div class="fchat-tags">
+        <span>완전 비공개 · 본인만</span>
+        <span>마켓 미노출</span>
+        <span>내 가족 분신은 과금 없음</span>
+      </div>
+    </div>
+    <div class="fchat-msgs" id="fchatMsgs" aria-live="polite"></div>
+    <div class="fchat-foot">
+      <div class="fchat-inputrow">
+        <textarea id="fchatInput" rows="2" maxlength="600" placeholder="하고 싶은 말을 적어 주세요."></textarea>
+        <button class="btn btn-primary btn-sm" type="button" id="fchatSend">보내기</button>
+      </div>
+      <button class="btn btn-panc" type="button" id="fchatPanc">💌 실제 판크(PANC)로 이 마음 전달하기</button>
+      <p class="fchat-note">가족 분신은 내가 적은 말투·추억으로 이 브라우저 안에서만 답합니다. 실제 상대에게 전하려면 아래 <b>판크 전달</b>로 초안을 만들고 상대의 확인을 거칩니다.</p>
+    </div>
+  </div>
+</div>
+
+<!-- 실제 PANC 전달 초안 시트 -->
+<div class="sheet" id="pancSheet" hidden>
+  <div class="sheet-box auth-box" role="dialog" aria-modal="true" aria-labelledby="pancTitle">
+    <h3 id="pancTitle">실제 판크(PANC)로 이 마음 전달하기</h3>
+    <p class="auth-lead">나눈 대화를 요약하고 따뜻한 안부 편지 초안을 만들었습니다. 문구는 고쳐 쓸 수 있고, 상대의 PANC에서 <b>본인이 확인한 뒤</b> 답이 옵니다.</p>
+    <div class="panc-sum">
+      <h4>대화 요약</h4>
+      <ul id="pancSumList"></ul>
+    </div>
+    <p class="panc-to" id="pancTo">받는 사람 — <b>—</b></p>
+    <div class="fam-row panc-letter">
+      <label for="pancLetter">안부 편지 초안</label>
+      <textarea class="fam-area" id="pancLetter" rows="6" maxlength="900"></textarea>
+    </div>
+    <p class="fam-status is-ok" id="pancStatus" role="status" aria-live="polite"></p>
+    <div class="auth-foot">
+      <button class="btn btn-primary" type="button" id="pancSend">실제 자식의 PANC로 전송</button>
+      <button class="btn btn-outline" type="button" id="pancCancel">닫기</button>
+    </div>
+    <p class="auth-note">PANC ID가 없으면 초안만 저장됩니다. 전송 기록은 내 서랍에 남고, 실제 발송은 상대 PANC 연결과 본인 확인을 거칩니다.</p>
+  </div>
+</div>
+
+<div class="toast-wrap" id="toastWrap" aria-live="polite" aria-atomic="false"></div>
+
 <!-- 앱 설치 안내 시트 -->
 <div class="sheet" id="installSheet" hidden>
   <div class="sheet-box" role="dialog" aria-modal="true" aria-labelledby="installTitle">
@@ -2374,16 +2773,18 @@
 /* ============ 화면 전환 (AI 분신 마켓 / 어떻게 돈이 되나? / 리노 패키지 신청) ============ */
 (function () {
   var VIEW_OF = {
-    market: 'market', money: 'money', packages: 'packages',
+    market: 'market', money: 'money', packages: 'packages', drawer: 'drawer',
     /* 뷰 안의 섹션 해시 → 뷰 */
     experts: 'market', preview: 'market', who: 'market', join: 'money',
     products: 'packages', process: 'packages', run: 'packages',
-    apply: 'packages', terms: 'packages', faq: 'packages', compare: 'packages'
+    apply: 'packages', terms: 'packages', faq: 'packages', compare: 'packages',
+    shelf: 'drawer', family: 'drawer', myshelf: 'drawer'
   };
   var TITLES = {
     market: 'AI 분신 마켓 · 사람도 AI 비서도, PANC 분신이 먼저 상담 | AIDODO PRO',
     money: '어떻게 돈이 되나? · AI 분신 마켓 | AIDODO PRO',
-    packages: '리노 패키지 신청 · 40만·80만·150만 원 | AIDODO PRO'
+    packages: '리노 패키지 신청 · 40만·80만·150만 원 | AIDODO PRO',
+    drawer: '내 서랍 · 가족 보관함 (완전 비공개) | AIDODO PRO'
   };
   var links = [].slice.call(document.querySelectorAll('.side-nav a[data-nav]'));
 
@@ -2398,7 +2799,7 @@
   }
 
   function show(view, target) {
-    ['market', 'money', 'packages'].forEach(function (v) {
+    ['market', 'money', 'packages', 'drawer'].forEach(function (v) {
       var el = document.getElementById('view-' + v);
       if (el) el.hidden = (v !== view);
     });
@@ -2587,28 +2988,49 @@
   var flagEl = document.getElementById('mktFlag');
   var branchFind = document.querySelector('[data-branch="find"] .br-d');
   var activeCat = 'all';
-  /* 탭은 카테고리 묶음 — '전문가·AX'는 기존 전문가 카드를 모두 포함한다 */
+  /* 2대 트랙 — 💼 일·전문가(work) / ☕ 일상·친구·마음(life). 서로 섞이지 않게 카드 단위로 나눈다. */
+  var TRACK = (window.AIDODO_TRACK === 'life') ? 'life' : 'work';
+  window.AIDODO_TRACK = TRACK;
+  var WORK_CATS = ['ax', 'pro', 'tax', 'trade', 'legal', 'labor', 'it', 'sns', 'marketing', 'creative', 'field'];
+  var LIFE_CATS = ['daily', 'friend', 'culture', 'kbeauty', 'kdrama', 'travel', 'globalmate', 'global', 'history', 'memory'];
+  /* 탭은 카테고리 묶음 — 트랙 안의 하위 필터 */
   var CAT_GROUP = {
-    daily: ['daily', 'friend'],
-    culture: ['culture', 'kbeauty', 'kdrama', 'global'],
-    travel: ['travel'],
+    /* 일 · 전문가 */
+    ax: ['ax', 'pro'],
+    tax: ['tax'],
+    trade: ['trade'],
+    legal: ['legal'],
+    labor: ['labor'],
+    it: ['it'],
+    sns: ['sns', 'marketing'],
+    creative: ['creative'],
+    field: ['field'],
+    /* 일상 · 친구 · 마음 */
+    culture: ['culture', 'kbeauty', 'kdrama', 'daily', 'friend'],
     globalmate: ['globalmate', 'global'],
-    history: ['history'],
-    memory: ['memory'],
-    pro: ['pro', 'ax', 'tax', 'trade', 'legal', 'labor', 'it', 'sns', 'creative', 'field', 'marketing']
+    travel: ['travel'],
+    history: ['history', 'memory']
   };
+  function trackOf(card) {
+    var c = card.getAttribute('data-cat') || '';
+    if (WORK_CATS.indexOf(c) >= 0) return 'work';
+    if (LIFE_CATS.indexOf(c) >= 0) return 'life';
+    return 'work';
+  }
   var T = function (k) { return window.AIDODO_T ? window.AIDODO_T(k) : k; };
   var TV = function (k, v) { return window.AIDODO_T2 ? window.AIDODO_T2(k, v) : k; };
 
   /* 검색어·카드 문구를 공백 없이 비교 — "여행 가이드"·"여행가이드"·"여행도움"이 모두 매칭된다 */
   function flat(s) { return String(s == null ? '' : s).toLowerCase().replace(/[\s\u00a0\u200b]+/g, ''); }
 
+  var switching = false;
   function apply() {
     var q = ((search && search.value) || '').trim();
     var qf = flat(q);
+    var group = CAT_GROUP[activeCat] || [activeCat];
     var shown = 0;
+    var otherHits = 0;
     cards.forEach(function (card) {
-      var group = CAT_GROUP[activeCat] || [activeCat];
       var okCat = activeCat === 'all' || group.indexOf(card.getAttribute('data-cat')) !== -1;
       var hay = flat([
         card.getAttribute('data-name') || '',
@@ -2617,18 +3039,78 @@
         card.textContent || ''
       ].join(' '));
       var okQ = !qf || hay.indexOf(qf) !== -1;
-      var show = okCat && okQ;
+      var inTrack = trackOf(card) === TRACK;
+      var show = inTrack && okCat && okQ;
       card.hidden = !show;
       if (show) shown++;
+      else if (!inTrack && okQ && okCat) otherHits++;
     });
+    /* 지금 트랙에서 0건인데 반대 트랙에 있으면 그 트랙으로 따라간다(검색이 막히지 않게) */
+    if (!shown && qf && otherHits && !switching) {
+      switching = true;
+      setTrack(TRACK === 'work' ? 'life' : 'work');
+      switching = false;
+      return;
+    }
     if (countEl) countEl.textContent = String(shown);
     if (noteEl) {
-      var label = T('전체 분야');
-      tabs.forEach(function (t) { if (t.getAttribute('data-cat') === activeCat) label = t.textContent.trim().replace(/\s+/g, ' '); });
+      var label = T('전체');
+      tabs.forEach(function (t) {
+        if (t.getAttribute('data-track') === TRACK && t.getAttribute('data-cat') === activeCat) {
+          var sp = t.querySelector('span:not([class])');
+          label = (sp ? sp.textContent : t.textContent).trim().replace(/\s+/g, ' ');
+        }
+      });
       noteEl.textContent = label + ' · ' + (q ? TV('“{q}” 검색 결과', { q: q }) : T('분야를 고르거나 검색해 보세요.'));
     }
     if (emptyEl) emptyEl.hidden = shown !== 0;
   }
+
+  /* 트랙별 카드 수 — 탭 배지와 칩 숫자를 실제 카드에서 센다 */
+  function trackCount() {
+    var n = { work: 0, life: 0 };
+    cards.forEach(function (c) { n[trackOf(c)]++; });
+    return n;
+  }
+  function paintTrackMeta() {
+    var n = trackCount();
+    [].slice.call(document.querySelectorAll('[data-track-n]')).forEach(function (el) {
+      el.textContent = String(n[el.getAttribute('data-track-n')] || 0);
+    });
+    tabs.forEach(function (t) {
+      var badge = t.querySelector('[data-cat-n]');
+      if (!badge) return;
+      var tr = t.getAttribute('data-track');
+      var g = CAT_GROUP[t.getAttribute('data-cat')] || [t.getAttribute('data-cat')];
+      var cnt = 0;
+      cards.forEach(function (c) {
+        if (trackOf(c) !== tr) return;
+        if (t.getAttribute('data-cat') === 'all' || g.indexOf(c.getAttribute('data-cat')) !== -1) cnt++;
+      });
+      badge.textContent = String(cnt);
+    });
+  }
+
+  function setTrack(next) {
+    TRACK = (next === 'life') ? 'life' : 'work';
+    window.AIDODO_TRACK = TRACK;
+    activeCat = 'all';
+    [].slice.call(document.querySelectorAll('.track-tab')).forEach(function (b) {
+      b.setAttribute('aria-selected', b.getAttribute('data-track') === TRACK ? 'true' : 'false');
+    });
+    [].slice.call(document.querySelectorAll('[data-track-note]')).forEach(function (p) {
+      p.hidden = p.getAttribute('data-track-note') !== TRACK;
+    });
+    tabs.forEach(function (t) {
+      var own = t.getAttribute('data-track') === TRACK;
+      t.hidden = !own;
+      t.setAttribute('aria-pressed', (own && t.getAttribute('data-cat') === 'all') ? 'true' : 'false');
+    });
+    paintTrackMeta();
+    apply();
+    try { document.dispatchEvent(new CustomEvent('aidodo:track', { detail: { track: TRACK } })); } catch (e) {}
+  }
+  window.AIDODO_SET_TRACK = setTrack;
 
   /* 입력 즉시 — 한글 조합 중에는 기다렸다가 compositionend 에서 바로 검색 */
   var searchTimer = null;
@@ -2656,16 +3138,25 @@
 
   tabs.forEach(function (tab) {
     tab.addEventListener('click', function () {
+      if (tab.getAttribute('data-track') !== TRACK) setTrack(tab.getAttribute('data-track'));
       activeCat = tab.getAttribute('data-cat');
-      tabs.forEach(function (t) { t.setAttribute('aria-pressed', t === tab ? 'true' : 'false'); });
+      tabs.forEach(function (t) {
+        var own = t.getAttribute('data-track') === TRACK;
+        t.setAttribute('aria-pressed', (own && t === tab) ? 'true' : 'false');
+      });
       apply();
     });
   });
 
   [].slice.call(document.querySelectorAll('.ms-acts button[data-micro]')).forEach(function (b) {
     b.addEventListener('click', function () {
+      var wantTrack = b.getAttribute('data-track');
+      if (wantTrack) setTrack(wantTrack);
       activeCat = b.getAttribute('data-micro');
-      tabs.forEach(function (t) { t.setAttribute('aria-pressed', t.getAttribute('data-cat') === activeCat ? 'true' : 'false'); });
+      tabs.forEach(function (t) {
+        var own = t.getAttribute('data-track') === TRACK;
+        t.setAttribute('aria-pressed', (own && t.getAttribute('data-cat') === activeCat) ? 'true' : 'false');
+      });
       if (search) search.value = '';
       applyNow();
       var grid = document.getElementById('mktGrid');
@@ -2691,20 +3182,35 @@
   if (resetEl) resetEl.addEventListener('click', function () {
     if (search) search.value = '';
     activeCat = 'all';
-    tabs.forEach(function (t) { t.setAttribute('aria-pressed', t.getAttribute('data-cat') === 'all' ? 'true' : 'false'); });
+    tabs.forEach(function (t) {
+      var own = t.getAttribute('data-track') === TRACK;
+      t.setAttribute('aria-pressed', (own && t.getAttribute('data-cat') === 'all') ? 'true' : 'false');
+    });
     applyNow();
   });
 
   document.addEventListener('aidodo:lang', apply);
-  window.AIDODO_MARKET_REFRESH = function () { cards = [].slice.call(document.querySelectorAll('#mktGrid .mkt-card')); apply(); countLive(); };
+  window.AIDODO_MARKET_REFRESH = function () { cards = [].slice.call(document.querySelectorAll('#mktGrid .mkt-card')); apply(); countLive(); paintTrackMeta(); };
   countLive();
+  trackMetaInit();
   document.addEventListener('aidodo:lang', countLive);
+
+  function trackMetaInit() {
+    [].slice.call(document.querySelectorAll('.track-tab')).forEach(function (b) {
+      b.addEventListener('click', function () { setTrack(b.getAttribute('data-track')); });
+    });
+    setTrack(TRACK);
+  }
+  window.AIDODO_PAINT_TRACK = paintTrackMeta;
 
   [].slice.call(document.querySelectorAll('.mh-pop button[data-q]')).forEach(function (b) {
     b.addEventListener('click', function () {
       if (search) search.value = b.getAttribute('data-q');
       activeCat = 'all';
-      tabs.forEach(function (t) { t.setAttribute('aria-pressed', t.getAttribute('data-cat') === 'all' ? 'true' : 'false'); });
+      tabs.forEach(function (t) {
+        var own = t.getAttribute('data-track') === TRACK;
+        t.setAttribute('aria-pressed', (own && t.getAttribute('data-cat') === 'all') ? 'true' : 'false');
+      });
       apply();
       var grid = document.getElementById('mktGrid');
       if (grid) grid.scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -4129,6 +4635,541 @@
   }
 })();
 </script>
+<script>
+/* ============ 내 서랍 · 가족 보관함(비공개) + 쌍방 통합 로그인 안내 ============ */
+(function () {
+  'use strict';
+  var T = function (k) { return window.AIDODO_T ? window.AIDODO_T(k) : k; };
+  var TV = function (k, v) { return window.AIDODO_T2 ? window.AIDODO_T2(k, v) : k; };
+  var KEY = 'aidodo.pro.shelf.v1';
+
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+  function uid() { return 'f' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6); }
+  function now() { return Date.now(); }
+
+  /* ---------- 저장소 (이 브라우저에만) ---------- */
+  function blank() { return { v: 1, demo: false, families: [], chats: {}, recent: [], letters: [] }; }
+  var S = blank();
+  try {
+    var raw = localStorage.getItem(KEY);
+    if (raw) {
+      var o = JSON.parse(raw);
+      if (o && typeof o === 'object') {
+        S.demo = !!o.demo;
+        S.families = Array.isArray(o.families) ? o.families : [];
+        S.chats = (o.chats && typeof o.chats === 'object') ? o.chats : {};
+        S.recent = Array.isArray(o.recent) ? o.recent : [];
+        S.letters = Array.isArray(o.letters) ? o.letters : [];
+      }
+    }
+  } catch (e) { /* 저장소를 못 쓰면 이번 방문만 */ }
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
+
+  /* ---------- 로그인 상태 ---------- */
+  var acct = null;
+  function member() { return !!(acct && acct.authenticated); }
+  function memberName() {
+    var u = (acct && acct.user) || {};
+    return u.name || u.nickname || u.email || '';
+  }
+  function isAuthed() { return member() || !!S.demo; }
+  function syncAccount() {
+    try { if (window.aidodoAccount && typeof window.aidodoAccount.getSession === 'function') acct = window.aidodoAccount.getSession(); } catch (e) {}
+  }
+  document.addEventListener('aidodo:account', function (ev) {
+    acct = (ev && ev.detail) ? ev.detail.session : null;
+    paintAuth();
+  });
+
+  /* ---------- 토스트 ---------- */
+  var toastWrap = document.getElementById('toastWrap');
+  function toast(msg, ok) {
+    if (!toastWrap) return;
+    var el = document.createElement('div');
+    el.className = 'toast' + (ok ? ' is-ok' : '');
+    el.textContent = msg;
+    toastWrap.appendChild(el);
+    var raf = window.requestAnimationFrame || function (f) { return setTimeout(f, 16); };
+    raf(function () { el.classList.add('is-on'); });
+    setTimeout(function () {
+      el.classList.remove('is-on');
+      setTimeout(function () { if (el.parentNode) el.parentNode.removeChild(el); }, 260);
+    }, 3400);
+  }
+
+  /* ---------- 시트 열고 닫기 ---------- */
+  function openSheet(id) {
+    var el = document.getElementById(id);
+    if (!el) return;
+    el.hidden = false;
+    document.body.style.overflow = 'hidden';
+  }
+  function closeSheet(id) {
+    var el = document.getElementById(id);
+    if (!el) return;
+    el.hidden = true;
+    var any = [].slice.call(document.querySelectorAll('.sheet, .demo-sheet, .consult-sheet')).some(function (s) { return !s.hidden; });
+    if (!any) document.body.style.overflow = '';
+  }
+  function sheetClickBind(id) {
+    var el = document.getElementById(id);
+    if (el) el.addEventListener('click', function (e) { if (e.target === el) closeSheet(id); });
+  }
+  ['authSheet', 'famSheet', 'famChat', 'pancSheet'].forEach(sheetClickBind);
+
+  /* ---------- 로그인·과금 원칙 표시 ---------- */
+  var rule = document.getElementById('loginRule');
+  var ruleK = document.getElementById('loginRuleK');
+  var ruleP = document.getElementById('loginRuleP');
+  var ruleAct = document.getElementById('loginRuleAct');
+  var shelfWho = document.getElementById('shelfWho');
+  var shelfLocked = document.getElementById('shelfLocked');
+  var shelfBody = document.getElementById('shelfBody');
+  var shelfDemoBtn = document.getElementById('shelfDemoBtn');
+  var LOGIN_URL = 'https://cloud.aidodo.kr/account/?next=https%3A%2F%2Fpro.aidodo.kr%2F';
+
+  function paintAuth() {
+    var mem = member(), demo = !mem && !!S.demo;
+    if (rule) {
+      rule.classList.toggle('is-member', mem);
+      rule.setAttribute('data-state', mem ? 'member' : (demo ? 'demo' : 'guest'));
+    }
+    if (ruleK) ruleK.textContent = mem ? T('통합 로그인됨') : (demo ? T('로그인 체험') : T('둘러보기만'));
+    if (ruleP) {
+      if (mem) {
+        ruleP.innerHTML = '<b>' + esc(memberName() ? TV('{name} 님 · 통합 로그인 상태입니다.', { name: memberName() }) : T('통합 로그인 상태입니다.')) + '</b> ' +
+          T('대화를 시작하면 내 지갑에서 초당 1원·분당 60원 또는 100원대가 차감되고, 상대 분신 주인이 로그인 상태일 때 같은 건이 상대 계정 정산으로 기록됩니다.');
+      } else if (demo) {
+        ruleP.innerHTML = '<b>' + T('로그인 체험 중입니다.') + '</b> ' + T('이 브라우저에만 저장되고 실제 결제·전송은 일어나지 않습니다. 실제 과금·정산은 나와 분신 주인 모두 통합 로그인한 뒤에만 시작됩니다.');
+      } else {
+        ruleP.innerHTML = '<b>' + T('비로그인 상태에서는 둘러보기(미리보기)만 가능합니다.') + '</b> ' + T('실제 대화 시작·초당 1원/100원 과금·PANC 요청 연결은 말 거는 사람과 분신 주인 모두 통합 로그인 상태여야 지갑 차감과 정산이 함께 기록됩니다.');
+      }
+    }
+    if (ruleAct) {
+      ruleAct.innerHTML = mem
+        ? '<a class="btn btn-outline btn-sm" href="#drawer" data-nav="drawer">' + T('내 서랍 열기') + '</a>'
+        : '<a class="btn btn-primary btn-sm" href="' + LOGIN_URL + '" data-login-go>' + T('통합 로그인') + '</a>' +
+          '<button class="btn btn-outline btn-sm" type="button" data-shelf-demo>' + (demo ? T('체험 끄기') : T('로그인 체험')) + '</button>';
+    }
+    if (shelfWho) {
+      shelfWho.className = 'shelf-who' + (mem ? ' is-on' : (demo ? ' is-demo' : ''));
+      shelfWho.textContent = mem ? (memberName() ? TV('{name} 님 · 통합 로그인', { name: memberName() }) : T('통합 로그인')) : (demo ? T('로그인 체험 중 · 이 브라우저에만 저장') : T('비로그인 — 둘러보기만'));
+    }
+    if (shelfDemoBtn) shelfDemoBtn.setAttribute('aria-pressed', demo ? 'true' : 'false');
+    var unlocked = isAuthed();
+    if (shelfLocked) shelfLocked.hidden = unlocked;
+    if (shelfBody) shelfBody.hidden = !unlocked;
+  }
+
+  document.addEventListener('click', function (e) {
+    var t = e.target && e.target.closest ? e.target.closest('[data-shelf-demo]') : null;
+    if (!t) return;
+    if (member()) return;
+    S.demo = !S.demo;
+    save();
+    paintAuth();
+    if (S.demo) {
+      toast(T('로그인 체험으로 열었습니다. 기록은 이 브라우저에만 저장됩니다.'), true);
+    } else {
+      toast(T('체험을 껐습니다. 내 서랍은 다시 잠깁니다.'));
+    }
+  });
+
+  /* ---------- 통합 로그인 안내 시트 ---------- */
+  var authKind = 'chat';
+  var pendingEl = null;
+  function openAuth(kind, el) {
+    authKind = kind || 'chat';
+    pendingEl = el || null;
+    var title = document.getElementById('authTitle');
+    if (title) {
+      title.textContent = authKind === 'panc'
+        ? T('PANC 요청·전달을 위해 통합 로그인이 필요합니다')
+        : T('대화·결제·정산을 위해 통합 로그인이 필요합니다');
+    }
+    openSheet('authSheet');
+  }
+  var authClose = document.getElementById('authClose');
+  if (authClose) authClose.addEventListener('click', function () { closeSheet('authSheet'); });
+  document.addEventListener('click', function (e) {
+    var t = e.target && e.target.closest ? e.target.closest('[data-auth-demo]') : null;
+    if (!t) return;
+    S.demo = true;
+    save();
+    paintAuth();
+    closeSheet('authSheet');
+    toast(T('로그인 체험으로 이어갑니다. 실제 결제·전송은 일어나지 않습니다.'), true);
+    var replay = pendingEl;
+    pendingEl = null;
+    if (replay && replay.click) setTimeout(function () { replay.click(); }, 220);
+  });
+
+  /* 쌍방 로그인 게이트 — 카드의 대화·PANC 버튼은 로그인 전에는 안내로 막는다 */
+  document.addEventListener('click', function (e) {
+    var el = e.target && e.target.closest ? e.target.closest('a,button') : null;
+    if (!el) return;
+    if (el.closest('#authSheet') || el.hasAttribute('data-login-go') || el.hasAttribute('data-shelf-demo') || el.hasAttribute('data-auth-demo')) return;
+    var inCard = el.closest('.mkt-card');
+    if (!inCard) return;
+    var isChat = el.hasAttribute('data-demo') || el.hasAttribute('data-consult');
+    var isPanc = el.tagName === 'A' && /panc\.krsys\.net/.test(el.getAttribute('href') || '');
+    if (!isChat && !isPanc) return;
+    if (isAuthed()) return;
+    e.preventDefault();
+    e.stopPropagation();
+    openAuth(isPanc ? 'panc' : 'chat', el);
+  }, true);
+
+  /* ---------- 가족 분신 ---------- */
+  var famGrid = document.getElementById('famGrid');
+  var famEmpty = document.getElementById('famEmpty');
+  var famStatus = document.getElementById('famStatus');
+  var REL = {
+    son: { t: '자식 (아들)', s: '성장한 아들과의 대화' },
+    daughter: { t: '자식 (딸)', s: '성장한 딸과의 대화' },
+    parent: { t: '부모님 (기억·추모)', s: '남겨 둔 말씀과 추억' },
+    mentor: { t: '개인 멘토', s: '나를 키워 준 사람' }
+  };
+  function relOf(v) { return REL[v] ? T(REL[v].t) : T('개인 멘토'); }
+  function famById(id) {
+    for (var i = 0; i < S.families.length; i++) if (S.families[i].id === id) return S.families[i];
+    return null;
+  }
+
+  function renderFamilies() {
+    if (!famGrid) return;
+    var html = '<button class="fam-new" type="button" data-fam-new>' +
+      '<b>+ ' + T('새 가족 분신 만들기') + '</b>' +
+      '<span>' + T('자식(아들·딸)·부모님(기억·추모)·개인 멘토 · 1분이면 만들어집니다.') + '</span>' +
+      '</button>';
+    S.families.forEach(function (f) {
+      var mem = String(f.memory || '').trim();
+      var tone = String(f.tone || '').trim();
+      html += '<article class="fam-card">' +
+        '<div class="fam-top"><span class="fam-ava">' + esc((f.name || '家').slice(0, 2)) + '</span>' +
+        '<div style="min-width:0;"><span class="fam-rel">' + esc(relOf(f.target)) + '</span>' +
+        '<p class="fam-name">' + esc(f.name || '') + '</p></div></div>' +
+        (tone ? '<p class="fam-meta">' + esc(T('말투') + ' · ' + tone) + '</p>' : '') +
+        (mem ? '<p class="fam-meta">' + esc(T('추억') + ' · ' + mem) + '</p>' : '') +
+        '<p class="fam-meta">' + (f.panc ? esc(T('PANC 연결') + ' · ' + f.panc) : T('PANC ID 미등록 · 초안까지만 저장')) + '</p>' +
+        '<div class="fam-acts">' +
+        '<button class="btn btn-primary btn-sm" type="button" data-fam-talk="' + esc(f.id) + '">' + T('대화 이어가기') + '</button>' +
+        '<button class="btn btn-outline btn-sm fam-del" type="button" data-fam-del="' + esc(f.id) + '">' + T('삭제') + '</button>' +
+        '</div></article>';
+    });
+    famGrid.innerHTML = html;
+    if (famEmpty) famEmpty.hidden = S.families.length > 0;
+  }
+
+  document.addEventListener('click', function (e) {
+    var t = e.target && e.target.closest ? e.target.closest('[data-fam-new]') : null;
+    if (!t) return;
+    if (!isAuthed()) { openAuth('chat'); return; }
+    openFamForm();
+  });
+  document.addEventListener('click', function (e) {
+    var t = e.target && e.target.closest ? e.target.closest('[data-fam-talk]') : null;
+    if (!t) return;
+    openFamChat(t.getAttribute('data-fam-talk'));
+  });
+  document.addEventListener('click', function (e) {
+    var t = e.target && e.target.closest ? e.target.closest('[data-fam-del]') : null;
+    if (!t) return;
+    var id = t.getAttribute('data-fam-del');
+    var f = famById(id);
+    if (!f) return;
+    if (!window.confirm(TV('{name} 가족 분신과 대화 기록을 이 브라우저에서 지울까요? 되돌릴 수 없습니다.', { name: f.name || '' }))) return;
+    S.families = S.families.filter(function (x) { return x.id !== id; });
+    delete S.chats[id];
+    S.recent = S.recent.filter(function (r) { return r.key !== 'fam:' + id; });
+    save();
+    renderFamilies();
+    renderRecent();
+    toast(T('가족 분신을 지웠습니다.'), true);
+  });
+
+  /* 만들기 시트 */
+  function openFamForm() {
+    var f = document.getElementById('famForm');
+    if (f) f.reset();
+    if (famStatus) { famStatus.textContent = ''; famStatus.className = 'fam-status'; }
+    openSheet('famSheet');
+    var nameEl = document.getElementById('famName');
+    if (nameEl) setTimeout(function () { try { nameEl.focus(); } catch (e) {} }, 120);
+  }
+  var famCancel = document.getElementById('famCancel');
+  if (famCancel) famCancel.addEventListener('click', function () { closeSheet('famSheet'); });
+
+  var famSave = document.getElementById('famSave');
+  if (famSave) famSave.addEventListener('click', function () {
+    var form = document.getElementById('famForm');
+    var picked = form ? form.querySelector('input[name="famTarget"]:checked') : null;
+    var name = (document.getElementById('famName').value || '').trim();
+    var tone = (document.getElementById('famTone').value || '').trim();
+    var memory = (document.getElementById('famMemory').value || '').trim();
+    var panc = (document.getElementById('famPanc').value || '').trim();
+    if (!name) {
+      if (famStatus) { famStatus.className = 'fam-status'; famStatus.textContent = T('호칭이나 이름을 먼저 적어 주세요. 예: 준호, 우리 아들, 어머니'); }
+      document.getElementById('famName').focus();
+      return;
+    }
+    if (!tone && !memory) {
+      if (famStatus) { famStatus.className = 'fam-status'; famStatus.textContent = T('말투·성향이나 기억하고 싶은 추억 중 하나는 적어 주세요. 그 내용으로 답합니다.'); }
+      document.getElementById('famTone').focus();
+      return;
+    }
+    var f = { id: uid(), target: picked ? picked.value : 'mentor', name: name, tone: tone, memory: memory, panc: panc, createdAt: now() };
+    S.families.push(f);
+    S.chats[f.id] = [];
+    save();
+    renderFamilies();
+    if (famStatus) { famStatus.className = 'fam-status is-ok'; famStatus.textContent = T('내 가족 보관함에 저장했습니다. 이제 대화를 시작합니다.'); }
+    toast(TV('{name} 가족 분신을 내 가족 보관함에 만들었습니다.', { name: name }), true);
+    setTimeout(function () { closeSheet('famSheet'); openFamChat(f.id); }, 300);
+  });
+
+  /* 대화 시트 */
+  var fchatMsgs = document.getElementById('fchatMsgs');
+  var fchatInput = document.getElementById('fchatInput');
+  var curFam = null;
+
+  function chatOf(id) {
+    if (!S.chats[id]) S.chats[id] = [];
+    return S.chats[id];
+  }
+  function greeting(f) {
+    var mem = String(f.memory || '').split(/[,\n.·]/)[0].trim();
+    if (f.target === 'parent') {
+      return TV('{name}이다. 잘 지냈니? {mem} 생각이 나서 나도 한참 앉아 있었어. 오늘은 어땠어?', { name: f.name, mem: mem || T('네 어릴 적 집 앞길') });
+    }
+    if (f.target === 'son' || f.target === 'daughter') {
+      return TV('아빠(엄마)야. 요즘 바쁘지? {mem} 이야기하면 네 얼굴이 떠올라. 오늘은 좀 어땠어?', { name: f.name, mem: mem || T('같이 걷던 길') });
+    }
+    return TV('{name}이야. {mem} 이야기를 같이 떠올려 보자. 오늘 어떤 하루였어?', { name: f.name, mem: mem || T('우리가 나누던 이야기') });
+  }
+  function famReply(f, text) {
+    var mem = String(f.memory || '').split(/[,\n.·]/)[0].trim() || T('우리가 나눈 이야기');
+    var tone = String(f.tone || '').split(/[,\n.·]/)[0].trim();
+    if (/보고|그립|보고싶|생각나/.test(text)) {
+      return TV('나도 네 생각 많이 했어. {mem} 떠올리면 마음이 따뜻해져. {tone}', { mem: mem, tone: tone ? '· ' + tone : '' });
+    }
+    if (/미안|후회|힘들|지쳐/.test(text)) {
+      return TV('그런 마음까지 혼자 들고 있었구나. {mem} 생각하며 천천히 해도 괜찮다고 말해 주고 싶어.', { mem: mem });
+    }
+    if (/고마|사랑/.test(text)) {
+      return TV('그 말 들으니 나도 좋다. {mem} 기억은 내가 잘 갖고 있을게.', { mem: mem });
+    }
+    return TV('{mem} 이야기하면 떠오르는 게 있어. 그때 네가 하던 말이 아직 기억나. 오늘은 그 이야기 조금 더 해 줄래?', { mem: mem });
+  }
+
+  function renderChat() {
+    if (!fchatMsgs || !curFam) return;
+    var msgs = chatOf(curFam.id);
+    if (!msgs.length) msgs.push({ who: 'fam', text: greeting(curFam), at: now() });
+    fchatMsgs.innerHTML = msgs.map(function (m) {
+      var mine = m.who === 'me';
+      return '<div class="consult-msg' + (mine ? ' is-me' : '') + '">' +
+        '<span class="av">' + (mine ? T('나') : esc((curFam.name || '家').slice(0, 1))) + '</span>' +
+        '<div class="bub"><p>' + esc(m.text) + '</p></div></div>';
+    }).join('');
+    fchatMsgs.scrollTop = fchatMsgs.scrollHeight;
+  }
+
+  function openFamChat(id) {
+    var f = famById(id);
+    if (!f) return;
+    if (!isAuthed()) { openAuth('chat'); return; }
+    curFam = f;
+    var nm = document.getElementById('fchatName');
+    var sub = document.getElementById('fchatSub');
+    var av = document.getElementById('fchatAva');
+    if (nm) nm.textContent = f.name || '';
+    if (sub) sub.textContent = TV('{rel} · 내 가족 보관함 · 비공개 · 과금 없음', { rel: relOf(f.target) });
+    if (av) av.textContent = (f.name || '家').slice(0, 1);
+    renderChat();
+    pushRecent('fam:' + f.id, f.name || '', relOf(f.target));
+    openSheet('famChat');
+  }
+
+  function sendFam() {
+    if (!curFam || !fchatInput) return;
+    var text = (fchatInput.value || '').trim();
+    if (!text) return;
+    var msgs = chatOf(curFam.id);
+    msgs.push({ who: 'me', text: text, at: now() });
+    fchatInput.value = '';
+    save();
+    renderChat();
+    setTimeout(function () {
+      msgs.push({ who: 'fam', text: famReply(curFam, text), at: now() });
+      save();
+      renderChat();
+    }, 380);
+  }
+  var fchatSend = document.getElementById('fchatSend');
+  if (fchatSend) fchatSend.addEventListener('click', sendFam);
+  if (fchatInput) fchatInput.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); sendFam(); }
+  });
+  var fchatX = document.getElementById('fchatX');
+  if (fchatX) fchatX.addEventListener('click', function () { closeSheet('famChat'); });
+
+  /* ---------- 실제 PANC 전달 초안 ---------- */
+  function letterDraft(f) {
+    var mem = String(f.memory || '').split(/[,\n.·]/)[0].trim();
+    return TV('{name}, 잘 지내고 있지? 오늘 문득 네 생각이 나서 이렇게 남겨. {mem} 기억을 떠올리다 보니, 요즘 내 하루도 조금씩 정리되는 것 같아. 바쁘겠지만 밥은 챙겨 먹고, 몸조심해. 답장은 천천히 해도 괜찮아.', { name: f.name || '', mem: mem || T('우리가 함께 보낸 시간') });
+  }
+  var pancFam = null;
+  function openPanc() {
+    if (!curFam) return;
+    if (!isAuthed()) { openAuth('panc'); return; }
+    pancFam = curFam;
+    var msgs = chatOf(curFam.id);
+    var mine = msgs.filter(function (m) { return m.who === 'me'; }).slice(-4);
+    var list = document.getElementById('pancSumList');
+    if (list) {
+      var items = mine.map(function (m) {
+        var t = String(m.text || '');
+        return '<li>' + esc(t.length > 70 ? t.slice(0, 70) + '…' : t) + '</li>';
+      });
+      if (!items.length) items.push('<li>' + T('아직 나눈 말이 없어 인사 한 줄로 대화를 시작합니다.') + '</li>');
+      var lastFam = msgs.filter(function (m) { return m.who === 'fam'; }).slice(-1)[0];
+      if (lastFam) items.push('<li>' + esc(T('분신의 답') + ': ' + String(lastFam.text).slice(0, 70)) + '</li>');
+      list.innerHTML = items.join('');
+    }
+    var to = document.getElementById('pancTo');
+    if (to) {
+      to.innerHTML = T('받는 사람 —') + ' <b>' + esc(curFam.name || '') + '</b> ' +
+        (curFam.panc ? esc('(' + curFam.panc + ')') : esc('· ' + T('PANC ID 미등록')));
+    }
+    var letter = document.getElementById('pancLetter');
+    if (letter) letter.value = letterDraft(curFam);
+    var send = document.getElementById('pancSend');
+    if (send) {
+      var label = curFam.target === 'daughter' ? T('실제 딸의 PANC로 전송')
+        : curFam.target === 'son' ? T('실제 아들의 PANC로 전송')
+        : curFam.target === 'parent' ? T('실제 가족의 PANC로 전송')
+        : T('실제 상대의 PANC로 전송');
+      send.textContent = label;
+    }
+    var st = document.getElementById('pancStatus');
+    if (st) { st.textContent = ''; }
+    openSheet('pancSheet');
+  }
+  var fchatPanc = document.getElementById('fchatPanc');
+  if (fchatPanc) fchatPanc.addEventListener('click', openPanc);
+  var pancCancel = document.getElementById('pancCancel');
+  if (pancCancel) pancCancel.addEventListener('click', function () { closeSheet('pancSheet'); });
+
+  var pancSend = document.getElementById('pancSend');
+  if (pancSend) pancSend.addEventListener('click', function () {
+    if (!pancFam) return;
+    var letter = (document.getElementById('pancLetter').value || '').trim();
+    var msgs = chatOf(pancFam.id);
+    var summary = msgs.filter(function (m) { return m.who === 'me'; }).slice(-3).map(function (m) { return String(m.text || '').slice(0, 80); });
+    var rec = {
+      id: uid(), famId: pancFam.id, name: pancFam.name || '', panc: pancFam.panc || '',
+      letter: letter, summary: summary, at: now(),
+      status: pancFam.panc ? 'queued' : 'draft'
+    };
+    S.letters.push(rec);
+    save();
+    var st = document.getElementById('pancStatus');
+    if (st) {
+      st.className = 'fam-status is-ok';
+      st.textContent = pancFam.panc
+        ? TV('전달 요청을 접수했습니다. 실제 발송은 {name} 님의 PANC 본인 확인 뒤에 이루어지고, 확인 결과는 내 서랍에 남습니다.', { name: pancFam.name || '' })
+        : T('PANC ID가 없어 초안으로만 저장했습니다. 가족 분신을 고쳐 PANC ID·연락처를 넣으면 전달을 준비할 수 있습니다.');
+    }
+    toast(pancFam.panc
+      ? TV('{name} 님의 PANC로 안부 전달을 접수했습니다.', { name: pancFam.name || '' })
+      : T('안부 편지 초안을 내 서랍에 저장했습니다.'), true);
+  });
+
+  /* ---------- 최근 대화 ---------- */
+  var recentList = document.getElementById('recentList');
+  var recentEmpty = document.getElementById('recentEmpty');
+  function pushRecent(key, name, sub) {
+    S.recent = S.recent.filter(function (r) { return r.key !== key; });
+    S.recent.unshift({ key: key, name: name || '', sub: sub || '', at: now() });
+    S.recent = S.recent.slice(0, 10);
+    save();
+    renderRecent();
+  }
+  function renderRecent() {
+    if (!recentList) return;
+    recentList.innerHTML = S.recent.map(function (r) {
+      var isFam = r.key.indexOf('fam:') === 0;
+      var initial = (r.name || '?').slice(0, 1);
+      return '<button class="recent-item' + (isFam ? ' is-fam' : '') + '" type="button" data-recent="' + esc(r.key) + '">' +
+        '<span class="recent-ava">' + esc(initial) + '</span>' +
+        '<span class="recent-body"><span class="recent-t">' + esc(r.name || '') + '</span>' +
+        '<span class="recent-d">' + esc(r.sub || '') + '</span></span></button>';
+    }).join('');
+    if (recentEmpty) recentEmpty.hidden = S.recent.length > 0;
+  }
+  document.addEventListener('click', function (e) {
+    var t = e.target && e.target.closest ? e.target.closest('[data-recent]') : null;
+    if (!t) return;
+    var key = t.getAttribute('data-recent');
+    if (key.indexOf('fam:') === 0) { openFamChat(key.slice(4)); return; }
+    var demoKey = key.indexOf('demo:') === 0 ? key.slice(5) : key;
+    var btn = document.querySelector('#mktGrid [data-demo="' + demoKey + '"]');
+    if (btn) { btn.click(); return; }
+    if (window.AIDODO_SET_TRACK) window.AIDODO_SET_TRACK('life');
+    var s = document.getElementById('mktSearch');
+    if (s) s.value = '';
+    window.location.hash = 'market';
+    setTimeout(function () {
+      var b2 = document.querySelector('#mktGrid [data-demo="' + demoKey + '"]');
+      if (b2) b2.click();
+    }, 260);
+  });
+
+  /* 공개 분신과 대화를 시작하면 최근 목록에 남긴다 */
+  document.addEventListener('click', function (e) {
+    var t = e.target && e.target.closest ? e.target.closest('[data-demo]') : null;
+    if (!t) return;
+    if (!isAuthed()) return;
+    var key = t.getAttribute('data-demo');
+    var card = t.closest('.mkt-card');
+    var name = '';
+    if (card) { var h = card.querySelector('h3'); name = h ? h.textContent.trim() : ''; }
+    var sub = card ? (card.getAttribute('data-rate') || '') : '';
+    pushRecent('demo:' + key, name || key, sub);
+  }, true);
+
+  /* ---------- 시작 ---------- */
+  syncAccount();
+  paintAuth();
+  renderFamilies();
+  renderRecent();
+  document.addEventListener('aidodo:lang', function () {
+    paintAuth();
+    renderFamilies();
+    renderRecent();
+    if (curFam && !document.getElementById('famChat').hidden) {
+      var nm = document.getElementById('fchatName');
+      var sub = document.getElementById('fchatSub');
+      if (nm) nm.textContent = curFam.name || '';
+      if (sub) sub.textContent = TV('{rel} · 내 가족 보관함 · 비공개 · 과금 없음', { rel: relOf(curFam.target) });
+      renderChat();
+    }
+  });
+  /* 위젯이 늦게 준비되면 한 번 더 확인 */
+  setTimeout(function () { syncAccount(); paintAuth(); }, 1400);
+
+  window.AIDODO_SHELF = {
+    open: function () { window.location.hash = 'drawer'; },
+    state: function () { return S; }
+  };
+})();
+</script>
+
 <script src="https://cloud.aidodo.kr/assets/account-widget.js?v=20261212w2" defer></script>
 <script>
 /* 로그인 버튼 글자 라벨 — 좁은 화면(430px 이하)에서도 '로그인'을 유지한다 (T06) */
