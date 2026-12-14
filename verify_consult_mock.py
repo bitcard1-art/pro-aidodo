@@ -30,13 +30,14 @@ async def main():
                 else:
                     await route.continue_()
             await pg.route("**/v1/pro/**", route)
+            await pg.add_init_script("try{localStorage.setItem('aidodo.pro.shelf.v1', JSON.stringify({demo:true, families:[], chats:{}, recent:[]}));}catch(e){}")
             await pg.goto(BASE + "/?lang=ko", wait_until="networkidle")
             await pg.wait_for_timeout(2000)
             info = {"cards": await pg.evaluate("document.querySelectorAll('#mktGrid .mkt-card').length"),
                     "live": await pg.evaluate("document.querySelectorAll('#mktGrid .mkt-card.is-live').length"),
-                    "badge": await pg.evaluate("document.getElementById('mktNoticeBadge').textContent.trim()"),
-                    "liveTag": await pg.evaluate("document.querySelector('#mktGrid .mkt-card.is-live .mc-tag').textContent.trim()"),
-                    "liveBill": await pg.evaluate("document.querySelector('#mktGrid .mkt-card.is-live .mc-bill span:last-child').textContent.trim()")}
+                    "badge": await pg.evaluate("(document.getElementById('mktNoticeBadge')||{}).textContent || ''"),
+                    "liveTag": await pg.evaluate("(document.querySelector('#mktGrid .mkt-card.is-live .mc-tag')||{}).textContent || ''"),
+                    "liveBill": await pg.evaluate("(document.querySelector('#mktGrid .mkt-card.is-live .mc-bill span:last-child')||{}).textContent || ''")}
             # open consult on live card
             btn = pg.locator('#mktGrid .mkt-card.is-live [data-consult]').first
             await btn.scroll_into_view_if_needed(); await btn.click()
@@ -44,6 +45,7 @@ async def main():
             info["consult"] = await pg.evaluate("""() => ({open: !document.getElementById('consultSheet').hidden,
                 name: document.getElementById('consultName').textContent.trim(),
                 hint: document.getElementById('consultHint').textContent.trim(),
+                hintShown: getComputedStyle(document.getElementById('consultHint')).display !== 'none',
                 ph: document.getElementById('consultInput').placeholder,
                 meta: document.getElementById('consultMeta').textContent.trim(),
                 msgs: document.querySelectorAll('#consultMsgs .consult-msg').length})""")

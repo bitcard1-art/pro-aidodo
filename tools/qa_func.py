@@ -54,11 +54,11 @@ async def main():
 
         # 4. 메뉴 이동
         navs = {}
-        for key in ["guide", "preview", "who", "money", "packages", "amGreat", "amPeople", "drawer", "market"]:
+        for key in ["guide", "preview", "who", "money", "packages", "amateur", "drawer", "market"]:
             await page.click("#sideToggle")
             await page.wait_for_timeout(350)
             await page.click(f'.side-nav a[data-nav="{key}"]')
-            await page.wait_for_timeout(1300 if key in ("amGreat", "amPeople") else 500)
+            await page.wait_for_timeout(1300 if key == "amateur" else 500)
             navs[key] = await page.evaluate("location.hash + '|' + [].slice.call(document.querySelectorAll('main > section.view')).filter(function(s){return !s.hidden;}).map(function(s){return s.id;}).join(',')")
         out["navs"] = navs
 

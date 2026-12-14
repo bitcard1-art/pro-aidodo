@@ -1310,6 +1310,200 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
   .foot-slim .foot-legal{flex:1 1 100%;margin:8px 0 0;padding-top:12px;border-top:1px solid #EDF1F6;font-size:11.5px;line-height:1.6;color:#93A0B0;}
   .foot-slim .biz{margin-top:6px;}
   .side-link .sl-ico > span{font-size:16px;line-height:1;}
+
+  /* ==================================================================
+     통일 메신저 대화창 (2026-12-14)
+     전문가 상담(consultSheet) · 성인/판크(amChat) · 가족/반려동물(famChat) · 예시(demoSheet)
+     — 머리(아바타·이름·닫기) + 말풍선 + 한 줄 입력만 남긴다.
+     잡다한 배지·안내 상자·요금 고지·경과 시간·선택 버튼·종료/전달 버튼은 화면에서 감춘다.
+     ================================================================== */
+  .consult-sheet,.demo-sheet{z-index:240;}
+  #famChat{z-index:240;}
+  .consult-sheet .consult-box,
+  .demo-sheet .demo-box,
+  #famChat .fchat-box{
+    width:100%;max-width:560px;height:100dvh;max-height:100dvh;
+    display:flex;flex-direction:column;padding:0;overflow:hidden;
+    background:#fff;border-radius:0;box-shadow:none;
+  }
+  @media (min-width:561px){
+    .consult-sheet,.demo-sheet,#famChat{align-items:center;padding:24px;}
+    .consult-sheet .consult-box,
+    .demo-sheet .demo-box,
+    #famChat .fchat-box{height:min(760px,90vh);max-height:90vh;border-radius:18px;box-shadow:0 -30px 60px -30px rgba(0,0,0,.5);}
+  }
+
+  /* 머리 — 아바타 · 이름 · 짧은 서브 · 닫기 */
+  .consult-head,.fchat-head{
+    flex:0 0 auto;padding:calc(9px + env(safe-area-inset-top)) 14px 9px;
+    background:#fff;border-bottom:1px solid var(--line-2);
+  }
+  .consult-top,.fchat-id{display:flex;align-items:center;gap:10px;min-width:0;}
+  .consult-ava,.fchat-ava{
+    width:38px;height:38px;border-radius:50%;font-size:13px;flex:0 0 auto;
+    background:linear-gradient(160deg,#22304C 0%,#0F172A 100%);color:#fff;border:0;
+  }
+  .consult-id,.fchat-id>div{flex:1 1 auto;min-width:0;}
+  .consult-name,.fchat-name{
+    margin:0;font-size:15.5px;font-weight:800;letter-spacing:-.03em;color:var(--navy);line-height:1.3;
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+  }
+  .consult-role,.fchat-sub{
+    margin:1px 0 0;font-size:11.5px;line-height:1.35;color:var(--muted);
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+  }
+  .consult-role::before,.fchat-sub::before{
+    content:"";display:inline-block;width:6px;height:6px;border-radius:50%;
+    background:#22C55E;margin:0 5px 1px 0;vertical-align:middle;
+  }
+  .consult-x,.fchat-x{
+    margin-left:auto;flex:0 0 auto;width:34px;height:34px;padding:0;
+    display:flex;align-items:center;justify-content:center;border-radius:50%;
+    font:inherit;font-size:15px;line-height:1;color:#64748B;background:transparent;border:0;cursor:pointer;
+  }
+  .consult-x:hover,.fchat-x:hover{background:var(--soft);color:var(--navy);}
+
+  /* 화면에서 감추는 것 — 배지·안내문·요금 상자·경과 시간·선택 버튼·종료/전달 버튼·장문 주의 */
+  .consult-meta,.consult-hint,.consult-fee,.consult-timer,
+  .fchat-tags,.consult-actions,.fchat-note,.fchat-foot .btn-panc,
+  .demo-example,.demo-panc,.demo-note,.demo-sum,.demo-k,
+  .consult-start,.cs-pay{display:none!important;}
+
+  /* 말풍선 영역 — 화면의 대부분을 대화가 차지한다 */
+  .consult-msgs,.fchat-msgs,#demoChat{
+    flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain;
+    padding:14px 12px;gap:9px;display:grid;align-content:start;background:#F5F6F8;
+  }
+  .consult-msg{grid-template-columns:30px 1fr;gap:8px;align-items:flex-start;}
+  .consult-msg .av{
+    width:30px;height:30px;border-radius:50%;background:#E7ECF3;border:0;
+    color:#41506A;font-size:11px;font-weight:800;
+  }
+  .consult-msg.is-me{grid-template-columns:1fr 30px;}
+  .consult-msg.is-me .av{order:2;background:#E7ECF3;border-color:transparent;color:#41506A;}
+  .consult-msg .bub{
+    background:#fff;border:0;border-radius:4px 14px 14px 14px;padding:9px 12px;
+    box-shadow:0 1px 2px rgba(16,24,40,.07);max-width:100%;
+  }
+  .consult-msg.is-me .bub{order:1;background:var(--navy);border:0;border-radius:14px 4px 14px 14px;box-shadow:none;}
+  .consult-msg .bub p{font-size:13.6px;line-height:1.55;color:#1F2A3A;white-space:pre-wrap;word-break:break-word;}
+  .consult-msg.is-me .bub p{color:#fff;}
+  .consult-msg.is-sys{grid-template-columns:1fr;}
+  .consult-msg.is-sys .bub{background:transparent;border:0;box-shadow:none;padding:2px 6px;text-align:center;}
+  .consult-msg.is-sys .bub p{font-size:11px;line-height:1.5;color:var(--muted-2);}
+
+  /* 아래 — 한 줄 입력 + 보내기 */
+  .consult-form,.fchat-foot{
+    flex:0 0 auto;display:block;padding:8px 10px calc(8px + env(safe-area-inset-bottom));
+    background:#fff;border-top:1px solid var(--line-2);
+  }
+  .consult-inputrow,.fchat-inputrow{display:flex;gap:8px;align-items:center;}
+  .consult-inputrow textarea,.fchat-inputrow textarea{
+    flex:1 1 auto;height:42px;min-height:42px;max-height:110px;resize:none;
+    font-size:14px;line-height:1.5;padding:10px 14px;border:1px solid #E3E7ED;border-radius:21px;
+    background:#F7F8FA;color:var(--navy);
+  }
+  .consult-inputrow textarea:focus,.fchat-inputrow textarea:focus{
+    outline:none;border-color:#C7D1DE;background:#fff;box-shadow:0 0 0 3px rgba(15,23,42,.06);
+  }
+  .consult-inputrow .btn,.fchat-inputrow .btn{
+    flex:0 0 auto;width:auto;height:42px;padding:0 16px;border-radius:21px;margin:0;
+    display:inline-flex;align-items:center;justify-content:center;
+    font-size:13.5px;font-weight:750;white-space:nowrap;
+  }
+  .sheet-box.fchat-box .fchat-inputrow .btn{width:auto;margin:0;}
+  .consult-status{margin:6px 0 0;font-size:10.8px;line-height:1.45;text-align:center;color:var(--muted-2);}
+  .consult-status:empty,.consult-status.is-ok{display:none;}
+  /* 대화 중 기본 토스트는 머리를 가리지 않게 아래로 */
+  body[data-sheet="1"] .toast-wrap{top:auto;bottom:calc(84px + env(safe-area-inset-bottom));}
+
+  /* 예시(demoSheet) — 같은 머리·말풍선·입력 구조를 쓴다 */
+  #demoChat{margin:0;}
+  #demoChat .dc{grid-template-columns:30px 1fr;gap:8px;align-items:flex-start;}
+  #demoChat .dc.is-me{grid-template-columns:1fr 30px;}
+  #demoChat .dc .dc-av{
+    width:30px;height:30px;border-radius:50%;background:#E7ECF3;border:0;
+    color:#41506A;font-size:11px;font-weight:800;
+  }
+  #demoChat .dc.is-me .dc-av{order:2;background:#E7ECF3;border:0;color:#41506A;}
+  #demoChat .dc .dc-body{
+    background:#fff;border:0;border-radius:4px 14px 14px 14px;padding:9px 12px;
+    box-shadow:0 1px 2px rgba(16,24,40,.07);max-width:100%;
+  }
+  #demoChat .dc.is-me .dc-body{order:1;background:var(--navy);border:0;border-radius:14px 4px 14px 14px;box-shadow:none;}
+  #demoChat .dc .dc-who{margin:0 0 2px;font-size:9.6px;font-weight:700;letter-spacing:0;text-transform:none;color:#8A97A8;}
+  #demoChat .dc.is-me .dc-who{color:rgba(255,255,255,.62);}
+  #demoChat .dc p{font-size:13.6px;line-height:1.55;color:#1F2A3A;}
+  #demoChat .dc.is-me p{color:#fff;}
+  .demo-by{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:7px 0 0;}
+  .demo-by-k{display:none;}
+  .demo-by-btn{
+    font:inherit;font-size:10.8px;font-weight:700;color:#5C6A7E;background:#F1F3F6;
+    border:1px solid transparent;border-radius:999px;padding:3px 9px;line-height:1.3;cursor:pointer;
+  }
+  .demo-by-btn.is-on{background:var(--navy);border-color:var(--navy);color:#fff;}
+  .demo-mini{margin:2px 0 0;text-align:center;}
+  .demo-wait-link{
+    font:inherit;font-size:10.8px;font-weight:600;color:var(--muted-2);
+    background:none;border:0;padding:2px 6px;cursor:pointer;text-decoration:underline;text-underline-offset:2px;
+  }
+  .demo-wait-link:hover{color:var(--navy);}
+
+  /* ==================================================================
+     목록·메뉴 군더더기 제거 (2026-12-14) — 설명 박스·면책 박스·중복 뱃지·안내 문단
+     ================================================================== */
+  /* 내 서랍 · 가족 보관함 */
+  #view-drawer .eyebrow,
+  #view-drawer .shelf-who,
+  #view-drawer .priv-badge,
+  #view-drawer .shelf-sec-head > p,
+  #view-drawer .shelf-locked > p,
+  #view-drawer .shelf-locked .auth-note,
+  #view-drawer .fam-new span,
+  #view-drawer .fam-card .fam-meta{display:none!important;}
+  #view-drawer .shelf-head{padding:20px 0 14px;}
+  #view-drawer .shelf-bar{margin-top:10px;gap:8px;}
+  #view-drawer .fam-new{padding:12px 14px;gap:0;}
+  #view-drawer .fam-card{padding:12px 13px;gap:6px;}
+  #view-drawer .fam-empty{margin:6px 0 0;font-size:12.5px;line-height:1.5;color:var(--muted-2);}
+  #view-drawer .shelf-locked h2{font-size:17px;}
+
+  /* 성인·위인 · 판크 실제 명함 */
+  #view-amateur .am-kicker,
+  #view-amateur .am-honest,
+  #view-amateur .am-great-note,
+  #view-amateur .am-count,
+  #view-amateur .am-sec-head,
+  #view-amateur .am-panc-note,
+  #view-amateur .am-status:not(.is-err),
+  #view-amateur .am-tab .at-d,
+  #view-amateur .am-card .am-tagline,
+  #view-amateur .am-card .am-bio,
+  #view-amateur .am-card .am-quote,
+  #view-amateur .am-card .am-tags,
+  #view-amateur #amGreat .am-acts .btn-outline{display:none!important;}
+  #view-amateur .am-hero{padding:16px 0 12px;background:#fff;border-bottom:1px solid var(--line-2);}
+  #view-amateur .am-hero h1{margin:0;font-size:20px;line-height:1.32;}
+  #view-amateur .am-hero h1 em{font-style:normal;}
+  #view-amateur .am-tabs{margin:12px 0 0;gap:8px;}
+  #view-amateur .am-tab{padding:9px 11px;}
+  #view-amateur .am-cards{gap:8px;margin-top:12px;}
+  #view-amateur .am-card{padding:12px 13px;gap:6px;}
+  #view-amateur .am-panc .container{padding-top:12px;}
+  #view-amateur .am-panel{scroll-margin-top:76px;}
+  #view-amateur .am-search{margin:10px 0 0;flex-wrap:nowrap;gap:6px;}
+  #view-amateur .am-search .am-search-field{flex:1 1 auto;min-width:0;}
+  #view-amateur .am-search .btn{flex:0 0 auto;white-space:nowrap;padding:0 13px;height:44px;}
+  #view-amateur .am-cta-row .btn{width:100%;justify-content:center;}
+  footer.site .biz p{overflow-wrap:anywhere;}
+
+  /* 첫 화면 — AI 상담원 문구는 우측 아래 플로팅 상담과 중복 */
+  .mkt-ask{display:none!important;}
+
+  /* 푸터 — 컨테이너 좌우 여백 복구 · 중복 링크(메뉴/약관) 정리 */
+  footer.site .container.foot-slim{padding:24px 20px 88px;}
+  footer.site .foot-links a[data-nav],footer.site .foot-links a#footInstall{display:none;}
+  footer.site .biz-links{display:none;}
 </style>
 </head>
 <body>
@@ -1369,18 +1563,10 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
       <span class="sl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.6"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.6"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg></span>
       <span class="sl-body"><span class="sl-t">AI 전문가 찾기</span><span class="sl-d">검색 · 대화</span></span>
     </a>
-    <a class="side-link" href="#amGreat" data-nav="amGreat">
+    <a class="side-link" href="#amateur" data-nav="amateur">
       <span class="sl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5 12 4l9 5.5"/><path d="M4.5 9.5V19"/><path d="M9.5 9.5V19"/><path d="M14.5 9.5V19"/><path d="M19.5 9.5V19"/><path d="M3 19h18"/></svg></span>
-      <span class="sl-body"><span class="sl-t">🏛️ 성인 · 위인 10인</span><span class="sl-d">공자·세종대왕·아인슈타인과 대화</span></span>
+      <span class="sl-body"><span class="sl-t">성인·위인 · 판크 명함</span><span class="sl-d">인물·명함을 골라 대화</span></span>
     </a>
-    <a class="side-link" href="#amPeople" data-nav="amPeople">
-      <span class="sl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="15" rx="2.2"/><circle cx="8.5" cy="10.2" r="1.8"/><path d="M6 15.6c.5-1.2 1.5-1.8 2.5-1.8s2 .6 2.5 1.8"/><path d="M14 9.6h4"/><path d="M14 13h3"/></svg></span>
-      <span class="sl-body"><span class="sl-t">🪪 판크 실제 명함</span><span class="sl-d">실제 사람 · 명함으로 찾기</span></span>
-    </a>
-    <button class="side-link" type="button" data-cs-ask="이용법·요금·크레딧·판크 연결을 알려주세요">
-      <span class="sl-ico" aria-hidden="true"><span>💬</span></span>
-      <span class="sl-body"><span class="sl-t">AI 상담원에게 묻기</span><span class="sl-d">이용법 · 요금 · 크레딧 · 판크 연결</span></span>
-    </button>
 
     <p class="sd-group">내 분신</p>
     <a class="side-link" href="#preview" data-nav="preview">
@@ -1895,7 +2081,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     <div class="am-hero">
       <div class="container">
         <p class="am-kicker">🪪 판크 실제 명함 · 🏛️ 성인 · 위인 10인</p>
-        <h1>실제 검증된 존재만 — <em>판크 실제 명함</em> · <em>인류의 성인·위인 10인</em></h1>
+        <h1>성인·위인 · 판크 명함</h1>
         <p class="am-honest" id="amHonest"><b>구분해서 보여 드립니다.</b> 판크 실제 명함은 본인이 인증한 실제 사람의 AI이고, 성인·위인 10인은 공개 기록으로 재구성한 AI 역사 페르소나입니다 — 실존 인물 본인·유족의 대리인이 아니며 비영리 인사이트 대화입니다.</p>
         <div class="am-tabs" role="tablist" aria-label="누구와 이야기할까요?">
           <button class="am-tab is-on" type="button" role="tab" id="amTabGreat" aria-selected="true" aria-controls="amGreat" data-am-tab="great">
@@ -1972,7 +2158,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
         <h1>내 서랍 · <em>가족 보관함</em></h1>
         <div class="shelf-bar">
           <span class="shelf-who" id="shelfWho">비로그인 — 둘러보기만</span>
-          <button class="btn btn-outline btn-sm" type="button" id="shelfDemoBtn" data-shelf-demo aria-pressed="false">내 서랍 · 가족 보관함 (로그인 체험)</button>
+    <button class="btn btn-outline btn-sm" type="button" id="shelfDemoBtn" data-shelf-demo aria-pressed="false">로그인 체험</button>
           <a class="btn btn-primary btn-sm" href="https://cloud.aidodo.kr/account/?next=https%3A%2F%2Fpro.aidodo.kr%2F%23drawer" data-login-go>통합 로그인</a>
         </div>
       </div>
@@ -1997,7 +2183,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
             <p>가족만 보는 프라이빗 공간 · 마켓 미노출</p>
             <span class="priv-badge">완전 비공개 · 본인만 열람</span>
           </div>
-          <p class="fam-empty" id="famEmpty">아직 만든 AI 모델이 없습니다. <b>+ 새 가족 · 반려동물 AI 모델 만들기</b>로 부모님·자녀·배우자·친구·강아지·고양이의 10문항 설문을 적으면 그 사람(그 아이)이 말하듯 답합니다. 입력은 이 브라우저에만 저장되고 마켓에 올라가지 않습니다.</p>
+          <p class="fam-empty" id="famEmpty">아직 만든 AI 모델이 없습니다.</p>
           <div class="fam-grid" id="famGrid"></div>
         </section>
 
@@ -2007,7 +2193,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
             <p>공개 분신과 가족 분신을 한 자리에서 이어갑니다</p>
           </div>
           <div class="recent-list" id="recentList"></div>
-          <p class="fam-empty" id="recentEmpty">아직 대화한 분신이 없습니다. 성인·위인 10인에서 공자·세종대왕·아인슈타인에게, 또는 판크 실제 명함에서 실제 사람에게 말을 걸면 여기에 쌓입니다.</p>
+          <p class="fam-empty" id="recentEmpty">아직 대화한 분신이 없습니다.</p>
         </section>
 
         <section class="shelf-sec" aria-labelledby="earnTitle">
@@ -2728,26 +2914,32 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
 <!-- 사람·AI 비서 조율 데모 (예시) -->
 <div class="demo-sheet" id="demoSheet" hidden>
   <div class="demo-box" role="dialog" aria-modal="true" aria-labelledby="demoTitle">
-    <div class="demo-head">
-      <p class="demo-k">사전 조율 중 · 예시</p>
-      <h3 id="demoTitle">고객(사람 또는 AI 비서) ↔ 전문가 PANC 분신</h3>
+    <div class="consult-head">
+      <div class="consult-top">
+        <span class="consult-ava" id="demoAva" aria-hidden="true">P</span>
+        <div class="consult-id">
+          <p class="consult-name" id="demoTitle">예시 분신</p>
+          <p class="consult-role">사전 조율 중 · 예시</p>
+        </div>
+        <button class="consult-x" type="button" id="demoClose" aria-label="닫기">✕</button>
+      </div>
       <div class="demo-by" id="demoBy" role="group" aria-label="묻는 쪽">
         <span class="demo-by-k">묻는 쪽</span>
         <button type="button" class="demo-by-btn is-on" data-by="person" aria-pressed="true">사람이 직접</button>
         <button type="button" class="demo-by-btn" data-by="ai" aria-pressed="false">AI 비서가 대신</button>
       </div>
     </div>
-    <p class="demo-example" id="demoExample"><b>이 카드는 예시 프로필입니다.</b> 실제 상담을 받지 않습니다. 지금 실제로 상담할 수 있는 전문가는 리노(1명)입니다.</p>
-    <p class="demo-panc" id="demoPanc"><b>실제 본인과 연결</b> 대화가 끝나면 요약을 실제 본인의 PANC 명함으로 전달합니다. 본인이 확인한 뒤에 대면·화상 미팅 일정을 확정하며, 미팅은 PANC 명함(panc.krsys.net)에서 신청합니다.</p>
-    <div class="demo-chat" id="demoChat"></div>
-    <div class="demo-sum" id="demoSum"></div>
-    <div class="demo-foot">
-      <button class="btn btn-primary" type="button" id="demoCta">실제 상담 가능한 전문가(리노) 상담창 열기 →</button>
-      <button class="btn btn-outline" type="button" id="demoWait">이 분야 대기자로 문의 접수</button>
-      <button class="btn btn-outline" type="button" id="demoClose">닫기</button>
+    <div class="consult-msgs" id="demoChat"></div>
+    <div class="consult-form">
+      <div class="consult-inputrow">
+        <textarea id="demoInput" rows="1" readonly placeholder="예시 대화입니다"></textarea>
+        <button class="btn btn-primary btn-sm" type="button" id="demoCta">리노 상담 시작</button>
+      </div>
+      <p class="consult-status" id="demoWaitNote" role="status" aria-live="polite"></p>
+      <div class="demo-mini">
+        <button class="demo-wait-link" type="button" id="demoWait">이 분야 대기자로 문의 접수</button>
+      </div>
     </div>
-    <p class="demo-wait-note" id="demoWaitNote" role="status" aria-live="polite"></p>
-    <p class="demo-note">사람이 직접 묻든, AI 비서가 대신 묻든 같은 분신이 받습니다. 예시 화면이며 실제 결제·전송은 없고, 지금 실제로 연결된 분신은 1호 리노뿐입니다.</p>
   </div>
 </div>
 
@@ -2797,7 +2989,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     <div class="consult-msgs" id="consultMsgs" aria-live="polite"></div>
     <div class="consult-form">
       <div class="consult-inputrow">
-        <textarea id="consultInput" rows="2" maxlength="2000" placeholder="궁금한 점을 적어주세요. 전문가의 AI 분신이 먼저 답하고, 필요한 경우 전문가가 확인합니다."></textarea>
+        <textarea id="consultInput" rows="1" maxlength="2000" placeholder="메시지를 입력하세요"></textarea>
         <button class="btn btn-primary btn-sm" type="button" id="consultSend">보내기</button>
       </div>
       <div class="consult-actions">
@@ -3029,7 +3221,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     <div class="consult-msgs" id="amChatMsgs" aria-live="polite"></div>
     <div class="consult-form">
       <div class="consult-inputrow">
-        <textarea id="amChatInput" rows="2" maxlength="1200" placeholder="하고 싶은 말을 자유롭게 적어 주세요."></textarea>
+        <textarea id="amChatInput" rows="1" maxlength="1200" placeholder="하고 싶은 말을 자유롭게 적어 주세요."></textarea>
         <button class="btn btn-primary btn-sm" type="button" id="amChatSend">보내기</button>
       </div>
       <div class="consult-actions">
@@ -3048,7 +3240,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
         <span class="fchat-ava" id="fchatAva">家</span>
         <div style="min-width:0;">
           <h3 class="fchat-name" id="fchatName">가족 분신</h3>
-          <p class="fchat-sub" id="fchatSub">내 가족 보관함 · 비공개 · 매일 500초 기본 · 이후 1초 1원</p>
+          <p class="fchat-sub" id="fchatSub">가족 분신</p>
         </div>
         <button class="fchat-x" type="button" id="fchatX" aria-label="닫기">✕</button>
       </div>
@@ -3061,7 +3253,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     <div class="fchat-msgs" id="fchatMsgs" aria-live="polite"></div>
     <div class="fchat-foot">
       <div class="fchat-inputrow">
-        <textarea id="fchatInput" rows="2" maxlength="600" placeholder="하고 싶은 말을 적어 주세요."></textarea>
+        <textarea id="fchatInput" rows="1" maxlength="600" placeholder="하고 싶은 말을 적어 주세요."></textarea>
         <button class="btn btn-primary btn-sm" type="button" id="fchatSend">보내기</button>
       </div>
       <button class="btn btn-panc" type="button" id="fchatPanc">💌 실제 판크(PANC)로 이 마음 전달하기</button>
@@ -3138,7 +3330,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
   function markActive(view, target) {
     var hasTargetItem = !!target && links.some(function (a) { return a.getAttribute('data-nav') === target; });
     /* #amateur 뷰는 '🏛️ 성인·위인 10인' 메뉴 항목을 현재 위치로 본다 */
-    var activeNav = hasTargetItem ? target : (view === 'amateur' ? 'amGreat' : view);
+    var activeNav = hasTargetItem ? target : (view === 'amateur' ? 'amateur' : view);
     links.forEach(function (a) {
       var on = a.getAttribute('data-nav') === activeNav;
       if (on) a.setAttribute('aria-current', 'page');
@@ -3754,7 +3946,9 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     var isAi = demoBy === 'ai';
     var whoLabel = isAi ? T('고객 AI 비서') : T('고객 (직접 문의)');
     var whoAv = isAi ? 'AI' : 'C';
-    if (titleEl) titleEl.textContent = TV('고객(사람 또는 AI 비서) ↔ {who} PANC 분신', { who: T(d.who) });
+    if (titleEl) titleEl.textContent = T(d.who);
+    var dava = document.getElementById('demoAva');
+    if (dava) dava.textContent = T(d.who).slice(0, 1) || 'P';
     if (chat) {
       chat.innerHTML = d.msgs.map(function (m) {
         var mine = m[0] === 'me';
@@ -3784,11 +3978,13 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     renderDemo();
     sheet.hidden = false;
     document.body.style.overflow = 'hidden';
+    document.body.setAttribute('data-sheet', '1');
   }
   function closeDemo() {
     if (!sheet) return;
     sheet.hidden = true;
-    document.body.style.overflow = '';
+    var any = [].slice.call(document.querySelectorAll('.sheet, .demo-sheet, .consult-sheet')).some(function (x) { return !x.hidden; });
+    if (!any) { document.body.style.overflow = ''; document.body.removeAttribute('data-sheet'); }
   }
 
   if (byWrap) {
@@ -4654,10 +4850,10 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     field: "예: 24평 도배·장판 견적과 가능한 일정을 알려 주세요.",
     global: "예: 이 드라마 촬영지 근처 맛집을 알려 주세요."
   };
-  var PH_DEFAULT = "궁금한 점을 적어주세요. 전문가의 AI 분신이 먼저 답하고, 필요한 경우 전문가가 확인합니다.";
+  var PH_DEFAULT = "메시지를 입력하세요";
   function setPlaceholder(cat) {
     if (!inputEl) return;
-    inputEl.placeholder = T(PH[cat] || PH_DEFAULT);
+    inputEl.placeholder = T(PH_DEFAULT);
   }
 
   function setStatus(text, kind) {
@@ -4680,7 +4876,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     if (!sys) {
       var av = document.createElement("span");
       av.className = "av";
-      av.textContent = mine ? T("나") : "AI";
+      av.textContent = mine ? T("나") : T((st.expert && st.expert.displayName) || "AI").slice(0, 1);
       wrap.appendChild(av);
     }
     var bub = document.createElement("div");
@@ -4737,7 +4933,8 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
   function closeSheet() {
     if (st.timer) clearInterval(st.timer);
     sheet.hidden = true;
-    document.body.style.overflow = "";
+    var any = [].slice.call(document.querySelectorAll(".sheet, .demo-sheet, .consult-sheet")).some(function (x) { return !x.hidden; });
+    if (!any) { document.body.style.overflow = ""; document.body.removeAttribute("data-sheet"); }
   }
   function errText(res) {
     var d = res.d || {};
@@ -4752,6 +4949,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     resetSheet();
     sheet.hidden = false;
     document.body.style.overflow = "hidden";
+    document.body.setAttribute("data-sheet", "1");
     setStatus("AI 분신을 깨우는 중…");
     setBusy(true);
     fetch(API + "/v1/pro/consultations", {
@@ -4776,7 +4974,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
         setPlaceholder(e.category);
         document.getElementById("consultName").textContent = T(e.displayName);
         document.getElementById("consultRole").textContent = T(e.roleTitle || e.categoryLabel) + " · " + T(e.verifyLabel || "");
-        document.getElementById("consultAva").textContent = T(e.displayName || "AI").slice(0, 2);
+        document.getElementById("consultAva").textContent = T(e.displayName || "AI").slice(0, 1);
         document.getElementById("consultMeta").innerHTML =
           '<span class="consult-badge ' + (c.mode === "billable" ? "is-bill" : "is-demo") + '">' + T(c.mode === "billable" ? "정산 기록 상담" : "체험 상담 · 과금 없음") + '</span>' +
           '<span class="consult-badge">' + esc(T(e.rateText)) + '</span>' +
@@ -4786,8 +4984,8 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
             st.introShown = true;
             var nm = T(e.displayName || "이 전문가");
             addMessage("expert", window.AIDODO_T2
-              ? window.AIDODO_T2("안녕하세요, {name}의 AI 분신입니다. 1차 소견은 무료이고, 4쪽 진단서는 24시간 안에 이메일로 드립니다. 먼저 가장 답답한 업무 하나만 알려 주세요 — 아래에서 고르셔도 됩니다.", { name: nm })
-              : ("안녕하세요, " + nm + "의 AI 분신입니다. 먼저 가장 답답한 업무 하나만 알려 주세요."));
+              ? window.AIDODO_T2("안녕하세요! {name}의 AI 분신입니다. 어떤 점이 궁금하신가요?", { name: nm })
+              : ("안녕하세요! " + nm + "의 AI 분신입니다. 어떤 점이 궁금하신가요?"));
             return;
           }
           addMessage(m.role, m.content);
@@ -4862,7 +5060,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     })
       .then(function (r) { return r.json().then(function (d) { return { status: r.status, d: d }; }).catch(function () { return { status: r.status, d: {} }; }); })
       .then(function (res) {
-        if (res.status !== 200 || !res.d || !res.d.ok) { setBusy(false); setStatus(errText(res), "err"); return; }
+        if (res.status !== 200 || !res.d || !res.d.ok) { setBusy(false); setStatus(errText(res), "err"); if (closeAfter) closeSheet(); return; }
         st.ended = true;
         if (st.timer) clearInterval(st.timer);
         var s = res.d.summary || {};
@@ -4875,7 +5073,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
         timerEl.innerHTML = "종료됨 · 경과 <b>" + fmtClock(s.elapsedSeconds || 0) + "</b>";
         if (closeAfter) setTimeout(closeSheet, 1400);
       })
-      .catch(function () { setBusy(false); setStatus("종료하지 못했습니다. 다시 시도해 주세요.", "err"); });
+      .catch(function () { setBusy(false); setStatus("종료하지 못했습니다. 다시 시도해 주세요.", "err"); if (closeAfter) closeSheet(); });
   }
 
   grid.addEventListener("click", function (ev) {
@@ -5318,7 +5516,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     window.AIDODO_TRACK = 'work';
     AM.chat = {
       mode: 'great', id: p.id, name: p.name, ava: p.emoji || '🏛️',
-      sub: [loc(p, 'era'), loc(p, 'role')].filter(Boolean).join(' · '), city: loc(p, 'era'), history: [], sessionKey: null
+      sub: loc(p, 'role') || loc(p, 'era'), city: loc(p, 'era'), history: [], sessionKey: null
     };
     if (msgsEl) msgsEl.innerHTML = '';
     if (statusEl) { statusEl.className = 'consult-status'; statusEl.textContent = ''; }
@@ -5342,7 +5540,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     if (statusEl) { statusEl.className = 'consult-status'; statusEl.textContent = ''; }
     paintHeader();
     paintStarters([]);
-    addMsg('expert', TV('{name} 님의 판크(PANC) 명함 AI입니다. 편하게 물어보세요. 실제 연락·미팅은 명함에서 본인 확인 뒤에 이어집니다.', { name: card.displayName || '' }));
+    addMsg('expert', TV('안녕하세요! {name}의 판크(PANC) 명함 AI입니다. 어떤 점이 궁금하신가요?', { name: card.displayName || '' }));
     if (inputEl) { inputEl.value = ''; inputEl.disabled = false; }
     if (sendBtn) sendBtn.disabled = false;
     if (sheet) { sheet.hidden = false; document.body.style.overflow = 'hidden'; document.body.setAttribute('data-sheet', '1'); }
@@ -5591,9 +5789,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     }
     if (shelfDemoBtn) {
       shelfDemoBtn.setAttribute('aria-pressed', demo ? 'true' : 'false');
-      shelfDemoBtn.textContent = demo
-        ? T('로그인 체험 중 · 내 서랍 열림')
-        : T('내 서랍 · 가족 보관함 (로그인 체험)');
+      shelfDemoBtn.textContent = demo ? T('체험 끄기') : T('로그인 체험');
     }
     var unlocked = isAuthed();
     if (shelfLocked) shelfLocked.hidden = unlocked;
@@ -5604,8 +5800,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     var t = e.target && e.target.closest ? e.target.closest('[data-shelf-demo]') : null;
     if (!t) return;
     if (member()) return;
-    /* 내 서랍의 체험 버튼은 켜기만 한다(끄기는 마켓 상단 고지 줄의 '체험 끄기') */
-    if (t.id === 'shelfDemoBtn' && S.demo) return;
+    /* 내 서랍의 버튼은 체험을 켜고 끈다 */
     S.demo = !S.demo;
     save();
     paintAuth();
@@ -5698,7 +5893,6 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     if (!famGrid) return;
     var html = '<button class="fam-new" type="button" data-fam-new>' +
       '<b>+ ' + T('새 가족 · 반려동물 AI 모델 만들기') + '</b>' +
-      '<span>' + T('부모님·자녀·배우자·친구, 그리고 강아지·고양이 — 10문항 설문이면 그 사람(그 아이)의 AI 모델이 만들어집니다.') + '</span>' +
       '</button>';
     S.families.forEach(function (f) {
       var mem = String(f.memory || '').trim();
@@ -5949,7 +6143,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     var sub = document.getElementById('fchatSub');
     var av = document.getElementById('fchatAva');
     if (nm) nm.textContent = f.name || '';
-    if (sub) sub.textContent = TV('{rel} · 내 서랍(비공개) · AI 모델 · 매일 500초 기본', { rel: relOf(f.target) });
+    if (sub) sub.textContent = TV('{rel} · 내 서랍(비공개)', { rel: relOf(f.target) });
     if (av) av.textContent = isPet(f) ? '🐾' : (f.name || '家').slice(0, 1);
     renderChat();
     pushRecent('fam:' + f.id, f.name || '', relOf(f.target));
@@ -6144,7 +6338,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
       var nm = document.getElementById('fchatName');
       var sub = document.getElementById('fchatSub');
       if (nm) nm.textContent = curFam.name || '';
-      if (sub) sub.textContent = TV('{rel} · 내 가족 보관함 · 비공개 · 매일 500초 기본', { rel: relOf(curFam.target) });
+      if (sub) sub.textContent = TV('{rel} · 내 서랍(비공개)', { rel: relOf(curFam.target) });
       renderChat();
     }
   });
