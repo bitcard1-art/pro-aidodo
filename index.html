@@ -96,7 +96,7 @@
   @media (max-width:720px){.mh-free{font-size:11.4px;margin-top:10px;padding:8px 10px;}}
 
   /* ---------- 첫 화면 갈래 선택 (전문가 찾기 / 내 분신 등록) ---------- */
-  .mh-branch{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:15px 0 0;max-width:46em;}
+  .mh-branch{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:15px 0 0;max-width:58em;}
   .br-card{position:relative;display:flex;flex-direction:column;gap:2px;padding:11px 38px 11px 14px;border:1.5px solid var(--navy);border-radius:12px;background:#fff;color:var(--navy);text-decoration:none;transition:box-shadow .15s ease,background .15s ease,transform .12s ease;}
   .br-card:hover{box-shadow:0 12px 26px -18px rgba(15,23,42,.5);transform:translateY(-1px);}
   .br-card:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
@@ -108,6 +108,7 @@
   .br-d{font-size:11px;font-weight:600;line-height:1.45;color:var(--muted-2);word-break:keep-all;}
   .br-card.is-primary .br-d{color:#B4C3D8;}
   .br-go{position:absolute;right:13px;top:50%;transform:translateY(-50%);font-size:17px;font-weight:800;opacity:.55;}
+  @media (max-width:980px){.mh-branch{grid-template-columns:1fr 1fr;}}
   @media (max-width:560px){.mh-branch{grid-template-columns:1fr;gap:8px;margin-top:12px;} .br-card{padding:9px 34px 9px 12px;} .br-t{font-size:13.5px;} .br-d{font-size:10.6px;}}
 
   /* 사람 인증 PANC 고지 — 일반 AI 챗봇과 구분 */
@@ -916,7 +917,8 @@
   .shelf-note b{color:#3F2610;font-weight:800;}
 
   /* 가족 분신 만들기 · 대화 · 판크 전달 시트 */
-  .fam-box{max-width:600px;}
+  .fam-box{max-width:600px;max-height:92vh;overflow-y:auto;overscroll-behavior:contain;}
+  @media (max-width:560px){ .fam-box{max-height:94vh;padding:20px 15px calc(20px + env(safe-area-inset-bottom));} }
   .fam-form{margin-top:4px;display:grid;gap:11px;}
   .fam-row{display:grid;gap:5px;}
   .fam-row > label,.fam-row > .fam-lab{font-size:11.4px;font-weight:800;letter-spacing:.01em;color:var(--navy);}
@@ -986,8 +988,95 @@
   ]
 }
 </script>
-<script src="assets/i18n.js?v=20261214shelf"></script>
+<script src="assets/i18n.js?v=20261214amat"></script>
 <link rel="stylesheet" href="/assets/legal.css?v=20261212a">
+<style>
+/* ===== 🌍 아마추어 뷰 · 판크 명함 · 가족 10문항 설문 (2026-12-14) ===== */
+.br-card.is-am{background:linear-gradient(180deg,#F7FBF9 0%,#FFFFFF 70%);}
+.mh-am-link{color:var(--navy);font-weight:800;text-decoration:underline;text-underline-offset:2px;}
+.track-block--pro{margin:0 0 4px;}
+.pro-head{display:flex;align-items:flex-start;gap:11px;padding:13px 15px;border:1.5px solid var(--navy);border-radius:14px;background:linear-gradient(180deg,#F7F9FC 0%,#FFFFFF 72%);box-shadow:0 16px 34px -26px rgba(15,23,42,.55);}
+.pro-head-ico{display:flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:10px;background:var(--navy);color:#fff;font-size:16px;flex:0 0 auto;}
+.pro-head-body{min-width:0;}
+.pro-head-t{margin:0;font-size:14px;font-weight:800;letter-spacing:-.03em;color:var(--navy);}
+.pro-head-d{margin:3px 0 0;font-size:11.6px;line-height:1.62;color:var(--muted);word-break:normal;overflow-wrap:anywhere;}
+.pro-head-d b{color:var(--slate);font-weight:750;}
+
+.am-hero{padding:30px 0 22px;background:linear-gradient(180deg,#F4FAF8 0%,#FFFFFF 100%);border-bottom:1px solid var(--line-2);}
+.am-kicker{margin:0;font-size:11.6px;font-weight:800;letter-spacing:.02em;color:#0B6157;}
+.am-hero h1{margin:9px 0 0;font-size:clamp(22px,2.7vw,33px);font-weight:800;letter-spacing:-.04em;line-height:1.3;color:var(--navy);word-break:keep-all;}
+.am-hero h1 em{font-style:normal;background:linear-gradient(180deg,transparent 62%, rgba(15,118,110,.22) 62%);padding-bottom:2px;}
+.am-lead{margin:11px 0 0;max-width:62em;font-size:13.4px;line-height:1.72;color:var(--muted);word-break:normal;overflow-wrap:anywhere;}
+.am-honest{margin:12px 0 0;max-width:62em;padding:11px 13px;border:1px solid #DCE6F3;border-left:3px solid #0F766E;border-radius:10px;background:#F6FBF9;font-size:12.1px;line-height:1.66;color:#245E58;word-break:normal;overflow-wrap:anywhere;}
+.am-honest b{color:#0B5A54;}
+.am-jump{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;}
+.am-jump .btn{font-size:12.4px;padding:11px 15px;}
+
+.am-panc,.am-grid-sec{padding:26px 0 6px;}
+.am-grid-sec{padding-bottom:34px;}
+.am-sec-head h2{margin:0;font-size:19px;font-weight:800;letter-spacing:-.03em;color:var(--navy);word-break:keep-all;}
+.am-sec-head p{margin:6px 0 0;font-size:12.3px;line-height:1.66;color:var(--muted);word-break:normal;overflow-wrap:anywhere;}
+.am-sec-head p b{color:var(--slate);}
+.am-panc-note{margin:11px 0 0;padding:10px 12px;border:1px solid var(--line-2);border-radius:10px;background:#FBFCFE;font-size:11.6px;line-height:1.62;color:var(--muted-2);word-break:normal;overflow-wrap:anywhere;}
+.am-search{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0;}
+.am-search-field{flex:1 1 260px;display:flex;align-items:center;gap:8px;padding:0 12px;border:1px solid #D5DDE7;border-radius:11px;background:#fff;min-width:0;}
+.am-search-field svg{width:16px;height:16px;color:var(--muted-2);flex:0 0 auto;}
+.am-search-field input{flex:1 1 auto;min-width:0;border:0;background:transparent;font:inherit;font-size:13px;padding:12px 0;color:var(--navy);}
+.am-search-field input:focus{outline:none;}
+.am-search .btn{flex:0 0 auto;font-size:12.6px;padding:11px 16px;}
+.am-status{margin:9px 0 0;font-size:11.8px;line-height:1.6;color:var(--muted-2);word-break:normal;overflow-wrap:anywhere;}
+.am-status.is-err{color:#B42318;}
+.am-status.is-ok{color:#0F766E;}
+.am-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(268px,1fr));gap:12px;margin:12px 0 0;}
+.am-card{display:flex;flex-direction:column;gap:9px;padding:15px 16px 14px;border:1px solid var(--line);border-radius:14px;background:#fff;box-shadow:var(--shadow-sm);min-width:0;}
+.am-card.is-panc{border-color:#DCE6F3;background:linear-gradient(180deg,#FBFDFF 0%,#FFFFFF 60%);}
+.am-card-top{display:flex;align-items:center;gap:10px;min-width:0;}
+.am-ava{display:flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:13px;background:#F1F5FA;border:1px solid #E2E9F2;font-size:19px;flex:0 0 auto;overflow:hidden;}
+.am-ava img{width:100%;height:100%;object-fit:cover;}
+.am-id{min-width:0;flex:1 1 auto;}
+.am-name{margin:0;font-size:14.6px;font-weight:800;letter-spacing:-.02em;color:var(--navy);line-height:1.35;word-break:normal;overflow-wrap:anywhere;}
+.am-loc{margin:2px 0 0;font-size:11.2px;color:var(--muted-2);line-height:1.45;word-break:normal;overflow-wrap:anywhere;}
+.am-tagline{margin:0;font-size:12.2px;font-weight:750;color:#0B6157;line-height:1.5;word-break:normal;overflow-wrap:anywhere;}
+.am-bio{margin:0;font-size:12.2px;line-height:1.66;color:var(--muted);word-break:normal;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden;}
+.am-tags{display:flex;flex-wrap:wrap;gap:5px;}
+.am-tags span{font-size:10.4px;font-weight:750;color:#28457A;background:#F1F5FA;border:1px solid #E4EBF3;border-radius:999px;padding:3px 8px;}
+.am-acts{display:flex;flex-wrap:wrap;gap:7px;margin-top:auto;}
+.am-acts .btn{flex:1 1 120px;justify-content:center;font-size:12px;padding:10px 12px;}
+.am-badge{display:inline-flex;align-items:center;gap:5px;font-size:10.4px;font-weight:800;border-radius:999px;padding:4px 9px;border:1px solid #DCE6F3;background:#F1F5FA;color:#28457A;}
+.am-badge.is-real{border-color:#BBE7DF;background:#F0FBF8;color:#0B5A54;}
+.am-badge.is-ai{border-color:#E7D6C1;background:#FBF7F1;color:#7A5A22;}
+.am-count{display:inline-block;margin:10px 0 0;padding:4px 10px;border-radius:999px;background:#F1F5FA;border:1px solid #E4EBF3;font-size:11px;font-weight:800;color:#28457A;}
+.am-mini{margin:14px 0 0;font-size:11.5px;line-height:1.66;color:var(--muted-2);word-break:normal;overflow-wrap:anywhere;}
+.am-loading{margin:12px 0 0;font-size:12.2px;color:var(--muted-2);}
+.am-direct{margin:12px 0 0;border:1px solid var(--line-2);border-radius:11px;background:#FBFCFE;padding:11px 13px;}
+.am-direct summary{cursor:pointer;font-size:12.3px;font-weight:750;color:var(--navy);}
+.am-direct-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;}
+.am-direct-row input{flex:1 1 240px;min-width:0;font:inherit;font-size:12.6px;padding:10px 12px;border:1px solid #D5DDE7;border-radius:9px;background:#fff;color:var(--navy);}
+.am-direct-row .btn{flex:0 0 auto;font-size:12px;padding:10px 14px;}
+
+/* 가족·반려동물 10문항 설문 */
+.fam-tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 4px;}
+.fam-tab{position:relative;display:flex;align-items:flex-start;gap:9px;text-align:left;font:inherit;cursor:pointer;background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;min-width:0;}
+.fam-tab[aria-selected="true"]{border-color:var(--navy);background:linear-gradient(180deg,#F7F9FC 0%,#FFFFFF 72%);}
+.fam-tab .ft-ico{font-size:17px;line-height:1.2;flex:0 0 auto;}
+.fam-tab b{display:block;font-size:12.6px;font-weight:800;color:var(--navy);letter-spacing:-.02em;}
+.fam-tab small{display:block;margin-top:2px;font-size:10.6px;color:var(--muted-2);line-height:1.4;}
+.sv-q{border:1px solid var(--line-2);border-radius:12px;background:#fff;padding:12px 13px;margin:0 0 9px;}
+.sv-q.is-pet{display:none;}
+.sv-q-head{display:flex;align-items:baseline;gap:8px;}
+.sv-n{display:inline-flex;align-items:center;justify-content:center;min-width:20px;height:20px;border-radius:6px;background:var(--navy);color:#fff;font-size:10.5px;font-weight:800;flex:0 0 auto;}
+.sv-t{font-size:12.6px;font-weight:800;color:var(--navy);letter-spacing:-.02em;word-break:normal;overflow-wrap:anywhere;}
+.sv-hint{margin:3px 0 7px;font-size:10.8px;line-height:1.55;color:var(--muted-2);word-break:normal;overflow-wrap:anywhere;}
+.sv-chips{display:flex;flex-wrap:wrap;gap:5px;margin:0 0 7px;}
+.sv-chip{font:inherit;font-size:10.8px;font-weight:700;color:#28457A;background:#F1F5FA;border:1px solid #E4EBF3;border-radius:999px;padding:4px 9px;cursor:pointer;}
+.sv-chip:hover{border-color:#B9C5D4;}
+.sv-in,.sv-ta{width:100%;font:inherit;font-size:12.4px;line-height:1.55;color:var(--navy);border:1px solid #D5DDE7;border-radius:9px;padding:9px 11px;background:#fff;}
+.sv-ta{min-height:58px;resize:vertical;}
+.sv-row3{display:grid;grid-template-columns:1fr 1fr;gap:7px;}
+@media (max-width:560px){ .sv-row3{grid-template-columns:1fr;} }
+
+@media (max-width:640px){ .am-cards{grid-template-columns:1fr;} .am-hero h1{font-size:22px;} }
+</style>
 </head>
 <body>
 <header class="site-header">
@@ -1046,9 +1135,13 @@
       <span class="sl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.6"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.6"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg></span>
       <span class="sl-body"><span class="sl-t">💼 일 · 전문가</span><span class="sl-d">AX·세무·법무·개발 — 업무 자문·PANC 미팅</span></span>
     </a>
-    <a class="side-link" href="#market" data-nav="market" data-track-go="life">
-      <span class="sl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6.2h16v10.3H9.6L5 20v-3.5H4z"/><path d="M8.5 10.5h.01M12 10.5h.01M15.5 10.5h.01"/></svg></span>
-      <span class="sl-body"><span class="sl-t">☕ 일상 · 친구 · 마음</span><span class="sl-d">수다·위로 · K-컬처 · 글로벌 메이트 (초당 1원)</span></span>
+    <a class="side-link" href="#amateur" data-nav="amateur">
+      <span class="sl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17"/><path d="M12 3.5c2.4 2.3 3.7 5.3 3.7 8.5s-1.3 6.2-3.7 8.5c-2.4-2.3-3.7-5.3-3.7-8.5S9.6 5.8 12 3.5z"/></svg></span>
+      <span class="sl-body"><span class="sl-t">🌍 아마추어 (글로벌 10인)</span><span class="sl-d">세계 10개 도시 아마추어 메이트와 자유 대화</span></span>
+    </a>
+    <a class="side-link" href="#amPeople" data-nav="amPeople">
+      <span class="sl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="15" rx="2.2"/><circle cx="8.5" cy="10.2" r="1.8"/><path d="M6 15.6c.5-1.2 1.5-1.8 2.5-1.8s2 .6 2.5 1.8"/><path d="M14 9.6h4"/><path d="M14 13h3"/></svg></span>
+      <span class="sl-body"><span class="sl-t">🪪 판크 실제 명함에서 사람 찾기</span><span class="sl-d">공개 명함 검색 · 그 사람의 판크 AI와 대화</span></span>
     </a>
     <a class="side-link" href="#preview" data-nav="preview">
       <span class="sl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="15" rx="2.4"/><path d="M7.5 9.5h9"/><path d="M7.5 14.5h5"/><path d="M17 14.5h.01"/></svg></span>
@@ -1121,9 +1214,15 @@
               <span class="br-d">노하우 한 줄 → 카드 미리보기 → 심사 후 게시</span>
               <span class="br-go" aria-hidden="true">→</span>
             </a>
+            <a class="br-card is-am" href="#amateur" data-branch="amateur">
+              <span class="br-k">일이 끝난 뒤엔</span>
+              <span class="br-t">🌍 아마추어 — 글로벌 10인</span>
+              <span class="br-d">판크 공개 명함에서 실제 사람 · 세계 10개 도시 아마추어 메이트</span>
+              <span class="br-go" aria-hidden="true">→</span>
+            </a>
           </div>
 
-          <p class="mh-panc"><b>일반 AI 챗봇이 아닙니다</b> — 전문가든 여행 가이드든 대화 친구든, 실제 사람이 본인 인증을 거쳐 연결한 <b>PANC 디지털 자아</b>입니다. 실존 인물이 직접 인증하고 학습시킨 분신만 심사 후 게시됩니다.</p>
+          <p class="mh-panc"><b>일반 AI 챗봇이 아닙니다</b> — 실제 사람이 본인 인증을 거쳐 연결한 <b>PANC 디지털 자아</b>입니다. 실존 인물이 직접 인증하고 학습시킨 분신만 심사 후 게시됩니다. 일상·친구·해외 로컬 이야기는 ☰ 메뉴의 <a class="mh-am-link" href="#amateur" data-nav="amateur">🌍 아마추어</a>로 옮겼습니다.</p>
 
         </div>
         <div class="mh-side">
@@ -1141,56 +1240,25 @@
             <button type="button" data-q="특허">특허 명세서</button>
             <button type="button" data-q="번역">디자인·번역</button>
             <button type="button" data-q="AX">AX 진단</button>
-            <button type="button" data-q="드라마">K-드라마·로컬</button>
-            <button type="button" data-q="여행 가이드">여행·가이드</button>
-            <button type="button" data-q="친구 대화">친구·대화</button>
-            <button type="button" data-q="David">글로벌·로컬</button>
-            <button type="button" data-q="이순신">역사·위인</button>
-            <button type="button" data-q="말동무">수다·위로</button>
+            <button type="button" data-q="노무">노무·인사</button>
+            <button type="button" data-q="IT">IT 아키텍처</button>
+            <button type="button" data-q="SNS">매장 홍보</button>
+            <button type="button" data-q="시공">시공·견적</button>
           </p>
-        </div>
-      </div>
-    </section>
-
-    <section class="micro-strip" aria-labelledby="microTitle">
-      <div class="container">
-        <div class="ms-copy">
-          <p class="ms-k">☕ 일상·친구·마음 · 초당 1원 · 분당 60원</p>
-          <h2 id="microTitle">심심할 때 100원, 내 사람 분신과</h2>
-          <p>K-뷰티 루틴 · K-드라마 수다 · 나트랑 로컬 코스 · 일상 말동무 — 실제 사람이 본인 인증으로 연결한 분신과 한 번에 100원대. 초당 1원·분당 60원으로 짧게 묻고 끝낼 수도 있습니다. 40만·80만·150만 원 전문가 진단은 💼 일·전문가 트랙에 따로 있습니다.</p>
-        </div>
-        <div class="ms-acts">
-          <button type="button" data-track="life" data-micro="culture">일상·수다 100원~</button>
-          <button type="button" data-track="life" data-micro="globalmate">글로벌 메이트</button>
-          <button type="button" data-track="life" data-micro="travel">여행·로컬</button>
-          <button type="button" data-track="work" data-micro="ax">일·전문가 보기</button>
         </div>
       </div>
     </section>
 
     <section class="mkt-section" id="market">
       <div class="container">
-        <div class="track-block">
-          <div class="track-tabs" role="tablist" aria-label="일·전문가 / 일상·친구·마음">
-            <button class="track-tab" type="button" role="tab" data-track="work" aria-selected="true" aria-controls="mktGrid">
-              <span class="tt-ico" aria-hidden="true">💼</span>
-              <span class="tt-body">
-                <span class="tt-t">일 · 전문가</span>
-                <span class="tt-d">AX 컨설팅·세무·법무·개발·번역 — 업무 자문과 PANC 실제 미팅</span>
-              </span>
-              <span class="tt-n" data-track-n="work">10</span>
-            </button>
-            <button class="track-tab" type="button" role="tab" data-track="life" aria-selected="false" aria-controls="mktGrid">
-              <span class="tt-ico" aria-hidden="true">☕</span>
-              <span class="tt-body">
-                <span class="tt-t">일상 · 친구 · 마음</span>
-                <span class="tt-d">수다·위로, K-컬처 친구, 글로벌 메이트, 역사 위인 — 초당 1원·100원대</span>
-              </span>
-              <span class="tt-n" data-track-n="life">8</span>
-            </button>
+        <div class="track-block track-block--pro">
+          <div class="pro-head">
+            <span class="pro-head-ico" aria-hidden="true">💼</span>
+            <div class="pro-head-body">
+              <p class="pro-head-t">일 · 전문가</p>
+              <p class="pro-head-d">AX 컨설팅·세무·법무·개발·번역 — 업무 자문과 PANC 실제 미팅만 모았습니다. 범위·일정·견적을 분신이 먼저 조율하고 <b>실제 자문·미팅은 PANC 명함</b>에서 확정합니다.</p>
+            </div>
           </div>
-          <p class="track-note" data-track-note="work">업무 해결용 분신만 모았습니다. 범위·일정·견적을 분신이 먼저 조율하고, <b>실제 자문·미팅은 PANC 명함</b>에서 확정합니다.</p>
-          <p class="track-note" data-track-note="life" hidden><span class="tn-chip">초당 1원</span><span class="tn-chip">분당 60원</span>심심할 때 수다·위로, K-컬처 친구, 글로벌 로컬 메이트, 역사 위인 멘토입니다. 한 번 대화 100원대 소액이고, 가족 분신은 <b>내 서랍(로그인)</b>에서만 열립니다.</p>
 
           <div class="login-rule" id="loginRule" data-state="guest">
             <span class="lr-k" id="loginRuleK">둘러보기만</span>
@@ -1244,26 +1312,6 @@
             <span>시공·현장</span>
           </button>
 
-          <button class="cat-tab" type="button" data-cat="all" data-track="life" aria-pressed="false" hidden>
-            <span class="cat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.6"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.6"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg></span>
-            <span>전체</span>
-          </button>
-          <button class="cat-tab" type="button" data-cat="culture" data-track="life" aria-pressed="false" hidden>
-            <span class="cat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3.5 2.3 5.2 5.7.6-4.3 3.9 1.2 5.7-4.9-2.9-4.9 2.9 1.2-5.7-4.3-3.9 5.7-.6z"/></svg></span>
-            <span>K-컬처·친구</span>
-          </button>
-          <button class="cat-tab" type="button" data-cat="globalmate" data-track="life" aria-pressed="false" hidden>
-            <span class="cat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17"/><path d="M12 3.5c2.4 2.3 3.7 5.3 3.7 8.5s-1.3 6.2-3.7 8.5c-2.4-2.3-3.7-5.3-3.7-8.5S9.6 5.8 12 3.5z"/></svg></span>
-            <span>글로벌 메이트</span>
-          </button>
-          <button class="cat-tab" type="button" data-cat="travel" data-track="life" aria-pressed="false" hidden>
-            <span class="cat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.6"/><path d="m15.9 8.1-2.2 5.6-5.6 2.2 2.2-5.6z"/></svg></span>
-            <span>여행·로컬</span>
-          </button>
-          <button class="cat-tab" type="button" data-cat="history" data-track="life" aria-pressed="false" hidden>
-            <span class="cat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6.5c2.6-1.6 5.4-1.6 8 0 2.6-1.6 5.4-1.6 8 0v11c-2.6-1.6-5.4-1.6-8 0-2.6-1.6-5.4-1.6-8 0z"/><path d="M12 6.5v11"/></svg></span>
-            <span>역사·위인</span>
-          </button>
         </div>
 
         <div class="mkt-notice" id="mktNotice" role="note" aria-labelledby="mktNoticeBadge">
@@ -1307,125 +1355,12 @@
             <div class="mc-foot"><a class="btn btn-primary btn-sm" href="https://panc.krsys.net/c/cmxb4crzj011d8pn7jvjchriw" target="_blank" rel="noopener">AI 분신과 바로 조율 →</a></div>
           </article>
 
-          <article class="mkt-card" data-cat="culture" data-name="K-뷰티 맞춤 루틴 분신 K뷰티 뷰티 피부 루틴 성분 분석 스킨케어 화장품" data-tags="K-뷰티 뷰티 루틴 K-뷰티 루틴 뷰티 루틴 피부 루틴 성분 분석" data-rate="100원~">
-            <div class="mc-top"><span class="mc-ava">뷰</span><span class="mc-tag is-example">예시 프로필</span></div>
-            <h3>K-뷰티 맞춤 루틴 분신</h3>
-            <p class="mc-role">실제 뷰티 크리에이터의 루틴·성분 기준을 옮긴 PANC 디지털 자아</p>
-            <p class="mc-d">일반 AI 챗봇이 아닙니다. 실존하는 K-뷰티 크리에이터가 본인 인증을 거쳐 연결하고, 피부 타입별 루틴과 성분 궁합을 직접 학습시킨 분신입니다. 사진 한 장과 고민만 말하면 오늘 아침·저녁에 무엇을 어떤 순서로 바를지 정리해 드립니다.</p>
-            <p class="mc-out"><b>1차 산출물</b> 피부 타입 진단 + 아침·저녁 루틴표</p>
-            <div class="mc-bill"><span class="mc-bill-tag is-case">건당</span><span>1차 인사 무료 · 루틴 1회 100원</span></div>
-            <p class="mc-price">100원~<small>1회 기준 · 성분표 해석 포함</small></p>
-            <p class="mc-tags"><span>K-뷰티</span><span>피부 루틴</span><span>성분 분석</span></p>
-            <div class="mc-badges"><span class="is-micro">100원부터 시작하는 내 사람 분신</span><span class="is-personal">개인 전문가</span><span class="is-panc">사람 인증 PANC</span><span class="is-trace">TRACE 검증(예정)</span></div>
-            <p class="mc-flow"><b>실제 본인과 연결</b> 대화 요약을 본인 PANC로 전달 → 본인 확인 후 미팅 확정</p>
-            <div class="mc-verify is-example"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.2c0 4.3-2.9 7.6-7 9.3-4.1-1.7-7-5-7-9.3V6z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg>검증 예시 · 개인 전문가 · 본인인증·뷰티 경력 확인 단계</div>
-            <div class="mc-foot mc-foot-2">
-              <button class="btn btn-outline btn-sm" type="button" data-demo="kbeauty">AI 분신과 바로 조율 →</button>
-              <a class="btn btn-ghost btn-sm" href="https://panc.krsys.net/" target="_blank" rel="noopener">PANC로 미팅 신청 →</a>
-            </div>
-          </article>
 
-          <article class="mkt-card" data-cat="culture" data-name="K-드라마 수다 친구 분신 K드라마 드라마 덕질 최애 배우 결말 토론 스포" data-tags="K-드라마 덕질 결말 토론 수다" data-rate="100원~">
-            <div class="mc-top"><span class="mc-ava">드</span><span class="mc-tag is-example">예시 프로필</span></div>
-            <h3>K-드라마 수다 친구 분신</h3>
-            <p class="mc-role">실제 드라마 덕후의 말투·취향이 매핑된 PANC 디지털 자아</p>
-            <p class="mc-d">일반 AI 챗봇이 아닙니다. 실존하는 K-드라마 크리에이터가 본인 인증을 거쳐 연결하고, 그 사람의 말투와 취향, 최애 배우 이야기를 직접 학습시킨 분신입니다. 요즘 화제작 추천부터 결말 토론·복선 해석까지, 스포 조절도 맞춰서 수다 떱니다.</p>
-            <p class="mc-out"><b>1차 산출물</b> 화제작 3편 추천 + 결말 토론 카드</p>
-            <div class="mc-bill"><span class="mc-bill-tag is-case">건당</span><span>1차 인사 무료 · 수다 1회 100원</span></div>
-            <p class="mc-price">100원~<small>1회 기준 · 스포 조절 가능</small></p>
-            <p class="mc-tags"><span>K-드라마</span><span>덕질</span><span>결말 토론</span><span>수다</span></p>
-            <div class="mc-badges"><span class="is-micro">100원부터 시작하는 내 사람 분신</span><span class="is-personal">개인 전문가</span><span class="is-panc">사람 인증 PANC</span><span class="is-trace">TRACE 검증(예정)</span></div>
-            <p class="mc-flow"><b>실제 본인과 연결</b> 대화 요약을 본인 PANC로 전달 → 본인 확인 후 미팅 확정</p>
-            <div class="mc-verify is-example"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.2c0 4.3-2.9 7.6-7 9.3-4.1-1.7-7-5-7-9.3V6z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg>검증 예시 · 개인 전문가 · 본인인증·콘텐츠 경력 확인 단계</div>
-            <div class="mc-foot mc-foot-2">
-              <button class="btn btn-outline btn-sm" type="button" data-demo="kdrama">AI 분신과 바로 조율 →</button>
-              <a class="btn btn-ghost btn-sm" href="https://panc.krsys.net/" target="_blank" rel="noopener">PANC로 미팅 신청 →</a>
-            </div>
-          </article>
 
-          <article class="mkt-card" data-cat="travel" data-name="나트랑 로컬 여행 가이드 여행 가이드 여행도움 로컬 가이드 동남아 맛집 스파 교통 일정" data-tags="여행 가이드 여행도움 나트랑 로컬 가이드 동남아" data-rate="300원~">
-            <div class="mc-top"><span class="mc-ava">여</span><span class="mc-tag is-example">예시 프로필</span></div>
-            <h3>나트랑 로컬 여행 가이드 분신</h3>
-            <p class="mc-role">실제 로컬 가이드와 본인 인증으로 연결된 PANC 디지털 자아</p>
-            <p class="mc-d">일반 AI 챗봇이 아닙니다. 실존하는 나트랑 로컬 가이드가 본인 인증을 거쳐 연결하고, 손님을 안내하며 쌓은 동선·단골 맛집·스파 예약 요령을 직접 학습시킨 분신입니다. 일정·예산·동행만 말하면 숨은 스팟까지 넣은 코스를 먼저 짜고, 예약과 현장 안내는 그 가이드가 이어받습니다.</p>
-            <p class="mc-out"><b>1차 산출물</b> 3일 코스 + 지도 링크 + 예약할 것 목록</p>
-            <div class="mc-bill"><span class="mc-bill-tag is-case">건당</span><span>1차 조율 무료 · 코스 1회 300원</span></div>
-            <p class="mc-price">300원~<small>1회 기준 · 실제 가이드 연결 포함</small></p>
-            <p class="mc-tags"><span>여행 가이드</span><span>여행도움</span><span>나트랑</span><span>로컬 가이드</span></p>
-            <div class="mc-badges"><span class="is-micro">300원부터 시작하는 내 사람 분신</span><span class="is-personal">개인 전문가</span><span class="is-panc">사람 인증 PANC</span><span class="is-trace">TRACE 검증(예정)</span></div>
-            <p class="mc-flow"><b>실제 본인과 연결</b> 대화 요약을 본인 PANC로 전달 → 본인 확인 후 미팅 확정</p>
-            <div class="mc-verify is-example"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.2c0 4.3-2.9 7.6-7 9.3-4.1-1.7-7-5-7-9.3V6z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg>검증 예시 · 개인 전문가 · 본인인증·현지 가이드 경력 확인 단계</div>
-            <div class="mc-foot mc-foot-2">
-              <button class="btn btn-outline btn-sm" type="button" data-demo="travel">AI 분신과 바로 조율 →</button>
-              <a class="btn btn-ghost btn-sm" href="https://panc.krsys.net/" target="_blank" rel="noopener">PANC로 미팅 신청 →</a>
-            </div>
-          </article>
 
-          <article class="mkt-card" data-cat="daily" data-name="심심할 때 일상 말동무 분신 친구 대화하기 고민상담 수다 일상 대화 24시간" data-tags="친구 대화하기 고민상담 수다 일상 일상 수다 일상수다" data-rate="100원~">
-            <div class="mc-top"><span class="mc-ava">말</span><span class="mc-tag is-example">예시 프로필</span></div>
-            <h3>심심할 때 일상 말동무 분신</h3>
-            <p class="mc-role">실제 대화 파트너의 성향·말투가 매핑된 PANC 디지털 자아</p>
-            <p class="mc-d">일반 AI 챗봇이 아닙니다. 실존하는 대화 파트너가 본인 인증을 거쳐 연결하고, 그 사람의 성격과 말투, 받아 온 이야기의 결을 직접 학습시킨 분신입니다. 24시간 편하게 말을 걸면 내 사람이 받는 것처럼 이어지고, 깊은 이야기는 요약을 본인 PANC로 넘겨 미팅을 잡습니다.</p>
-            <p class="mc-out"><b>1차 산출물</b> 대화 한 판 + 마지막 한 줄 정리</p>
-            <div class="mc-bill"><span class="mc-bill-tag is-case">건당</span><span>1차 인사 무료 · 대화 1회 100원</span></div>
-            <p class="mc-price">100원~<small>1회 기준 · 24시간 대화</small></p>
-            <p class="mc-tags"><span>친구</span><span>대화하기</span><span>고민상담</span><span>수다</span></p>
-            <div class="mc-badges"><span class="is-micro">100원부터 시작하는 내 사람 분신</span><span class="is-personal">개인 전문가</span><span class="is-panc">사람 인증 PANC</span><span class="is-trace">TRACE 검증(예정)</span></div>
-            <p class="mc-flow"><b>실제 본인과 연결</b> 대화 요약을 본인 PANC로 전달 → 본인 확인 후 미팅 확정</p>
-            <div class="mc-verify is-example"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.2c0 4.3-2.9 7.6-7 9.3-4.1-1.7-7-5-7-9.3V6z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg>검증 예시 · 개인 전문가 · 본인인증·대화 경력 확인 단계</div>
-            <div class="mc-foot mc-foot-2">
-              <button class="btn btn-outline btn-sm" type="button" data-demo="friend">AI 분신과 바로 조율 →</button>
-              <a class="btn btn-ghost btn-sm" href="https://panc.krsys.net/" target="_blank" rel="noopener">PANC로 미팅 신청 →</a>
-            </div>
-          </article>
 
-          <article class="mkt-card" data-cat="globalmate" data-name="나트랑 로컬 라이프 데이비드 David 미국인 서핑 로컬 팁 글로벌 로컬 메이트 영어" data-tags="글로벌 로컬 데이비드 David 서핑 나트랑 영어" data-rate="200원~">
-            <div class="mc-top"><span class="mc-ava">D</span><span class="mc-tag is-example">예시 프로필</span></div>
-            <h3>나트랑 로컬 라이프 · David (미국, 5년 차)</h3>
-            <p class="mc-role">나트랑 5년 차 미국인 David의 로컬 라이프·서핑 팁을 옮긴 PANC 디지털 자아</p>
-            <p class="mc-d">일반 AI 챗봇이 아닙니다. 나트랑에 5년째 사는 미국인 David가 본인 인증을 거쳐 연결하고, 자기 동네의 서핑 포인트·식당·생활 팁을 직접 학습시킨 분신입니다. 한국어로 물어도 David의 답을 한국어로 바로 받고, 필요하면 PANC로 David와 1:1 매칭됩니다.</p>
-            <p class="mc-out"><b>1차 산출물</b> 서핑 포인트 3곳 + 생활 팁 카드</p>
-            <div class="mc-bill"><span class="mc-bill-tag is-case">건당</span><span>1차 인사 무료 · 팁 1회 200원</span></div>
-            <p class="mc-price">200원~<small>1회 기준 · 내 언어로 바로 답</small></p>
-            <p class="mc-tags"><span>글로벌 로컬</span><span>David</span><span>서핑</span><span>나트랑</span><span>영어</span></p>
-            <div class="mc-badges"><span class="is-micro">200원부터 시작하는 내 사람 분신</span><span class="is-personal">개인 전문가</span><span class="is-panc">사람 인증 PANC</span><span>언어 장벽 없이 내 언어로 대화</span><span class="is-trace">TRACE 검증(예정)</span></div>
-            <p class="mc-flow"><b>언어 장벽 없이 · 실제 현지인 매칭</b> 내 언어로 대화하고, 대화 요약을 David PANC로 전달 → 본인 확인 후 1:1 매칭</p>
-            <div class="mc-verify is-example"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.2c0 4.3-2.9 7.6-7 9.3-4.1-1.7-7-5-7-9.3V6z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg>검증 예시 · 개인 전문가 · 본인인증·현지 거주 확인 단계</div>
-            <div class="mc-foot mc-foot-2"><button class="btn btn-outline btn-sm" type="button" data-demo="david">AI 분신과 바로 조율 →</button><a class="btn btn-ghost btn-sm" href="https://panc.krsys.net/" target="_blank" rel="noopener">PANC로 David와 매칭 →</a></div>
-          </article>
 
-          <article class="mkt-card" data-cat="history" data-name="이순신 장군 리더십 멘토 역사 위인 결단 위기 극복 난중일기" data-tags="역사 위인 리더십 이순신 멘토" data-rate="100원~">
-            <div class="mc-top"><span class="mc-ava">李</span><span class="mc-tag is-example">예시 프로필</span></div>
-            <h3>이순신 장군 리더십 멘토 분신</h3>
-            <p class="mc-role">난중일기·실전 기록을 학습한 리더십 멘토 PANC 디지털 자아</p>
-            <p class="mc-d">일반 AI 챗봇이 아닙니다. 난중일기와 공개된 실전 기록만 학습해 만든 멘토 분신입니다. 위기에서 무엇을 먼저 정하고 무엇을 버릴지, 기록에 남은 판단을 오늘의 상황에 옮겨 이야기합니다. 특정 기관·후손의 승인과 무관하게 공개 사료에만 근거한 분신임을 카드에 밝힙니다.</p>
-            <p class="mc-out"><b>1차 산출물</b> 결단 3단계 정리 + 오늘 할 한 가지</p>
-            <div class="mc-bill"><span class="mc-bill-tag is-case">건당</span><span>1차 인사 무료 · 문답 1회 100원</span></div>
-            <p class="mc-price">100원~<small>1회 기준 · 공개 기록 기반</small></p>
-            <p class="mc-tags"><span>역사 위인</span><span>리더십</span><span>이순신</span><span>멘토</span></p>
-            <div class="mc-badges"><span class="is-micro">100원부터 시작하는 내 사람 분신</span><span>공개 기록 기반</span><span>기관·후손 승인 아님</span><span class="is-trace">TRACE 검증(예정)</span></div>
-            <p class="mc-flow"><b>기록으로 답합니다</b> 해설이 더 필요하면 PANC로 역사 해설가와 미팅</p>
-            <div class="mc-verify is-example"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.2c0 4.3-2.9 7.6-7 9.3-4.1-1.7-7-5-7-9.3V6z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg>검증 예시 · 공개 사료 기반 · 기관·후손 승인 아님</div>
-            <div class="mc-foot mc-foot-2"><button class="btn btn-outline btn-sm" type="button" data-demo="yisunsin">AI 분신과 바로 조율 →</button><a class="btn btn-ghost btn-sm" href="https://panc.krsys.net/" target="_blank" rel="noopener">PANC로 해설가 미팅 →</a></div>
-          </article>
 
-          <article class="mkt-card" data-cat="history" data-name="세종대왕 사람 키우는 리더십 창의 인재 역사 위인 멘토 실록 훈민정음" data-tags="역사 위인 리더십 세종대왕 멘토" data-rate="100원~">
-            <div class="mc-top"><span class="mc-ava">世</span><span class="mc-tag is-example">예시 프로필</span></div>
-            <h3>세종대왕 사람 키우는 리더십 멘토 분신</h3>
-            <p class="mc-role">실록·훈민정음 기록을 학습한 멘토 PANC 디지털 자아</p>
-            <p class="mc-d">일반 AI 챗봇이 아닙니다. 조선왕조실록과 훈민정음 관련 공개 기록만 학습해 만든 멘토 분신입니다. 사람을 어떻게 키우고 무엇을 먼저 바꿀지, 기록에 남은 판단을 오늘의 조직 고민에 옮겨 이야기합니다. 수백 년 전 공공 기록에 근거한 분신이며 특정 기관·후손의 승인과는 무관합니다.</p>
-            <p class="mc-out"><b>1차 산출물</b> 결단 3단계 정리 + 오늘 할 한 가지</p>
-            <div class="mc-bill"><span class="mc-bill-tag is-case">건당</span><span>1차 인사 무료 · 문답 1회 100원</span></div>
-            <p class="mc-price">100원~<small>1회 기준 · 공개 기록 기반</small></p>
-            <p class="mc-tags"><span>역사 위인</span><span>리더십</span><span>세종대왕</span><span>멘토</span></p>
-            <div class="mc-badges"><span class="is-micro">100원부터 시작하는 내 사람 분신</span><span>공개 기록 기반</span><span>기관·후손 승인 아님</span><span class="is-trace">TRACE 검증(예정)</span></div>
-            <p class="mc-flow"><b>기록으로 답합니다</b> 해설이 더 필요하면 PANC로 역사 해설가와 미팅</p>
-            <div class="mc-verify is-example"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.2c0 4.3-2.9 7.6-7 9.3-4.1-1.7-7-5-7-9.3V6z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg>검증 예시 · 공개 사료 기반 · 기관·후손 승인 아님</div>
-            <div class="mc-foot mc-foot-2">
-              <button class="btn btn-outline btn-sm" type="button" data-demo="sejong">AI 분신과 바로 조율 →</button>
-              <a class="btn btn-ghost btn-sm" href="https://panc.krsys.net/" target="_blank" rel="noopener">PANC로 해설가 미팅 →</a>
-            </div>
-          </article>
 
           
 
@@ -1546,18 +1481,6 @@
             <div class="mc-foot"><button class="btn btn-outline btn-sm" type="button" data-demo="field">AI 분신과 바로 조율 →</button></div>
           </article>
 
-          <article class="mkt-card" data-cat="global" data-name="한국 문화 로컬 가이드 글로벌 자국어 상담 초 단위 K-drama K-pop Korea culture local guide Japanese Vietnamese Korean drama 韓国 文化 韓国ドラマ ベトナム Hàn Quốc văn hóa phim Hàn 韩国 文化 韩剧">
-            <div class="mc-top"><span class="mc-ava">KR</span><span class="mc-tag is-example">예시 프로필</span></div>
-            <h3>한국 문화·로컬 가이드 (한국 전문가)</h3>
-            <p class="mc-role">K-드라마·K-팝·로컬 맛집 — 일본·베트남 고객이 자기 나라 말로 묻습니다</p>
-            <p class="mc-d">일본 고객은 일본어로, 베트남 고객은 베트남어로 두세 마디 묻고 바로 답을 받습니다. 드라마 배경, K-팝 근처 맛집, 지방 여행 예절처럼 짧게 끝나는 질문에 맞춘 초 단위 상담입니다.</p>
-            <p class="mc-out"><b>1차 산출물</b> 대화 답변 + 지도·링크가 붙은 짧은 정리 카드</p>
-            <div class="mc-bill"><span class="mc-bill-tag is-second">초 단위</span><span>1차 소견 무료 · 10초 100원 (두세 마디면 몇백 원)</span></div>
-            <p class="mc-price">100원~<small>10초 단위 정산 · 일본어·베트남어·영어 응대</small></p>
-            <div class="mc-badges"><span class="is-personal">개인 전문가</span><span>자국어 응대</span><span>초 단위 초소액</span><span class="is-trace">TRACE 검증(예정)</span></div>
-            <div class="mc-verify is-example"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.2c0 4.3-2.9 7.6-7 9.3-4.1-1.7-7-5-7-9.3V6z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg>검증 예시 · 개인 전문가 · 한국어 원어민·경력 확인 단계</div>
-            <div class="mc-foot"><button class="btn btn-outline btn-sm" type="button" data-demo="global">AI 분신과 바로 조율 →</button></div>
-          </article>
 
         </div>
 
@@ -1746,6 +1669,64 @@
 
   </section>
 
+  <!-- ==================== 뷰 · 아마추어 (판크 실제 명함 + 글로벌 10인) ==================== -->
+  <section class="view" id="view-amateur" data-view="amateur" hidden>
+
+    <div class="am-hero">
+      <div class="container">
+        <p class="am-kicker">🌍 아마추어 · 일이 끝난 뒤의 사람들</p>
+        <h1>일과 사람 사이 — <em>판크 실제 명함</em>과 <em>세계 10개 도시</em>의 아마추어 메이트</h1>
+        <p class="am-lead">나트랑 카페 바리스타, 성수동 새벽 러너, 도쿄 K-pop 팬… 정해진 버튼을 누르는 데모가 아니라, 아무 말이나 적으면 그 사람의 말투·동네·취향 그대로 답합니다. 실제 사람과 이야기하고 싶다면 아래 <b>판크 공개 명함</b>에서 그 사람을 골라 그 사람의 판크 AI와 대화하세요.</p>
+        <p class="am-honest" id="amHonest"><b>구분해서 보여 드립니다.</b> 위쪽 <b>판크 실제 명함</b>은 본인이 인증한 실제 사람의 AI입니다. 아래 <b>아마추어 10인</b>은 AI가 만든 가상의 로컬 메이트이며 실제 사람이 아닙니다.</p>
+        <div class="am-jump">
+          <a class="btn btn-primary" href="#amPeople" data-nav="amPeople">🪪 판크 명함에서 사람 고르기</a>
+          <a class="btn btn-outline" href="#amGrid" data-nav="amateur">🌍 아마추어 10인 보기</a>
+        </div>
+      </div>
+    </div>
+
+    <section class="am-panc" id="amPeople">
+      <div class="container">
+        <div class="am-sec-head">
+          <h2>🪪 판크(PANC) 실제 명함에서 사람 고르기</h2>
+          <p>판크에 <b>공개된 명함</b>만 조회합니다. 이름·직함·소개로 찾고, 고르면 그 사람의 판크 AI와 바로 대화합니다.</p>
+        </div>
+        <p class="am-panc-note" id="pancIndexNote">판크 공개 명함 목록을 불러오는 중입니다…</p>
+        <form class="am-search" id="pancSearchForm" role="search">
+          <label class="am-search-field">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg>
+            <input id="pancSearchQ" type="search" autocomplete="off" placeholder="이름·회사·직함으로 찾기 — 예: 케이알시스, 이사, 개발" aria-label="판크 공개 명함 검색">
+          </label>
+          <button class="btn btn-primary" type="submit">판크에서 찾기</button>
+        </form>
+        <p class="am-status" id="pancStatus" role="status" aria-live="polite"></p>
+        <div class="am-cards" id="pancResults"></div>
+        <details class="am-direct">
+          <summary>명함 주소나 명함 ID로 직접 불러오기</summary>
+          <div class="am-direct-row">
+            <input id="pancDirectId" type="text" autocomplete="off" placeholder="예: panc.krsys.net/c/cmvv6c7eb009jnbb2hehlkf2u 또는 cmvv6c7eb009jnbb2hehlkf2u" aria-label="판크 명함 주소 또는 ID">
+            <button class="btn btn-outline" type="button" id="pancDirectBtn">명함 불러오기</button>
+          </div>
+          <p class="am-status" id="pancDirectStatus" role="status" aria-live="polite"></p>
+        </details>
+      </div>
+    </section>
+
+    <section class="am-grid-sec" id="amGrid">
+      <div class="container">
+        <div class="am-sec-head">
+          <h2>🌍 글로벌 아마추어 10인</h2>
+          <p>세계 10개 도시의 아마추어 메이트입니다. <b>AI가 만든 가상 인물</b>이고, 실제 사람 인증 명함이 아닙니다.</p>
+        </div>
+        <p class="am-count" id="amCount">10명</p>
+        <div class="am-cards" id="amGridCards">
+          <p class="am-loading" id="amLoading">아마추어 10인을 불러오는 중입니다…</p>
+        </div>
+        <p class="am-mini">대화는 지금 무료로 체험할 수 있습니다. 실제 사람과 이어지려면 <b>판크 명함</b>에서 본인 확인 뒤 연락·미팅으로 이어집니다. 소액 과금(초당 1원·100원대)은 정식 오픈 때 적용됩니다.</p>
+      </div>
+    </section>
+  </section>
+
   <!-- ==================== 뷰 · 내 서랍 (가족 보관함 · 완전 비공개) ==================== -->
   <section class="view" id="view-drawer" data-view="drawer" hidden>
 
@@ -1753,7 +1734,7 @@
       <div class="container">
         <p class="eyebrow">내 서랍 · My Family &amp; Private</p>
         <h1>내 서랍 · <em>가족 보관함</em></h1>
-        <p class="shelf-lead">공개 마켓과 완전히 분리된 내 공간입니다. 가족 분신은 마켓에 절대 노출되지 않고, 나만 열 수 있습니다. 자식·부모님·개인 멘토의 말투와 추억을 적어 두면 1분 만에 내 가족 분신이 만들어지고, 그 대화에 마음이 담기면 실제 상대의 PANC로 안부를 전할 수 있습니다.</p>
+        <p class="shelf-lead">공개 마켓과 완전히 분리된 내 공간입니다. 부모님·자녀·배우자·친구, 그리고 강아지·고양이까지 — <b>10문항 설문</b>(관계·생일·사시는 곳·말투·입버릇·성격·좋아하는 것·걱정·추억)을 적으면 그 사람(그 아이)의 AI 모델이 만들어지고, 마켓에는 절대 노출되지 않습니다. 그 대화에 마음이 담기면 실제 상대의 PANC로 안부를 전할 수 있습니다.</p>
         <div class="shelf-bar">
           <span class="shelf-who" id="shelfWho">비로그인 — 둘러보기만</span>
           <button class="btn btn-outline btn-sm" type="button" id="shelfDemoBtn" data-shelf-demo aria-pressed="false">내 서랍 · 가족 보관함 (로그인 체험)</button>
@@ -1777,11 +1758,11 @@
       <div id="shelfBody" hidden>
         <section class="shelf-sec" aria-labelledby="famTitle">
           <div class="shelf-sec-head">
-            <h2 id="famTitle">👨‍👩‍👧 내 가족 보관함</h2>
+            <h2 id="famTitle">👨‍👩‍👧 가족 · 반려동물 AI 모델</h2>
             <p>가족만 보는 프라이빗 공간 · 마켓 미노출</p>
             <span class="priv-badge">완전 비공개 · 본인만 열람</span>
           </div>
-          <p class="fam-empty" id="famEmpty">아직 만든 가족 분신이 없습니다. <b>+ 새 가족 분신 만들기</b>로 자식·부모님·개인 멘토를 1분 만에 만들 수 있습니다. 적어 둔 말투와 추억은 이 브라우저에만 저장되고 마켓에 올라가지 않습니다.</p>
+          <p class="fam-empty" id="famEmpty">아직 만든 AI 모델이 없습니다. <b>+ 새 가족 · 반려동물 AI 모델 만들기</b>로 부모님·자녀·배우자·친구·강아지·고양이의 10문항 설문을 적으면 그 사람(그 아이)이 말하듯 답합니다. 입력은 이 브라우저에만 저장되고 마켓에 올라가지 않습니다.</p>
           <div class="fam-grid" id="famGrid"></div>
         </section>
 
@@ -1791,7 +1772,7 @@
             <p>공개 분신과 가족 분신을 한 자리에서 이어갑니다</p>
           </div>
           <div class="recent-list" id="recentList"></div>
-          <p class="fam-empty" id="recentEmpty">아직 대화한 분신이 없습니다. <b>일상·친구·마음</b> 트랙에서 세종대왕·David·K-컬처 친구에게 말을 걸면 여기에 쌓입니다.</p>
+          <p class="fam-empty" id="recentEmpty">아직 대화한 분신이 없습니다. <b>🌍 아마추어</b>에서 세계 10개 도시 메이트에게, 또는 <b>판크 명함</b>에서 실제 사람에게 말을 걸면 여기에 쌓입니다.</p>
         </section>
 
         <section class="shelf-sec" aria-labelledby="earnTitle">
@@ -2658,45 +2639,216 @@
   </div>
 </div>
 
-<!-- 가족 분신 만들기 시트 -->
+<!-- 가족·반려동물 분신 만들기 시트 (10문항 설문) -->
 <div class="sheet" id="famSheet" hidden>
-  <div class="sheet-box fam-box" role="dialog" aria-modal="true" aria-labelledby="famSheetTitle">
-    <h3 id="famSheetTitle">새 가족 분신 만들기 · 1분</h3>
-    <p class="auth-lead">적어 둔 말투와 추억으로 내 가족 분신이 만들어집니다. <b>마켓에 올라가지 않고 나만 봅니다.</b> 입력은 이 브라우저(localStorage)에만 저장되고 서버로 보내지 않습니다.</p>
-    <form class="fam-form" id="famForm">
-      <div class="fam-row">
-        <span class="fam-lab">누구를 만들까요?</span>
-        <div class="fam-target">
-          <label><input type="radio" name="famTarget" value="son" checked><span><b>자식 (아들)</b><small>성장한 아들과의 대화</small></span></label>
-          <label><input type="radio" name="famTarget" value="daughter"><span><b>자식 (딸)</b><small>성장한 딸과의 대화</small></span></label>
-          <label><input type="radio" name="famTarget" value="parent"><span><b>부모님 (기억·추모)</b><small>남겨 둔 말씀과 추억</small></span></label>
-          <label><input type="radio" name="famTarget" value="mentor"><span><b>개인 멘토</b><small>나를 키워 준 사람</small></span></label>
+  <div class="sheet-box fam-box fam-form-2" role="dialog" aria-modal="true" aria-labelledby="famSheetTitle">
+    <h3 id="famSheetTitle">내 서랍 분신 만들기 · 10문항</h3>
+    <p class="auth-lead">적어 둔 말투·호칭·추억으로 <b>그 사람(그 아이)의 AI 모델</b>이 만들어집니다. <b>마켓에 올라가지 않고 나만 봅니다.</b> 입력은 이 브라우저(localStorage)에만 저장되고, 대화할 때만 AI에 전달되며 서버에 저장되지 않습니다.</p>
+
+    <div class="fam-tabs" role="tablist" aria-label="누구의 모델을 만들까요?">
+      <button class="fam-tab" type="button" role="tab" data-fam-kind="family" aria-selected="true">
+        <span class="ft-ico" aria-hidden="true">👨‍👩‍👦</span>
+        <span><b>가족 · 지인</b><small>부모님 · 자녀 · 배우자 · 친구</small></span>
+      </button>
+      <button class="fam-tab" type="button" role="tab" data-fam-kind="pet" aria-selected="false">
+        <span class="ft-ico" aria-hidden="true">🐾</span>
+        <span><b>반려동물</b><small>강아지 · 고양이 · 무지개다리 건넌 아이</small></span>
+      </button>
+    </div>
+
+    <form class="fam-form" id="famForm" autocomplete="off">
+      <!-- ===== 가족·지인 10문항 ===== -->
+      <div class="sv-q" data-fam-q="family">
+        <div class="sv-q-head"><span class="sv-n">1</span><span class="sv-t">관계 · 호칭</span></div>
+        <p class="sv-hint">누구의 모델을 만들까요? 가까운 것 하나를 고르세요.</p>
+        <div class="sv-chips" data-chips="famRelation">
+          <button class="sv-chip" type="button" data-v="parent">어머니·아버지</button>
+          <button class="sv-chip" type="button" data-v="son">아들</button>
+          <button class="sv-chip" type="button" data-v="daughter">딸</button>
+          <button class="sv-chip" type="button" data-v="spouse">배우자</button>
+          <button class="sv-chip" type="button" data-v="sibling">형제·자매</button>
+          <button class="sv-chip" type="button" data-v="friend">친구·지인</button>
+          <button class="sv-chip" type="button" data-v="mentor">개인 멘토</button>
+        </div>
+        <input class="sv-in" id="famRelation" type="text" maxlength="40" placeholder="직접 적어도 됩니다. 예: 어머니, 큰아들, 고등학교 친구">
+      </div>
+
+      <div class="sv-q" data-fam-q="family">
+        <div class="sv-q-head"><span class="sv-n">2</span><span class="sv-t">이름·애칭 · 생일 · 사시는 곳</span></div>
+        <p class="sv-hint">AI가 부르고 기억할 기본 정보입니다. 생일·계절 인사를 자연스럽게 꺼냅니다.</p>
+        <div class="sv-row3">
+          <input class="sv-in" id="famName" type="text" maxlength="24" placeholder="이름·애칭 — 예: 어머니, 준호, 콩이">
+          <input class="sv-in" id="famBirthday" type="text" maxlength="24" placeholder="생일·기념일 — 예: 1943-03-02(음력)">
+        </div>
+        <div class="sv-row3" style="margin-top:7px;">
+          <input class="sv-in" id="famHome" type="text" maxlength="60" placeholder="고향·사시는 곳 — 예: 전북 익산, 광명">
+          <input class="sv-in" id="famPanc" type="text" maxlength="64" placeholder="(선택) 실제 판크 ID·연락처 — 예: panc.krsys.net/c/…">
         </div>
       </div>
-      <div class="fam-row">
-        <label for="famName">호칭·이름</label>
-        <input class="fam-input" id="famName" type="text" maxlength="24" placeholder="예: 준호, 우리 아들, 어머니" autocomplete="off">
+
+      <div class="sv-q" data-fam-q="family">
+        <div class="sv-q-head"><span class="sv-n">3</span><span class="sv-t">나를 부르는 호칭</span></div>
+        <p class="sv-hint">그 사람이 나를 부르던 말 그대로.</p>
+        <div class="sv-chips" data-chips="famCallsMe">
+          <button class="sv-chip" type="button" data-v="영도야">영도야</button>
+          <button class="sv-chip" type="button" data-v="아들아">아들아</button>
+          <button class="sv-chip" type="button" data-v="여보">여보</button>
+          <button class="sv-chip" type="button" data-v="우리 아들">우리 아들</button>
+          <button class="sv-chip" type="button" data-v="사장님">사장님</button>
+        </div>
+        <input class="sv-in" id="famCallsMe" type="text" maxlength="24" placeholder="예: 영도야, 아들아">
       </div>
-      <div class="fam-row">
-        <label for="famTone">평소 말투·성향</label>
-        <textarea class="fam-area" id="famTone" maxlength="220" placeholder="예: 말수는 적지만 다정함. 걱정을 먼저 묻고, 결정은 미루지 말라고 함."></textarea>
+
+      <div class="sv-q" data-fam-q="family">
+        <div class="sv-q-head"><span class="sv-n">4</span><span class="sv-t">평소 말투·어조</span></div>
+        <p class="sv-hint">이 말투가 답변 전체에 배어납니다.</p>
+        <div class="sv-chips" data-chips="famTone">
+          <button class="sv-chip" type="button" data-v="다정한 존댓말">다정한 존댓말</button>
+          <button class="sv-chip" type="button" data-v="구수한 사투리">구수한 사투리</button>
+          <button class="sv-chip" type="button" data-v="무뚝뚝하지만 따뜻한 말투">무뚝뚝하지만 따뜻한 말투</button>
+          <button class="sv-chip" type="button" data-v="밝고 장난기 있는 말투">밝고 장난기 있는 말투</button>
+          <button class="sv-chip" type="button" data-v="짧고 힘있는 말투">짧고 힘있는 말투</button>
+        </div>
+        <textarea class="sv-ta" id="famTone" maxlength="220" placeholder="예: 말수는 적지만 다정함. 걱정을 먼저 묻고, 결정은 미루지 말라고 함."></textarea>
       </div>
-      <div class="fam-row">
-        <label for="famMemory">기억하고 싶은 추억·관심사</label>
-        <textarea class="fam-area" id="famMemory" maxlength="320" placeholder="예: 저녁에 같이 걷던 강변길, 김치찌개 이야기, 요즘 관심 있는 축구팀."></textarea>
+
+      <div class="sv-q" data-fam-q="family">
+        <div class="sv-q-head"><span class="sv-n">5</span><span class="sv-t">자주 하던 말·입버릇</span></div>
+        <p class="sv-hint">한 줄이면 충분합니다. 대화에 그대로 살립니다.</p>
+        <input class="sv-in" id="famHabits" type="text" maxlength="160" placeholder="예: 「밥은 먹었나」, 「천천히 해도 돼」, 「허허」">
       </div>
-      <div class="fam-row">
-        <label for="famPanc">(선택) 실제 상대의 PANC ID 또는 연락처</label>
-        <input class="fam-input" id="famPanc" type="text" maxlength="64" placeholder="예: panc.krsys.net/c/… 또는 010-0000-0000" autocomplete="off">
-        <p class="fam-help">넣어 두면 대화 뒤에 <b>실제 판크(PANC)로 안부 전달</b>을 준비할 수 있습니다. 없어도 가족 분신은 만들 수 있습니다.</p>
+
+      <div class="sv-q" data-fam-q="family">
+        <div class="sv-q-head"><span class="sv-n">6</span><span class="sv-t">성격·가치관</span></div>
+        <div class="sv-chips" data-chips="famCharacter">
+          <button class="sv-chip" type="button" data-v="부지런하고 검소함">부지런하고 검소함</button>
+          <button class="sv-chip" type="button" data-v="걱정이 많고 세심함">걱정이 많고 세심함</button>
+          <button class="sv-chip" type="button" data-v="낙천적이고 웃음이 많음">낙천적이고 웃음이 많음</button>
+          <button class="sv-chip" type="button" data-v="원칙을 중시함">원칙을 중시함</button>
+          <button class="sv-chip" type="button" data-v="남에게 잘 베풂">남에게 잘 베풂</button>
+        </div>
+        <input class="sv-in" id="famCharacter" type="text" maxlength="160" placeholder="예: 부지런하고 검소함. 손님에게 늘 먼저 베풂.">
+      </div>
+
+      <div class="sv-q" data-fam-q="family">
+        <div class="sv-q-head"><span class="sv-n">7</span><span class="sv-t">좋아하시는 것 (음식·취미·관심사)</span></div>
+        <input class="sv-in" id="famLikes" type="text" maxlength="160" placeholder="예: 김치찌개, 아침 산책, 트로트, 손주 사진">
+      </div>
+
+      <div class="sv-q" data-fam-q="family">
+        <div class="sv-q-head"><span class="sv-n">8</span><span class="sv-t">자주 챙기거나 걱정하시는 주제</span></div>
+        <input class="sv-in" id="famWorries" type="text" maxlength="160" placeholder="예: 밥 챙겨 먹는지, 잠은 자는지, 회사 일이 힘들지 않은지">
+      </div>
+
+      <div class="sv-q" data-fam-q="family">
+        <div class="sv-q-head"><span class="sv-n">9</span><span class="sv-t">함께한 소중한 기억·일화</span></div>
+        <textarea class="sv-ta" id="famMemory" maxlength="320" placeholder="예: 여름날 마당에서 부채질하며 수박 먹던 저녁, 고등학교 때 새벽에 도시락 싸 주시던 일."></textarea>
+      </div>
+
+      <div class="sv-q" data-fam-q="family">
+        <div class="sv-q-head"><span class="sv-n">10</span><span class="sv-t">AI가 꼭 지켜야 할 점</span></div>
+        <p class="sv-hint">이 모델은 <b>비공개·비판매</b>입니다. 마켓에 올라가지 않고, 마지막에 대화를 내 서랍에서 지우면 브라우저에서 사라집니다.</p>
+        <textarea class="sv-ta" id="famRules" maxlength="220" placeholder="예: 무겁게 훈계하지 말 것. 아픈 이야기는 먼저 받아 줄 것. 돈·건강은 단정하지 말 것."></textarea>
+      </div>
+
+      <!-- ===== 반려동물 10문항 ===== -->
+      <div class="sv-q is-pet" data-fam-q="pet">
+        <div class="sv-q-head"><span class="sv-n">1</span><span class="sv-t">이름 · 애칭</span></div>
+        <input class="sv-in" id="petName" type="text" maxlength="24" placeholder="예: 콩이, 보리, 나비">
+      </div>
+      <div class="sv-q is-pet" data-fam-q="pet">
+        <div class="sv-q-head"><span class="sv-n">2</span><span class="sv-t">종류 · 품종</span></div>
+        <div class="sv-chips" data-chips="petSpecies">
+          <button class="sv-chip" type="button" data-v="강아지">강아지</button>
+          <button class="sv-chip" type="button" data-v="고양이">고양이</button>
+          <button class="sv-chip" type="button" data-v="기타 반려동물">기타</button>
+        </div>
+        <input class="sv-in" id="petSpecies" type="text" maxlength="60" placeholder="예: 강아지 · 말티즈, 고양이 · 코리안숏헤어">
+      </div>
+      <div class="sv-q is-pet" data-fam-q="pet">
+        <div class="sv-q-head"><span class="sv-n">3</span><span class="sv-t">나이 · 함께한 기간</span></div>
+        <input class="sv-in" id="petAge" type="text" maxlength="80" placeholder="예: 2012~2024 · 12년 함께, 2019년생 6살">
+      </div>
+      <div class="sv-q is-pet" data-fam-q="pet">
+        <div class="sv-q-head"><span class="sv-n">4</span><span class="sv-t">좋아하는 간식·음식</span></div>
+        <input class="sv-in" id="petSnacks" type="text" maxlength="120" placeholder="예: 닭가슴살, 츄르, 고구마">
+      </div>
+      <div class="sv-q is-pet" data-fam-q="pet">
+        <div class="sv-q-head"><span class="sv-n">5</span><span class="sv-t">가장 좋아했던 놀이·산책·장난감</span></div>
+        <input class="sv-in" id="petPlay" type="text" maxlength="160" placeholder="예: 공 던지기, 아파트 산책, 삑삑이 인형">
+      </div>
+      <div class="sv-q is-pet" data-fam-q="pet">
+        <div class="sv-q-head"><span class="sv-n">6</span><span class="sv-t">반길 때·기분 좋을 때 하던 행동</span></div>
+        <input class="sv-in" id="petQuirk" type="text" maxlength="160" placeholder="예: 현관에서 꼬리 흔들며 폴짝폴짝, 배 보이며 드러눕기">
+      </div>
+      <div class="sv-q is-pet" data-fam-q="pet">
+        <div class="sv-q-head"><span class="sv-n">7</span><span class="sv-t">자주 내던 소리·표현</span></div>
+        <input class="sv-in" id="petSounds" type="text" maxlength="120" placeholder="예: 낑낑, 멍멍, 갸르릉, 짧은 야옹">
+      </div>
+      <div class="sv-q is-pet" data-fam-q="pet">
+        <div class="sv-q-head"><span class="sv-n">8</span><span class="sv-t">성격</span></div>
+        <div class="sv-chips" data-chips="petCharacter">
+          <button class="sv-chip" type="button" data-v="순둥이">순둥이</button>
+          <button class="sv-chip" type="button" data-v="장난꾸러기">장난꾸러기</button>
+          <button class="sv-chip" type="button" data-v="씩씩이">씩씩이</button>
+          <button class="sv-chip" type="button" data-v="겁쟁이">겁쟁이</button>
+          <button class="sv-chip" type="button" data-v="도도함">도도함</button>
+        </div>
+        <input class="sv-in" id="petCharacter" type="text" maxlength="120" placeholder="예: 낯은 가리지만 가족에게는 애교가 많음">
+      </div>
+      <div class="sv-q is-pet" data-fam-q="pet">
+        <div class="sv-q-head"><span class="sv-n">9</span><span class="sv-t">함께한 가장 소중한 추억</span></div>
+        <textarea class="sv-ta" id="petMemory" maxlength="320" placeholder="예: 비 오는 날 같이 강아지 산책하다가 진흙탕에서 뒹굴던 일"></textarea>
+      </div>
+      <div class="sv-q is-pet" data-fam-q="pet">
+        <div class="sv-q-head"><span class="sv-n">10</span><span class="sv-t">그 아이에게 꼭 해주고 싶은 말</span></div>
+        <textarea class="sv-ta" id="petMessage" maxlength="220" placeholder="예: 미안해, 그리고 고마워. 네가 있어서 우리 집이 따뜻했어."></textarea>
       </div>
     </form>
     <p class="fam-status" id="famStatus" role="status" aria-live="polite"></p>
     <div class="fam-actions">
-      <button class="btn btn-primary" type="button" id="famSave">등록하고 바로 대화하기</button>
+      <button class="btn btn-primary" type="button" id="famSave">저장하고 바로 대화하기</button>
       <button class="btn btn-outline" type="button" id="famCancel">취소</button>
     </div>
-    <p class="auth-note">가족 분신은 판매·공개 게시하지 않습니다. 내가 지우면 이 브라우저에서 바로 사라집니다.</p>
+    <p class="auth-note">이 모델은 판매·공개 게시하지 않습니다. 내가 지우면 이 브라우저에서 바로 사라집니다.</p>
+  </div>
+</div>
+
+<!-- 아마추어 메이트 · 판크 명함 대화 시트 (같은 창에서 모드만 바뀝니다) -->
+<div class="consult-sheet" id="amChat" hidden>
+  <div class="consult-box" role="dialog" aria-modal="true" aria-labelledby="amChatName">
+    <div class="consult-head">
+      <div class="consult-top">
+        <span class="consult-ava" id="amChatAva">AI</span>
+        <div class="consult-id">
+          <p class="consult-name" id="amChatName">아마추어 메이트</p>
+          <p class="consult-role" id="amChatSub">—</p>
+        </div>
+        <button class="consult-x" type="button" id="amChatClose" aria-label="닫기">✕</button>
+      </div>
+      <div class="consult-meta" id="amChatBadges"></div>
+      <p class="consult-hint" id="amChatHint">아무 말이나 편하게 적어 주세요. 정해진 버튼이 아니라 자유 문장에 답합니다.</p>
+      <div class="consult-fee" id="amChatFee">
+        <b>지금은 무료 체험 · 실제 사람 연결은 판크에서</b>
+        <span>아마추어 10인은 AI가 만든 가상 인물입니다. 실제 사람과 이어지려면 판크 명함에서 본인 확인 뒤 연락·미팅으로 넘어갑니다. 소액 과금(초당 1원·100원대)은 정식 오픈 때 적용됩니다.</span>
+      </div>
+    </div>
+    <div class="consult-start" id="amChatStart">
+      <p class="cs-h" id="amChatAsk">이런 이야기부터 해 볼까요?</p>
+      <p class="cs-sub" id="amChatSubNote">예시를 눌러도 되고, 그냥 하고 싶은 말을 적어도 됩니다.</p>
+      <div class="cs-chips" id="amChatStarters" role="group" aria-label="이야기 예시"></div>
+    </div>
+    <div class="consult-msgs" id="amChatMsgs" aria-live="polite"></div>
+    <div class="consult-form">
+      <div class="consult-inputrow">
+        <textarea id="amChatInput" rows="2" maxlength="1200" placeholder="하고 싶은 말을 자유롭게 적어 주세요."></textarea>
+        <button class="btn btn-primary btn-sm" type="button" id="amChatSend">보내기</button>
+      </div>
+      <div class="consult-actions">
+        <a class="btn btn-panc" id="amChatPanc" href="https://panc.krsys.net/" target="_blank" rel="noopener">이 사람 실제 PANC로 연결·미팅 요청</a>
+      </div>
+      <p class="consult-status" id="amChatStatus"></p>
+    </div>
   </div>
 </div>
 
@@ -2725,7 +2877,7 @@
         <button class="btn btn-primary btn-sm" type="button" id="fchatSend">보내기</button>
       </div>
       <button class="btn btn-panc" type="button" id="fchatPanc">💌 실제 판크(PANC)로 이 마음 전달하기</button>
-      <p class="fchat-note">가족 분신은 내가 적은 말투·추억으로 이 브라우저 안에서만 답합니다. 실제 상대에게 전하려면 아래 <b>판크 전달</b>로 초안을 만들고 상대의 확인을 거칩니다.</p>
+      <p class="fchat-note" id="fchatNote">이 대화는 <b>이 브라우저에만</b> 저장됩니다. AI 답변은 내가 적은 10문항 설문(말투·호칭·추억·생일)으로 만들고, 서버에는 저장하지 않습니다. 실제 상대에게 전하려면 아래 <b>판크 전달</b>로 초안을 만들어 상대의 확인을 거칩니다.</p>
     </div>
   </div>
 </div>
@@ -2773,18 +2925,20 @@
 /* ============ 화면 전환 (AI 분신 마켓 / 어떻게 돈이 되나? / 리노 패키지 신청) ============ */
 (function () {
   var VIEW_OF = {
-    market: 'market', money: 'money', packages: 'packages', drawer: 'drawer',
+    market: 'market', money: 'money', packages: 'packages', drawer: 'drawer', amateur: 'amateur',
     /* 뷰 안의 섹션 해시 → 뷰 */
     experts: 'market', preview: 'market', who: 'market', join: 'money',
     products: 'packages', process: 'packages', run: 'packages',
     apply: 'packages', terms: 'packages', faq: 'packages', compare: 'packages',
-    shelf: 'drawer', family: 'drawer', myshelf: 'drawer'
+    shelf: 'drawer', family: 'drawer', myshelf: 'drawer',
+    amPeople: 'amateur', amGrid: 'amateur'
   };
   var TITLES = {
     market: 'AI 분신 마켓 · 사람도 AI 비서도, PANC 분신이 먼저 상담 | AIDODO PRO',
     money: '어떻게 돈이 되나? · AI 분신 마켓 | AIDODO PRO',
     packages: '리노 패키지 신청 · 40만·80만·150만 원 | AIDODO PRO',
-    drawer: '내 서랍 · 가족 보관함 (완전 비공개) | AIDODO PRO'
+    drawer: '내 서랍 · 가족 보관함 (완전 비공개) | AIDODO PRO',
+    amateur: '🌍 아마추어 · 판크 실제 명함과 글로벌 10인 | AIDODO PRO'
   };
   var links = [].slice.call(document.querySelectorAll('.side-nav a[data-nav]'));
 
@@ -2799,10 +2953,13 @@
   }
 
   function show(view, target) {
-    ['market', 'money', 'packages', 'drawer'].forEach(function (v) {
+    ['market', 'money', 'packages', 'drawer', 'amateur'].forEach(function (v) {
       var el = document.getElementById('view-' + v);
       if (el) el.hidden = (v !== view);
     });
+    if (view === 'amateur' && window.AIDODO_AMATEUR_VIEW) {
+      try { window.AIDODO_AMATEUR_VIEW(); } catch (e) {}
+    }
     markActive(view, target);
     var ttl = window.AIDODO_TITLE ? window.AIDODO_TITLE(view) : null;
     document.title = ttl || TITLES[view] || TITLES.market;
@@ -4637,6 +4794,415 @@
 </script>
 <script>
 /* ============ 내 서랍 · 가족 보관함(비공개) + 쌍방 통합 로그인 안내 ============ */
+/* ==================== 🌍 아마추어 · 판크 명함 ==================== */
+(function () {
+  'use strict';
+  var T = function (k) { return window.AIDODO_T ? window.AIDODO_T(k) : k; };
+  var TV = function (k, v) { return window.AIDODO_T2 ? window.AIDODO_T2(k, v) : k; };
+  var API = (window.AIDODO_PRO_API || 'https://api.aidodo.kr').replace(/\/+$/, '');
+  var L = ['ko', 'en', 'vi', 'ja', 'zh'];
+  function lang() {
+    var l = window.AIDODO_LANG ? window.AIDODO_LANG() : ((document.documentElement.getAttribute('lang') || 'ko').slice(0, 2));
+    return L.indexOf(l) >= 0 ? l : 'ko';
+  }
+  function esc(v) {
+    return String(v == null ? '' : v).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+  function loc(p, field) {
+    var m = (p && p.i18n && p.i18n[field]) || null;
+    if (m && m[lang()]) return m[lang()];
+    return (p && p[field]) || '';
+  }
+  function startersOf(p) {
+    var m = (p && p.i18n && p.i18n.starters) || null;
+    if (m && m[lang()] && m[lang()].length) return m[lang()];
+    return (p && p.starters) || [];
+  }
+
+  var AM = { personas: null, loading: false, error: null, chat: null, busy: false, panc: { loaded: false, cards: [] } };
+
+  var gridCards = document.getElementById('amGridCards');
+  var countEl = document.getElementById('amCount');
+  var loadingEl = document.getElementById('amLoading');
+
+  /* ---------- 아마추어 10인 ---------- */
+  function cardHtml(p) {
+    var meta = [loc(p, 'city'), loc(p, 'country')].filter(Boolean).join(' · ');
+    var tags = startersOf(p).slice(0, 2);
+    return '<article class="am-card" data-am-card="' + esc(p.id) + '">' +
+      '<div class="am-card-top">' +
+        '<span class="am-ava" aria-hidden="true">' + esc(p.emoji || '🌍') + '</span>' +
+        '<div class="am-id"><p class="am-name">' + esc(p.name) + '</p>' +
+        '<p class="am-loc">' + esc(meta) + '</p></div>' +
+      '</div>' +
+      '<p class="am-tagline">' + esc(loc(p, 'tagline')) + '</p>' +
+      '<p class="am-bio">' + esc(loc(p, 'bio')) + '</p>' +
+      (tags.length ? '<div class="am-tags">' + tags.map(function (t) { return '<span>' + esc(String(t).slice(0, 26)) + '</span>'; }).join('') + '</div>' : '') +
+      '<div class="am-acts">' +
+        '<button class="btn btn-primary btn-sm" type="button" data-am-open="' + esc(p.id) + '">' + T('대화하기') + '</button>' +
+        '<a class="btn btn-outline btn-sm" href="#amPeople" data-nav="amPeople">' + T('판크 실제 명함') + '</a>' +
+      '</div>' +
+    '</article>';
+  }
+
+  function renderGrid() {
+    if (!gridCards) return;
+    if (AM.error === 'failed') {
+      gridCards.innerHTML = '<p class="am-loading">' + T('아마추어 10인을 불러오지 못했습니다. 잠시 뒤 새로고침해 주세요.') + '</p>';
+      return;
+    }
+    if (!AM.personas) {
+      if (loadingEl) loadingEl.hidden = false;
+      return;
+    }
+    gridCards.innerHTML = AM.personas.map(cardHtml).join('');
+    if (countEl) countEl.textContent = TV('{n}명', { n: AM.personas.length });
+  }
+
+  function loadPersonas(force) {
+    if (AM.personas && !force) { renderGrid(); return; }
+    if (AM.loading) return;
+    AM.loading = true;
+    AM.error = null;
+    fetch(API + '/v1/pro/amateur/personas?lang=' + encodeURIComponent(lang()), { headers: { Accept: 'application/json' } })
+      .then(function (r) { return r.json().then(function (d) { return { s: r.status, d: d }; }).catch(function () { return { s: r.status, d: {} }; }); })
+      .then(function (res) {
+        AM.loading = false;
+        if (res.s !== 200 || !res.d || !res.d.ok || !res.d.personas) { AM.error = 'failed'; renderGrid(); return; }
+        AM.personas = res.d.personas;
+        renderGrid();
+      })
+      .catch(function () { AM.loading = false; AM.error = 'failed'; renderGrid(); });
+  }
+
+  /* ---------- 판크 공개 명함 ---------- */
+  var pancNote = document.getElementById('pancIndexNote');
+  var pancResults = document.getElementById('pancResults');
+  var pancStatus = document.getElementById('pancStatus');
+  var pancForm = document.getElementById('pancSearchForm');
+  var pancQ = document.getElementById('pancSearchQ');
+  var pancDirect = document.getElementById('pancDirectId');
+  var pancDirectBtn = document.getElementById('pancDirectBtn');
+  var pancDirectStatus = document.getElementById('pancDirectStatus');
+
+  function setStatus(el, text, kind) {
+    if (!el) return;
+    el.className = 'am-status' + (kind ? ' is-' + kind : '');
+    el.textContent = text || '';
+  }
+
+  function pancCardHtml(c) {
+    var meta = [c.title, c.organization].filter(Boolean).join(' · ') || c.jobCategory || '';
+    var tags = (c.specialtyTags || []).concat(c.region ? [c.region] : []).slice(0, 4);
+    return '<article class="am-card is-panc" data-panc-card="' + esc(c.id) + '">' +
+      '<div class="am-card-top">' +
+        '<span class="am-ava" aria-hidden="true">🪪</span>' +
+        '<div class="am-id"><p class="am-name">' + esc(c.displayName || '') + '</p>' +
+        '<p class="am-loc">' + esc(meta) + '</p></div>' +
+      '</div>' +
+      '<p class="am-tagline">' + T('실제 사람 · 판크 명함 AI') + '</p>' +
+      (c.bio ? '<p class="am-bio">' + esc(c.bio) + '</p>' : '') +
+      (tags.length ? '<div class="am-tags">' + tags.map(function (t) { return '<span>' + esc(t) + '</span>'; }).join('') + '</div>' : '') +
+      '<div class="am-acts">' +
+        '<button class="btn btn-primary btn-sm" type="button" data-panc-open="' + esc(c.id) + '">' + T('판크 AI와 대화') + '</button>' +
+        '<a class="btn btn-outline btn-sm" href="' + esc(c.cardUrl) + '" target="_blank" rel="noopener">' + T('명함 열기') + '</a>' +
+      '</div>' +
+    '</article>';
+  }
+
+  function renderPanc(list) {
+    if (!pancResults) return;
+    pancResults.innerHTML = (list || []).map(pancCardHtml).join('');
+  }
+
+  function pancSearch(q) {
+    if (!pancResults) return;
+    setStatus(pancStatus, T('판크 공개 명함을 찾는 중입니다…'));
+    var url = API + '/v1/pro/panc/search?lang=' + encodeURIComponent(lang()) + '&limit=12' + (q ? '&q=' + encodeURIComponent(q) : '');
+    fetch(url, { headers: { Accept: 'application/json' } })
+      .then(function (r) { return r.json().then(function (d) { return { s: r.status, d: d }; }).catch(function () { return { s: r.status, d: {} }; }); })
+      .then(function (res) {
+        var d = res.d || {};
+        if (res.s !== 200 || !d.ok) { setStatus(pancStatus, T('판크 명함을 불러오지 못했습니다. 잠시 뒤 다시 시도해 주세요.'), 'err'); return; }
+        if (d.available === false) {
+          if (pancNote) pancNote.textContent = T('판크 공개 명함 목록을 지금 불러오지 못했습니다. 아래에서 명함 주소·ID로 직접 조회할 수 있습니다.');
+          setStatus(pancStatus, T('판크가 응답하지 않아 공개 목록을 못 읽었습니다. 명함 주소로 직접 불러와 주세요.'), 'err');
+          renderPanc([]);
+          return;
+        }
+        AM.panc.loaded = true;
+        AM.panc.cards = d.cards || [];
+        if (pancNote) {
+          pancNote.textContent = TV('판크에 공개된 명함 {n}장을 읽었습니다. 이름·직함·소개로 찾아보세요. 비공개 명함·주소록은 판크 로그인에서만 보입니다.', { n: d.indexed || AM.panc.cards.length });
+        }
+        renderPanc(AM.panc.cards);
+        setStatus(pancStatus, AM.panc.cards.length ? TV('{n}장을 찾았습니다. 고르면 그 사람의 판크 AI와 대화가 열립니다.', { n: AM.panc.cards.length }) : T('해당하는 공개 명함이 없습니다. 다른 말로 찾아보세요.'), AM.panc.cards.length ? 'ok' : '');
+      })
+      .catch(function () { setStatus(pancStatus, T('판크 명함을 불러오지 못했습니다. 연결을 확인해 주세요.'), 'err'); });
+  }
+
+  function cardIdFrom(text) {
+    var t = String(text || '').trim();
+    var m = t.match(/([a-z0-9]{8,40})\s*\/?\s*$/i);
+    if (/\//.test(t)) {
+      var m2 = t.match(/\/c\/([a-z0-9]{8,40})/i);
+      if (m2) return m2[1];
+    }
+    return m ? m[1] : '';
+  }
+
+  function pancDirectLoad() {
+    var id = cardIdFrom(pancDirect ? pancDirect.value : '');
+    if (!id) { setStatus(pancDirectStatus, T('명함 주소나 ID를 확인해 주세요. 예: panc.krsys.net/c/cmvv6c7eb009jnbb2hehlkf2u'), 'err'); return; }
+    setStatus(pancDirectStatus, T('명함을 불러오는 중입니다…'));
+    fetch(API + '/v1/pro/panc/card/' + encodeURIComponent(id) + '?lang=' + encodeURIComponent(lang()), { headers: { Accept: 'application/json' } })
+      .then(function (r) { return r.json().then(function (d) { return { s: r.status, d: d }; }).catch(function () { return { s: r.status, d: {} }; }); })
+      .then(function (res) {
+        if (res.s !== 200 || !res.d || !res.d.ok || !res.d.card) {
+          setStatus(pancDirectStatus, res.s === 404 ? T('이 명함은 공개되어 있지 않습니다(비공개·중지). 판크에서 직접 확인해 주세요.') : T('명함을 불러오지 못했습니다.'), 'err');
+          return;
+        }
+        setStatus(pancDirectStatus, TV('{name} 님의 명함을 열었습니다.', { name: res.d.card.displayName || '' }), 'ok');
+        renderPanc([res.d.card]);
+        setStatus(pancStatus, '');
+      })
+      .catch(function () { setStatus(pancDirectStatus, T('명함을 불러오지 못했습니다. 연결을 확인해 주세요.'), 'err'); });
+  }
+
+  if (pancForm) pancForm.addEventListener('submit', function (e) { e.preventDefault(); pancSearch((pancQ && pancQ.value || '').trim()); });
+  if (pancDirectBtn) pancDirectBtn.addEventListener('click', pancDirectLoad);
+  if (pancDirect) pancDirect.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); pancDirectLoad(); } });
+
+  document.addEventListener('click', function (e) {
+    var b = e.target && e.target.closest ? e.target.closest('[data-am-open]') : null;
+    if (!b) return;
+    openAmateur(b.getAttribute('data-am-open'));
+  });
+  document.addEventListener('click', function (e) {
+    var b = e.target && e.target.closest ? e.target.closest('[data-panc-open]') : null;
+    if (!b) return;
+    var id = b.getAttribute('data-panc-open');
+    var card = (AM.panc.cards || []).filter(function (c) { return c.id === id; })[0];
+    if (card) openPancCard(card);
+    else {
+      fetch(API + '/v1/pro/panc/card/' + encodeURIComponent(id) + '?lang=' + encodeURIComponent(lang()))
+        .then(function (r) { return r.json(); })
+        .then(function (d) { if (d && d.ok && d.card) openPancCard(d.card); })
+        .catch(function () {});
+    }
+  });
+
+  /* ---------- 대화 시트 (아마추어 / 판크 공용) ---------- */
+  var sheet = document.getElementById('amChat');
+  var msgsEl = document.getElementById('amChatMsgs');
+  var inputEl = document.getElementById('amChatInput');
+  var sendBtn = document.getElementById('amChatSend');
+  var statusEl = document.getElementById('amChatStatus');
+  var startersEl = document.getElementById('amChatStarters');
+  var startEl = document.getElementById('amChatStart');
+
+  function addMsg(who, text) {
+    if (!msgsEl) return;
+    var mine = who === 'me';
+    var wrap = document.createElement('div');
+    wrap.className = 'consult-msg' + (mine ? ' is-me' : '');
+    var av = document.createElement('span');
+    av.className = 'av';
+    av.textContent = mine ? T('나') : (AM.chat && AM.chat.ava ? AM.chat.ava : 'AI');
+    var bub = document.createElement('div');
+    bub.className = 'bub';
+    var pEl = document.createElement('p');
+    pEl.textContent = text;
+    bub.appendChild(pEl);
+    wrap.appendChild(av);
+    wrap.appendChild(bub);
+    msgsEl.appendChild(wrap);
+    msgsEl.scrollTop = msgsEl.scrollHeight;
+  }
+
+  function paintHeader() {
+    var c = AM.chat;
+    if (!c) return;
+    var nm = document.getElementById('amChatName');
+    var sub = document.getElementById('amChatSub');
+    var ava = document.getElementById('amChatAva');
+    var badges = document.getElementById('amChatBadges');
+    var hint = document.getElementById('amChatHint');
+    var fee = document.getElementById('amChatFee');
+    var link = document.getElementById('amChatPanc');
+    if (nm) nm.textContent = c.name || '';
+    if (sub) sub.textContent = c.sub || '';
+    if (ava) ava.textContent = c.ava || 'AI';
+    if (badges) {
+      badges.innerHTML = c.mode === 'panc'
+        ? '<span class="am-badge is-real">' + T('실제 사람 · 판크 명함') + '</span><span class="am-badge">' + esc(c.sub || '') + '</span>'
+        : '<span class="am-badge is-ai">' + T('AI 가상 인물') + '</span><span class="am-badge">' + esc(c.city || '') + '</span>';
+    }
+    if (hint) hint.textContent = c.mode === 'panc'
+      ? T('그 사람의 판크 명함 AI가 직접 답합니다. 대화는 판크 쪽 기록에도 남습니다.')
+      : T('아무 말이나 편하게 적어 주세요. 정해진 버튼이 아니라 자유 문장에 그 사람 말투로 답합니다.');
+    if (fee) {
+      fee.innerHTML = c.mode === 'panc'
+        ? '<b>' + T('지금은 무료 체험 · 연락·미팅은 명함에서') + '</b><span>' + T('답변은 판크 명함 AI가 만듭니다. 실제 약속·견적·연락은 명함 페이지의 본인 확인을 거칩니다.') + '</span>'
+        : '<b>' + T('지금은 무료 체험 · AI 가상 인물') + '</b><span>' + T('아마추어 10인은 AI가 만든 가상 인물입니다. 실제 사람과 이어지려면 판크 명함에서 본인 확인 뒤 연락·미팅으로 넘어갑니다. 소액 과금(초당 1원·100원대)은 정식 오픈 때 적용됩니다.') + '</span>';
+    }
+    if (link) {
+      if (c.mode === 'panc' && c.cardUrl) {
+        link.setAttribute('href', c.cardUrl);
+        link.setAttribute('target', '_blank');
+        link.setAttribute('rel', 'noopener');
+        link.textContent = T('명함에서 연락처·미팅 남기기');
+      } else {
+        link.setAttribute('href', '#amPeople');
+        link.removeAttribute('target');
+        link.setAttribute('data-nav', 'amPeople');
+        link.textContent = T('판크에서 실제 사람 찾기');
+      }
+    }
+  }
+
+  function paintStarters(list) {
+    if (!startersEl) return;
+    startersEl.innerHTML = (list || []).map(function (t) {
+      return '<button class="cs-chip" type="button" data-am-chip="' + esc(t) + '">' + esc(t) + '</button>';
+    }).join('');
+    if (startEl) startEl.hidden = !(list && list.length);
+  }
+
+  function openAmateur(id) {
+    var p = (AM.personas || []).filter(function (x) { return x.id === id; })[0];
+    if (!p) { loadPersonas(); return; }
+    window.AIDODO_TRACK = 'work';
+    AM.chat = {
+      mode: 'amateur', id: p.id, name: p.name, ava: String(p.name || 'A').replace(/[^0-9A-Za-z가-힣]/g, '').slice(0, 1) || 'A',
+      sub: [loc(p, 'city'), loc(p, 'country')].filter(Boolean).join(' · '), city: loc(p, 'city'), history: [], sessionKey: null
+    };
+    if (msgsEl) msgsEl.innerHTML = '';
+    if (statusEl) { statusEl.className = 'consult-status'; statusEl.textContent = ''; }
+    paintHeader();
+    paintStarters(startersOf(p));
+    addMsg('expert', loc(p, 'greet') || T('안녕하세요! 편하게 말 걸어 주세요.'));
+    if (inputEl) { inputEl.value = ''; inputEl.disabled = false; }
+    if (sendBtn) sendBtn.disabled = false;
+    if (sheet) { sheet.hidden = false; document.body.style.overflow = 'hidden'; }
+    setTimeout(function () { if (inputEl) inputEl.focus(); }, 80);
+  }
+
+  function openPancCard(card) {
+    if (!card) return;
+    AM.chat = {
+      mode: 'panc', id: card.id, name: card.displayName || '', ava: String(card.displayName || 'P').replace(/[^0-9A-Za-z가-힣]/g, '').slice(0, 1) || 'P',
+      sub: [card.title, card.organization].filter(Boolean).join(' · ') || T('판크 명함'),
+      cardUrl: card.cardUrl, history: [], sessionKey: null
+    };
+    if (msgsEl) msgsEl.innerHTML = '';
+    if (statusEl) { statusEl.className = 'consult-status'; statusEl.textContent = ''; }
+    paintHeader();
+    paintStarters([]);
+    addMsg('expert', TV('{name} 님의 판크(PANC) 명함 AI입니다. 편하게 물어보세요. 실제 연락·미팅은 명함에서 본인 확인 뒤에 이어집니다.', { name: card.displayName || '' }));
+    if (inputEl) { inputEl.value = ''; inputEl.disabled = false; }
+    if (sendBtn) sendBtn.disabled = false;
+    if (sheet) { sheet.hidden = false; document.body.style.overflow = 'hidden'; }
+    setTimeout(function () { if (inputEl) inputEl.focus(); }, 80);
+  }
+
+  function closeChat() {
+    if (!sheet) return;
+    sheet.hidden = true;
+    document.body.style.overflow = '';
+  }
+  var closeBtn = document.getElementById('amChatClose');
+  if (closeBtn) closeBtn.addEventListener('click', closeChat);
+  if (sheet) sheet.addEventListener('click', function (e) { if (e.target === sheet) closeChat(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && sheet && !sheet.hidden) closeChat(); });
+
+  function setBusy(on) {
+    AM.busy = !!on;
+    if (sendBtn) sendBtn.disabled = !!on;
+    if (inputEl) inputEl.disabled = !!on;
+  }
+
+  function send() {
+    var c = AM.chat;
+    if (!c || AM.busy || !inputEl) return;
+    var text = (inputEl.value || '').trim();
+    if (!text) { inputEl.focus(); return; }
+    inputEl.value = '';
+    addMsg('me', text);
+    if (startEl) startEl.hidden = true;
+    c.history.push({ role: 'user', text: text });
+    setBusy(true);
+    if (statusEl) { statusEl.className = 'consult-status'; statusEl.textContent = c.mode === 'panc' ? T('판크 명함 AI가 답하는 중…') : T('답을 쓰는 중…'); }
+
+    var url = c.mode === 'panc' ? API + '/v1/pro/panc/ask' : API + '/v1/pro/amateur/chat';
+    var body = c.mode === 'panc'
+      ? { cardId: c.id, message: text, lang: lang(), sessionKey: c.sessionKey || '' }
+      : { personaId: c.id, message: text, lang: lang(), history: c.history.slice(-12) };
+
+    fetch(url, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+      body: JSON.stringify(body)
+    })
+      .then(function (r) { return r.json().then(function (d) { return { s: r.status, d: d }; }).catch(function () { return { s: r.status, d: {} }; }); })
+      .then(function (res) {
+        setBusy(false);
+        var d = res.d || {};
+        if (res.s !== 200 || !d.ok || !d.reply) {
+          var msg = res.s === 429 ? T('잠시 요청이 많습니다. 1분 뒤 다시 시도해 주세요.')
+            : (d.error === 'persona_not_found' ? T('이 인물을 찾지 못했습니다. 새로고침해 주세요.')
+            : (d.note || T('답을 받지 못했습니다. 잠시 뒤 다시 시도해 주세요.')));
+          if (statusEl) { statusEl.className = 'consult-status is-err'; statusEl.textContent = msg; }
+          return;
+        }
+        addMsg('expert', d.reply);
+        c.history.push({ role: 'assistant', text: d.reply });
+        if (c.mode === 'panc' && d.sessionKey) c.sessionKey = d.sessionKey;
+        if (statusEl) {
+          statusEl.className = 'consult-status is-ok';
+          statusEl.textContent = c.mode === 'panc'
+            ? T('판크 명함 AI의 실제 응답입니다.')
+            : (d.replySource === 'gemini' ? T('AI 응답 · Gemini') : T('AI 응답 · 인물 설정 기반'));
+        }
+        if (inputEl) inputEl.focus();
+      })
+      .catch(function () {
+        setBusy(false);
+        if (statusEl) { statusEl.className = 'consult-status is-err'; statusEl.textContent = T('연결하지 못했습니다. 잠시 뒤 다시 시도해 주세요.'); }
+      });
+  }
+
+  if (sendBtn) sendBtn.addEventListener('click', send);
+  if (inputEl) inputEl.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); send(); }
+  });
+  document.addEventListener('click', function (e) {
+    var chip = e.target && e.target.closest ? e.target.closest('[data-am-chip]') : null;
+    if (!chip) return;
+    if (!inputEl) return;
+    inputEl.value = chip.getAttribute('data-am-chip') || '';
+    send();
+  });
+
+  document.addEventListener('aidodo:lang', function () {
+    if (AM.personas) renderGrid();
+    if (AM.panc.loaded) renderPanc(AM.panc.cards);
+    if (AM.chat && sheet && !sheet.hidden) paintHeader();
+  });
+
+  window.AIDODO_AMATEUR_VIEW = function () {
+    loadPersonas();
+    if (!AM.panc.loaded) pancSearch('');
+  };
+  if (document.getElementById('view-amateur') && !document.getElementById('view-amateur').hidden) {
+    window.AIDODO_AMATEUR_VIEW();
+  }
+  window.AIDODO_OPEN_AMATEUR = openAmateur;
+  window.AIDODO_OPEN_PANC_CARD = openPancCard;
+})();
+
 (function () {
   'use strict';
   var T = function (k) { return window.AIDODO_T ? window.AIDODO_T(k) : k; };
@@ -4831,37 +5397,56 @@
     openAuth(isPanc ? 'panc' : 'chat', el);
   }, true);
 
-  /* ---------- 가족 분신 ---------- */
+  /* ---------- 가족 · 반려동물 AI 모델 (10문항 설문 → 실시간 AI 대화) ---------- */
   var famGrid = document.getElementById('famGrid');
   var famEmpty = document.getElementById('famEmpty');
   var famStatus = document.getElementById('famStatus');
+  var AMAPI = (window.AIDODO_PRO_API || 'https://api.aidodo.kr').replace(/\/+$/, '');
+  var FAM_LANGS = ['ko', 'en', 'vi', 'ja', 'zh'];
+  function langCode() {
+    var l = window.AIDODO_LANG ? window.AIDODO_LANG() : ((document.documentElement.getAttribute('lang') || 'ko').slice(0, 2));
+    return FAM_LANGS.indexOf(l) >= 0 ? l : 'ko';
+  }
   var REL = {
     son: { t: '자식 (아들)', s: '성장한 아들과의 대화' },
     daughter: { t: '자식 (딸)', s: '성장한 딸과의 대화' },
-    parent: { t: '부모님 (기억·추모)', s: '남겨 둔 말씀과 추억' },
-    mentor: { t: '개인 멘토', s: '나를 키워 준 사람' }
+    parent: { t: '부모님', s: '남겨 둔 말씀과 추억' },
+    spouse: { t: '배우자', s: '가장 가까운 사람' },
+    sibling: { t: '형제·자매', s: '같이 자란 사람' },
+    friend: { t: '친구·지인', s: '편하게 말 트던 사람' },
+    mentor: { t: '개인 멘토', s: '나를 키워 준 사람' },
+    pet: { t: '반려동물', s: '강아지 · 고양이 · 무지개다리 건넌 아이' }
   };
   function relOf(v) { return REL[v] ? T(REL[v].t) : T('개인 멘토'); }
   function famById(id) {
     for (var i = 0; i < S.families.length; i++) if (S.families[i].id === id) return S.families[i];
     return null;
   }
+  function isPet(f) { return !!(f && (f.kind === 'pet' || f.target === 'pet')); }
+  function surveyCount(f) {
+    var sv = (f && f.survey) || {};
+    var n = 0;
+    for (var k in sv) { if (Object.prototype.hasOwnProperty.call(sv, k) && String(sv[k] || '').trim()) n++; }
+    return n;
+  }
 
   function renderFamilies() {
     if (!famGrid) return;
     var html = '<button class="fam-new" type="button" data-fam-new>' +
-      '<b>+ ' + T('새 가족 분신 만들기') + '</b>' +
-      '<span>' + T('자식(아들·딸)·부모님(기억·추모)·개인 멘토 · 1분이면 만들어집니다.') + '</span>' +
+      '<b>+ ' + T('새 가족 · 반려동물 AI 모델 만들기') + '</b>' +
+      '<span>' + T('부모님·자녀·배우자·친구, 그리고 강아지·고양이 — 10문항 설문이면 그 사람(그 아이)의 AI 모델이 만들어집니다.') + '</span>' +
       '</button>';
     S.families.forEach(function (f) {
       var mem = String(f.memory || '').trim();
       var tone = String(f.tone || '').trim();
+      var svn = surveyCount(f);
       html += '<article class="fam-card">' +
-        '<div class="fam-top"><span class="fam-ava">' + esc((f.name || '家').slice(0, 2)) + '</span>' +
+        '<div class="fam-top"><span class="fam-ava">' + esc(isPet(f) ? '🐾' : (f.name || '家').slice(0, 2)) + '</span>' +
         '<div style="min-width:0;"><span class="fam-rel">' + esc(relOf(f.target)) + '</span>' +
         '<p class="fam-name">' + esc(f.name || '') + '</p></div></div>' +
         (tone ? '<p class="fam-meta">' + esc(T('말투') + ' · ' + tone) + '</p>' : '') +
         (mem ? '<p class="fam-meta">' + esc(T('추억') + ' · ' + mem) + '</p>' : '') +
+        '<p class="fam-meta">' + (svn ? esc(TV('10문항 중 {n}개 기록 · AI 대화 준비됨', { n: svn })) : T('설문을 채우면 답이 더 정확해집니다')) + '</p>' +
         '<p class="fam-meta">' + (f.panc ? esc(T('PANC 연결') + ' · ' + f.panc) : T('PANC ID 미등록 · 초안까지만 저장')) + '</p>' +
         '<div class="fam-acts">' +
         '<button class="btn btn-primary btn-sm" type="button" data-fam-talk="' + esc(f.id) + '">' + T('대화 이어가기') + '</button>' +
@@ -4889,20 +5474,63 @@
     var id = t.getAttribute('data-fam-del');
     var f = famById(id);
     if (!f) return;
-    if (!window.confirm(TV('{name} 가족 분신과 대화 기록을 이 브라우저에서 지울까요? 되돌릴 수 없습니다.', { name: f.name || '' }))) return;
+    if (!window.confirm(TV('{name} AI 모델과 대화 기록을 이 브라우저에서 지울까요? 되돌릴 수 없습니다.', { name: f.name || '' }))) return;
     S.families = S.families.filter(function (x) { return x.id !== id; });
     delete S.chats[id];
     S.recent = S.recent.filter(function (r) { return r.key !== 'fam:' + id; });
     save();
     renderFamilies();
     renderRecent();
-    toast(T('가족 분신을 지웠습니다.'), true);
+    toast(T('AI 모델을 지웠습니다.'), true);
   });
 
-  /* 만들기 시트 */
+  /* 만들기 시트 — 가족 / 반려동물 탭 */
+  var famKind = 'family';
+  function famField(id) { var el = document.getElementById(id); return el ? String(el.value || '').trim() : ''; }
+  function paintFamKind() {
+    [].slice.call(document.querySelectorAll('.fam-tab')).forEach(function (b) {
+      b.setAttribute('aria-selected', b.getAttribute('data-fam-kind') === famKind ? 'true' : 'false');
+    });
+    [].slice.call(document.querySelectorAll('[data-fam-q]')).forEach(function (q) {
+      var pet = q.getAttribute('data-fam-q') === 'pet';
+      q.style.display = (famKind === 'pet') === pet ? 'block' : 'none';
+    });
+  }
+  document.addEventListener('click', function (e) {
+    var b = e.target && e.target.closest ? e.target.closest('[data-fam-kind]') : null;
+    if (!b) return;
+    famKind = b.getAttribute('data-fam-kind') === 'pet' ? 'pet' : 'family';
+    paintFamKind();
+  });
+  /* 예시 칩 — 누르면 해당 입력칸에 채운다 */
+  document.addEventListener('click', function (e) {
+    var chip = e.target && e.target.closest ? e.target.closest('.sv-chip[data-v]') : null;
+    if (!chip) return;
+    var box = chip.closest('[data-chips]');
+    var targetId = box ? box.getAttribute('data-chips') : '';
+    var el = targetId ? document.getElementById(targetId) : null;
+    if (!el) return;
+    var val = chip.getAttribute('data-v') || '';
+    if (el.tagName === 'TEXTAREA' || (el.value || '').trim()) {
+      el.value = el.value ? el.value + ', ' + val : val;
+    } else {
+      el.value = val;
+    }
+    [].slice.call(box.querySelectorAll('.sv-chip')).forEach(function (c) {
+      c.style.borderColor = c === chip ? 'var(--navy)' : '';
+      c.style.background = c === chip ? '#EFF3F9' : '';
+    });
+  });
+
   function openFamForm() {
     var f = document.getElementById('famForm');
-    if (f) f.reset();
+    if (f) {
+      try { f.reset(); } catch (e) {}
+      [].slice.call(f.querySelectorAll('input, textarea')).forEach(function (el) { el.value = ''; });
+    }
+    famKind = 'family';
+    paintFamKind();
+    [].slice.call(document.querySelectorAll('.fam-box .sv-chip')).forEach(function (c) { c.style.borderColor = ''; c.style.background = ''; });
     if (famStatus) { famStatus.textContent = ''; famStatus.className = 'fam-status'; }
     openSheet('famSheet');
     var nameEl = document.getElementById('famName');
@@ -4911,31 +5539,78 @@
   var famCancel = document.getElementById('famCancel');
   if (famCancel) famCancel.addEventListener('click', function () { closeSheet('famSheet'); });
 
+  function buildSurvey(kind) {
+    var sv = {};
+    if (kind === 'pet') {
+      sv.species = famField('petSpecies');
+      sv.ageSpan = famField('petAge');
+      sv.snacks = famField('petSnacks');
+      sv.play = famField('petPlay');
+      sv.quirk = famField('petQuirk');
+      sv.sounds = famField('petSounds');
+      sv.character = famField('petCharacter');
+      sv.memories = famField('petMemory');
+      sv.message = famField('petMessage');
+    } else {
+      sv.relation = famField('famRelation');
+      sv.targetName = famField('famName');
+      sv.birthday = famField('famBirthday');
+      sv.hometown = famField('famHome');
+      sv.callsMe = famField('famCallsMe');
+      sv.tone = famField('famTone');
+      sv.habits = famField('famHabits');
+      sv.character = famField('famCharacter');
+      sv.likes = famField('famLikes');
+      sv.worries = famField('famWorries');
+      sv.memories = famField('famMemory');
+      sv.rules = famField('famRules');
+    }
+    var out = {};
+    for (var k in sv) { if (Object.prototype.hasOwnProperty.call(sv, k) && String(sv[k] || '').trim()) out[k] = sv[k]; }
+    return out;
+  }
+
   var famSave = document.getElementById('famSave');
   if (famSave) famSave.addEventListener('click', function () {
-    var form = document.getElementById('famForm');
-    var picked = form ? form.querySelector('input[name="famTarget"]:checked') : null;
-    var name = (document.getElementById('famName').value || '').trim();
-    var tone = (document.getElementById('famTone').value || '').trim();
-    var memory = (document.getElementById('famMemory').value || '').trim();
-    var panc = (document.getElementById('famPanc').value || '').trim();
+    var kind = famKind;
+    var name = kind === 'pet' ? (famField('petName') || famField('petSpecies')) : famField('famName');
+    var sv = buildSurvey(kind);
     if (!name) {
-      if (famStatus) { famStatus.className = 'fam-status'; famStatus.textContent = T('호칭이나 이름을 먼저 적어 주세요. 예: 준호, 우리 아들, 어머니'); }
-      document.getElementById('famName').focus();
+      if (famStatus) {
+        famStatus.className = 'fam-status';
+        famStatus.textContent = kind === 'pet' ? T('이름이나 애칭을 먼저 적어 주세요. 예: 콩이') : T('이름이나 애칭을 먼저 적어 주세요. 예: 어머니, 준호');
+      }
+      var focusEl = document.getElementById(kind === 'pet' ? 'petName' : 'famName');
+      if (focusEl) focusEl.focus();
       return;
     }
-    if (!tone && !memory) {
-      if (famStatus) { famStatus.className = 'fam-status'; famStatus.textContent = T('말투·성향이나 기억하고 싶은 추억 중 하나는 적어 주세요. 그 내용으로 답합니다.'); }
-      document.getElementById('famTone').focus();
+    if (Object.keys(sv).length < 2) {
+      if (famStatus) {
+        famStatus.className = 'fam-status';
+        famStatus.textContent = T('두 항목 이상은 적어 주세요. 말투·추억·좋아하는 것이 답변을 결정합니다.');
+      }
       return;
     }
-    var f = { id: uid(), target: picked ? picked.value : 'mentor', name: name, tone: tone, memory: memory, panc: panc, createdAt: now() };
+    var relVal = famField('famRelation');
+    var target = kind === 'pet' ? 'pet' : (REL[relVal] ? relVal : (/딸/.test(relVal) ? 'daughter' : /아들/.test(relVal) ? 'son' : /어머니|아버지|부모/.test(relVal) ? 'parent' : /배우자|남편|아내/.test(relVal) ? 'spouse' : /형|누나|언니|동생/.test(relVal) ? 'sibling' : /친구|지인/.test(relVal) ? 'friend' : 'mentor'));
+    var f = {
+      id: uid(), kind: kind, target: target,
+      name: name,
+      tone: sv.tone || sv.character || '',
+      memory: sv.memories || '',
+      panc: famField('famPanc'),
+      birthday: sv.birthday || '',
+      home: sv.hometown || '',
+      callsMe: sv.callsMe || '',
+      survey: sv,
+      createdAt: now()
+    };
     S.families.push(f);
     S.chats[f.id] = [];
     save();
     renderFamilies();
-    if (famStatus) { famStatus.className = 'fam-status is-ok'; famStatus.textContent = T('내 가족 보관함에 저장했습니다. 이제 대화를 시작합니다.'); }
-    toast(TV('{name} 가족 분신을 내 가족 보관함에 만들었습니다.', { name: name }), true);
+    if (famStatus) { famStatus.className = 'fam-status is-ok'; famStatus.textContent = T('내 서랍(비공개)에 저장했습니다. 이제 대화를 시작합니다.'); }
+    toast(TV('{name} AI 모델을 내 서랍에 만들었습니다.', { name: name }), true);
     setTimeout(function () { closeSheet('famSheet'); openFamChat(f.id); }, 300);
   });
 
@@ -4943,22 +5618,37 @@
   var fchatMsgs = document.getElementById('fchatMsgs');
   var fchatInput = document.getElementById('fchatInput');
   var curFam = null;
+  var famBusy = false;
 
   function chatOf(id) {
     if (!S.chats[id]) S.chats[id] = [];
     return S.chats[id];
   }
   function greeting(f) {
+    var pet = isPet(f);
+    if (pet) {
+      if (/건넌|2024|2023|별|하늘/.test(String(f.survey && f.survey.ageSpan || ''))) {
+        return TV('*천천히 다가와 손끝을 콕 건드린다* 보고 싶었어, {name}! 여기서 계속 네 냄새 맡고 있었어.', { name: f.name });
+      }
+      return TV('*꼬리를 세차게 흔들며 달려온다* {name}야! 오늘 어디 갔었어? 나 계속 기다렸어.', { name: f.name });
+    }
+    var calls = String(f.callsMe || (f.survey && f.survey.callsMe) || '').trim();
     var mem = String(f.memory || '').split(/[,\n.·]/)[0].trim();
     if (f.target === 'parent') {
-      return TV('{name}이다. 잘 지냈니? {mem} 생각이 나서 나도 한참 앉아 있었어. 오늘은 어땠어?', { name: f.name, mem: mem || T('네 어릴 적 집 앞길') });
+      return calls
+        ? TV('{calls}, 나다. 잘 지냈니? {mem} 생각이 나서 나도 한참 앉아 있었어. 오늘은 어땠어?', { calls: calls, mem: mem || T('네 어릴 적 집 앞길') })
+        : TV('나다. 잘 지냈니? {mem} 생각이 나서 나도 한참 앉아 있었어. 오늘은 어땠어?', { mem: mem || T('네 어릴 적 집 앞길') });
     }
     if (f.target === 'son' || f.target === 'daughter') {
-      return TV('아빠(엄마)야. 요즘 바쁘지? {mem} 이야기하면 네 얼굴이 떠올라. 오늘은 좀 어땠어?', { name: f.name, mem: mem || T('같이 걷던 길') });
+      return TV('{name}야. 요즘 바쁘지? {mem} 이야기하면 네 얼굴이 떠올라. 오늘은 좀 어땠어?', { name: f.name, mem: mem || T('같이 걷던 길') });
     }
     return TV('{name}이야. {mem} 이야기를 같이 떠올려 보자. 오늘 어떤 하루였어?', { name: f.name, mem: mem || T('우리가 나누던 이야기') });
   }
   function famReply(f, text) {
+    var pet = isPet(f);
+    if (pet) {
+      return TV('*고개를 갸웃하며 손끝을 콕 건드린다* {name}야, 나 여기 있어. 오늘 어땠어?', { name: f.name });
+    }
     var mem = String(f.memory || '').split(/[,\n.·]/)[0].trim() || T('우리가 나눈 이야기');
     var tone = String(f.tone || '').split(/[,\n.·]/)[0].trim();
     if (/보고|그립|보고싶|생각나/.test(text)) {
@@ -4980,7 +5670,7 @@
     fchatMsgs.innerHTML = msgs.map(function (m) {
       var mine = m.who === 'me';
       return '<div class="consult-msg' + (mine ? ' is-me' : '') + '">' +
-        '<span class="av">' + (mine ? T('나') : esc((curFam.name || '家').slice(0, 1))) + '</span>' +
+        '<span class="av">' + (mine ? T('나') : esc(isPet(curFam) ? '🐾' : (curFam.name || '家').slice(0, 1))) + '</span>' +
         '<div class="bub"><p>' + esc(m.text) + '</p></div></div>';
     }).join('');
     fchatMsgs.scrollTop = fchatMsgs.scrollHeight;
@@ -4995,15 +5685,15 @@
     var sub = document.getElementById('fchatSub');
     var av = document.getElementById('fchatAva');
     if (nm) nm.textContent = f.name || '';
-    if (sub) sub.textContent = TV('{rel} · 내 가족 보관함 · 비공개 · 과금 없음', { rel: relOf(f.target) });
-    if (av) av.textContent = (f.name || '家').slice(0, 1);
+    if (sub) sub.textContent = TV('{rel} · 내 서랍(비공개) · AI 모델 · 과금 없음', { rel: relOf(f.target) });
+    if (av) av.textContent = isPet(f) ? '🐾' : (f.name || '家').slice(0, 1);
     renderChat();
     pushRecent('fam:' + f.id, f.name || '', relOf(f.target));
     openSheet('famChat');
   }
 
   function sendFam() {
-    if (!curFam || !fchatInput) return;
+    if (!curFam || !fchatInput || famBusy) return;
     var text = (fchatInput.value || '').trim();
     if (!text) return;
     var msgs = chatOf(curFam.id);
@@ -5011,11 +5701,38 @@
     fchatInput.value = '';
     save();
     renderChat();
-    setTimeout(function () {
-      msgs.push({ who: 'fam', text: famReply(curFam, text), at: now() });
-      save();
-      renderChat();
-    }, 380);
+    famBusy = true;
+    var note = document.getElementById('fchatNote');
+    if (note) note.textContent = T('그 사람(그 아이)의 설정으로 답을 쓰는 중…');
+    var history = msgs.slice(-12).map(function (m) { return { role: m.who === 'me' ? 'user' : 'assistant', text: String(m.text || '') }; });
+    fetch(AMAPI + '/v1/pro/amateur/chat', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+      body: JSON.stringify({
+        message: text,
+        lang: langCode(),
+        history: history,
+        custom: { kind: isPet(curFam) ? 'pet' : 'family', name: curFam.name || '', survey: curFam.survey || {} }
+      })
+    })
+      .then(function (r) { return r.json().then(function (d) { return { s: r.status, d: d }; }).catch(function () { return { s: r.status, d: {} }; }); })
+      .then(function (res) {
+        famBusy = false;
+        var reply = (res.d && res.d.ok && res.d.reply) ? res.d.reply : famReply(curFam, text);
+        msgs.push({ who: 'fam', text: reply, at: now() });
+        save();
+        renderChat();
+        if (note) {
+          note.innerHTML = T('이 대화는 <b>이 브라우저에만</b> 저장됩니다. AI 답변은 내가 적은 10문항 설문으로 만들고, 서버에는 저장하지 않습니다. 실제 상대에게 전하려면 아래 <b>판크 전달</b>로 초안을 만들어 상대의 확인을 거칩니다.');
+        }
+      })
+      .catch(function () {
+        famBusy = false;
+        msgs.push({ who: 'fam', text: famReply(curFam, text), at: now() });
+        save();
+        renderChat();
+        if (note) note.textContent = T('지금은 AI에 연결하지 못해 적어 둔 말투로만 답했습니다.');
+      });
   }
   var fchatSend = document.getElementById('fchatSend');
   if (fchatSend) fchatSend.addEventListener('click', sendFam);
