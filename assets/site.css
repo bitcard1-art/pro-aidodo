@@ -997,3 +997,58 @@
     html{scroll-behavior:auto;}
     *{transition:none !important;}
   }
+
+/* ═══════════════════════════════════════════════════════════
+   2026-12-14 · 첫 화면 정리(설명은 메뉴로) · 폰 가독성/터치 48px · 앱 안전영역
+   ═══════════════════════════════════════════════════════════ */
+
+/* 메뉴로 옮긴 설명 블록 (입점 자격·비교 화면 맨 위) */
+.hero-moved{display:flex;flex-direction:column;gap:10px;padding-top:6px;padding-bottom:6px;}
+.hero-moved > p{margin:0;}
+
+/* 앱 안전영역 — 상태바·내비게이션바가 헤더·서랍을 덮지 않게 (0px 이면 무영향) */
+.site-header{padding-top:env(safe-area-inset-top,0px);}
+body{padding-bottom:env(safe-area-inset-bottom,0px);}
+.side-drawer{padding-top:calc(14px + env(safe-area-inset-top,0px));padding-bottom:calc(18px + env(safe-area-inset-bottom,0px));}
+.drawer-open [data-aidodo-cs],body.side-open [data-aidodo-cs]{display:none!important;}
+
+@media (max-width:640px){
+  /* 1) 본문·보조 문구 1~2px 확대 */
+  body{font-size:17px;}
+  .mh-kicker{font-size:13px;}
+  .br-k{font-size:12.5px;}
+  .br-t{font-size:17px;line-height:1.35;}
+  .br-d{font-size:13px;line-height:1.5;}
+  .mh-pop b,.mh-pop button{font-size:13px;}
+  .mkt-notice,.mn-badge{font-size:13px;}
+  .cat-tab span{font-size:13.5px;}
+  .expert-card p,.ec-role{font-size:13.5px;}
+  .section-lead{font-size:15.5px;}
+
+  /* 2) 헤더 터치 48px — 메뉴·언어·계정 */
+  .side-toggle{width:48px;height:48px;border-radius:13px;}
+  .side-toggle svg{width:22px;height:22px;}
+  .lang-select{min-height:46px;padding:0 12px;font-size:14px;}
+  .lang-select svg{width:15px;height:15px;}
+  .brand-name{font-size:17px;}
+  .brand-pro{font-size:12px;}
+  .nav-inner{gap:8px;padding:8px 12px;}
+
+  /* 3) 서랍(☰) — 큼직한 터치 */
+  .side-drawer{width:min(92vw,380px);}
+  .side-link{min-height:62px;padding:12px 12px;gap:12px;}
+  .side-link .sl-t{font-size:16px;}
+  .side-link .sl-d{font-size:12.8px;}
+  .side-link .sl-ico{width:38px;height:38px;}
+  .sd-title{font-size:18px;}
+  .side-close{min-width:46px;min-height:46px;}
+
+  /* 4) 첫 화면 갈래 카드 — 누르기 쉽게 */
+  .br-card{min-height:96px;padding:16px;}
+  .br-go{width:34px;height:34px;}
+}
+
+/* 앱 챗봇 버튼이 서랍(☰) 항목을 가리지 않게 — 서랍이 열려 있는 동안만 숨긴다 */
+body:has(.side-drawer.is-open) [data-aidodo-cs],
+body:has(.drawer.is-open) [data-aidodo-cs],
+body:has(.site-drawer.on) [data-aidodo-cs]{display:none!important}
