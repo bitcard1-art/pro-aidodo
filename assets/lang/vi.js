@@ -1838,4 +1838,5 @@ window.AIDODO_I18N.vi = {
   "아직 대화한 분신이 없습니다.": "Chưa có cuộc trò chuyện nào.",
   "메시지를 입력하세요": "Nhập tin nhắn",
   "예시 대화입니다": "Đây là cuộc trò chuyện ví dụ",
+  "이름·직함으로 찾기": "Tìm theo tên hoặc chức danh",
 };

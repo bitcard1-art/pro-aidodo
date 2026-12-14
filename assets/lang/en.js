@@ -1838,4 +1838,5 @@ window.AIDODO_I18N.en = {
   "아직 대화한 분신이 없습니다.": "No chats yet.",
   "메시지를 입력하세요": "Type a message",
   "예시 대화입니다": "This is an example chat",
+  "이름·직함으로 찾기": "Search by name or title",
 };

@@ -1489,8 +1489,10 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
   #view-amateur .am-tab{padding:9px 11px;}
   #view-amateur .am-cards{gap:8px;margin-top:12px;}
   #view-amateur .am-card{padding:12px 13px;gap:6px;}
-  #view-amateur .am-panc .container{padding-top:12px;}
-  #view-amateur .am-panel{scroll-margin-top:76px;}
+  #view-amateur .am-panc{padding-top:10px;}
+  #view-amateur .am-panc .container{padding-top:8px;}
+  #view-amateur .am-cta-row{margin-top:4px;}
+  #view-amateur .am-panel{scroll-margin-top:66px;}
   #view-amateur .am-search{margin:10px 0 0;flex-wrap:nowrap;gap:6px;}
   #view-amateur .am-search .am-search-field{flex:1 1 auto;min-width:0;}
   #view-amateur .am-search .btn{flex:0 0 auto;white-space:nowrap;padding:0 13px;height:44px;}
@@ -2113,7 +2115,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
         <form class="am-search" id="pancSearchForm" role="search">
           <label class="am-search-field">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg>
-            <input id="pancSearchQ" type="search" autocomplete="off" placeholder="이름·회사·직함으로 찾기 — 예: 케이알시스, 이사, 개발" aria-label="판크 공개 명함 검색">
+            <input id="pancSearchQ" type="search" autocomplete="off" placeholder="이름·직함으로 찾기" aria-label="판크 공개 명함 검색">
           </label>
           <button class="btn btn-primary" type="submit">판크에서 찾기</button>
         </form>
@@ -5257,7 +5259,10 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     e.preventDefault();
     var w = b.getAttribute('data-am-tab');
     var hash = w === 'great' ? 'amGreat' : 'amPeople';
-    if (location.hash !== '#' + hash) location.hash = hash;
+    /* 해시만 바꾸고(앵커 자동 스크롤 없이) 탭을 그 자리에서 전환한다 */
+    if (location.hash !== '#' + hash) {
+      try { history.replaceState(null, '', '#' + hash); } catch (e) { location.hash = hash; }
+    }
     setTab(w);
   });
 
