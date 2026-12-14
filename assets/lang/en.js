@@ -1474,4 +1474,5 @@ window.AIDODO_I18N.en = {
   "💬 최근 대화한 분신": "💬 Twins you talked with recently",
   "💼 일 · 전문가": "💼 Work · Expert",
   "하고 싶은 말을 적어 주세요.": "Write what you want to say.",
+  "로그인 체험 중 · 내 서랍 열림": "Sign-in demo · My Drawer is open",
 };

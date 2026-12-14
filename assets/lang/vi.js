@@ -1474,4 +1474,5 @@ window.AIDODO_I18N.vi = {
   "💬 최근 대화한 분신": "💬 Phân thân mới trò chuyện",
   "💼 일 · 전문가": "💼 Công việc · Chuyên gia",
   "하고 싶은 말을 적어 주세요.": "Hãy viết điều bạn muốn nói.",
+  "로그인 체험 중 · 내 서랍 열림": "Đang dùng thử đăng nhập · Ngăn của tôi đã mở",
 };

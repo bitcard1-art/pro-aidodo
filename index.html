@@ -4759,7 +4759,12 @@
       shelfWho.className = 'shelf-who' + (mem ? ' is-on' : (demo ? ' is-demo' : ''));
       shelfWho.textContent = mem ? (memberName() ? TV('{name} 님 · 통합 로그인', { name: memberName() }) : T('통합 로그인')) : (demo ? T('로그인 체험 중 · 이 브라우저에만 저장') : T('비로그인 — 둘러보기만'));
     }
-    if (shelfDemoBtn) shelfDemoBtn.setAttribute('aria-pressed', demo ? 'true' : 'false');
+    if (shelfDemoBtn) {
+      shelfDemoBtn.setAttribute('aria-pressed', demo ? 'true' : 'false');
+      shelfDemoBtn.textContent = demo
+        ? T('로그인 체험 중 · 내 서랍 열림')
+        : T('내 서랍 · 가족 보관함 (로그인 체험)');
+    }
     var unlocked = isAuthed();
     if (shelfLocked) shelfLocked.hidden = unlocked;
     if (shelfBody) shelfBody.hidden = !unlocked;
@@ -4769,6 +4774,8 @@
     var t = e.target && e.target.closest ? e.target.closest('[data-shelf-demo]') : null;
     if (!t) return;
     if (member()) return;
+    /* 내 서랍의 체험 버튼은 켜기만 한다(끄기는 마켓 상단 고지 줄의 '체험 끄기') */
+    if (t.id === 'shelfDemoBtn' && S.demo) return;
     S.demo = !S.demo;
     save();
     paintAuth();
