@@ -146,4 +146,5 @@ async def main():
         await browser.close()
 
 asyncio.run(main())
-print(json.dumps(OUT, ensure_ascii=False, indent=1)[:12000])
+open("qa_great_out.json","w",encoding="utf-8").write(json.dumps(OUT, ensure_ascii=False, indent=1))
+print("wrote qa_great_out.json", len(OUT))
