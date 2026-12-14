@@ -5163,6 +5163,20 @@
   /* 위젯이 늦게 준비되면 한 번 더 확인 */
   setTimeout(function () { syncAccount(); paintAuth(); }, 1400);
 
+  /* 서랍 메뉴의 두 트랙 항목 중 지금 트랙만 현재 위치로 표시한다 */
+  function paintNavTrack() {
+    var tr = window.AIDODO_TRACK || 'work';
+    var mv = document.getElementById('view-market');
+    var onMarket = !!(mv && !mv.hidden);
+    [].slice.call(document.querySelectorAll('.side-nav a[data-track-go]')).forEach(function (a) {
+      if (onMarket && a.getAttribute('data-track-go') === tr) a.setAttribute('aria-current', 'page');
+      else a.removeAttribute('aria-current');
+    });
+  }
+  document.addEventListener('aidodo:track', paintNavTrack);
+  window.addEventListener('hashchange', function () { setTimeout(paintNavTrack, 30); });
+  paintNavTrack();
+
   window.AIDODO_SHELF = {
     open: function () { window.location.hash = 'drawer'; },
     state: function () { return S; }
