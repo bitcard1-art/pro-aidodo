@@ -147,6 +147,7 @@
   /* 예시 카드 배지 · 실제 상담 카드 강조 */
   .mc-tag.is-example{background:#F1F3F6;border:1px solid #E1E6EE;color:#5B6B80;}
   .mkt-card.is-hl{animation:cardHl 2.4s ease;}
+  .btn.is-hl{animation:cardHl 2.4s ease;}
   @keyframes cardHl{0%,100%{box-shadow:0 24px 48px -30px rgba(15,23,42,.45);}28%{box-shadow:0 0 0 4px rgba(176,131,68,.5),0 24px 48px -30px rgba(15,23,42,.45);}}
 
   /* 상담창 상단 안내 (T07) */
@@ -366,6 +367,7 @@
   .who-legal p + p{margin-top:7px;}
   .who-legal b{color:#3F2610;font-weight:750;}
   .who-cta{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;}
+  .who-cta-note{margin:9px 0 0;font-size:11.5px;line-height:1.6;color:var(--muted-2);}
   @media (max-width:1080px){.who-grid{grid-template-columns:1fr;gap:12px;}}
   .mc-wait{display:block;text-align:center;font-size:11.5px;color:var(--muted-2);padding:10px 0;border:1px dashed var(--line);border-radius:9px;}
   .mkt-honest{margin:18px 0 0;font-size:12.3px;line-height:1.72;color:var(--muted-2);}
@@ -463,6 +465,26 @@
   .mk-reset{appearance:none;background:none;border:0;font:inherit;font-size:12px;font-weight:650;color:var(--muted);cursor:pointer;text-decoration:underline;text-underline-offset:3px;padding:6px 2px;text-align:center;}
   .mk-reset:hover{color:var(--navy);}
   .mk-hint{margin:0;font-size:11.5px;line-height:1.55;color:var(--muted-2);}
+  /* 자격증·증명서류 첨부 (입점 신청) */
+  .cert-box{display:grid;gap:8px;margin-top:8px;}
+  .cert-file-input{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;}
+  .cert-pick{display:flex;flex-direction:column;gap:3px;align-items:flex-start;border:1.5px dashed #C6D2E0;border-radius:12px;padding:13px 14px;background:#FAFBFD;cursor:pointer;transition:border-color .15s,background .15s;}
+  .cert-pick:hover,.cert-pick:focus-within{border-color:var(--navy);background:#F4F7FB;}
+  .cert-pick b{font-size:12.5px;font-weight:750;color:var(--navy);line-height:1.4;}
+  .cert-pick small{font-size:10.8px;line-height:1.45;color:var(--muted-2);}
+  .cert-pick .cert-add{display:inline-flex;align-items:center;gap:6px;}
+  .cert-list{list-style:none;margin:0;padding:0;display:grid;gap:6px;}
+  .cert-list:empty{display:none;}
+  .cert-chip{display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:9px;padding:7px 9px;background:#fff;min-width:0;}
+  .cert-chip-thumb{width:30px;height:30px;flex:0 0 auto;border-radius:6px;border:1px solid var(--line);background:#F1F4F8 center/cover no-repeat;}
+  .cert-chip-thumb.is-pdf{display:flex;align-items:center;justify-content:center;font-size:9px;font-weight:800;color:#B42318;letter-spacing:.04em;}
+  .cert-chip-body{min-width:0;flex:1 1 auto;}
+  .cert-chip-n{display:block;font-size:11.8px;font-weight:700;color:var(--navy);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .cert-chip-s{display:block;font-size:10.5px;color:var(--muted-2);margin-top:1px;}
+  .cert-del{appearance:none;flex:0 0 auto;width:24px;height:24px;border-radius:50%;border:1px solid var(--line);background:#fff;color:#8A94A6;font-size:14px;line-height:1;cursor:pointer;}
+  .cert-del:hover{color:#B42318;border-color:#E6B3AE;background:#FFF6F5;}
+  .cert-count{font-size:10.8px;font-weight:700;color:var(--muted-2);}
+  .cert-count.is-warn{color:#B42318;}
   .mk-preview{position:relative;background:var(--navy);border-radius:18px;padding:24px 22px 20px;color:#fff;box-shadow:0 30px 60px -40px rgba(15,23,42,.85);min-height:300px;}
   .mk-preview .mp-k{font-size:10.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#D8B689;}
   .mk-empty{margin-top:14px;font-size:13px;line-height:1.7;color:#A9B6C9;}
@@ -988,7 +1010,7 @@
   ]
 }
 </script>
-<script src="assets/i18n.js?v=20261214amat"></script>
+<script src="assets/i18n.js?v=20261214cert"></script>
 <link rel="stylesheet" href="/assets/legal.css?v=20261212a">
 <style>
 /* ===== 🏛️ 성인·위인 10인 · 🪪 판크 실제 명함 · 가족 10문항 설문 (2026-12-14) ===== */
@@ -1877,6 +1899,20 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
               <input id="twinKnow" maxlength="120" placeholder="예: 소규모 사업자의 신고 전 점검. 15년 400건. 신고는 하지 않고 점검표만 만듭니다." autocomplete="off">
               <p class="mk-hint">잘 쓴 문장이 아니어도 됩니다. 누구를, 무엇까지, 어디서 멈추는지가 들어가면 충분합니다.</p>
             </div>
+            <div class="field field--full" id="twinCertField">
+              <label for="twinCertInfo" id="twinCertLabel">자격증 · 면허 · 사업자등록번호</label>
+              <input id="twinCertInfo" maxlength="120" placeholder="예: 사업자등록번호 123-45-67890 · 도배·실내장식 / 세무사 등록번호 1234" autocomplete="off">
+              <div class="cert-box">
+                <input type="file" class="cert-file-input" id="twinCertFile" accept="image/*,.pdf,application/pdf" multiple>
+                <label class="cert-pick" for="twinCertFile" id="twinCertPick" tabindex="0">
+                  <span class="cert-add"><b>증명서류 사진·PDF 첨부</b></span>
+                  <small id="twinCertPickHint">사업자등록증 · 자격증 · 면허증 · 최대 3장, 장당 1.5MB (사진은 자동으로 줄여 올립니다)</small>
+                </label>
+                <ul class="cert-list" id="twinCertList" aria-live="polite"></ul>
+                <p class="cert-count" id="twinCertCount" hidden></p>
+              </div>
+              <p class="mk-hint" id="twinCertHint">사업자·면허 전문가는 자격 정보나 증명서류 중 하나가 있어야 접수됩니다. 제출한 서류는 관리자만 확인하고 카드·마켓에는 표시하지 않습니다.</p>
+            </div>
             <div class="field field--full">
               <label id="twinBillLabel">과금 방식</label>
               <div class="bill-choice" id="twinBillChoice" role="radiogroup" aria-labelledby="twinBillLabel">
@@ -1956,9 +1992,10 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
           <p><b>등록이 필요한 일.</b> 전문건설업(1,500만 원 이상 도급), 폐기물 처리업, 세무·법무·노무 같은 법정 자격 업종은 등록증·면허를 확인한 뒤 게시합니다. 해당되는지 애매하면 신청서에 적어 주시면 확인해서 안내합니다.</p>
         </div>
         <div class="who-cta">
-          <a class="btn btn-primary btn-sm" href="#preview" data-nav="preview">내 분신 카드 미리보기</a>
-          <a class="btn btn-outline btn-sm" href="mailto:ydlee@krsys.net?subject=%5BAIDODO%20PRO%5D%20%EC%9E%85%EC%A0%90%20%EC%9E%90%EA%B2%A9%20%EB%AC%B8%EC%9D%98">입점 자격 문의</a>
+          <a class="btn btn-primary btn-sm" href="#preview" data-nav="preview" id="whoApplyBtn">입점 신청 · 서류 제출하기</a>
+          <button class="btn btn-outline btn-sm" type="button" id="whoAskBtn">AI 상담으로 문의하기</button>
         </div>
+        <p class="who-cta-note" id="whoAskNote" role="status" aria-live="polite">앱 안에서는 메일 앱이 열리지 않습니다. 서류는 「입점 신청 · 서류 제출하기」에서 바로 올리고, 문의는 「AI 상담으로 문의하기」로 하실 수 있습니다.</p>
       </div>
     </section>
 
@@ -2671,7 +2708,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
             <li><b>가려서 보내도 됩니다</b> — 고객 실명·계좌번호·단가·거래처명은 가려 주세요.</li>
             <li><b>AI가 읽고 회신합니다</b> — 접수와 1차 회신은 AI 리노가 맡고, 계약·금액 확정은 대표가 승인합니다.</li>
           </ul>
-          <p class="apply-contact">바로 대화가 필요하면 <a href="https://panc.krsys.net/c/cmxb4crzj011d8pn7jvjchriw" target="_blank" rel="noopener">리노 AI 명함(24시간)</a> 또는 <a href="mailto:ydlee@krsys.net">ydlee@krsys.net</a>. 영문으로 진행하시려면 <a href="https://aidodo.kr/en/" target="_blank" rel="noopener">영문 안내(/en/)</a>를 보시고 같은 양식으로 메일 주셔도 됩니다.</p>
+          <p class="apply-contact">바로 대화가 필요하면 <a href="https://panc.krsys.net/c/cmxb4crzj011d8pn7jvjchriw" target="_blank" rel="noopener">리노 AI 명함(24시간)</a> 또는 ydlee@krsys.net. 영문으로 진행하시려면 <a href="https://aidodo.kr/en/" target="_blank" rel="noopener">영문 안내(/en/)</a>를 보시고 같은 양식으로 메일 주셔도 됩니다.</p>
         </div>
 
         <div class="form-card">
@@ -2799,7 +2836,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
             </div>
 
             <noscript>
-              <div class="form-err">이 신청서는 브라우저에서 접수 내용을 만들어 전송합니다. JavaScript가 꺼져 있으면 전송되지 않습니다. 같은 항목을 적어 <a href="mailto:ydlee@krsys.net">ydlee@krsys.net</a>으로 보내 주세요.</div>
+              <div class="form-err">이 신청서는 브라우저에서 접수 내용을 만들어 전송합니다. JavaScript가 꺼져 있으면 전송되지 않습니다. 같은 항목을 적어 ydlee@krsys.net 으로 보내 주세요.</div>
             </noscript>
           </form>
         </div>
@@ -2899,7 +2936,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
       <a href="#guide" data-nav="guide">서비스 안내</a>
       <a href="/terms.html">이용약관</a>
       <a href="/privacy.html">개인정보처리방침</a>
-      <a href="mailto:ydlee@krsys.net">문의</a>
+      <a href="#who" data-nav="who" id="footContact">문의</a>
       <a href="#" id="footInstall">앱 설치</a>
     </nav>
     <p class="foot-legal">© 2026 AIDODO · 이영도(작가 리노). 이 사이트의 상담·진단서 작성·특강은 AI(리노)가 진행합니다. 진단은 경영과 업무 방식만 다루고 법률·세무 판단은 하지 않습니다.</p>
@@ -2908,7 +2945,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
       <p class="biz-line">사업자등록번호 214-87-82859 · 통신판매업신고 제2014-경기광명-0064호</p>
       <p class="biz-line">경기도 광명시 하안로 60, B동 1008호 (소하동, 광명테크노파크)</p>
       <p class="biz-line"><span>대표전화 02-1544-7668 · 이메일 ydlee@krsys.net</span> · <a href="https://www.krsys.net" target="_blank" rel="noopener">www.krsys.net</a></p>
-      <p class="biz-links"><a href="/terms.html">이용약관</a><span class="sep" aria-hidden="true">·</span><a href="/privacy.html">개인정보처리방침</a><span class="sep" aria-hidden="true">·</span><a href="#biz-info">사업자 정보</a><span class="sep" aria-hidden="true">·</span><a href="mailto:ydlee@krsys.net?subject=%5BAIDODO%20PRO%5D%20%EA%B3%84%EC%A0%95%20%EC%82%AD%EC%A0%9C%C2%B7%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9A%94%EC%B2%AD">계정·개인정보 문의</a></p>
+        <p class="biz-links"><a href="/terms.html">이용약관</a><span class="sep" aria-hidden="true">·</span><a href="/privacy.html">개인정보처리방침</a><span class="sep" aria-hidden="true">·</span><a href="#biz-info">사업자 정보</a><span class="sep" aria-hidden="true">·</span><a href="/privacy.html#biz-info">계정·개인정보 문의</a></p>
     </div>
   </div>
 </footer>
@@ -4030,8 +4067,15 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     var subject = '[AIDODO PRO] 예시 분야 상담 대기 · ' + cat;
     var body = '[AIDODO PRO] 예시 프로필 분야 상담 대기\n\n희망 분야: ' + cat +
       '\n연락받을 이메일: \n연락 가능한 시간: \n궁금한 점: \n\n(pro.aidodo.kr 예시 카드에서 보냄)';
-    window.location.href = 'mailto:ydlee@krsys.net?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
-    if (waitNote) waitNote.innerHTML = '메일 앱이 열립니다. 열리지 않으면 <a href="mailto:ydlee@krsys.net">ydlee@krsys.net</a>으로 같은 내용을 보내 주세요.';
+    var url = 'mailto:ydlee@krsys.net?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+    var how = 'mail';
+    if (typeof window.AIDODO_MAILTO === 'function') how = window.AIDODO_MAILTO(url, body);
+    else window.location.href = url;
+    if (waitNote) {
+      waitNote.textContent = how === 'copied'
+        ? '앱 안에서는 메일 앱이 열리지 않습니다. 문의 내용과 주소(ydlee@krsys.net)를 복사했습니다 — 메일 앱에 붙여넣어 보내 주세요.'
+        : '메일 앱이 열립니다. 열리지 않으면 화면의 내용을 복사해 ydlee@krsys.net 으로 보내 주세요.';
+    }
   });
 
   document.addEventListener('aidodo:lang', function () {
@@ -4069,6 +4113,181 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     syncBill();
   }
 
+  /* ---------- 입점 자격 증명서류 (자격증·면허·사업자등록증) ---------- */
+  var CERT_MAX = 3;
+  var CERT_BYTES = 1.5 * 1024 * 1024;
+  var CERT_DIM = 1400;
+  var certFiles = [];
+  var certInput = document.getElementById('twinCertFile');
+  var certList = document.getElementById('twinCertList');
+  var certCount = document.getElementById('twinCertCount');
+
+  function certSay(text, kind) {
+    var el = document.getElementById('twinApplyMsg');
+    if (!el) return;
+    el.textContent = text || '';
+    el.style.color = kind === 'err' ? '#B42318' : kind === 'ok' ? '#0F766E' : 'var(--muted-2)';
+  }
+  function fileSizeText(n) {
+    if (!n) return '';
+    return n >= 1024 * 1024 ? (n / 1024 / 1024).toFixed(2) + ' MB' : Math.max(1, Math.round(n / 1024)) + ' KB';
+  }
+  function dataUrlBytes(u) {
+    var m = String(u || '').split(',')[1] || '';
+    var pad = m.slice(-2) === '==' ? 2 : m.slice(-1) === '=' ? 1 : 0;
+    return Math.max(0, Math.round(m.length * 3 / 4) - pad);
+  }
+  function escCert(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+
+  function renderCerts() {
+    if (certList) {
+      certList.innerHTML = certFiles.map(function (f, i) {
+        var thumb = f.type === 'application/pdf'
+          ? '<span class="cert-chip-thumb is-pdf">PDF</span>'
+          : '<span class="cert-chip-thumb" style="background-image:url(\'' + f.dataUrl + '\')"></span>';
+        return '<li><span class="cert-chip">' + thumb +
+          '<span class="cert-chip-body"><span class="cert-chip-n">' + escCert(f.name) + '</span>' +
+          '<span class="cert-chip-s">' + escCert(fileSizeText(f.size)) + (f.reduced ? ' · ' + T('자동 축소') : '') + '</span></span>' +
+          '<button type="button" class="cert-del" data-cert-del="' + i + '" aria-label="' + escCert(T('이 서류 빼기')) + ' ' + escCert(f.name) + '">×</button></span></li>';
+      }).join('');
+    }
+    if (certCount) {
+      certCount.hidden = certFiles.length === 0;
+      certCount.textContent = TV('{n}/{max}장 첨부', { n: certFiles.length, max: CERT_MAX });
+      certCount.classList.toggle('is-warn', certFiles.length >= CERT_MAX);
+    }
+  }
+
+  function readAsDataUrl(file) {
+    return new Promise(function (res, rej) {
+      var r = new FileReader();
+      r.onload = function () { res(String(r.result || '')); };
+      r.onerror = function () { rej(new Error('read_failed')); };
+      r.readAsDataURL(file);
+    });
+  }
+  function loadImage(dataUrl) {
+    return new Promise(function (res, rej) {
+      var img = new Image();
+      img.onload = function () { res(img); };
+      img.onerror = function () { rej(new Error('image_failed')); };
+      img.src = dataUrl;
+    });
+  }
+  /* 휴대폰 고해상도 사진(5~12MB)도 전송되게 — 긴 변 1400px·JPEG 로 줄인다. */
+  function shrinkImage(file) {
+    return readAsDataUrl(file).then(loadImage).then(function (img) {
+      var w = img.naturalWidth || img.width;
+      var h = img.naturalHeight || img.height;
+      var dims = [CERT_DIM, 1100, 900, 700];
+      var best = null;
+      for (var d = 0; d < dims.length; d++) {
+        var scale = Math.min(1, dims[d] / Math.max(w, h));
+        var cw = Math.max(1, Math.round(w * scale));
+        var ch = Math.max(1, Math.round(h * scale));
+        var canvas = document.createElement('canvas');
+        canvas.width = cw;
+        canvas.height = ch;
+        var ctx = canvas.getContext('2d');
+        if (!ctx) return null;
+        ctx.fillStyle = '#ffffff'; /* 투명 PNG 서류도 읽히게 흰 배경 */
+        ctx.fillRect(0, 0, cw, ch);
+        ctx.drawImage(img, 0, 0, cw, ch);
+        var q = 0.84;
+        var out = canvas.toDataURL('image/jpeg', q);
+        while (dataUrlBytes(out) > CERT_BYTES && q > 0.5) {
+          q -= 0.1;
+          out = canvas.toDataURL('image/jpeg', q);
+        }
+        best = out;
+        if (dataUrlBytes(out) <= CERT_BYTES) break;
+      }
+      return best;
+    });
+  }
+
+  function prepareCert(file) {
+    var name = String(file.name || 'document');
+    var type = String(file.type || '').toLowerCase();
+    var isPdf = type === 'application/pdf' || /\.pdf$/i.test(name);
+    if (!isPdf && !/^image\//.test(type) && !/\.(jpe?g|png|webp|heic|heif|gif|bmp)$/i.test(name)) {
+      return Promise.resolve({ ok: false, name: name, why: T('이미지나 PDF만 올릴 수 있습니다') });
+    }
+    if (isPdf) {
+      if (file.size > CERT_BYTES) return Promise.resolve({ ok: false, name: name, why: T('PDF는 1.5MB 이하만 올릴 수 있습니다') });
+      return readAsDataUrl(file).then(function (dataUrl) {
+        return { ok: true, file: { name: name, type: 'application/pdf', size: file.size, dataUrl: dataUrl } };
+      }).catch(function () { return { ok: false, name: name, why: T('파일을 읽지 못했습니다') }; });
+    }
+    return shrinkImage(file).then(function (dataUrl) {
+      if (!dataUrl) return { ok: false, name: name, why: T('사진을 줄이지 못했습니다') };
+      var bytes = dataUrlBytes(dataUrl);
+      if (bytes > CERT_BYTES) return { ok: false, name: name, why: T('사진을 1.5MB 이하로 줄이지 못했습니다') };
+      var base = name.replace(/\.[^.]+$/, '') || 'document';
+      return { ok: true, file: { name: base + '.jpg', type: 'image/jpeg', size: bytes, dataUrl: dataUrl, reduced: true } };
+    }).catch(function () { return { ok: false, name: name, why: T('사진을 읽지 못했습니다') }; });
+  }
+
+  function addCertFiles(fileList) {
+    var picked = [].slice.call(fileList || []).filter(Boolean);
+    if (!picked.length) return;
+    var room = CERT_MAX - certFiles.length;
+    if (room <= 0) {
+      certSay(TV('증명서류는 최대 {n}장까지 올릴 수 있습니다. 빼고 다시 올려 주세요.', { n: CERT_MAX }), 'err');
+      return;
+    }
+    var dropped = picked.length > room ? picked.length - room : 0;
+    if (dropped) picked = picked.slice(0, room);
+    certSay(T('서류를 준비하는 중…'));
+    Promise.all(picked.map(prepareCert)).then(function (results) {
+      var fails = [];
+      results.forEach(function (r) {
+        if (r.ok) certFiles.push(r.file);
+        else fails.push(r.name + ' — ' + r.why);
+      });
+      renderCerts();
+      if (fails.length) {
+        certSay(fails.join(' / ') + (dropped ? ' / ' + TV('{n}장은 최대 장수를 넘어 제외했습니다.', { n: dropped }) : ''), 'err');
+      } else if (dropped) {
+        certSay(TV('{n}장은 최대 장수를 넘어 제외했습니다.', { n: dropped }), 'err');
+      } else {
+        certSay(TV('증명서류 {n}장을 첨부했습니다. 신청할 때 함께 전송됩니다.', { n: picked.length }), 'ok');
+      }
+    });
+  }
+
+  if (certInput) {
+    certInput.addEventListener('change', function () {
+      addCertFiles(certInput.files);
+      try { certInput.value = ''; } catch (e) {}
+    });
+  }
+  if (certList) {
+    certList.addEventListener('click', function (e) {
+      var b = e.target && e.target.closest ? e.target.closest('[data-cert-del]') : null;
+      if (!b) return;
+      var i = Number(b.getAttribute('data-cert-del'));
+      if (!isFinite(i) || i < 0 || i >= certFiles.length) return;
+      var gone = certFiles.splice(i, 1)[0];
+      renderCerts();
+      certSay(TV('{name} 을(를) 뺐습니다.', { name: gone ? gone.name : '' }));
+    });
+  }
+  renderCerts();
+  window.AIDODO_TWIN_CERT = {
+    max: CERT_MAX,
+    bytes: CERT_BYTES,
+    files: function () { return certFiles.slice(); },
+    count: function () { return certFiles.length; },
+    clear: function () { certFiles = []; renderCerts(); },
+    add: addCertFiles,
+    render: renderCerts,
+  };
+
   function emptyHTML() {
     return '<p class="mp-k">' + T('Preview · 내 분신 카드') + '</p><p class="mk-empty"><b>' + T('아직 카드가 없습니다.') + '</b><br>' + T('분야·노하우·과금 방식을 채우고 <b>미리보기</b>를 누르면, 이 자리에 24시간 조율하는 분신 카드가 그려집니다. 입력한 내용은 서버로 보내지 않습니다.') + '</p>';
   }
@@ -4104,14 +4323,33 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
       '<div class="mp-bill"><span class="mc-bill-tag ' + m.cls + '">' + m.tag + '</span><span>' + m.note + '</span></div>' +
       '<div class="mp-badges"><span class="' + wm.cls + '">' + wm.tag + '</span><span>' + wm.small + '</span><span>' + T('사람·AI 비서 사전 조율') + '</span><span>' + T('TRACE 검증(예정)') + '</span></div>' +
       '<div class="mp-foot"><a class="btn btn-light btn-sm" href="https://panc.krsys.net/" target="_blank" rel="noopener">' + T('PANC 명함 만들기') + '</a>' +
-      '<a class="btn btn-ghost-light btn-sm" id="twinInquiry" href="#">' + T('이 내용으로 입점 문의') + '</a></div>' +
+      '<a class="btn btn-ghost-light btn-sm" id="twinInquiry" href="#preview">' + T('자격 정보·서류 넣고 입점 신청') + '</a></div>' +
       '<p class="mp-note">' + T('화면 예시입니다. 입력은 저장·전송되지 않고 이 브라우저 안에서만 그려집니다.') + '</p>';
 
     var body = T('PANC AI 분신 마켓 입점 문의') + '\n\n' + T('활동 유형') + ': ' + wm.mail + '\n' + T('분야') + ': ' + cat + '\n' + T('노하우') + ': ' + know +
       '\n' + T('과금 방식') + ': ' + m.mail +
       '\n' + T('요금') + ': ' + (price || T('미정')) + '\n\n(pro.aidodo.kr ' + T('미리보기 카드에서 보냄') + ')';
     var inq = document.getElementById('twinInquiry');
-    if (inq) inq.setAttribute('href', 'mailto:ydlee@krsys.net?subject=' + encodeURIComponent('[AIDODO PRO] ' + T('AI 분신 입점 문의') + ' · ' + cat) + '&body=' + encodeURIComponent(body));
+    if (inq) inq.setAttribute('aria-label', T('자격 정보·서류 넣고 입점 신청') + ' · ' + cat);
+  }
+
+  /* 미리보기 카드의 입점 신청 — 메일(mailto) 대신 바로 아래 신청 버튼으로 데려간다 */
+  if (preview) {
+    preview.addEventListener('click', function (e) {
+      var a = e.target && e.target.closest ? e.target.closest('#twinInquiry') : null;
+      if (!a) return;
+      e.preventDefault();
+      var btn = document.getElementById('twinApply');
+      if (!btn) { location.hash = 'preview'; return; }
+      btn.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      btn.classList.add('is-hl');
+      setTimeout(function () { btn.classList.remove('is-hl'); }, 2400);
+      var msg = document.getElementById('twinApplyMsg');
+      if (msg && !msg.textContent) {
+        msg.textContent = T('이름·노하우·요금을 채우고 동의한 뒤 이 버튼을 누르면 접수됩니다. 사업자·면허는 위 칸에 자격 정보나 증명서류를 넣어 주세요.');
+        msg.style.color = 'var(--muted-2)';
+      }
+    });
   }
 
   form.addEventListener('submit', function (e) {
@@ -4144,6 +4382,13 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     resetBtn.addEventListener('click', function () {
       form.reset();
       twinState = null;
+      certFiles = [];
+      renderCerts();
+      certSay('');
+      var msg = document.getElementById('twinApplyMsg');
+      if (msg) { msg.textContent = ''; msg.style.color = ''; }
+      var applyBtnEl = document.getElementById('twinApply');
+      if (applyBtnEl) applyBtnEl.textContent = T('이 내용으로 실제 마켓에 등록 신청');
       syncBill();
       preview.innerHTML = emptyHTML();
       document.getElementById('twinKnow').focus();
@@ -5141,7 +5386,22 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
       if (!price) { sayApply("요금을 숫자로 적어 주세요. 예: 3,000원 / $3 / 3만 원", "err"); document.getElementById("twinPrice").focus(); return; }
       var modeLabel = rateMode === "sec" ? "10초" : rateMode === "time" ? "10분" : "1건";
 
-      sayApply("신청 내용을 보내는 중…");
+      /* 자격증·면허·사업자등록번호 + 증명서류 */
+      var certInfoEl = document.getElementById("twinCertInfo");
+      var certInfo = certInfoEl ? String(certInfoEl.value || "").trim() : "";
+      var certStore = window.AIDODO_TWIN_CERT;
+      var certList = certStore && typeof certStore.files === "function" ? certStore.files() : [];
+      if ((who === "biz" || who === "license") && !certInfo && !certList.length) {
+        sayApply(who === "biz"
+          ? T("사업자 전문가는 사업자등록번호를 적거나 사업자등록증을 첨부해야 접수됩니다.")
+          : T("면허·등록 전문가는 면허·등록번호를 적거나 면허증을 첨부해야 접수됩니다."), "err");
+        if (certInfoEl) { certInfoEl.focus(); certInfoEl.scrollIntoView({ behavior: "smooth", block: "center" }); }
+        return;
+      }
+      var certPayload = certList.map(function (f) { return { name: f.name, type: f.type, size: f.size, dataUrl: f.dataUrl }; });
+      var certNote = certInfo || (certPayload.length ? "증명서류 " + certPayload.length + "장 제출" : "");
+
+      sayApply(certPayload.length ? "증명서류 " + certPayload.length + "장과 신청 내용을 보내는 중…" : "신청 내용을 보내는 중…");
       applyBtn.disabled = true;
       fetch(API + "/v1/pro/experts/apply", {
         method: "POST",
@@ -5157,6 +5417,9 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
           rateMode: rateMode,
           rateAmount: price.amount,
           currency: price.currency,
+          certInfo: certInfo || undefined,
+          certFiles: certPayload.length ? certPayload : undefined,
+          applyNote: certNote || undefined,
           agree: true,
         }),
       })
@@ -5165,8 +5428,12 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
           applyBtn.disabled = false;
           if (res.status === 201 && res.d && res.d.ok) {
             var ex = res.d.expert || {};
-            sayApply("입점 신청이 접수되었습니다 — " + name + " · " + catLabel + " · " + modeLabel + " " + money(price.amount, price.currency) + ". 관리자 승인 뒤 마켓에 게시됩니다. (신청 " + (ex.slug || "") + ")", "ok");
+            sayApply(T("접수 완료! 제출하신 자격증·증명서 확인 후 관리자가 승인하면 마켓이 열립니다.")
+              + " — " + name + " · " + catLabel + " · " + modeLabel + " " + money(price.amount, price.currency)
+              + (certPayload.length ? " · 증명서류 " + certPayload.length + "장" : (certInfo ? " · 자격 정보 접수" : ""))
+              + ". (신청 " + (ex.slug || "") + ")", "ok");
             applyBtn.textContent = "신청 접수됨 · 관리자 승인 대기";
+            if (certStore && typeof certStore.clear === "function") certStore.clear();
             return;
           }
           if (res.status === 401) {
@@ -5182,6 +5449,15 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
             return;
           }
           var f = res.d && res.d.fields ? " (" + res.d.fields.join(", ") + ")" : "";
+          var fk = res.d && Array.isArray(res.d.fields) ? res.d.fields.join(" ") : "";
+          if (/certFiles/i.test(fk)) {
+            sayApply(T("증명서류를 보내지 못했습니다 — 사진은 장당 1.5MB 이하·최대 3장(이미지·PDF)까지입니다. 줄여서 다시 올려 주세요."), "err");
+            return;
+          }
+          if (/certInfo_or_certFiles/i.test(fk)) {
+            sayApply(T("사업자·면허 전문가는 자격 정보나 증명서류 중 하나가 있어야 접수됩니다."), "err");
+            return;
+          }
           sayApply("신청을 접수하지 못했습니다. " + (res.d && res.d.error ? res.d.error : res.status) + f, "err");
         })
         .catch(function () { applyBtn.disabled = false; sayApply("API에 연결하지 못했습니다. 잠시 뒤 다시 시도해 주세요.", "err"); });
@@ -5734,6 +6010,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
       setTimeout(function () { if (el.parentNode) el.parentNode.removeChild(el); }, 260);
     }, 3400);
   }
+  window.AIDODO_TOAST = toast;
 
   /* ---------- 시트 열고 닫기 ---------- */
   function openSheet(id) {
@@ -6638,6 +6915,88 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
 })();
 </script>
 <!-- AIDODO AI 고객센터 — 전 사이트 공통 임베드 챗봇 (cs.aidodo.kr) -->
+<script>
+/* ============ 입점 자격 문의 · mailto 가드 ============
+ * 앱(Android WebView)에는 메일 앱이 없어 mailto: 를 누르면 화면이 멈춘다.
+ * 1) 앱 안에서는 mailto: 클릭을 막고 주소와 내용을 복사해 안내한다. (PC 브라우저는 그대로 메일 앱)
+ * 2) 「입점 자격」의 문의 버튼은 메일 대신 AI 상담(도리) 창을 연다.
+ */
+(function () {
+  'use strict';
+  var MAIL = 'ydlee@krsys.net';
+  var ua = navigator.userAgent || '';
+  var inApp = !!window.AIDODO_NATIVE || /;\s*wv\b|\bwv\)/i.test(ua);
+
+  function toast(msg, ok) {
+    if (typeof window.AIDODO_TOAST === 'function') { window.AIDODO_TOAST(msg, ok); return; }
+    try { window.alert(msg); } catch (e) {}
+  }
+  function legacyCopy(text) {
+    try {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.cssText = 'position:fixed;top:-1000px;left:-1000px;opacity:0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { ta.setSelectionRange(0, ta.value.length); } catch (e) {}
+      var ok = document.execCommand('copy');
+      document.body.removeChild(ta);
+      return !!ok;
+    } catch (e) { return false; }
+  }
+  function copyText(text) {
+    if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+      return navigator.clipboard.writeText(text).then(function () { return true; }).catch(function () { return legacyCopy(text); });
+    }
+    return Promise.resolve(legacyCopy(text));
+  }
+
+  /* 앱 안에서만 mailto 를 가로챈다. (PC 브라우저는 메일 앱을 그대로 쓴다) */
+  window.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href^="mailto:"]') : null;
+    if (!a || !inApp) return;
+    var href = a.getAttribute('href') || '';
+    var addr = href.replace(/^mailto:/i, '').split('?')[0] || MAIL;
+    e.preventDefault();
+    e.stopPropagation();
+    copyText(addr).then(function (ok) {
+      toast((ok ? '메일 주소를 복사했습니다 — ' : '메일 주소 — ') + addr + (ok ? '. 메일 앱에서 붙여넣어 보내 주세요.' : ' (앱에서는 메일 앱이 열리지 않습니다)'), ok);
+    });
+  }, true);
+
+  /* 다른 스크립트(스크립트에서 직접 mailto 로 이동하는 곳)가 쓸 수 있는 안전한 길 */
+  window.AIDODO_MAILTO = function (url, bodyText) {
+    var addr = String(url || '').replace(/^mailto:/i, '').split('?')[0] || MAIL;
+    if (!inApp) {
+      try { window.location.href = url; } catch (e) {}
+      return 'mail';
+    }
+    var text = bodyText ? (addr + '\n\n' + bodyText) : addr;
+    copyText(text).then(function (ok) {
+      toast(ok ? '메일 주소와 내용을 복사했습니다 — 메일 앱에서 붙여넣어 보내 주세요.' : '메일 주소 — ' + addr, ok);
+    });
+    return 'copied';
+  };
+  window.AIDODO_IN_APP = inApp;
+
+  /* #who「입점 자격」— AI 상담(도리) 위젯 열기 */
+  var askBtn = document.getElementById('whoAskBtn');
+  var askNote = document.getElementById('whoAskNote');
+  function openDori(tries) {
+    var w = window.AIDODOCS;
+    if (w && typeof w.open === 'function') { w.open(); return; }
+    if ((tries || 0) < 20) { setTimeout(function () { openDori((tries || 0) + 1); }, 150); return; }
+    if (askNote) {
+      var noteText = 'AI 상담 창을 열지 못했습니다. 위의 「입점 신청 · 서류 제출하기」에서 바로 접수하시거나, 오른쪽 아래 상담 버튼을 눌러 주세요.';
+      askNote.textContent = window.AIDODO_T ? window.AIDODO_T(noteText) : noteText;
+    }
+  }
+  if (askBtn) {
+    askBtn.addEventListener('click', function () { openDori(0); });
+  }
+})();
+</script>
 <script src="https://cs.aidodo.kr/widget.js" data-site="pro" defer></script>
 </body>
 </html>
