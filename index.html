@@ -991,7 +991,7 @@
 <script src="assets/i18n.js?v=20261214amat"></script>
 <link rel="stylesheet" href="/assets/legal.css?v=20261212a">
 <style>
-/* ===== 🌍 아마추어 뷰 · 판크 명함 · 가족 10문항 설문 (2026-12-14) ===== */
+/* ===== 🏛️ 성인·위인 10인 · 🪪 판크 실제 명함 · 가족 10문항 설문 (2026-12-14) ===== */
 .br-card.is-am{background:linear-gradient(180deg,#F7FBF9 0%,#FFFFFF 70%);}
 .mh-am-link{color:var(--navy);font-weight:800;text-decoration:underline;text-underline-offset:2px;}
 .track-block--pro{margin:0 0 4px;}
@@ -1053,6 +1053,48 @@
 .am-direct-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;}
 .am-direct-row input{flex:1 1 240px;min-width:0;font:inherit;font-size:12.6px;padding:10px 12px;border:1px solid #D5DDE7;border-radius:9px;background:#fff;color:var(--navy);}
 .am-direct-row .btn{flex:0 0 auto;font-size:12px;padding:10px 14px;}
+
+/* 🏛️ 성인·위인 10인 · 탭 · 판크 플라이휠 (2026-12-14) */
+.am-tabs{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:16px 0 0;}
+.am-tab{display:flex;align-items:center;gap:10px;text-align:left;font:inherit;cursor:pointer;background:#fff;border:1.5px solid var(--line);border-radius:13px;padding:11px 13px;min-width:0;}
+.am-tab[aria-selected="true"]{border-color:var(--navy);background:linear-gradient(180deg,#F7F9FC 0%,#FFFFFF 72%);box-shadow:0 14px 30px -24px rgba(15,23,42,.6);}
+.am-tab .at-ico{font-size:20px;flex:0 0 auto;line-height:1.1;}
+.am-tab .at-body{min-width:0;}
+.am-tab .at-t{display:block;font-size:13px;font-weight:800;color:var(--navy);letter-spacing:-.02em;}
+.am-tab .at-d{display:block;margin-top:2px;font-size:10.9px;color:var(--muted-2);line-height:1.42;word-break:normal;overflow-wrap:anywhere;}
+.am-panel{padding-top:2px;}
+.am-great-note{margin:11px 0 0;padding:11px 13px;border:1px solid #E4DCCB;border-left:3px solid #8A5A12;border-radius:10px;background:#FCF8F0;font-size:12px;line-height:1.66;color:#5C4318;word-break:normal;overflow-wrap:anywhere;}
+.am-great-note b{color:#4A350F;}
+.am-price{margin:8px 0 0;padding:10px 12px;border:1px solid #F0DFB8;border-radius:10px;background:#FFFCF3;font-size:11.6px;line-height:1.62;color:#5C4318;word-break:normal;overflow-wrap:anywhere;}
+.am-price b{color:#7A5A22;}
+.am-card.is-great{border-color:#E4DCCB;background:linear-gradient(180deg,#FFFDF8 0%,#FFFFFF 55%);}
+.am-ava.is-great{background:#FBF5E9;border-color:#EADFC8;font-size:20px;}
+.am-quote{margin:0;padding:8px 10px;border-left:2px solid #D9C9A8;border-radius:0 8px 8px 0;background:#FCFAF5;font-size:11.4px;line-height:1.6;color:#5C4318;word-break:normal;overflow-wrap:anywhere;}
+.am-tag-note{font-size:10.2px;font-weight:800;color:#7A5A22!important;background:#FBF3E3!important;border:1px solid #EADFC8!important;border-radius:999px;padding:3px 8px;}
+.am-badge.is-his{border-color:#EADFC8;background:#FBF5E9;color:#7A5A22;}
+.am-fly{margin:12px 0 0;padding:14px 15px;border:1.5px solid #0B6157;border-radius:14px;background:linear-gradient(180deg,#F3FBF8 0%,#FFFFFF 75%);}
+.am-fly-t{margin:0;font-size:14px;font-weight:800;color:#0B5A54;letter-spacing:-.02em;}
+.am-fly-d{margin:6px 0 0;font-size:12.3px;line-height:1.68;color:#245E58;word-break:normal;overflow-wrap:anywhere;}
+.am-fly-d b{color:#0B5A54;}
+.am-fly-note{margin:7px 0 0;font-size:11.2px;line-height:1.6;color:var(--muted-2);word-break:normal;overflow-wrap:anywhere;}
+.am-fly-act{display:flex;flex-wrap:wrap;gap:7px;margin-top:11px;}
+.am-fly-act .btn{font-size:12.2px;padding:10px 14px;}
+.am-tier{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0 0;}
+.am-tier-card{padding:13px 14px;border-radius:13px;border:1px solid var(--line);background:#fff;min-width:0;}
+.am-tier-card.is-free{border-color:#BBE7DF;background:linear-gradient(180deg,#F4FBF9 0%,#FFFFFF 70%);}
+.am-tier-card.is-pro{border-color:#C9D6EA;background:linear-gradient(180deg,#F7F9FD 0%,#FFFFFF 70%);}
+.tc-k{margin:0;font-size:10.4px;font-weight:800;letter-spacing:.02em;color:var(--muted-2);}
+.tc-t{margin:3px 0 0;font-size:13.4px;font-weight:800;color:var(--navy);letter-spacing:-.02em;}
+.tc-d{margin:6px 0 0;font-size:11.8px;line-height:1.62;color:var(--muted);word-break:normal;overflow-wrap:anywhere;}
+.tc-l{margin:8px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:4px;}
+.tc-l li{position:relative;padding-left:13px;font-size:11px;line-height:1.5;color:var(--slate);word-break:normal;overflow-wrap:anywhere;}
+.tc-l li::before{content:"·";position:absolute;left:3px;top:-1px;font-weight:800;color:#0F766E;}
+.tc-p{margin:9px 0 0;font-size:11.6px;font-weight:800;color:#0B5A54;letter-spacing:-.01em;}
+.is-pro .tc-p{color:#28457A;}
+.is-pro .tc-l li::before{color:#28457A;}
+.am-tier-note{margin:9px 0 0;font-size:11.4px;line-height:1.62;color:var(--muted-2);word-break:normal;overflow-wrap:anywhere;}
+.am-tier-note b{color:var(--slate);}
+@media (max-width:640px){ .am-tabs{grid-template-columns:1fr;} .am-tier{grid-template-columns:1fr;} }
 
 /* 가족·반려동물 10문항 설문 */
 .fam-tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 4px;}
@@ -1136,13 +1178,13 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
       <span class="sl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.6"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.6"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg></span>
       <span class="sl-body"><span class="sl-t">💼 일 · 전문가</span><span class="sl-d">AX·세무·법무·개발 — 업무 자문·PANC 미팅</span></span>
     </a>
-    <a class="side-link" href="#amateur" data-nav="amateur">
-      <span class="sl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17"/><path d="M12 3.5c2.4 2.3 3.7 5.3 3.7 8.5s-1.3 6.2-3.7 8.5c-2.4-2.3-3.7-5.3-3.7-8.5S9.6 5.8 12 3.5z"/></svg></span>
-      <span class="sl-body"><span class="sl-t">🌍 아마추어 (글로벌 10인)</span><span class="sl-d">세계 10개 도시 아마추어 메이트와 자유 대화</span></span>
+    <a class="side-link" href="#amGreat" data-nav="amGreat">
+      <span class="sl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5 12 4l9 5.5"/><path d="M4.5 9.5V19"/><path d="M9.5 9.5V19"/><path d="M14.5 9.5V19"/><path d="M19.5 9.5V19"/><path d="M3 19h18"/></svg></span>
+      <span class="sl-body"><span class="sl-t">🏛️ 성인 · 위인 10인</span><span class="sl-d">공자·소크라테스·세종대왕·아인슈타인과 인사이트 대화</span></span>
     </a>
     <a class="side-link" href="#amPeople" data-nav="amPeople">
       <span class="sl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="15" rx="2.2"/><circle cx="8.5" cy="10.2" r="1.8"/><path d="M6 15.6c.5-1.2 1.5-1.8 2.5-1.8s2 .6 2.5 1.8"/><path d="M14 9.6h4"/><path d="M14 13h3"/></svg></span>
-      <span class="sl-body"><span class="sl-t">🪪 판크 실제 명함에서 사람 찾기</span><span class="sl-d">공개 명함 검색 · 그 사람의 판크 AI와 대화</span></span>
+      <span class="sl-body"><span class="sl-t">🪪 판크 실제 명함에서 사람 찾기</span><span class="sl-d">실제 사람 — 명함만 있으면 아마추어, 전문가는 자격 검증 후 프로</span></span>
     </a>
     <a class="side-link" href="#preview" data-nav="preview">
       <span class="sl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="15" rx="2.4"/><path d="M7.5 9.5h9"/><path d="M7.5 14.5h5"/><path d="M17 14.5h.01"/></svg></span>
@@ -1215,15 +1257,15 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
               <span class="br-d">노하우 한 줄 → 카드 미리보기 → 심사 후 게시</span>
               <span class="br-go" aria-hidden="true">→</span>
             </a>
-            <a class="br-card is-am" href="#amateur" data-branch="amateur">
-              <span class="br-k">일이 끝난 뒤엔</span>
-              <span class="br-t">🌍 아마추어 — 글로벌 10인</span>
-              <span class="br-d">판크 공개 명함에서 실제 사람 · 세계 10개 도시 아마추어 메이트</span>
+            <a class="br-card is-am" href="#amGreat" data-branch="great">
+              <span class="br-k">사람과 지성</span>
+              <span class="br-t">🏛️ 성인 · 위인 10인</span>
+              <span class="br-d">판크 실제 명함(실제 사람) · 공자·세종대왕·아인슈타인과 인사이트 대화</span>
               <span class="br-go" aria-hidden="true">→</span>
             </a>
           </div>
 
-          <p class="mh-panc"><b>일반 AI 챗봇이 아닙니다</b> — 실제 사람이 본인 인증을 거쳐 연결한 <b>PANC 디지털 자아</b>입니다. 실존 인물이 직접 인증하고 학습시킨 분신만 심사 후 게시됩니다. 일상·친구·해외 로컬 이야기는 ☰ 메뉴의 <a class="mh-am-link" href="#amateur" data-nav="amateur">🌍 아마추어</a>로 옮겼습니다.</p>
+          <p class="mh-panc"><b>일반 AI 챗봇이 아닙니다</b> — 실제 사람이 본인 인증을 거쳐 연결한 PANC 디지털 자아입니다. 판크에 명함만 등록하면 기본 아마추어로 바로 연결되고, 프로(전문가)는 자격증·사업자·경력 등 검증된 자격을 내고 확인을 거친 경우에만 등록됩니다. 인류의 지성은 성인·위인 10인에서 만납니다. AI가 지어낸 가상 인물은 두지 않았습니다.</p>
 
         </div>
         <div class="mh-side">
@@ -1670,28 +1712,72 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
 
   </section>
 
-  <!-- ==================== 뷰 · 아마추어 (판크 실제 명함 + 글로벌 10인) ==================== -->
+  <!-- ==================== 뷰 · 사람과 지성 (판크 실제 명함 + 성인·위인 10인) ==================== -->
   <section class="view" id="view-amateur" data-view="amateur" hidden>
 
     <div class="am-hero">
       <div class="container">
-        <p class="am-kicker">🌍 아마추어 · 일이 끝난 뒤의 사람들</p>
-        <h1>일과 사람 사이 — <em>판크 실제 명함</em>과 <em>세계 10개 도시</em>의 아마추어 메이트</h1>
-        <p class="am-lead">나트랑 카페 바리스타, 성수동 새벽 러너, 도쿄 K-pop 팬… 정해진 버튼을 누르는 데모가 아니라, 아무 말이나 적으면 그 사람의 말투·동네·취향 그대로 답합니다. 실제 사람과 이야기하고 싶다면 아래 <b>판크 공개 명함</b>에서 그 사람을 골라 그 사람의 판크 AI와 대화하세요.</p>
-        <p class="am-honest" id="amHonest"><b>구분해서 보여 드립니다.</b> 위쪽 <b>판크 실제 명함</b>은 본인이 인증한 실제 사람의 AI입니다. 아래 <b>아마추어 10인</b>은 AI가 만든 가상의 로컬 메이트이며 실제 사람이 아닙니다.</p>
-        <div class="am-jump">
-          <a class="btn btn-primary" href="#amPeople" data-nav="amPeople">🪪 판크 명함에서 사람 고르기</a>
-          <a class="btn btn-outline" href="#amGrid" data-nav="amateur">🌍 아마추어 10인 보기</a>
+        <p class="am-kicker">🪪 판크 실제 명함 · 🏛️ 성인 · 위인 10인</p>
+        <h1>실제 검증된 존재만 — <em>판크 실제 명함</em> · <em>인류의 성인·위인 10인</em></h1>
+        <p class="am-lead">여기서 만나는 사람은 둘뿐입니다. ① 본인 인증을 거쳐 판크에 공개한 실제 사람, ② 공개 기록으로 남은 인류의 성인·위인 10인. AI가 지어낸 가상 인물은 두지 않았습니다. 아무 말이나 적으면 그 사람의 명함·사상·어록 그대로 답합니다.</p>
+        <p class="am-honest" id="amHonest"><b>구분해서 보여 드립니다.</b> 판크 실제 명함은 본인이 인증한 실제 사람의 AI이고, 성인·위인 10인은 공개 기록으로 재구성한 AI 역사 페르소나입니다 — 실존 인물 본인·유족의 대리인이 아니며 비영리 인사이트 대화입니다.</p>
+        <div class="am-tabs" role="tablist" aria-label="누구와 이야기할까요?">
+          <button class="am-tab is-on" type="button" role="tab" id="amTabGreat" aria-selected="true" aria-controls="amGreat" data-am-tab="great">
+            <span class="at-ico" aria-hidden="true">🏛️</span>
+            <span class="at-body"><span class="at-t">성인 · 위인 10인</span><span class="at-d">공자·세종대왕·아인슈타인 — 사상·어록 대화</span></span>
+          </button>
+          <button class="am-tab" type="button" role="tab" id="amTabPanc" aria-selected="false" aria-controls="amPeople" data-am-tab="panc">
+            <span class="at-ico" aria-hidden="true">🪪</span>
+            <span class="at-body"><span class="at-t">판크 실제 명함 (자동 연결)</span><span class="at-d">본인 인증한 실제 사람 — 등록하면 PRO에 자동 연결</span></span>
+          </button>
         </div>
       </div>
     </div>
 
-    <section class="am-panc" id="amPeople">
+    <div class="am-panel" data-am-panel="panc" id="amPeople" hidden>
+    <section class="am-panc">
       <div class="container">
         <div class="am-sec-head">
-          <h2>🪪 판크(PANC) 실제 명함에서 사람 고르기</h2>
-          <p>판크에 <b>공개된 명함</b>만 조회합니다. 이름·직함·소개로 찾고, 고르면 그 사람의 판크 AI와 바로 대화합니다.</p>
+          <h2>🪪 판크(PANC) 실제 명함 — 등록하면 PRO에 자동으로 열립니다</h2>
+          <p>판크에 <b>공개한 명함</b>만 조회합니다. 이름·직함·소개로 찾고, 고르면 그 사람의 판크 AI와 바로 대화합니다.</p>
         </div>
+
+        <div class="am-fly">
+          <p class="am-fly-t">💡 명함 하나로 대화 상대가 되고, 수익이 됩니다</p>
+          <p class="am-fly-d">판크(panc.krsys.net)에 명함을 등록·공개하면 별도 개발 없이 이 화면(PRO)에 내 AI 대화 상대가 자동으로 열립니다. 누구든 내 명함을 골라 내 AI와 이야기하고, 그 대화가 내 수익으로 이어지는 구조입니다. 공개 명함은 사이트맵으로 자동 색인되어 따로 신청·연동할 것이 없습니다.</p>
+          <p class="am-fly-note">현재는 무료 체험 중입니다. 정식 오픈 시 아마추어는 초·분당 1원 단위 소액 과금, 프로는 전문가가 직접 등록한 가격으로 정산됩니다. 금액은 실제 상담이 끝난 건부터 발생합니다.</p>
+          <div class="am-fly-act">
+            <a class="btn btn-primary btn-sm" href="https://panc.krsys.net/" target="_blank" rel="noopener">🪪 판크에 내 명함 등록하고 PRO 연결하기 →</a>
+            <a class="btn btn-outline btn-sm" href="https://panc.krsys.net/" target="_blank" rel="noopener">판크 열어 보기</a>
+          </div>
+        </div>
+
+        <div class="am-tier" role="list" aria-label="등록 등급">
+          <div class="am-tier-card is-free" role="listitem">
+            <p class="tc-k">기본 등급</p>
+            <p class="tc-t">🌍 아마추어 — 누구나</p>
+            <p class="tc-d">판크에 내 명함을 등록·공개하면 별도 심사 없이 바로 PRO 대화 상대로 연결됩니다. 실제 사람의 명함이 곧 대화 상대가 되고, 수익도 여기서 시작합니다.</p>
+            <p class="tc-p">요금 — 초·분당 1원 단위</p>
+            <ul class="tc-l">
+              <li>본인 인증 명함만</li>
+              <li>등록 즉시 자동 연결(사이트맵 색인)</li>
+              <li>대화·수익 정산 대상</li>
+            </ul>
+          </div>
+          <div class="am-tier-card is-pro" role="listitem">
+            <p class="tc-k">전문가 등급</p>
+            <p class="tc-t">💼 프로 — 검증된 자격 필요</p>
+            <p class="tc-d">세무·법무·노무·무역·특허·IT 같은 전문 영역은 자격증·사업자등록·경력 증빙을 제출하고 확인을 거친 경우에만 등록됩니다. 검증 전에는 아마추어 등급으로만 노출됩니다.</p>
+            <p class="tc-p">요금 — 내가 정한 가격(자율 등록)</p>
+            <ul class="tc-l">
+              <li>자격증·사업자·경력 증빙 제출</li>
+              <li>관리자 확인 후 게시</li>
+              <li>업무 자문·견적·미팅 연결</li>
+            </ul>
+          </div>
+        </div>
+        <p class="am-tier-note">여기서 '아마추어'는 AI 가상 인물이 아니라 실제 사람의 기본 등급입니다. 두 등급 모두 판크로 본인 인증한 실제 사람만 오르며, AI가 지어낸 인물은 어느 등급에도 없습니다.</p>
+
         <p class="am-panc-note" id="pancIndexNote">판크 공개 명함 목록을 불러오는 중입니다…</p>
         <form class="am-search" id="pancSearchForm" role="search">
           <label class="am-search-field">
@@ -1713,20 +1799,25 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
         </details>
       </div>
     </section>
+    </div>
 
-    <section class="am-grid-sec" id="amGrid">
-      <div class="container">
-        <div class="am-sec-head">
-          <h2>🌍 글로벌 아마추어 10인</h2>
-          <p>세계 10개 도시의 아마추어 메이트입니다. <b>AI가 만든 가상 인물</b>이고, 실제 사람 인증 명함이 아닙니다.</p>
+    <div class="am-panel" data-am-panel="great" id="amGreat">
+      <section class="am-grid-sec">
+        <div class="container">
+          <div class="am-sec-head">
+            <h2>🏛️ 성인 · 위인 10인 (인류 지성 대화)</h2>
+            <p>동서양의 성인과 거장 10인입니다. 공개된 기록·저서·어록만으로 재구성해, 지금 내 일과 삶의 문제를 그 사람의 사상으로 되묻습니다.</p>
+          </div>
+          <p class="am-great-note">🏛️ <b>AI 역사 페르소나 · 비영리 인사이트 대화</b> — 실존 인물 본인도, 유족·재단의 대리인도 아닙니다. 공개 문헌으로 확인된 어록만 인용합니다.</p>
+          <p class="am-price">💛 <b>대화 요금</b> — PRO 매일 500원(500초·약 8분) 기본 제공 · 친구 1명 초대 시 500원 AIDODO 통합 크레딧 적립(모든 AIDODO 프로젝트에서 공통 사용) · 초과 시 1초당 1원. 현재는 체험 기간 무료이며 정식 오픈 시 적용됩니다.</p>
+          <p class="am-count" id="greatCount">10명</p>
+          <div class="am-cards" id="greatGridCards">
+            <p class="am-loading" id="greatLoading">성인·위인 10인을 불러오는 중입니다…</p>
+          </div>
+          <p class="am-mini">추천 질문 2개를 눌러도 되고, 그냥 하고 싶은 말을 적어도 됩니다. 10인은 모두 사망 후 오래된 인물로만 골랐습니다(생존·현대 인물 없음). 답은 실제 검증된 저서·기록·어록을 근거로 하며, 시대 이후의 기술(AI·인터넷)은 모른다고 밝힙니다.</p>
         </div>
-        <p class="am-count" id="amCount">10명</p>
-        <div class="am-cards" id="amGridCards">
-          <p class="am-loading" id="amLoading">아마추어 10인을 불러오는 중입니다…</p>
-        </div>
-        <p class="am-mini">대화는 지금 무료로 체험할 수 있습니다. 실제 사람과 이어지려면 <b>판크 명함</b>에서 본인 확인 뒤 연락·미팅으로 이어집니다. 소액 과금(초당 1원·100원대)은 정식 오픈 때 적용됩니다.</p>
-      </div>
-    </section>
+      </section>
+    </div>
   </section>
 
   <!-- ==================== 뷰 · 내 서랍 (가족 보관함 · 완전 비공개) ==================== -->
@@ -1774,7 +1865,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
             <p>공개 분신과 가족 분신을 한 자리에서 이어갑니다</p>
           </div>
           <div class="recent-list" id="recentList"></div>
-          <p class="fam-empty" id="recentEmpty">아직 대화한 분신이 없습니다. <b>🌍 아마추어</b>에서 세계 10개 도시 메이트에게, 또는 <b>판크 명함</b>에서 실제 사람에게 말을 걸면 여기에 쌓입니다.</p>
+          <p class="fam-empty" id="recentEmpty">아직 대화한 분신이 없습니다. 성인·위인 10인에서 공자·세종대왕·아인슈타인에게, 또는 판크 실제 명함에서 실제 사람에게 말을 걸면 여기에 쌓입니다.</p>
         </section>
 
         <section class="shelf-sec" aria-labelledby="earnTitle">
@@ -1788,7 +1879,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
             <a class="btn btn-outline btn-sm" href="https://cloud.aidodo.kr/account/?tab=wallet" target="_blank" rel="noopener">내 지갑</a>
             <a class="btn btn-outline btn-sm" href="https://cloud.aidodo.kr/account/?tab=inquiries" target="_blank" rel="noopener">내 문의·접수</a>
           </div>
-          <p class="shelf-note"><b>과금·정산은 쌍방 로그인에서만.</b> 말 거는 사람의 지갑에서 초당 1원·분당 60원 또는 100원대 소액이 차감되고, 분신 주인 계정에도 같은 건이 정산으로 기록됩니다. 둘 중 한쪽이라도 로그인 상태가 아니면 대화·과금·PANC 전달이 시작되지 않습니다. 금액은 실제 상담이 끝난 건부터 발생하며 보장되지 않습니다.</p>
+          <p class="shelf-note"><b>과금·정산은 쌍방 로그인에서만.</b> PRO(성인·위인·가족·반려동물) 대화는 매일 500원(500초)까지 기본 제공되고, 초과분은 1초당 1원입니다. 친구 초대 1명당 500원은 AIDODO 통합 크레딧으로 쌓여 PRO·쇼케이스·KAMF·GEO 등 모든 AIDODO 프로젝트에서 함께 쓸 수 있습니다. 실제 사람과의 상담은 초당 1원·분당 60원 또는 100원대 소액이 차감되어 분신 주인 계정에 정산으로 기록됩니다. 현재는 체험 기간으로 무료이며, 금액은 실제 상담이 끝난 건부터 발생합니다.</p>
         </section>
       </div>
     </div>
@@ -2816,14 +2907,14 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
   </div>
 </div>
 
-<!-- 아마추어 메이트 · 판크 명함 대화 시트 (같은 창에서 모드만 바뀝니다) -->
+<!-- 성인·위인 역사 페르소나 · 판크 명함 대화 시트 (같은 창에서 모드만 바뀝니다) -->
 <div class="consult-sheet" id="amChat" hidden>
   <div class="consult-box" role="dialog" aria-modal="true" aria-labelledby="amChatName">
     <div class="consult-head">
       <div class="consult-top">
         <span class="consult-ava" id="amChatAva">AI</span>
         <div class="consult-id">
-          <p class="consult-name" id="amChatName">아마추어 메이트</p>
+          <p class="consult-name" id="amChatName">성인 · 위인 10인</p>
           <p class="consult-role" id="amChatSub">—</p>
         </div>
         <button class="consult-x" type="button" id="amChatClose" aria-label="닫기">✕</button>
@@ -2831,8 +2922,8 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
       <div class="consult-meta" id="amChatBadges"></div>
       <p class="consult-hint" id="amChatHint">아무 말이나 편하게 적어 주세요. 정해진 버튼이 아니라 자유 문장에 답합니다.</p>
       <div class="consult-fee" id="amChatFee">
-        <b>지금은 무료 체험 · 실제 사람 연결은 판크에서</b>
-        <span>아마추어 10인은 AI가 만든 가상 인물입니다. 실제 사람과 이어지려면 판크 명함에서 본인 확인 뒤 연락·미팅으로 넘어갑니다. 소액 과금(초당 1원·100원대)은 정식 오픈 때 적용됩니다.</span>
+        <b>지금은 무료 체험 · 매일 500초 기본</b>
+        <span>성인·위인 10인은 공개 기록으로 재구성한 AI 역사 페르소나입니다. 실존 인물 본인·유족의 대리인이 아니며 비영리 인사이트 대화입니다. PRO는 매일 500원(500초) 기본 제공, 친구 초대 1명당 500원 AIDODO 통합 크레딧(모든 AIDODO 프로젝트 공통), 초과 시 1초당 1원입니다.</span>
       </div>
     </div>
     <div class="consult-start" id="amChatStart">
@@ -2862,14 +2953,14 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
         <span class="fchat-ava" id="fchatAva">家</span>
         <div style="min-width:0;">
           <h3 class="fchat-name" id="fchatName">가족 분신</h3>
-          <p class="fchat-sub" id="fchatSub">내 가족 보관함 · 비공개 · 과금 없음</p>
+          <p class="fchat-sub" id="fchatSub">내 가족 보관함 · 비공개 · 매일 500초 기본 · 이후 1초 1원</p>
         </div>
         <button class="fchat-x" type="button" id="fchatX" aria-label="닫기">✕</button>
       </div>
       <div class="fchat-tags">
         <span>완전 비공개 · 본인만</span>
         <span>마켓 미노출</span>
-        <span>내 가족 분신은 과금 없음</span>
+        <span>매일 500초 기본 제공 · 이후 1초 1원</span>
       </div>
     </div>
     <div class="fchat-msgs" id="fchatMsgs" aria-live="polite"></div>
@@ -2933,22 +3024,24 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     products: 'packages', process: 'packages', run: 'packages',
     apply: 'packages', terms: 'packages', faq: 'packages', compare: 'packages',
     shelf: 'drawer', family: 'drawer', myshelf: 'drawer',
-    amPeople: 'amateur', amGrid: 'amateur'
+    amPeople: 'amateur', amGrid: 'amateur', amGreat: 'amateur'
   };
   var TITLES = {
     market: 'AI 분신 마켓 · 사람도 AI 비서도, PANC 분신이 먼저 상담 | AIDODO PRO',
     money: '어떻게 돈이 되나? · AI 분신 마켓 | AIDODO PRO',
     packages: '리노 패키지 신청 · 40만·80만·150만 원 | AIDODO PRO',
     drawer: '내 서랍 · 가족 보관함 (완전 비공개) | AIDODO PRO',
-    amateur: '🌍 아마추어 · 판크 실제 명함과 글로벌 10인 | AIDODO PRO'
+    amateur: '🏛️ 성인 · 위인 10인 · 판크 실제 명함 | AIDODO PRO'
   };
   var links = [].slice.call(document.querySelectorAll('.side-nav a[data-nav]'));
 
   /* 사이드 메뉴 현재 위치 표시 — 뷰 항목이 있으면 그 항목, 없으면(#terms 등) 뷰 항목 */
   function markActive(view, target) {
     var hasTargetItem = !!target && links.some(function (a) { return a.getAttribute('data-nav') === target; });
+    /* #amateur 뷰는 '🏛️ 성인·위인 10인' 메뉴 항목을 현재 위치로 본다 */
+    var activeNav = hasTargetItem ? target : (view === 'amateur' ? 'amGreat' : view);
     links.forEach(function (a) {
-      var on = hasTargetItem ? a.getAttribute('data-nav') === target : a.getAttribute('data-nav') === view;
+      var on = a.getAttribute('data-nav') === activeNav;
       if (on) a.setAttribute('aria-current', 'page');
       else a.removeAttribute('aria-current');
     });
@@ -4796,7 +4889,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
 </script>
 <script>
 /* ============ 내 서랍 · 가족 보관함(비공개) + 쌍방 통합 로그인 안내 ============ */
-/* ==================== 🌍 아마추어 · 판크 명함 ==================== */
+/* ==================== 🏛️ 성인·위인 10인 · 🪪 판크 실제 명함 ==================== */
 (function () {
   'use strict';
   var T = function (k) { return window.AIDODO_T ? window.AIDODO_T(k) : k; };
@@ -4823,60 +4916,102 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     return (p && p.starters) || [];
   }
 
-  var AM = { personas: null, loading: false, error: null, chat: null, busy: false, panc: { loaded: false, cards: [] } };
+  var AM = { greats: null, loading: false, error: null, chat: null, busy: false, panc: { loaded: false, cards: [] } };
 
-  var gridCards = document.getElementById('amGridCards');
-  var countEl = document.getElementById('amCount');
-  var loadingEl = document.getElementById('amLoading');
+  var greatCards = document.getElementById('greatGridCards');
+  var greatCount = document.getElementById('greatCount');
+  var greatLoading = document.getElementById('greatLoading');
 
-  /* ---------- 아마추어 10인 ---------- */
-  function cardHtml(p) {
-    var meta = [loc(p, 'city'), loc(p, 'country')].filter(Boolean).join(' · ');
-    var tags = startersOf(p).slice(0, 2);
-    return '<article class="am-card" data-am-card="' + esc(p.id) + '">' +
+  /* ---------- 탭: 🏛️ 성인·위인 10인 / 🪪 판크 실제 명함 ---------- */
+  var tabBtns = [].slice.call(document.querySelectorAll('[data-am-tab]'));
+  var panels = [].slice.call(document.querySelectorAll('[data-am-panel]'));
+  var currentTab = 'great';
+
+  function setTab(which, opts) {
+    var w = which === 'panc' ? 'panc' : 'great';
+    currentTab = w;
+    panels.forEach(function (p) { p.hidden = p.getAttribute('data-am-panel') !== w; });
+    tabBtns.forEach(function (b) {
+      var on = b.getAttribute('data-am-tab') === w;
+      b.setAttribute('aria-selected', on ? 'true' : 'false');
+      b.classList.toggle('is-on', on);
+    });
+    if (w === 'great') loadGreats();
+    else if (!AM.panc.loaded) pancSearch('');
+    if (opts && opts.scroll) {
+      var el = document.getElementById(w === 'great' ? 'amGreat' : 'amPeople');
+      if (el) setTimeout(function () { el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 30);
+    }
+  }
+
+  function tabFromHash() {
+    var h = (location.hash || '').replace('#', '');
+    if (h === 'amPeople') return 'panc';
+    if (h === 'amGreat') return 'great';
+    return currentTab || 'great';
+  }
+
+  document.addEventListener('click', function (e) {
+    var b = e.target && e.target.closest ? e.target.closest('[data-am-tab]') : null;
+    if (!b) return;
+    e.preventDefault();
+    var w = b.getAttribute('data-am-tab');
+    var hash = w === 'great' ? 'amGreat' : 'amPeople';
+    if (location.hash !== '#' + hash) location.hash = hash;
+    setTab(w);
+  });
+
+  /* ---------- 성인·위인 10인 카드 ---------- */
+  function greatCardHtml(p) {
+    var meta = [loc(p, 'era'), loc(p, 'role')].filter(Boolean).join(' · ');
+    var tags = (p.worksTags || []).slice(0, 3);
+    return '<article class="am-card is-great" data-great-card="' + esc(p.id) + '">' +
       '<div class="am-card-top">' +
-        '<span class="am-ava" aria-hidden="true">' + esc(String(p.name || 'A').replace(/[^0-9A-Za-z가-힣]/g, '').slice(0, 1) || 'A') + '</span>' +
+        '<span class="am-ava is-great" aria-hidden="true">' + esc(p.emoji || '🏛️') + '</span>' +
         '<div class="am-id"><p class="am-name">' + esc(p.name) + '</p>' +
         '<p class="am-loc">' + esc(meta) + '</p></div>' +
       '</div>' +
       '<p class="am-tagline">' + esc(loc(p, 'tagline')) + '</p>' +
       '<p class="am-bio">' + esc(loc(p, 'bio')) + '</p>' +
-      (tags.length ? '<div class="am-tags">' + tags.map(function (t) { return '<span>' + esc(String(t).slice(0, 26)) + '</span>'; }).join('') + '</div>' : '') +
+      '<p class="am-quote">' + esc(loc(p, 'quote')) + '</p>' +
+      (tags.length ? '<div class="am-tags">' + tags.map(function (t) { return '<span>' + esc(String(t).slice(0, 22)) + '</span>'; }).join('') +
+        '<span class="am-tag-note">' + T('AI 역사 페르소나 · 비영리 인사이트 대화') + '</span></div>' : '') +
       '<div class="am-acts">' +
-        '<button class="btn btn-primary btn-sm" type="button" data-am-open="' + esc(p.id) + '">' + T('대화하기') + '</button>' +
+        '<button class="btn btn-primary btn-sm" type="button" data-great-open="' + esc(p.id) + '">' + T('인사이트 대화') + '</button>' +
         '<a class="btn btn-outline btn-sm" href="#amPeople" data-nav="amPeople">' + T('판크 실제 명함') + '</a>' +
       '</div>' +
     '</article>';
   }
 
-  function renderGrid() {
-    if (!gridCards) return;
+  function renderGreats() {
+    if (!greatCards) return;
     if (AM.error === 'failed') {
-      gridCards.innerHTML = '<p class="am-loading">' + T('아마추어 10인을 불러오지 못했습니다. 잠시 뒤 새로고침해 주세요.') + '</p>';
+      greatCards.innerHTML = '<p class="am-loading">' + T('성인·위인 10인을 불러오지 못했습니다. 잠시 뒤 새로고침해 주세요.') + '</p>';
       return;
     }
-    if (!AM.personas) {
-      if (loadingEl) loadingEl.hidden = false;
+    if (!AM.greats) {
+      if (greatLoading) greatLoading.hidden = false;
       return;
     }
-    gridCards.innerHTML = AM.personas.map(cardHtml).join('');
-    if (countEl) countEl.textContent = TV('{n}명', { n: AM.personas.length });
+    if (greatLoading) greatLoading.hidden = true;
+    greatCards.innerHTML = AM.greats.map(greatCardHtml).join('');
+    if (greatCount) greatCount.textContent = TV('{n}명', { n: AM.greats.length });
   }
 
-  function loadPersonas(force) {
-    if (AM.personas && !force) { renderGrid(); return; }
+  function loadGreats(force) {
+    if (AM.greats && !force) { renderGreats(); return; }
     if (AM.loading) return;
     AM.loading = true;
     AM.error = null;
-    fetch(API + '/v1/pro/amateur/personas?lang=' + encodeURIComponent(lang()), { headers: { Accept: 'application/json' } })
+    fetch(API + '/v1/pro/great/personas?lang=' + encodeURIComponent(lang()), { headers: { Accept: 'application/json' } })
       .then(function (r) { return r.json().then(function (d) { return { s: r.status, d: d }; }).catch(function () { return { s: r.status, d: {} }; }); })
       .then(function (res) {
         AM.loading = false;
-        if (res.s !== 200 || !res.d || !res.d.ok || !res.d.personas) { AM.error = 'failed'; renderGrid(); return; }
-        AM.personas = res.d.personas;
-        renderGrid();
+        if (res.s !== 200 || !res.d || !res.d.ok || !res.d.personas) { AM.error = 'failed'; renderGreats(); return; }
+        AM.greats = res.d.personas;
+        renderGreats();
       })
-      .catch(function () { AM.loading = false; AM.error = 'failed'; renderGrid(); });
+      .catch(function () { AM.loading = false; AM.error = 'failed'; renderGreats(); });
   }
 
   /* ---------- 판크 공개 명함 ---------- */
@@ -4978,9 +5113,9 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
   if (pancDirect) pancDirect.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); pancDirectLoad(); } });
 
   document.addEventListener('click', function (e) {
-    var b = e.target && e.target.closest ? e.target.closest('[data-am-open]') : null;
+    var b = e.target && e.target.closest ? e.target.closest('[data-great-open]') : null;
     if (!b) return;
-    openAmateur(b.getAttribute('data-am-open'));
+    openGreat(b.getAttribute('data-great-open'));
   });
   document.addEventListener('click', function (e) {
     var b = e.target && e.target.closest ? e.target.closest('[data-panc-open]') : null;
@@ -4996,7 +5131,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     }
   });
 
-  /* ---------- 대화 시트 (아마추어 / 판크 공용) ---------- */
+  /* ---------- 대화 시트 (성인·위인 / 판크 공용) ---------- */
   var sheet = document.getElementById('amChat');
   var msgsEl = document.getElementById('amChatMsgs');
   var inputEl = document.getElementById('amChatInput');
@@ -5040,15 +5175,15 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     if (badges) {
       badges.innerHTML = c.mode === 'panc'
         ? '<span class="am-badge is-real">' + T('실제 사람 · 판크 명함') + '</span><span class="am-badge">' + esc(c.sub || '') + '</span>'
-        : '<span class="am-badge is-ai">' + T('AI 가상 인물') + '</span><span class="am-badge">' + esc(c.city || '') + '</span>';
+        : '<span class="am-badge is-his">' + T('AI 역사 페르소나 · 비영리 인사이트') + '</span><span class="am-badge">' + esc(c.city || '') + '</span>';
     }
     if (hint) hint.textContent = c.mode === 'panc'
       ? T('그 사람의 판크 명함 AI가 직접 답합니다. 대화는 판크 쪽 기록에도 남습니다.')
-      : T('아무 말이나 편하게 적어 주세요. 정해진 버튼이 아니라 자유 문장에 그 사람 말투로 답합니다.');
+      : T('아무 말이나 편하게 적어 주세요. 공개된 저서·기록·어록을 근거로, 그 사람의 사상과 말투로 되묻고 답합니다.');
     if (fee) {
       fee.innerHTML = c.mode === 'panc'
-        ? '<b>' + T('지금은 무료 체험 · 연락·미팅은 명함에서') + '</b><span>' + T('답변은 판크 명함 AI가 만듭니다. 실제 약속·견적·연락은 명함 페이지의 본인 확인을 거칩니다.') + '</span>'
-        : '<b>' + T('지금은 무료 체험 · AI 가상 인물') + '</b><span>' + T('아마추어 10인은 AI가 만든 가상 인물입니다. 실제 사람과 이어지려면 판크 명함에서 본인 확인 뒤 연락·미팅으로 넘어갑니다. 소액 과금(초당 1원·100원대)은 정식 오픈 때 적용됩니다.') + '</span>';
+        ? '<b>' + T('지금은 무료 체험 · 연락·미팅은 명함에서') + '</b><span>' + T('답변은 판크 명함 AI가 만듭니다. 실제 약속·견적·연락은 명함 페이지의 본인 확인을 거칩니다. 정식 오픈 시 아마추어는 초·분당 1원 단위, 프로는 그 사람이 등록한 가격으로 과금됩니다.') + '</span>'
+        : '<b>' + T('지금은 무료 체험 · 매일 500초 기본') + '</b><span>' + T('성인·위인 10인은 공개 기록으로 재구성한 AI 역사 페르소나입니다. 실존 인물 본인·유족의 대리인이 아니며 비영리 인사이트 대화입니다. 정식 오픈 시 매일 500원(500초) 기본 제공, 친구 초대 1명당 500원 AIDODO 통합 크레딧, 초과 시 1초당 1원입니다.') + '</span>';
     }
     if (link) {
       if (c.mode === 'panc' && c.cardUrl) {
@@ -5059,8 +5194,9 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
       } else {
         link.setAttribute('href', '#amPeople');
         link.removeAttribute('target');
+        link.removeAttribute('rel');
         link.setAttribute('data-nav', 'amPeople');
-        link.textContent = T('판크에서 실제 사람 찾기');
+        link.textContent = T('판크 실제 명함에서 실제 사람 찾기');
       }
     }
   }
@@ -5073,19 +5209,19 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     if (startEl) startEl.hidden = !(list && list.length);
   }
 
-  function openAmateur(id) {
-    var p = (AM.personas || []).filter(function (x) { return x.id === id; })[0];
-    if (!p) { loadPersonas(); return; }
+  function openGreat(id) {
+    var p = (AM.greats || []).filter(function (x) { return x.id === id; })[0];
+    if (!p) { loadGreats(); return; }
     window.AIDODO_TRACK = 'work';
     AM.chat = {
-      mode: 'amateur', id: p.id, name: p.name, ava: String(p.name || 'A').replace(/[^0-9A-Za-z가-힣]/g, '').slice(0, 1) || 'A',
-      sub: [loc(p, 'city'), loc(p, 'country')].filter(Boolean).join(' · '), city: loc(p, 'city'), history: [], sessionKey: null
+      mode: 'great', id: p.id, name: p.name, ava: p.emoji || '🏛️',
+      sub: [loc(p, 'era'), loc(p, 'role')].filter(Boolean).join(' · '), city: loc(p, 'era'), history: [], sessionKey: null
     };
     if (msgsEl) msgsEl.innerHTML = '';
     if (statusEl) { statusEl.className = 'consult-status'; statusEl.textContent = ''; }
     paintHeader();
     paintStarters(startersOf(p));
-    addMsg('expert', loc(p, 'greet') || T('안녕하세요! 편하게 말 걸어 주세요.'));
+    addMsg('expert', loc(p, 'greet') || T('안녕하세요. 편하게 말 걸어 주세요.'));
     if (inputEl) { inputEl.value = ''; inputEl.disabled = false; }
     if (sendBtn) sendBtn.disabled = false;
     if (sheet) { sheet.hidden = false; document.body.style.overflow = 'hidden'; document.body.setAttribute('data-sheet', '1'); }
@@ -5120,6 +5256,11 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
   if (closeBtn) closeBtn.addEventListener('click', closeChat);
   if (sheet) sheet.addEventListener('click', function (e) { if (e.target === sheet) closeChat(); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && sheet && !sheet.hidden) closeChat(); });
+  /* 시트 안의 이동 링크(#amPeople 등) — 시트를 먼저 닫고 화면을 따라가게 */
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[data-nav]') : null;
+    if (a && sheet && !sheet.hidden) closeChat();
+  });
 
   function setBusy(on) {
     AM.busy = !!on;
@@ -5137,12 +5278,15 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     if (startEl) startEl.hidden = true;
     c.history.push({ role: 'user', text: text });
     setBusy(true);
-    if (statusEl) { statusEl.className = 'consult-status'; statusEl.textContent = c.mode === 'panc' ? T('판크 명함 AI가 답하는 중…') : T('답을 쓰는 중…'); }
+    if (statusEl) { statusEl.className = 'consult-status'; statusEl.textContent = c.mode === 'panc' ? T('판크 명함 AI가 답하는 중…') : T('그 사람의 사상으로 답을 쓰는 중…'); }
 
-    var url = c.mode === 'panc' ? API + '/v1/pro/panc/ask' : API + '/v1/pro/amateur/chat';
+    var url = c.mode === 'panc' ? API + '/v1/pro/panc/ask'
+      : (c.mode === 'great' ? API + '/v1/pro/great/chat' : API + '/v1/pro/amateur/chat');
     var body = c.mode === 'panc'
       ? { cardId: c.id, message: text, lang: lang(), sessionKey: c.sessionKey || '' }
-      : { personaId: c.id, message: text, lang: lang(), history: c.history.slice(-12) };
+      : (c.mode === 'great'
+        ? { type: 'great', personaId: c.id, message: text, lang: lang(), history: c.history.slice(-12) }
+        : { personaId: c.id, message: text, lang: lang(), history: c.history.slice(-12) });
 
     fetch(url, {
       method: 'POST',
@@ -5167,7 +5311,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
           statusEl.className = 'consult-status is-ok';
           statusEl.textContent = c.mode === 'panc'
             ? T('판크 명함 AI의 실제 응답입니다.')
-            : (d.replySource === 'gemini' ? T('AI 응답 · Gemini') : T('AI 응답 · 인물 설정 기반'));
+            : (d.replySource === 'gemini' ? T('AI 응답 · Gemini') : T('AI 응답 · 인물 사상 기반'));
         }
         if (inputEl) inputEl.focus();
       })
@@ -5190,19 +5334,18 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
   });
 
   document.addEventListener('aidodo:lang', function () {
-    if (AM.personas) renderGrid();
+    if (AM.greats) renderGreats();
     if (AM.panc.loaded) renderPanc(AM.panc.cards);
     if (AM.chat && sheet && !sheet.hidden) paintHeader();
   });
 
   window.AIDODO_AMATEUR_VIEW = function () {
-    loadPersonas();
-    if (!AM.panc.loaded) pancSearch('');
+    setTab(tabFromHash());
   };
   if (document.getElementById('view-amateur') && !document.getElementById('view-amateur').hidden) {
     window.AIDODO_AMATEUR_VIEW();
   }
-  window.AIDODO_OPEN_AMATEUR = openAmateur;
+  window.AIDODO_OPEN_GREAT = openGreat;
   window.AIDODO_OPEN_PANC_CARD = openPancCard;
 })();
 
@@ -5689,7 +5832,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     var sub = document.getElementById('fchatSub');
     var av = document.getElementById('fchatAva');
     if (nm) nm.textContent = f.name || '';
-    if (sub) sub.textContent = TV('{rel} · 내 서랍(비공개) · AI 모델 · 과금 없음', { rel: relOf(f.target) });
+    if (sub) sub.textContent = TV('{rel} · 내 서랍(비공개) · AI 모델 · 매일 500초 기본', { rel: relOf(f.target) });
     if (av) av.textContent = isPet(f) ? '🐾' : (f.name || '家').slice(0, 1);
     renderChat();
     pushRecent('fam:' + f.id, f.name || '', relOf(f.target));
@@ -5884,7 +6027,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
       var nm = document.getElementById('fchatName');
       var sub = document.getElementById('fchatSub');
       if (nm) nm.textContent = curFam.name || '';
-      if (sub) sub.textContent = TV('{rel} · 내 가족 보관함 · 비공개 · 과금 없음', { rel: relOf(curFam.target) });
+      if (sub) sub.textContent = TV('{rel} · 내 가족 보관함 · 비공개 · 매일 500초 기본', { rel: relOf(curFam.target) });
       renderChat();
     }
   });
