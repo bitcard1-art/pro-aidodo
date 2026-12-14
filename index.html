@@ -1739,7 +1739,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
       <div class="container">
         <div class="am-sec-head">
           <h2>🪪 판크(PANC) 실제 명함 — 등록하면 PRO에 자동으로 열립니다</h2>
-          <p>판크에 <b>공개한 명함</b>만 조회합니다. 이름·직함·소개로 찾고, 고르면 그 사람의 판크 AI와 바로 대화합니다.</p>
+          <p>판크에 공개한 명함만 조회합니다. 이름·직함·소개로 찾고, 고르면 그 사람의 판크 AI와 바로 대화합니다.</p>
         </div>
 
         <div class="am-fly">
@@ -5071,6 +5071,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
         }
         AM.panc.loaded = true;
         AM.panc.cards = d.cards || [];
+        AM.panc.indexed = d.indexed || AM.panc.cards.length;
         if (pancNote) {
           pancNote.textContent = TV('판크에 공개된 명함 {n}장을 읽었습니다. 이름·직함·소개로 찾아보세요. 비공개 명함·주소록은 판크 로그인에서만 보입니다.', { n: d.indexed || AM.panc.cards.length });
         }
@@ -5335,9 +5336,23 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
 
   document.addEventListener('aidodo:lang', function () {
     if (AM.greats) renderGreats();
-    if (AM.panc.loaded) renderPanc(AM.panc.cards);
+    if (AM.panc.loaded) { renderPanc(AM.panc.cards); repaintPancTexts(); }
     if (AM.chat && sheet && !sheet.hidden) paintHeader();
   });
+
+  /* 언어를 바꾸면 판크 안내·상태 문구도 그 언어로 다시 그린다(숫자는 그대로) */
+  function repaintPancTexts() {
+    if (!AM.panc.loaded) return;
+    if (pancNote && AM.panc.indexed) {
+      pancNote.textContent = TV('판크에 공개된 명함 {n}장을 읽었습니다. 이름·직함·소개로 찾아보세요. 비공개 명함·주소록은 판크 로그인에서만 보입니다.', { n: AM.panc.indexed });
+    }
+    var n = (AM.panc.cards || []).length;
+    setStatus(
+      pancStatus,
+      n ? TV('{n}장을 찾았습니다. 고르면 그 사람의 판크 AI와 대화가 열립니다.', { n: n }) : T('해당하는 공개 명함이 없습니다. 다른 말로 찾아보세요.'),
+      n ? 'ok' : '',
+    );
+  }
 
   window.AIDODO_AMATEUR_VIEW = function () {
     setTab(tabFromHash());
