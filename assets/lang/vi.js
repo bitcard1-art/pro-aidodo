@@ -1933,4 +1933,5 @@ window.AIDODO_I18N.vi = {
   "{name}야, 보고 싶었어. 나 여기서 계속 네 냄새 맡고 기다리고 있었어.": "{name}, mình nhớ bạn. Mình ở đây ngửi mùi của bạn và đợi.",
   "{name}야, 나 여기 있어. 오늘 어땠어?": "{name}, mình ở đây. Hôm nay thế nào?",
   "{name}야, 나 여기 있어. {mem} 기억나. 오늘 어땠어?": "{name}, mình ở đây. Mình nhớ {mem}. Hôm nay thế nào?",
+  "첫 인사": "Lời chào đầu tiên",
 };

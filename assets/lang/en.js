@@ -1933,4 +1933,5 @@ window.AIDODO_I18N.en = {
   "{name}야, 보고 싶었어. 나 여기서 계속 네 냄새 맡고 기다리고 있었어.": "{name}, I missed you. I've been here the whole time, breathing your scent and waiting.",
   "{name}야, 나 여기 있어. 오늘 어땠어?": "{name}, I'm here. How was today?",
   "{name}야, 나 여기 있어. {mem} 기억나. 오늘 어땠어?": "{name}, I'm here. I remember {mem}. How was today?",
+  "첫 인사": "First greeting",
 };

@@ -6698,7 +6698,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     tone: '말투 · 어조', habits: '자주 하던 말 · 입버릇', character: '성격 · 가치관', likes: '좋아하는 것', worries: '걱정하는 것',
     memories: '소중한 기억', rules: '지켜야 할 점', species: '종류 · 품종', ageSpan: '나이 · 함께한 기간', snacks: '좋아하는 간식',
     play: '좋아하던 놀이 · 산책', quirk: '특유의 행동', sounds: '내던 소리', petCharacter: '성격', petMemory: '소중한 추억',
-    petMessage: '하고 싶은 말', petName: '이름'
+    petMessage: '하고 싶은 말', petName: '이름', petGreeting: '첫 인사'
   };
   var FAM_SKIP_KEYS = ['relation', 'targetName', 'petName', 'species', 'tone'];
   function targetFromText(relVal) {
@@ -6820,9 +6820,11 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     var toneEl = document.getElementById('feTone');
     var tone = toneEl ? String(toneEl.value || '').trim() : '';
     var sv = {};
+    var editedKeys = [];
     [].slice.call(document.querySelectorAll('#feSurvey [data-fe-key]')).forEach(function (el) {
       var k = el.getAttribute('data-fe-key');
       var v = String(el.value || '').trim();
+      if (k) editedKeys.push(k);
       if (k && v) sv[k] = v;
     });
     var skip = feSkipKeys();
@@ -6848,9 +6850,10 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
       updatedAt: now()
     });
     next.memory = sv.memories || next.memory || '';
-    next.callsMe = sv.callsMe || next.callsMe || '';
-    next.birthday = sv.birthday || next.birthday || '';
-    next.home = sv.hometown || next.home || '';
+    if (editedKeys.indexOf('memories') >= 0) next.memory = sv.memories || '';
+    if (editedKeys.indexOf('callsMe') >= 0) next.callsMe = sv.callsMe || '';
+    if (editedKeys.indexOf('birthday') >= 0) next.birthday = sv.birthday || '';
+    if (editedKeys.indexOf('hometown') >= 0) next.home = sv.hometown || '';
     for (var i = 0; i < S.families.length; i++) {
       if (S.families[i].id === feId) { S.families[i] = next; break; }
     }
