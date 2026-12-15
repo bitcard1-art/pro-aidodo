@@ -1981,4 +1981,5 @@ window.AIDODO_I18N.vi = {
   "통합 고객센터": "Trung tâm hỗ trợ",
   "접수하면 1영업일 안에 담당 본부가 회신합니다. 급하면 위 대표전화로 바로 연락하셔도 됩니다.": "Chúng tôi phản hồi trong 1 ngày làm việc. Nếu gấp, hãy gọi số trên.",
   "운영 책임 AIDODO PRO 전문가 마켓 본부 — 본부장 정하영 · 총괄 고도희 ·": "Phụ trách AIDODO PRO — Ban Thị trường chuyên gia · trưởng ban Jung Ha-young · tổng quản Ko Do-hee ·",
+  "담당 AIDODO PRO 전문가 마켓 본부 — 본부장 정하영 · 총괄 고도희 · godori@aidodo.kr · 02-1544-7668 · 접수 후 1영업일 내 회신": "Phụ trách Ban Thị trường chuyên gia AIDODO PRO — trưởng ban Jung Ha-young · tổng quản Ko Do-hee · godori@aidodo.kr · 02-1544-7668 · phản hồi trong 1 ngày làm việc",
 };

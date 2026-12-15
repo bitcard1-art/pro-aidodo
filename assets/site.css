@@ -1127,3 +1127,10 @@ body:has(.site-drawer.on) [data-aidodo-cs]{display:none!important}
 
 /* 상단 헤더(60~66px)가 신청란 제목을 가리지 않게 */
 #join-apply{scroll-margin-top:76px}
+
+/* 모바일에서 담당 카드가 폼 아래로 내려가므로, 누구에게 연락되는지를 제목 아래 한 줄로 먼저 보여준다 */
+.ja-who-inline{
+  display:none;margin:10px 0 0;padding:9px 12px;border:1px solid #D8E2F0;border-radius:10px;
+  background:#F5F9FF;color:var(--navy);font-size:12.4px;font-weight:600;line-height:1.55;overflow-wrap:anywhere;
+}
+@media (max-width:900px){.ja-who-inline{display:block}}

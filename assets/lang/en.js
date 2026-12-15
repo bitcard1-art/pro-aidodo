@@ -1981,4 +1981,5 @@ window.AIDODO_I18N.en = {
   "통합 고객센터": "Help center",
   "접수하면 1영업일 안에 담당 본부가 회신합니다. 급하면 위 대표전화로 바로 연락하셔도 됩니다.": "We reply within one business day. If it is urgent, call the number above.",
   "운영 책임 AIDODO PRO 전문가 마켓 본부 — 본부장 정하영 · 총괄 고도희 ·": "Owner AIDODO PRO Expert Market Division — head Jung Ha-young · general manager Ko Do-hee ·",
+  "담당 AIDODO PRO 전문가 마켓 본부 — 본부장 정하영 · 총괄 고도희 · godori@aidodo.kr · 02-1544-7668 · 접수 후 1영업일 내 회신": "Owner AIDODO PRO Expert Market Division — head Jung Ha-young · general manager Ko Do-hee · godori@aidodo.kr · 02-1544-7668 · reply within 1 business day",
 };
