@@ -1,5 +1,12 @@
 # 배포·검증 기록 — pro.aidodo.kr
 
+## 2026-12-15 — 운영 담당·문의 창구를 문서아 본부장으로 (5개국어 사전 동기 · 커밋 `deadfe6`)
+
+- **담당**: 문서아 · **GEO AI검색·플랫폼 기술 본부장 (23년 차)** · 판크 명함 https://panc.krsys.net/c/cmxofc2na00c3ds6zbgyaaogp · godori@aidodo.kr
+- **교체 범위**: 문의 메일 `ydlee@krsys.net` → `godori@aidodo.kr`(index·terms·privacy·404·llms.txt·`assets/lang/{en,ja,zh,vi}.js`), 푸터 © 를 「© 2026 AIDODO · 주식회사 케이알시스 (KRSYS Inc.)」로 바꾸고 「운영 책임 문서아 본부장 · GEO AI검색·플랫폼 기술 본부 · 본부장 판크 명함 · godori@aidodo.kr」 줄 추가 — 사전 키 `운영 책임 …`·`본부장 판크 명함` 을 4개 언어에 함께 넣어 5개국어로 전환(ko 원문 = 사전 키 방식), 개인정보 보호책임자(privacy·terms), llms.txt 운영 주체.
+- **유지**: 작가 리노(Lino) 상품·저자 소개(마켓 카드·프로필·FAQ), 「금액·일정·계약은 대표 승인」 문구, 2,000만 원 오프라인 트랙 표기, 법적 사업자 정보.
+- **라이브 검증(2026-12-15)**: `/`·`/privacy.html`·`/terms.html` × 1440×900·390×844 = **6회 로드 전부 200 · 콘솔 에러 0 · 페이지 가로 넘침 0px**(390에서 가격 비교표는 표 내부 스크롤). EN/JA/ZH/VI 전환 확인 — 「Operated by head Moon Seo-a · GEO AI Search & Platform Technology Division · Head's PANC card」 · 「運営責任：本部長 Moon Seo-a …」 · 「运营责任：本部长 Moon Seo-a …」 · 「Vận hành: Trưởng ban Moon Seo-a …」, `ydlee@krsys.net` 잔존 0건.
+
 ## 2026-12-14 (6차) — 💬 6대 대화창 전부 같은 순수 메신저형 + 목록·메뉴 중복 정리
 
 대표님 지시 반영: "너하고 대화 하는 거처럼 대화창만 열어" · "모든 대화은 일관된 대화창 만 열어" · "부모님, 자식, 반려동물, 성인, 판크에 있는 전문가, 아마추어 대화" · "불필요한 글은 없애줘" · "메뉴나 내용 중복 제거" · "(탄이 대화창) 밑에 불필요한 내용 제거".
