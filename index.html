@@ -1049,7 +1049,7 @@
   ]
 }
 </script>
-<script src="assets/i18n.js?v=20261215learn"></script>
+<script src="assets/i18n.js?v=20261215prolink"></script>
 <link rel="stylesheet" href="/assets/legal.css?v=20261212a">
 <style>
 /* ===== 🏛️ 성인·위인 10인 · 🪪 판크 실제 명함 · 가족 10문항 설문 (2026-12-14) ===== */
@@ -1567,6 +1567,38 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
   footer.site .container.foot-slim{padding:24px 20px 88px;}
   footer.site .foot-links a[data-nav],footer.site .foot-links a#footInstall{display:none;}
   footer.site .biz-links{display:none;}
+
+  /* ===== 내 피클 · AI 비서에 PRO 연결 (첫 화면 버튼 + 안내 시트) ===== */
+  .hero-connect{display:flex;justify-content:center;margin:14px 0 0;}
+  .hc-btn{display:inline-flex;align-items:center;gap:7px;max-width:100%;padding:8px 14px;border:1px solid #E4E9F0;border-radius:999px;background:#fff;color:#3C4859;font-family:inherit;font-size:12.5px;font-weight:650;line-height:1.3;cursor:pointer;transition:border-color .16s,color .16s,box-shadow .16s;}
+  .hc-btn:hover,.hc-btn:focus-visible{border-color:#C7D1DE;color:var(--navy);box-shadow:0 8px 20px -18px rgba(15,23,42,.6);outline:none;}
+  .hc-btn svg{width:15px;height:15px;flex:0 0 auto;color:#B08344;}
+  .hc-btn .hc-tag{flex:0 0 auto;margin-left:1px;padding:2px 7px;border-radius:999px;background:#F5EFE3;color:#8A6A2F;font-size:10.5px;font-weight:800;letter-spacing:.01em;}
+  .connect-box{max-width:620px;max-height:92vh;display:flex;flex-direction:column;}
+  .cc-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;}
+  .cc-head h3{flex:1 1 auto;min-width:0;}
+  .cc-x{flex:0 0 auto;width:30px;height:30px;border:1px solid #E4E9F0;border-radius:50%;background:#fff;color:#5A6779;font-size:14px;line-height:1;cursor:pointer;}
+  .cc-x:hover{border-color:#C7D1DE;color:var(--navy);}
+  .cc-lead{margin:8px 0 0;font-size:12.8px;line-height:1.62;color:var(--muted);word-break:keep-all;overflow-wrap:anywhere;}
+  .cc-state{display:flex;flex-wrap:wrap;align-items:flex-start;gap:6px 9px;margin:12px 0 0;padding:9px 12px;border-radius:12px;background:#F6F8FB;border:1px solid #E7ECF3;}
+  .cc-state .cc-k{flex:0 0 auto;margin-top:1px;padding:2px 8px;border-radius:999px;background:#ECEFF4;color:#5A6779;font-size:10.8px;font-weight:800;letter-spacing:.02em;}
+  .cc-state[data-state="member"] .cc-k{background:#E4F1E7;color:#256B3C;}
+  .cc-state[data-state="demo"] .cc-k{background:#FBF0DA;color:#8A6A2F;}
+  .cc-p{flex:1 1 220px;min-width:0;margin:0;font-size:11.8px;line-height:1.5;color:#5A6779;word-break:keep-all;overflow-wrap:anywhere;}
+  .cc-lang{display:flex;gap:6px;margin:12px 0 0;}
+  .cc-lang-btn{padding:6px 13px;border:1px solid #E4E9F0;border-radius:999px;background:#fff;color:#3C4859;font-family:inherit;font-size:12px;font-weight:700;cursor:pointer;}
+  .cc-lang-btn[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff;}
+  .cc-text{flex:1 1 auto;width:100%;min-height:clamp(160px,34vh,290px);margin:10px 0 0;padding:12px 14px;border:1px solid #E1E7EF;border-radius:12px;background:#FCFCFB;font-family:ui-monospace,SFMono-Regular,Menlo,'Courier New',monospace;font-size:11.6px;line-height:1.62;color:#243044;resize:none;white-space:pre;overflow:auto;-webkit-overflow-scrolling:touch;}
+  .sheet-box .cc-acts{display:flex;gap:8px;margin:12px 0 0;}
+  .sheet-box .cc-acts .btn{flex:1 1 0;width:auto;margin:0;}
+  .cc-note{margin:10px 0 0;font-size:11.2px;line-height:1.6;color:#7A8798;word-break:keep-all;overflow-wrap:anywhere;}
+  .cc-note a{color:var(--navy);text-decoration:underline;}
+  @media (max-width:560px){
+    .hc-btn{font-size:11.9px;padding:7px 13px;gap:6px;}
+    .hc-btn .hc-tag{display:none;}
+    .connect-box{max-height:94vh;padding:20px 18px calc(20px + env(safe-area-inset-bottom));}
+    .cc-text{min-height:150px;font-size:11.1px;}
+  }
 </style>
 </head>
 <body>
@@ -1654,6 +1686,10 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
       <span class="sl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 7.5 12 3 3.5 7.5v9L12 21l8.5-4.5z"/><path d="M3.5 7.5 12 12l8.5-4.5"/><path d="M12 12v9"/></svg></span>
       <span class="sl-body"><span class="sl-t">리노 패키지 신청</span><span class="sl-d">40·80·150만 원</span></span>
     </a>
+    <button class="side-link" type="button" id="connectMenu" aria-haspopup="dialog" aria-controls="connectSheet">
+      <span class="sl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13.5a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1.6 1.6"/><path d="M14 10.5a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1.6-1.6"/></svg></span>
+      <span class="sl-body"><span class="sl-t">내 피클·AI 비서에 연결</span><span class="sl-d">안내문 복사 한 번 · MCP</span></span>
+    </button>
 
   </nav>
   <div class="sd-foot">
@@ -1692,6 +1728,13 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
           <button class="cat-tab" type="button" data-cat="creative" data-track="work" aria-pressed="false"><span>디자인·번역</span></button>
           <button class="cat-tab" type="button" data-cat="field" data-track="work" aria-pressed="false"><span>시공·현장</span></button>
         </div>
+        <p class="hero-connect">
+          <button class="hc-btn" type="button" id="connectOpen" aria-haspopup="dialog" aria-controls="connectSheet">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13.5a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1.6 1.6"/><path d="M14 10.5a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1.6-1.6"/></svg>
+            <span>내 피클·AI 비서에 PRO 연결하기</span>
+            <span class="hc-tag">안내문 복사</span>
+          </button>
+        </p>
       </div>
     </section>
 
@@ -3095,6 +3138,31 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
       <button class="btn btn-outline" type="button" id="authClose">닫기</button>
     </div>
     <p class="auth-note">체험은 이 브라우저에만 저장되고 실제 결제·전송은 일어나지 않습니다. 약속한 요금·상한은 결제 전에 글로 먼저 적어 드립니다.</p>
+  </div>
+</div>
+
+<!-- 내 피클 · AI 비서에 PRO 연결 (안내문 원클릭 복사) -->
+<div class="sheet" id="connectSheet" hidden>
+  <div class="sheet-box connect-box" role="dialog" aria-modal="true" aria-labelledby="connectTitle">
+    <div class="cc-head">
+      <h3 id="connectTitle">내 피클·AI 비서에 PRO 연결하기</h3>
+      <button class="cc-x" type="button" id="connectClose" aria-label="닫기">✕</button>
+    </div>
+    <p class="cc-lead">아래 안내문을 그대로 복사해 내 피클이나 다른 AI(ChatGPT · Claude)에게 붙여 넣으면, pro.aidodo.kr의 주소·기능·연결 방법(MCP)을 한 번에 이해합니다. 복사는 로그인 없이 됩니다.</p>
+    <div class="cc-state" id="ccState" data-state="guest">
+      <span class="cc-k" id="ccStateK">둘러보기만</span>
+      <span class="cc-p" id="ccStateP">대화 시작·가족 보관함 저장·정산은 통합 로그인 후에 열립니다.</span>
+    </div>
+    <div class="cc-lang" role="group" aria-label="안내문 언어">
+      <button class="cc-lang-btn" type="button" data-cc-lang="ko" aria-pressed="true">한국어</button>
+      <button class="cc-lang-btn" type="button" data-cc-lang="en" aria-pressed="false">English</button>
+    </div>
+    <textarea class="cc-text" id="ccText" readonly spellcheck="false" aria-label="AI 비서에게 줄 연결 안내문"></textarea>
+    <div class="cc-acts">
+      <button class="btn btn-primary" type="button" id="ccCopy">안내문 복사</button>
+      <button class="btn btn-outline" type="button" id="ccClose">닫기</button>
+    </div>
+    <p class="cc-note"><span id="ccNote">MCP https://api.aidodo.kr/mcp 는 지금도 실제로 열려 있습니다 — 조회 도구는 토큰 없이 응답하고, 내 계정에 쓰는 도구는 위임 토큰이 필요합니다. AI용 사이트 안내문: </span><a href="https://pro.aidodo.kr/llms.txt" target="_blank" rel="noopener">llms.txt</a></p>
   </div>
 </div>
 
@@ -6161,7 +6229,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     var el = document.getElementById(id);
     if (el) el.addEventListener('click', function (e) { if (e.target === el) closeSheet(id); });
   }
-  ['authSheet', 'famSheet', 'famChat', 'pancSheet', 'famEditSheet'].forEach(sheetClickBind);
+  ['authSheet', 'famSheet', 'famChat', 'pancSheet', 'famEditSheet', 'connectSheet'].forEach(sheetClickBind);
 
   /* ---------- 로그인·과금 원칙 표시 ---------- */
   var rule = document.getElementById('loginRule');
@@ -6208,8 +6276,166 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     var unlocked = isAuthed();
     if (shelfLocked) shelfLocked.hidden = unlocked;
     if (shelfBody) shelfBody.hidden = !unlocked;
+    if (typeof ccPaint === 'function') ccPaint();
     syncFamiliesFromServer();
   }
+
+  /* ---------- 내 피클·AI 비서에 PRO 연결 — 안내문 원클릭 복사 ----------
+     다른 사람의 피클(예: 단테)이나 외부 AI(ChatGPT·Claude)가 pro.aidodo.kr를
+     막힘 없이 읽고 붙을 수 있도록, 주소·기능·MCP 연결 방법·로그인 조건을 한 장에 담는다. */
+  var CC_KO = [
+    '■ pro.aidodo.kr — AIDODO PRO · AI 분신 마켓',
+    '- 주소: https://pro.aidodo.kr',
+    '- 언어: 한국어 · English · Tiếng Việt · 日本語 · 中文 — https://pro.aidodo.kr/?lang=en|vi|ja|zh (같은 페이지의 언어 버전)',
+    '- AI용 사이트 안내문: https://pro.aidodo.kr/llms.txt',
+    '- 무엇: 사람과 그 사람의 AI 분신(PANC)이 만나는 마켓입니다. 전문가의 AI 분신이 24시간 먼저 상담하고 범위·일정·견적을 조율하며, 전문가는 최종 확정만 합니다.',
+    '',
+    '■ 화면',
+    '- AI 전문가 찾기(#market): 분야 칩(AX·경영 컨설팅 · 세무·회계 · 무역·수출 · 법무·특허 · 노무·인사 · IT·개발·보안 · 마케팅·SNS · 디자인·번역 · 시공·현장) + 검색 → 카드 → [대화하기]',
+    '- 성인·위인 · 판크 명함(#amateur): 공개 기록으로 만든 AI 역사 인물 10인 + 판크에 본인 인증한 실제 사람의 명함',
+    '- 내 서랍 · 가족 보관함(#drawer): 가족·반려동물 10문항 설문 + 프로필 사진 + 추가 학습(기억·일화 / 좋아하는 것 / 주의사항 / 대화 예시 / 텍스트 자료, 최대 20건)으로 그 사람·그 아이의 AI 모델을 만들고 대화합니다. 마켓에 노출되지 않고 내 계정에만 저장됩니다.',
+    '- 서비스 안내 · 요금(#guide): 매일 500원(500초) 기본 + 친구 1명 초대 500원 AIDODO 통합 크레딧 + 초과 1초당 1원. 지금은 체험 기간 무료입니다.',
+    '',
+    '■ 연결 방법 1 — AI 비서가 바로 호출 (MCP)',
+    '- 엔드포인트: https://api.aidodo.kr/mcp — MCP Streamable HTTP(JSON-RPC 2.0). GET은 스트림을 열지 않고, POST 본문으로 요청합니다. 헤더: Content-Type: application/json, Accept: application/json, text/event-stream',
+    '- 서버: aidodo-mcp-server · 「도도(Dodo) — AIDODO AI 연결창구」 v1.4.0 · 도구 17개',
+    '- 토큰 없이 되는 조회·진단: aidodo_list_services(9개 플랫폼 서비스·가격) · aidodo_get_requirements(접수 서류·체크리스트) · kamf_search_stores(한국 275만 매장·해외 46개 도시) · geo_audit_site(AI 검색 준비도 진단)',
+    '- 게스트로 접수되는 도구(실제 문의로 남습니다): aidodo_submit_request · b2b_request_quote · aidodo_check_status(접수번호로 진행 확인)',
+    '- 위임 토큰이 필요한 도구(위임한 사람의 계정에 쓰기): kamf_book · kamf_store_upsert · bpo_submit_task · showcase_memo_save · pro_avatar_list · pro_sync_from_showcase · sales_draft_opportunity · sales_pipeline_summary · admin_overview',
+    '- 호출 순서: initialize → tools/list → tools/call. 예) tools/call {"name":"aidodo_list_services","arguments":{}}',
+    '- 사람 문의 창구는 도리(https://cs.aidodo.kr), AI 비서의 조회·접수 창구는 도도(https://api.aidodo.kr/mcp)입니다.',
+    '',
+    '■ 연결 방법 2 — 사람이 화면에서',
+    '- 위 주소를 브라우저로 열고 카드의 [대화하기]를 누르면 됩니다. 가족·반려동물 모델은 ☰ → 내 서랍 · 가족 보관함.',
+    '',
+    '■ 로그인 상태 (꼭 구분해 주세요)',
+    '- 위 MCP 조회 도구는 로그인 없이 응답합니다.',
+    '- 대화 시작·과금·정산, 가족 보관함 저장, 내 접수 확인은 AIDODO 통합 회원 로그인이 필요합니다 → https://cloud.aidodo.kr/account/',
+    '- 화면 표시: 「둘러보기만」= 비로그인(미리보기만) · 「로그인 체험」= 이 브라우저에만 저장, 실제 결제·전송 없음 · 「통합 로그인됨」= 계정에 저장되고 지갑 차감·정산이 기록됨',
+    '',
+    '■ 인용·확정 원칙',
+    '- 가격은 공개 표기 가격만 인용하고, 금액·일정·계약은 사람의 회신으로만 확정됩니다.',
+    '- 확인 배지를 단 카드만 실제 입점이고, 나머지 예시 카드는 구조를 보여 주는 가상 예시입니다. 실제 판매 연결은 작가 리노(Lino) 카드입니다.',
+    '- 출처 표기: https://pro.aidodo.kr/'
+  ].join('\n');
+
+  var CC_EN = [
+    '■ pro.aidodo.kr — AIDODO PRO · AI persona market',
+    '- URL: https://pro.aidodo.kr',
+    '- Languages: Korean · English · Vietnamese · Japanese · Chinese — https://pro.aidodo.kr/?lang=en|vi|ja|zh (same page, language version)',
+    '- Site guide for AI: https://pro.aidodo.kr/llms.txt',
+    '- What it is: a market where people meet the AI personas (PANC) of real people. An expert AI persona answers first around the clock and agrees scope, schedule and quote; the expert only gives the final confirmation.',
+    '',
+    '■ Screens',
+    '- Find an AI expert (#market): field chips (AX consulting, tax, trade, legal, labour, IT, marketing, design and translation, construction) + search -> card -> [Talk]',
+    '- Sages and PANC cards (#amateur): 10 historical AI personas rebuilt from public records, plus cards of real people identity-verified on PANC',
+    '- My drawer, family shelf (#drawer): build the AI model of a family member or a pet from a 10-question survey, a profile photo and extra learnings (memories, likes, cautions, sample dialogue, text material; up to 20 entries), then talk with it. Never listed on the market; stored only in your account.',
+    '- Service guide and pricing (#guide): 500 KRW (500 seconds) per day included, 500 KRW AIDODO credit per invited friend, 1 KRW per extra second. Free during the trial period.',
+    '',
+    '■ How to connect 1 — an AI assistant calls it directly (MCP)',
+    '- Endpoint: https://api.aidodo.kr/mcp — MCP Streamable HTTP (JSON-RPC 2.0). GET does not open a stream; send POST bodies. Headers: Content-Type: application/json, Accept: application/json, text/event-stream',
+    '- Server: aidodo-mcp-server · Dodo, the AIDODO AI gateway · v1.4.0 · 17 tools',
+    '- Read and audit tools, no token: aidodo_list_services (nine platforms, services and prices) · aidodo_get_requirements (documents and checklist for an intake) · kamf_search_stores (2.75M Korean stores, 46 overseas cities) · geo_audit_site (AI-search readiness audit)',
+    '- Guest tools that file a real inquiry: aidodo_submit_request · b2b_request_quote · aidodo_check_status (progress by request id)',
+    '- Tools that need a delegation token (they write to the delegator account): kamf_book · kamf_store_upsert · bpo_submit_task · showcase_memo_save · pro_avatar_list · pro_sync_from_showcase · sales_draft_opportunity · sales_pipeline_summary · admin_overview',
+    '- Order: initialize -> tools/list -> tools/call. Example: tools/call {"name":"aidodo_list_services","arguments":{}}',
+    '- People ask through Dori (https://cs.aidodo.kr); AI assistants look up and file through Dodo (https://api.aidodo.kr/mcp).',
+    '',
+    '■ How to connect 2 — a person on screen',
+    '- Open the URL in a browser and press [Talk] on a card. Family and pet models: menu -> My drawer, family shelf.',
+    '',
+    '■ Login state (keep these apart)',
+    '- The MCP read tools answer without login.',
+    '- Starting a conversation, billing and settlement, saving to the family shelf and checking your own inquiries need an AIDODO account -> https://cloud.aidodo.kr/account/',
+    '- On screen: browsing only = not logged in (preview only) · login trial = stored in this browser only, no real payment or sending · integrated login = stored in the account, with wallet charge and settlement recorded',
+    '',
+    '■ Quoting and confirmation',
+    '- Quote only published prices; amount, schedule and contract are confirmed only by a reply from a person.',
+    '- Only cards with a verification badge are real listings; the other example cards are illustrative. The real sales connection is the Lino card.',
+    '- Source: https://pro.aidodo.kr/'
+  ].join('\n');
+
+  var ccLang = (window.AIDODO_LANG && window.AIDODO_LANG() !== 'ko') ? 'en' : 'ko';
+  var ccManual = false;
+  var ccTextEl = document.getElementById('ccText');
+  var ccNoteEl = document.getElementById('ccNote');
+
+  function ccText() { return ccLang === 'en' ? CC_EN : CC_KO; }
+
+  function ccPaint() {
+    var mem = member(), demo = !mem && !!S.demo;
+    if (ccTextEl) ccTextEl.value = ccText();
+    var btns = [].slice.call(document.querySelectorAll('[data-cc-lang]'));
+    btns.forEach(function (b) {
+      var on = b.getAttribute('data-cc-lang') === ccLang;
+      if (on) b.classList.add('is-on');
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    var st = document.getElementById('ccState');
+    var k = document.getElementById('ccStateK');
+    var p = document.getElementById('ccStateP');
+    if (st) st.setAttribute('data-state', mem ? 'member' : (demo ? 'demo' : 'guest'));
+    if (k) k.textContent = mem ? T('통합 로그인됨') : (demo ? T('로그인 체험') : T('둘러보기만'));
+    if (p) p.textContent = mem
+      ? (memberName() ? TV('{name} 님 · 통합 로그인 상태입니다. 안내문 복사는 누구나 되고, 대화·보관함·정산은 이 계정에 기록됩니다.', { name: memberName() }) : T('통합 로그인 상태입니다. 안내문 복사는 누구나 되고, 대화·보관함·정산은 이 계정에 기록됩니다.'))
+      : (demo
+        ? T('로그인 체험 중입니다. 안내문 복사는 그대로 되고, 이 브라우저에만 저장되며 실제 결제·전송은 없습니다.')
+        : T('지금은 비로그인(둘러보기)입니다. 안내문 복사는 로그인 없이 되고, 대화 시작·가족 보관함 저장·정산은 통합 로그인 후에 열립니다.'));
+    if (ccNoteEl) {
+      ccNoteEl.textContent = T('MCP https://api.aidodo.kr/mcp 는 지금도 실제로 열려 있습니다 — 조회 도구는 토큰 없이 응답하고, 내 계정에 쓰는 도구는 위임 토큰이 필요합니다. AI용 사이트 안내문: ');
+    }
+  }
+
+  function ccOpen() {
+    ccPaint();
+    openSheet('connectSheet');
+  }
+
+  function ccCopy() {
+    var txt = ccText();
+    function ok() { toast(T('연결 안내문을 복사했습니다. AI 비서 대화창에 그대로 붙여 넣으세요.'), true); }
+    function pick() {
+      try {
+        if (ccTextEl) { ccTextEl.focus(); ccTextEl.select(); }
+        if (document.execCommand && document.execCommand('copy')) { ok(); return; }
+      } catch (e) {}
+      toast(T('자동 복사가 막혔습니다. 열린 상자에서 직접 선택해 복사해 주세요.'));
+    }
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(txt).then(function () { ok(); }, pick);
+        return;
+      }
+    } catch (e) {}
+    pick();
+  }
+
+  var ccOpenBtn = document.getElementById('connectOpen');
+  if (ccOpenBtn) ccOpenBtn.addEventListener('click', ccOpen);
+  var ccMenuBtn = document.getElementById('connectMenu');
+  if (ccMenuBtn) ccMenuBtn.addEventListener('click', function () {
+    var sdClose = document.getElementById('sideClose');
+    if (sdClose) sdClose.click();
+    setTimeout(ccOpen, 160);
+  });
+  var ccCloseBtn = document.getElementById('connectClose');
+  if (ccCloseBtn) ccCloseBtn.addEventListener('click', function () { closeSheet('connectSheet'); });
+  var ccCloseBtn2 = document.getElementById('ccClose');
+  if (ccCloseBtn2) ccCloseBtn2.addEventListener('click', function () { closeSheet('connectSheet'); });
+  var ccCopyBtn = document.getElementById('ccCopy');
+  if (ccCopyBtn) ccCopyBtn.addEventListener('click', ccCopy);
+  [].slice.call(document.querySelectorAll('[data-cc-lang]')).forEach(function (b) {
+    b.addEventListener('click', function () {
+      ccManual = true;
+      ccLang = b.getAttribute('data-cc-lang') === 'en' ? 'en' : 'ko';
+      ccPaint();
+    });
+  });
+  document.addEventListener('aidodo:lang', function () {
+    if (!ccManual) ccLang = (window.AIDODO_LANG && window.AIDODO_LANG() !== 'ko') ? 'en' : 'ko';
+    ccPaint();
+  });
+  ccPaint();
 
   /* ---------- 가족·반려동물 모델 — 계정(서버)에 영구 저장 ----------
      브라우저 localStorage 만 쓰면 앱 재설치·기기 변경 때 모델이 사라진다(2026-12-14 '탄이' 유실).

@@ -68,7 +68,7 @@ window.AIDODO_I18N = window.AIDODO_I18N || {};
   function loadDict(l, cb) {
     if (hasDict(l)) { cb(); return; }
     var s = document.createElement('script');
-    s.src = 'assets/lang/' + l + '.js?v=20261215learn';
+    s.src = 'assets/lang/' + l + '.js?v=20261215prolink';
     s.async = false;
     var done = false;
     function fin() {

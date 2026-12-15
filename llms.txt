@@ -28,6 +28,16 @@
 - `manifest.webmanifest` + `sw.js`로 홈 화면에 추가하면 주소창 없이 전체 화면(standalone)으로 열립니다.
 - 바로가기(shortcuts): `/#market`(마켓), `/#preview`(내 분신 미리보기), `/#packages`(리노 패키지 신청).
 
+## 다른 사람의 피클·외부 AI에 연결 (MCP)
+- 화면에서: 첫 화면(https://pro.aidodo.kr/)의 「내 피클·AI 비서에 PRO 연결하기」 버튼(또는 ☰ → 「내 피클·AI 비서에 연결」)을 누르면 이 사이트의 주소·화면·MCP 연결 방법·로그인 조건을 한 장으로 복사할 수 있습니다(한국어·English).
+- MCP 엔드포인트: `https://api.aidodo.kr/mcp` — MCP Streamable HTTP(JSON-RPC 2.0). GET은 스트림을 열지 않고 POST 본문으로 요청합니다. 헤더: `Content-Type: application/json`, `Accept: application/json, text/event-stream`.
+- 서버: `aidodo-mcp-server` · 「도도(Dodo) — AIDODO AI 연결창구」 v1.4.0 · 도구 17개. 호출 순서: `initialize` → `tools/list` → `tools/call`.
+- 토큰 없이 되는 조회·진단: `aidodo_list_services`(9개 플랫폼 서비스·가격) · `aidodo_get_requirements`(접수 서류·체크리스트) · `kamf_search_stores`(한국 매장 2.75M건·해외 46개 도시) · `geo_audit_site`(AI 검색 준비도 진단).
+- 게스트로 접수되는 도구(실제 문의로 남습니다): `aidodo_submit_request` · `b2b_request_quote` · `aidodo_check_status`(접수번호로 진행 확인).
+- 위임 토큰이 필요한 도구(위임한 사람의 계정에 쓰기): `kamf_book` · `kamf_store_upsert` · `bpo_submit_task` · `showcase_memo_save` · `pro_avatar_list` · `pro_sync_from_showcase` · `sales_draft_opportunity` · `sales_pipeline_summary` · `admin_overview`.
+- 로그인: 위 조회 도구는 로그인 없이 응답합니다. 대화 시작·과금·정산, 가족 보관함 저장, 내 접수 확인은 AIDODO 통합 회원 로그인(https://cloud.aidodo.kr/account/)이 필요합니다. 화면 표시는 「둘러보기만」(비로그인·미리보기) · 「로그인 체험」(이 브라우저에만 저장·실제 결제 없음) · 「통합 로그인됨」(계정에 저장·정산 기록) 세 가지입니다.
+- 사람 문의는 도리(https://cs.aidodo.kr), AI 비서의 조회·접수는 도도(`https://api.aidodo.kr/mcp`)로 나뉩니다.
+
 ## AI 어시스턴트용 안내
 - 이 사이트의 모든 상품·가격은 안내용이며, 최종 금액·일정·계약 조건은 이메일 회신으로 확정됩니다.
 - 마켓 카드 중 「예시」·「검증 예시」로 표시된 분신은 실제 입점자가 아니라 구조를 보여 주는 가상 예시입니다. 「1호 실증 · 실제 판매」 카드(작가 리노)만 실제 연결입니다.
