@@ -914,7 +914,12 @@
   .fam-meta{font-size:11px;line-height:1.55;color:var(--muted-2);word-break:normal;overflow-wrap:anywhere;}
   .fam-acts{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:8px;}
   .fam-acts .btn{flex:1 1 auto;justify-content:center;font-size:11.6px;padding:8px 10px;}
+  .fam-acts [data-fam-talk]{flex:1 1 100%;}
+  .fam-acts [data-fam-edit]{flex:1 1 auto;}
   .fam-acts .fam-del{flex:0 0 auto;width:auto;background:#fff;border:1px solid var(--line);color:var(--muted-2);}
+  .fam-ava{overflow:hidden;}
+  .fam-ava img,.recent-ava img,.fchat-ava img,.consult-msg .av img{width:100%;height:100%;object-fit:cover;display:block;}
+  .fam-learn-meta{color:#0B6157;font-weight:700;}
   .fam-new{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:6px;min-height:150px;padding:16px;border:1.5px dashed #C9D7E8;border-radius:14px;background:#F9FBFE;font:inherit;text-align:left;cursor:pointer;color:var(--navy);}
   .fam-new:hover{border-color:var(--navy);background:#F4F8FE;}
   .fam-new:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
@@ -957,6 +962,40 @@
   .fam-input:focus,.fam-area:focus{outline:2px solid var(--accent);outline-offset:1px;}
   .fam-status{margin:8px 0 0;font-size:11.2px;line-height:1.55;color:#B42318;}
   .fam-status.is-ok{color:#0F766E;}
+  /* ---------- 📷 프로필 사진 · ✏️ 수정 · 추가 학습 시트 (2026-12-15) ---------- */
+  .fe-photo{display:flex;align-items:center;gap:11px;margin:10px 0 2px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:#F8FAFD;}
+  .fe-preview{display:flex;align-items:center;justify-content:center;width:54px;height:54px;border-radius:14px;background:#E9EFF7;border:1px solid #D5DDE7;overflow:hidden;font-size:19px;flex:0 0 auto;}
+  .fe-preview img{width:100%;height:100%;object-fit:cover;display:block;}
+  .fe-photo-body{min-width:0;flex:1 1 auto;}
+  .fe-photo-body b{display:block;font-size:11.6px;font-weight:800;color:var(--navy);}
+  .fe-photo-body p{margin:2px 0 0;font-size:10.4px;line-height:1.5;color:var(--muted-2);word-break:normal;overflow-wrap:anywhere;}
+  .fe-photo-acts{display:flex;flex-wrap:wrap;gap:6px;margin-top:7px;}
+  .fe-photo-acts .btn{width:auto;flex:0 0 auto;display:inline-flex;justify-content:center;font-size:11px;padding:6px 10px;}
+  .fe-who{display:flex;align-items:center;gap:10px;margin:12px 0 2px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:#fff;}
+  .fe-who .fam-ava{width:42px;height:42px;font-size:15px;}
+  .fe-sec{margin-top:15px;padding-top:13px;border-top:1px solid var(--line-2);}
+  .fe-sec h4{margin:0 0 4px;font-size:12.6px;font-weight:800;letter-spacing:-.01em;color:var(--navy);}
+  .fe-sec h4 small{font-weight:700;color:var(--muted-2);font-size:10.6px;margin-left:4px;}
+  .fe-hint{margin:0 0 8px;font-size:10.8px;line-height:1.58;color:var(--muted-2);word-break:normal;overflow-wrap:anywhere;}
+  .fe-survey{display:grid;gap:8px;}
+  .fe-survey .fe-lab{font-size:10.8px;font-weight:800;color:var(--slate);}
+  .fe-learnings{display:grid;gap:7px;}
+  .fe-item{padding:9px 11px;border:1px solid var(--line);border-radius:10px;background:#fff;}
+  .fe-item-top{display:flex;align-items:center;gap:6px;}
+  .fe-tag{font-size:9.8px;font-weight:800;letter-spacing:.02em;color:#7A5A22;background:#FBF3E6;border:1px solid #EADCC4;border-radius:999px;padding:2px 7px;}
+  .fe-x{margin-left:auto;font:inherit;font-size:15px;line-height:1;color:var(--muted-2);background:none;border:0;cursor:pointer;padding:2px 4px;}
+  .fe-text{margin:5px 0 0;font-size:11.8px;line-height:1.6;color:var(--slate);white-space:pre-wrap;word-break:break-word;overflow-wrap:anywhere;}
+  .fe-item-acts{display:flex;gap:6px;margin-top:6px;}
+  .fe-item-acts .btn{width:auto;flex:0 0 auto;display:inline-flex;justify-content:center;font-size:10.6px;padding:5px 12px;}
+  .fam-learn-badge{display:inline-block;margin-left:5px;padding:1px 6px;border-radius:999px;background:#E8F6F2;border:1px solid #BFE3DA;color:#0B6157;font-size:9.6px;font-weight:800;line-height:1.5;}
+  .fe-add{margin-top:9px;padding:10px 11px;border:1px dashed #C9D7E8;border-radius:11px;background:#F9FBFE;display:grid;gap:7px;}
+  .fe-add-row{display:flex;flex-wrap:wrap;align-items:center;gap:6px;}
+  .fe-add-row .btn{width:auto;flex:0 0 auto;display:inline-flex;justify-content:center;}
+  .fe-add-row #feLearnAdd{flex:1 1 auto;}
+  .fe-sel{flex:1 1 130px;width:auto;min-width:0;font-size:12px;padding:8px 9px;}
+  .fe-count{margin-left:auto;font-size:10.4px;font-weight:700;color:var(--muted-2);white-space:nowrap;}
+  .fe-empty{margin:0;padding:10px 12px;border:1px dashed #D8E2EE;border-radius:10px;font-size:11.2px;line-height:1.55;color:var(--muted-2);background:#FBFCFF;word-break:normal;overflow-wrap:anywhere;}
+  @media (max-width:430px){ .fe-photo{align-items:flex-start;} .fe-preview{width:48px;height:48px;} .fe-sel{flex:1 1 100%;} }
   .fam-actions{display:grid;gap:7px;margin-top:12px;}
   .fam-actions .btn{width:100%;justify-content:center;}
   @media (min-width:561px){ .fam-actions{grid-template-columns:1fr 1fr;} .fam-actions .btn:first-child{grid-column:1 / -1;} }
@@ -1010,7 +1049,7 @@
   ]
 }
 </script>
-<script src="assets/i18n.js?v=20261214cert"></script>
+<script src="assets/i18n.js?v=20261215learn"></script>
 <link rel="stylesheet" href="/assets/legal.css?v=20261212a">
 <style>
 /* ===== 🏛️ 성인·위인 10인 · 🪪 판크 실제 명함 · 가족 10문항 설문 (2026-12-14) ===== */
@@ -3077,6 +3116,19 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     </div>
 
     <form class="fam-form" id="famForm" autocomplete="off">
+      <!-- 프로필 사진 (선택) — 카드·최근 대화·대화창 아바타에 보인다 -->
+      <div class="fe-photo" id="famPhotoBox">
+        <div class="fe-preview" id="famPhotoPreview">📷</div>
+        <div class="fe-photo-body">
+          <b>프로필 사진 (선택)</b>
+          <p>카드·최근 대화·대화창에 이 사진이 보입니다. 320px로 줄여 저장합니다.</p>
+          <div class="fe-photo-acts">
+            <button class="btn btn-outline btn-sm" type="button" id="famPhotoPick">사진 선택</button>
+            <button class="btn btn-outline btn-sm" type="button" id="famPhotoClear" hidden>사진 제거</button>
+          </div>
+        </div>
+        <input type="file" id="famPhotoInput" accept="image/*" hidden>
+      </div>
       <!-- ===== 가족·지인 10문항 ===== -->
       <div class="sv-q" data-fam-q="family">
         <div class="sv-q-head"><span class="sv-n">1</span><span class="sv-t">관계 · 호칭</span></div>
@@ -3231,6 +3283,83 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
       <button class="btn btn-outline" type="button" id="famCancel">취소</button>
     </div>
     <p class="auth-note">이 모델은 판매·공개 게시하지 않습니다. 내가 지우면 이 브라우저에서 바로 사라집니다.</p>
+  </div>
+</div>
+
+<!-- 가족·반려동물 [수정 · 추가 학습] 시트 -->
+<div class="sheet" id="famEditSheet" hidden>
+  <div class="sheet-box fam-box" role="dialog" aria-modal="true" aria-labelledby="famEditTitle">
+    <h3 id="famEditTitle">수정 · 추가 학습</h3>
+    <p class="auth-lead">고친 내용과 새로 가르친 내용은 내 계정(서버)과 이 브라우저에 함께 저장되고, 다음 대화 이어가기부터 답변에 바로 쓰입니다.</p>
+
+    <div class="fe-who">
+      <span class="fam-ava" id="feAva">🐾</span>
+      <div style="min-width:0;"><span class="fam-rel" id="feRel">반려동물</span><p class="fam-name" id="feNameTop">—</p></div>
+    </div>
+
+    <div class="fe-photo" id="fePhotoBox">
+      <div class="fe-preview" id="fePhotoPreview">📷</div>
+      <div class="fe-photo-body">
+        <b>프로필 사진</b>
+        <p>카드·최근 대화·대화창에 이 사진이 보입니다. 320px로 줄여 저장합니다.</p>
+        <div class="fe-photo-acts">
+          <button class="btn btn-outline btn-sm" type="button" id="fePhotoPick">사진 선택</button>
+          <button class="btn btn-outline btn-sm" type="button" id="fePhotoClear" hidden>사진 제거</button>
+        </div>
+      </div>
+      <input type="file" id="fePhotoInput" accept="image/*" hidden>
+    </div>
+
+    <div class="fam-form">
+      <div class="fam-row">
+        <label for="feName">이름 · 애칭</label>
+        <input class="fam-input" id="feName" type="text" maxlength="24" placeholder="예: 탄이, 이지환, 어머니">
+      </div>
+      <div class="fam-row">
+        <label for="feKindText">관계 · 종류</label>
+        <input class="fam-input" id="feKindText" type="text" maxlength="60" placeholder="예: 자식 (아들), 어머니, 강아지 · 말티즈">
+      </div>
+      <div class="fam-row">
+        <label for="feTone">말투 · 성격</label>
+        <textarea class="fam-area" id="feTone" maxlength="300" placeholder="예: 다정하고 걱정이 많은 말투"></textarea>
+      </div>
+    </div>
+
+    <section class="fe-sec">
+      <h4>기존에 적은 내용 <small>10문항 설문</small></h4>
+      <p class="fe-hint">비워 두면 그 항목은 AI에게 전달되지 않습니다.</p>
+      <div class="fe-survey" id="feSurvey"></div>
+    </section>
+
+    <section class="fe-sec">
+      <h4>추가 학습 <small id="feLearnTotal">0건</small></h4>
+      <p class="fe-hint">기억·일화, 좋아하는 것, 주의사항, 대화 예시, 텍스트 자료를 여러 건 쌓을 수 있습니다. 대화할 때 이 내용이 함께 AI에 전달됩니다.</p>
+      <div class="fe-learnings" id="feLearnings"></div>
+      <div class="fe-add">
+        <div class="fe-add-row">
+          <select class="fam-input fe-sel" id="feLearnType">
+            <option value="memory">기억 · 일화</option>
+            <option value="like">좋아하는 것</option>
+            <option value="caution">주의사항</option>
+            <option value="dialog">대화 예시</option>
+            <option value="docs">텍스트 자료</option>
+          </select>
+          <span class="fe-count" id="feLearnCount">0/20</span>
+        </div>
+        <textarea class="fam-area" id="feLearnText" maxlength="1000" placeholder="예: 2019년 겨울, 처음 집에 온 날 현관에서 한참 떨던 일"></textarea>
+        <div class="fe-add-row">
+          <button class="btn btn-primary btn-sm" type="button" id="feLearnAdd">추가</button>
+          <button class="btn btn-outline btn-sm" type="button" id="feLearnCancel" hidden>취소</button>
+        </div>
+      </div>
+    </section>
+
+    <p class="fam-status" id="feStatus" role="status" aria-live="polite"></p>
+    <div class="fam-actions">
+      <button class="btn btn-primary" type="button" id="feSave">저장</button>
+      <button class="btn btn-outline" type="button" id="feClose">닫기</button>
+    </div>
+    <p class="auth-note">이 모델은 판매·공개 게시하지 않습니다. 프로필 사진과 학습 내용도 나만 봅니다.</p>
   </div>
 </div>
 
@@ -6032,7 +6161,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     var el = document.getElementById(id);
     if (el) el.addEventListener('click', function (e) { if (e.target === el) closeSheet(id); });
   }
-  ['authSheet', 'famSheet', 'famChat', 'pancSheet'].forEach(sheetClickBind);
+  ['authSheet', 'famSheet', 'famChat', 'pancSheet', 'famEditSheet'].forEach(sheetClickBind);
 
   /* ---------- 로그인·과금 원칙 표시 ---------- */
   var rule = document.getElementById('loginRule');
@@ -6269,6 +6398,24 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     return null;
   }
   function isPet(f) { return !!(f && (f.kind === 'pet' || f.target === 'pet')); }
+  function photoOf(f) {
+    var p = f && typeof f.photo === 'string' ? f.photo : '';
+    return /^data:image\/(jpeg|jpg|png|webp);base64,/.test(p) ? p : '';
+  }
+  function avatarInner(f, fallback) {
+    var p = photoOf(f);
+    return p ? '<img src="' + p + '" alt="">' : esc(fallback);
+  }
+  /* 별표 지문(*...*)은 보여 주지 않는다 — '행동까지 표현하니까 복잡해'(2026-12-15) */
+  function stripStage(s) {
+    return String(s == null ? '' : s)
+      .replace(/\*[^*]{1,240}\*/g, ' ')
+      .replace(/[ \t]{2,}/g, ' ')
+      .replace(/\s+([,.!?…~」』）\]])/g, '$1')
+      .replace(/^[\s·,:;]+/, '')
+      .trim();
+  }
+  function learnCount(f) { return Array.isArray(f && f.learnings) ? f.learnings.length : 0; }
   function surveyCount(f) {
     var sv = (f && f.survey) || {};
     var n = 0;
@@ -6285,16 +6432,19 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
       var mem = String(f.memory || '').trim();
       var tone = String(f.tone || '').trim();
       var svn = surveyCount(f);
+      var lrn = learnCount(f);
       html += '<article class="fam-card">' +
-        '<div class="fam-top"><span class="fam-ava">' + esc(isPet(f) ? '🐾' : (f.name || '家').slice(0, 2)) + '</span>' +
+        '<div class="fam-top"><span class="fam-ava">' + avatarInner(f, isPet(f) ? '🐾' : (f.name || '家').slice(0, 2)) + '</span>' +
         '<div style="min-width:0;"><span class="fam-rel">' + esc(relOf(f.target)) + '</span>' +
         '<p class="fam-name">' + esc(f.name || '') + '</p></div></div>' +
         (tone ? '<p class="fam-meta">' + esc(T('말투') + ' · ' + tone) + '</p>' : '') +
         (mem ? '<p class="fam-meta">' + esc(T('추억') + ' · ' + mem) + '</p>' : '') +
         '<p class="fam-meta">' + (svn ? esc(TV('10문항 중 {n}개 기록 · AI 대화 준비됨', { n: svn })) : T('설문을 채우면 답이 더 정확해집니다')) + '</p>' +
+        '<p class="fam-meta' + (lrn ? ' fam-learn-meta' : '') + '">' + (lrn ? esc(TV('추가 학습 {n}건 · AI 답변에 반영', { n: lrn })) : T('추가 학습 없음 · 눌러서 더 가르치기')) + '</p>' +
         '<p class="fam-meta">' + (f.panc ? esc(T('PANC 연결') + ' · ' + f.panc) : T('PANC ID 미등록 · 초안까지만 저장')) + '</p>' +
         '<div class="fam-acts">' +
         '<button class="btn btn-primary btn-sm" type="button" data-fam-talk="' + esc(f.id) + '">' + T('대화 이어가기') + '</button>' +
+        '<button class="btn btn-outline btn-sm fam-edit" type="button" data-fam-edit="' + esc(f.id) + '">' + T('수정 · 추가 학습') + (lrn ? '<span class="fam-learn-badge">' + lrn + '</span>' : '') + '</button>' +
         '<button class="btn btn-outline btn-sm fam-del" type="button" data-fam-del="' + esc(f.id) + '">' + T('삭제') + '</button>' +
         '</div></article>';
     });
@@ -6332,6 +6482,72 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     renderRecent();
     toast(T('AI 모델을 지웠습니다.'), true);
   });
+
+  document.addEventListener('click', function (e) {
+    var t = e.target && e.target.closest ? e.target.closest('[data-fam-edit]') : null;
+    if (!t) return;
+    openFamEdit(t.getAttribute('data-fam-edit'));
+  });
+
+  /* ---------- 📷 프로필 사진 — 320px·JPEG 로 줄여 data URL 로 저장(카드·최근 대화·대화창) ---------- */
+  function readPhoto(file, cb) {
+    if (!file || !/^image\//.test(String(file.type || ''))) { cb(''); return; }
+    var reader = new FileReader();
+    reader.onload = function () {
+      var img = new Image();
+      img.onload = function () {
+        try {
+          var max = 320, w = img.width || max, h = img.height || max;
+          if (w > max || h > max) { var r = Math.min(max / w, max / h); w = Math.max(1, Math.round(w * r)); h = Math.max(1, Math.round(h * r)); }
+          var cv = document.createElement('canvas');
+          cv.width = w; cv.height = h;
+          var ctx = cv.getContext('2d');
+          ctx.fillStyle = '#FFFFFF';
+          ctx.fillRect(0, 0, w, h);
+          ctx.drawImage(img, 0, 0, w, h);
+          var out = cv.toDataURL('image/jpeg', 0.82);
+          if (out.length > 200000) out = cv.toDataURL('image/jpeg', 0.62);
+          cb(out.length <= 200000 ? out : '');
+        } catch (err) { cb(''); }
+      };
+      img.onerror = function () { cb(''); };
+      img.src = String(reader.result || '');
+    };
+    reader.onerror = function () { cb(''); };
+    reader.readAsDataURL(file);
+  }
+  function paintPhoto(previewId, clearId, data, placeholder) {
+    var pv = document.getElementById(previewId);
+    if (pv) pv.innerHTML = data ? '<img src="' + data + '" alt="">' : esc(placeholder || '📷');
+    var cl = document.getElementById(clearId);
+    if (cl) cl.hidden = !data;
+  }
+  function bindPhoto(inputId, pickId, clearId, previewId, getData, setData) {
+    var input = document.getElementById(inputId);
+    var pick = document.getElementById(pickId);
+    var clear = document.getElementById(clearId);
+    if (pick && input) pick.addEventListener('click', function () {
+      try { input.value = ''; } catch (e) {}
+      input.click();
+    });
+    if (input) input.addEventListener('change', function () {
+      var file = input.files && input.files[0];
+      if (!file) return;
+      if (file.size > 12 * 1024 * 1024) { toast(T('사진은 12MB 이하만 올릴 수 있습니다.'), false); return; }
+      readPhoto(file, function (data) {
+        if (!data) { toast(T('사진을 읽지 못했습니다. 다른 이미지를 선택해 주세요.'), false); return; }
+        setData(data);
+        paintPhoto(previewId, clearId, data, '📷');
+      });
+    });
+    if (clear) clear.addEventListener('click', function () {
+      setData('');
+      paintPhoto(previewId, clearId, '', '📷');
+    });
+    paintPhoto(previewId, clearId, getData(), '📷');
+  }
+  var famPhotoDraft = '';
+  bindPhoto('famPhotoInput', 'famPhotoPick', 'famPhotoClear', 'famPhotoPreview', function () { return famPhotoDraft; }, function (v) { famPhotoDraft = v; });
 
   /* 만들기 시트 — 가족 / 반려동물 탭 */
   var famKind = 'family';
@@ -6379,6 +6595,8 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     }
     famKind = 'family';
     paintFamKind();
+    famPhotoDraft = '';
+    paintPhoto('famPhotoPreview', 'famPhotoClear', '', '📷');
     [].slice.call(document.querySelectorAll('.fam-box .sv-chip')).forEach(function (c) { c.style.borderColor = ''; c.style.background = ''; });
     if (famStatus) { famStatus.textContent = ''; famStatus.className = 'fam-status'; }
     openSheet('famSheet');
@@ -6441,7 +6659,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
       return;
     }
     var relVal = famField('famRelation');
-    var target = kind === 'pet' ? 'pet' : (REL[relVal] ? relVal : (/딸/.test(relVal) ? 'daughter' : /아들/.test(relVal) ? 'son' : /어머니|아버지|부모/.test(relVal) ? 'parent' : /배우자|남편|아내/.test(relVal) ? 'spouse' : /형|누나|언니|동생/.test(relVal) ? 'sibling' : /친구|지인/.test(relVal) ? 'friend' : 'mentor'));
+    var target = kind === 'pet' ? 'pet' : targetFromText(relVal);
     var f = {
       id: uid(), kind: kind, target: target,
       name: name,
@@ -6452,6 +6670,8 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
       home: sv.hometown || '',
       callsMe: sv.callsMe || '',
       survey: sv,
+      learnings: [],
+      photo: famPhotoDraft || '',
       createdAt: now()
     };
     S.families.push(f);
@@ -6471,6 +6691,257 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     setTimeout(function () { closeSheet('famSheet'); openFamChat(f.id); }, 300);
   });
 
+  /* ---------- ✏️ 수정 · 추가 학습 — 기존 정보 고치기 + 학습 누적 · 수정 · 삭제 ---------- */
+  var LEARN_TYPES = { memory: '기억 · 일화', like: '좋아하는 것', caution: '주의사항', dialog: '대화 예시', docs: '텍스트 자료' };
+  var SURVEY_LABEL = {
+    relation: '관계 · 호칭', targetName: '이름 · 애칭', birthday: '생일', hometown: '고향 · 사시는 곳', callsMe: '나를 부르는 호칭',
+    tone: '말투 · 어조', habits: '자주 하던 말 · 입버릇', character: '성격 · 가치관', likes: '좋아하는 것', worries: '걱정하는 것',
+    memories: '소중한 기억', rules: '지켜야 할 점', species: '종류 · 품종', ageSpan: '나이 · 함께한 기간', snacks: '좋아하는 간식',
+    play: '좋아하던 놀이 · 산책', quirk: '특유의 행동', sounds: '내던 소리', petCharacter: '성격', petMemory: '소중한 추억',
+    petMessage: '하고 싶은 말', petName: '이름'
+  };
+  var FAM_SKIP_KEYS = ['relation', 'targetName', 'petName', 'species', 'tone'];
+  function targetFromText(relVal) {
+    if (REL[relVal]) return relVal;
+    return /딸/.test(relVal) ? 'daughter' : /아들/.test(relVal) ? 'son'
+      : /어머니|아버지|부모/.test(relVal) ? 'parent'
+      : /배우자|남편|아내/.test(relVal) ? 'spouse'
+      : /형|누나|언니|동생/.test(relVal) ? 'sibling'
+      : /친구|지인/.test(relVal) ? 'friend' : 'mentor';
+  }
+  var feId = '', feDraft = null, fePhoto = '', feEditing = '';
+  bindPhoto('fePhotoInput', 'fePhotoPick', 'fePhotoClear', 'fePhotoPreview', function () { return fePhoto; }, function (v) { fePhoto = v; });
+
+  function feSkipKeys() {
+    var skip = FAM_SKIP_KEYS.slice();
+    if (feDraft && isPet(feDraft)) skip.push('petCharacter');
+    return skip;
+  }
+  function renderFeSurvey() {
+    var box = document.getElementById('feSurvey');
+    if (!box || !feDraft) return;
+    var sv = feDraft.survey || {};
+    var skip = feSkipKeys();
+    var keys = Object.keys(sv).filter(function (k) { return skip.indexOf(k) < 0 && String(sv[k] || '').trim(); });
+    if (!keys.length) {
+      box.innerHTML = '<p class="fe-empty">' + T('기존 설문 내용이 없습니다. 이름·말투는 위에서 고칠 수 있습니다.') + '</p>';
+      return;
+    }
+    box.innerHTML = keys.map(function (k) {
+      var label = SURVEY_LABEL[k] ? T(SURVEY_LABEL[k]) : k;
+      return '<div class="fam-row"><label class="fe-lab">' + esc(label) + '</label>' +
+        '<textarea class="fam-area" data-fe-key="' + esc(k) + '" maxlength="1000" rows="2">' + esc(sv[k]) + '</textarea></div>';
+    }).join('');
+  }
+  function renderFeLearnings() {
+    var box = document.getElementById('feLearnings');
+    if (!box || !feDraft) return;
+    var items = Array.isArray(feDraft.learnings) ? feDraft.learnings : [];
+    box.innerHTML = items.length ? items.map(function (it) {
+      var tag = T(LEARN_TYPES[it.type] || LEARN_TYPES.memory);
+      return '<div class="fe-item" data-lid="' + esc(it.id) + '">' +
+        '<div class="fe-item-top"><span class="fe-tag">' + esc(tag) + '</span>' +
+        '<button class="fe-x" type="button" data-learn-del="' + esc(it.id) + '" aria-label="' + esc(T('학습 삭제')) + '">✕</button></div>' +
+        '<p class="fe-text">' + esc(it.text || '') + '</p>' +
+        '<div class="fe-item-acts"><button class="btn btn-outline" type="button" data-learn-edit="' + esc(it.id) + '">' + T('수정') + '</button></div>' +
+        '</div>';
+    }).join('') : '<p class="fe-empty">' + T('추가 학습이 없습니다. 아래에 한 줄만 더해도 다음 대답이 달라집니다.') + '</p>';
+    var cnt = document.getElementById('feLearnCount');
+    if (cnt) cnt.textContent = items.length + '/20';
+    var total = document.getElementById('feLearnTotal');
+    if (total) total.textContent = TV('{n}건', { n: items.length });
+    var addBtn = document.getElementById('feLearnAdd');
+    if (addBtn) addBtn.textContent = feEditing ? T('학습 수정 저장') : T('추가');
+    var cancel = document.getElementById('feLearnCancel');
+    if (cancel) cancel.hidden = !feEditing;
+  }
+  function paintFe() {
+    var f = feDraft;
+    if (!f) return;
+    var sv = f.survey || {};
+    var ava = document.getElementById('feAva');
+    if (ava) ava.innerHTML = avatarInner(f, isPet(f) ? '🐾' : (f.name || '家').slice(0, 2));
+    var rel = document.getElementById('feRel');
+    if (rel) rel.textContent = relOf(f.target);
+    var top = document.getElementById('feNameTop');
+    if (top) top.textContent = f.name || '';
+    var nameEl = document.getElementById('feName');
+    if (nameEl) nameEl.value = f.name || '';
+    var kindEl = document.getElementById('feKindText');
+    if (kindEl) kindEl.value = isPet(f) ? (sv.species || sv.petSpecies || '') : (sv.relation || '');
+    var toneEl = document.getElementById('feTone');
+    if (toneEl) toneEl.value = f.tone || sv.tone || (isPet(f) ? sv.character : '') || '';
+    paintPhoto('fePhotoPreview', 'fePhotoClear', fePhoto, '📷');
+    renderFeSurvey();
+    renderFeLearnings();
+  }
+  function resetFeAdd() {
+    feEditing = '';
+    var txt = document.getElementById('feLearnText');
+    if (txt) txt.value = '';
+    renderFeLearnings();
+  }
+  function openFamEdit(id) {
+    var f = famById(id);
+    if (!f) return;
+    if (!isAuthed()) { openAuth('chat'); return; }
+    feId = id;
+    feDraft = JSON.parse(JSON.stringify(f));
+    feDraft.survey = Object.assign({}, f.survey || {});
+    feDraft.learnings = Array.isArray(f.learnings) ? f.learnings.slice() : [];
+    fePhoto = photoOf(f);
+    feEditing = '';
+    var txt = document.getElementById('feLearnText');
+    if (txt) txt.value = '';
+    var st = document.getElementById('feStatus');
+    if (st) { st.className = 'fam-status'; st.textContent = ''; }
+    paintFe();
+    var addBtn = document.getElementById('feLearnAdd');
+    if (addBtn) addBtn.textContent = T('추가');
+    var cancel = document.getElementById('feLearnCancel');
+    if (cancel) cancel.hidden = true;
+    openSheet('famEditSheet');
+    var box = document.querySelector('#famEditSheet .sheet-box');
+    if (box) box.scrollTop = 0;
+  }
+  function saveFamEdit() {
+    var f = famById(feId);
+    if (!f || !feDraft) return;
+    var st = document.getElementById('feStatus');
+    var nameEl = document.getElementById('feName');
+    var name = nameEl ? String(nameEl.value || '').trim() : '';
+    if (!name) {
+      if (st) { st.className = 'fam-status'; st.textContent = T('이름이나 애칭을 먼저 적어 주세요.'); }
+      if (nameEl) nameEl.focus();
+      return;
+    }
+    var kindEl = document.getElementById('feKindText');
+    var kindText = kindEl ? String(kindEl.value || '').trim() : '';
+    var toneEl = document.getElementById('feTone');
+    var tone = toneEl ? String(toneEl.value || '').trim() : '';
+    var sv = {};
+    [].slice.call(document.querySelectorAll('#feSurvey [data-fe-key]')).forEach(function (el) {
+      var k = el.getAttribute('data-fe-key');
+      var v = String(el.value || '').trim();
+      if (k && v) sv[k] = v;
+    });
+    var skip = feSkipKeys();
+    Object.keys(feDraft.survey || {}).forEach(function (k) {
+      if (skip.indexOf(k) >= 0 && String(feDraft.survey[k] || '').trim()) sv[k] = feDraft.survey[k];
+    });
+    var pet = isPet(feDraft);
+    if (kindText) {
+      if (pet) sv.species = kindText;
+      else sv.relation = kindText;
+    }
+    if (tone) {
+      if (pet) sv.character = tone;
+      else sv.tone = tone;
+    }
+    var next = Object.assign({}, f, {
+      name: name,
+      target: pet ? 'pet' : targetFromText(kindText || (sv.relation || '')),
+      tone: tone || f.tone || '',
+      survey: sv,
+      learnings: Array.isArray(feDraft.learnings) ? feDraft.learnings.slice(0, 20) : [],
+      photo: fePhoto || '',
+      updatedAt: now()
+    });
+    next.memory = sv.memories || next.memory || '';
+    next.callsMe = sv.callsMe || next.callsMe || '';
+    next.birthday = sv.birthday || next.birthday || '';
+    next.home = sv.hometown || next.home || '';
+    for (var i = 0; i < S.families.length; i++) {
+      if (S.families[i].id === feId) { S.families[i] = next; break; }
+    }
+    S.recent = (S.recent || []).map(function (r) {
+      if (r.key === 'fam:' + feId) { r.name = name; r.sub = relOf(next.target); }
+      return r;
+    });
+    save();
+    renderFamilies();
+    renderRecent();
+    if (curFam && curFam.id === feId) {
+      curFam = next;
+      var nm = document.getElementById('fchatName');
+      var sub = document.getElementById('fchatSub');
+      var av = document.getElementById('fchatAva');
+      if (nm) nm.textContent = next.name || '';
+      if (sub) sub.textContent = TV('{rel} · 내 서랍(비공개)', { rel: relOf(next.target) });
+      if (av) av.innerHTML = avatarInner(next, isPet(next) ? '🐾' : (next.name || '家').slice(0, 1));
+    }
+    if (st) {
+      st.className = 'fam-status is-ok';
+      st.textContent = member()
+        ? T('수정 내용을 저장했습니다. 계정에도 반영되어 다른 기기에서도 그대로 열립니다.')
+        : T('수정 내용을 이 브라우저에 저장했습니다.');
+    }
+    toast(TV('{name} 모델을 고쳤습니다. 다음 대화부터 반영됩니다.', { name: name }), true);
+    famPushToServer(next, function (ok) {
+      if (!ok) toast(T('계정에는 저장하지 못했습니다. 이 브라우저에만 반영되었습니다.'), false);
+    });
+    setTimeout(function () { closeSheet('famEditSheet'); }, 420);
+  }
+  var feSave = document.getElementById('feSave');
+  if (feSave) feSave.addEventListener('click', saveFamEdit);
+  var feClose = document.getElementById('feClose');
+  if (feClose) feClose.addEventListener('click', function () { closeSheet('famEditSheet'); });
+  var feLearnAdd = document.getElementById('feLearnAdd');
+  if (feLearnAdd) feLearnAdd.addEventListener('click', function () {
+    if (!feDraft) return;
+    var st = document.getElementById('feStatus');
+    var typeEl = document.getElementById('feLearnType');
+    var txt = document.getElementById('feLearnText');
+    var type = typeEl && LEARN_TYPES[typeEl.value] ? typeEl.value : 'memory';
+    var text = txt ? String(txt.value || '').trim() : '';
+    if (!text) {
+      if (st) { st.className = 'fam-status'; st.textContent = T('학습 내용을 적어 주세요. 예: 좋아하던 간식, 자주 하던 말.'); }
+      if (txt) txt.focus();
+      return;
+    }
+    if (feEditing) {
+      feDraft.learnings = (feDraft.learnings || []).map(function (it) {
+        return it.id === feEditing ? Object.assign({}, it, { type: type, text: text }) : it;
+      });
+    } else {
+      if ((feDraft.learnings || []).length >= 20) {
+        if (st) { st.className = 'fam-status'; st.textContent = T('추가 학습은 20건까지 저장할 수 있습니다. 오래된 학습을 지우고 더해 주세요.'); }
+        return;
+      }
+      feDraft.learnings = (feDraft.learnings || []).concat([{
+        id: 'lr' + Date.now().toString(36) + Math.random().toString(36).slice(2, 5),
+        type: type, text: text, at: now()
+      }]);
+    }
+    if (st) { st.className = 'fam-status'; st.textContent = ''; }
+    resetFeAdd();
+  });
+  var feLearnCancel = document.getElementById('feLearnCancel');
+  if (feLearnCancel) feLearnCancel.addEventListener('click', resetFeAdd);
+  document.addEventListener('click', function (e) {
+    var del = e.target && e.target.closest ? e.target.closest('[data-learn-del]') : null;
+    if (del && feDraft) {
+      var id = del.getAttribute('data-learn-del');
+      feDraft.learnings = (feDraft.learnings || []).filter(function (it) { return it.id !== id; });
+      if (feEditing === id) resetFeAdd();
+      renderFeLearnings();
+      toast(T('학습 내용을 목록에서 지웠습니다. 저장을 눌러 반영됩니다.'));
+      return;
+    }
+    var ed = e.target && e.target.closest ? e.target.closest('[data-learn-edit]') : null;
+    if (ed && feDraft) {
+      var lid = ed.getAttribute('data-learn-edit');
+      var item = (feDraft.learnings || []).filter(function (it) { return it.id === lid; })[0];
+      if (!item) return;
+      feEditing = lid;
+      var typeEl = document.getElementById('feLearnType');
+      var txt = document.getElementById('feLearnText');
+      if (typeEl) typeEl.value = LEARN_TYPES[item.type] ? item.type : 'memory';
+      if (txt) { txt.value = item.text || ''; txt.focus(); }
+      renderFeLearnings();
+    }
+  });
+
   /* 대화 시트 */
   var fchatMsgs = document.getElementById('fchatMsgs');
   var fchatInput = document.getElementById('fchatInput');
@@ -6485,9 +6956,9 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     var pet = isPet(f);
     if (pet) {
       if (/건넌|2024|2023|별|하늘/.test(String(f.survey && f.survey.ageSpan || ''))) {
-        return TV('*천천히 다가와 손끝을 콕 건드린다* 보고 싶었어, {name}! 여기서 계속 네 냄새 맡고 있었어.', { name: f.name });
+        return TV('{name}야, 보고 싶었어. 나 여기서 계속 네 냄새 맡고 기다리고 있었어.', { name: f.name });
       }
-      return TV('*꼬리를 세차게 흔들며 달려온다* {name}야! 오늘 어디 갔었어? 나 계속 기다렸어.', { name: f.name });
+      return TV('{name}야! 오늘 어디 갔었어? 나 계속 기다렸어.', { name: f.name });
     }
     var calls = String(f.callsMe || (f.survey && f.survey.callsMe) || '').trim();
     var mem = String(f.memory || '').split(/[,\n.·]/)[0].trim();
@@ -6504,7 +6975,9 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
   function famReply(f, text) {
     var pet = isPet(f);
     if (pet) {
-      return TV('*고개를 갸웃하며 손끝을 콕 건드린다* {name}야, 나 여기 있어. 오늘 어땠어?', { name: f.name });
+      var petMem = String((Array.isArray(f.learnings) && f.learnings[0] && f.learnings[0].text) || f.memory || '').split(/[,\n.·]/)[0].trim();
+      if (petMem) return TV('{name}야, 나 여기 있어. {mem} 기억나. 오늘 어땠어?', { name: f.name, mem: petMem });
+      return TV('{name}야, 나 여기 있어. 오늘 어땠어?', { name: f.name });
     }
     var mem = String(f.memory || '').split(/[,\n.·]/)[0].trim() || T('우리가 나눈 이야기');
     var tone = String(f.tone || '').split(/[,\n.·]/)[0].trim();
@@ -6527,8 +7000,8 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     fchatMsgs.innerHTML = msgs.map(function (m) {
       var mine = m.who === 'me';
       return '<div class="consult-msg' + (mine ? ' is-me' : '') + '">' +
-        '<span class="av">' + (mine ? T('나') : esc(isPet(curFam) ? '🐾' : (curFam.name || '家').slice(0, 1))) + '</span>' +
-        '<div class="bub"><p>' + esc(m.text) + '</p></div></div>';
+        '<span class="av">' + (mine ? T('나') : avatarInner(curFam, isPet(curFam) ? '🐾' : (curFam.name || '家').slice(0, 1))) + '</span>' +
+        '<div class="bub"><p>' + esc(stripStage(m.text)) + '</p></div></div>';
     }).join('');
     fchatMsgs.scrollTop = fchatMsgs.scrollHeight;
   }
@@ -6543,7 +7016,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     var av = document.getElementById('fchatAva');
     if (nm) nm.textContent = f.name || '';
     if (sub) sub.textContent = TV('{rel} · 내 서랍(비공개)', { rel: relOf(f.target) });
-    if (av) av.textContent = isPet(f) ? '🐾' : (f.name || '家').slice(0, 1);
+    if (av) av.innerHTML = avatarInner(f, isPet(f) ? '🐾' : (f.name || '家').slice(0, 1));
     renderChat();
     pushRecent('fam:' + f.id, f.name || '', relOf(f.target));
     openSheet('famChat');
@@ -6569,13 +7042,20 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
         message: text,
         lang: langCode(),
         history: history,
-        custom: { kind: isPet(curFam) ? 'pet' : 'family', name: curFam.name || '', survey: curFam.survey || {} }
+        custom: {
+          kind: isPet(curFam) ? 'pet' : 'family',
+          name: curFam.name || '',
+          survey: curFam.survey || {},
+          learnings: (Array.isArray(curFam.learnings) ? curFam.learnings : []).map(function (it) {
+            return { type: it.type || 'memory', text: String(it.text || '').slice(0, 600) };
+          })
+        }
       })
     })
       .then(function (r) { return r.json().then(function (d) { return { s: r.status, d: d }; }).catch(function () { return { s: r.status, d: {} }; }); })
       .then(function (res) {
         famBusy = false;
-        var reply = (res.d && res.d.ok && res.d.reply) ? res.d.reply : famReply(curFam, text);
+        var reply = (res.d && res.d.ok && res.d.reply) ? stripStage(res.d.reply) : famReply(curFam, text);
         msgs.push({ who: 'fam', text: reply, at: now() });
         save();
         renderChat();
@@ -6681,13 +7161,20 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     save();
     renderRecent();
   }
+  function renderRecentAva(r, initial) {
+    if (String(r.key || '').indexOf('fam:') === 0) {
+      var f = famById(String(r.key).slice(4));
+      if (f) return avatarInner(f, initial);
+    }
+    return esc(initial);
+  }
   function renderRecent() {
     if (!recentList) return;
     recentList.innerHTML = S.recent.map(function (r) {
       var isFam = r.key.indexOf('fam:') === 0;
       var initial = (r.name || '?').slice(0, 1);
       return '<button class="recent-item' + (isFam ? ' is-fam' : '') + '" type="button" data-recent="' + esc(r.key) + '">' +
-        '<span class="recent-ava">' + esc(initial) + '</span>' +
+        '<span class="recent-ava">' + renderRecentAva(r, initial) + '</span>' +
         '<span class="recent-body"><span class="recent-t">' + esc(r.name || '') + '</span>' +
         '<span class="recent-d">' + esc(r.sub || '') + '</span></span></button>';
     }).join('');
