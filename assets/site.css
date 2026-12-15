@@ -1124,3 +1124,6 @@ body:has(.site-drawer.on) [data-aidodo-cs]{display:none!important}
 .ja-wlist a{color:var(--navy);font-weight:700;text-decoration:none;border-bottom:1px solid #C9D6E6;overflow-wrap:anywhere;}
 .ja-wlist a:hover{border-bottom-color:var(--navy);}
 .ja-wnote{margin:10px 0 0;font-size:11.8px;line-height:1.65;color:var(--muted-2);}
+
+/* 상단 헤더(60~66px)가 신청란 제목을 가리지 않게 */
+#join-apply{scroll-margin-top:76px}
