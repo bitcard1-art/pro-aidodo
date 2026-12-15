@@ -40,7 +40,7 @@
 <meta name="application-name" content="AIDODO PRO">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/site.css?v=20261214layout">
+<link rel="stylesheet" href="assets/site.css?v=20261216apply1">
 <style>
   /* ---------- 보기 전환 (한 화면에 한 뷰) ---------- */
   html{scroll-behavior:auto;} /* 부드러운 스크롤은 필요한 곳에서만 JS로 */
@@ -1613,6 +1613,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
       <span class="brand-pro">PRO</span>
       <span class="brand-sub">AI 분신 마켓</span>
     </a>
+    <a class="hdr-join" href="#join-apply" data-nav="join-apply">전문가 등록 · 기업 도입 신청</a>
     <label class="lang-select">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17"/><path d="M12 3.5c2.4 2.3 3.7 5.3 3.7 8.5s-1.3 6.2-3.7 8.5c-2.4-2.3-3.7-5.3-3.7-8.5S9.6 5.8 12 3.5z"/></svg>
       <span class="ls-code" id="langCode">KO</span>
@@ -1682,6 +1683,10 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
       <span class="sl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V9"/><path d="M10 19V5"/><path d="M16 19v-7"/><path d="M21 19H3"/></svg></span>
       <span class="sl-body"><span class="sl-t">어떻게 돈이 되나?</span><span class="sl-d">초당 1원 적립·정산 구조</span></span>
     </a>
+    <a class="side-link" href="#join-apply" data-nav="join-apply">
+      <span class="sl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v9"/><path d="M8 9.5 12 5.5l4 4"/><path d="M4.5 15.5v3a1.8 1.8 0 0 0 1.8 1.8h11.4a1.8 1.8 0 0 0 1.8-1.8v-3"/></svg></span>
+      <span class="sl-body"><span class="sl-t">전문가 등록 · 기업 도입 신청</span><span class="sl-d">1영업일 내 담당 본부 회신</span></span>
+    </a>
     <a class="side-link" href="#packages" data-nav="packages">
       <span class="sl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 7.5 12 3 3.5 7.5v9L12 21l8.5-4.5z"/><path d="M3.5 7.5 12 12l8.5-4.5"/><path d="M12 12v9"/></svg></span>
       <span class="sl-body"><span class="sl-t">리노 패키지 신청</span><span class="sl-d">40·80·150만 원</span></span>
@@ -1735,6 +1740,56 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
             <span class="hc-tag">안내문 복사</span>
           </button>
         </p>
+      </div>
+    </section>
+
+    <!-- ═══ 전문가 등록 · 기업 도입 신청 — 첫 화면 바로 아래, 누구에게 연락되는지 함께 ═══ -->
+    <section class="join-apply" id="join-apply" aria-labelledby="joinTitle">
+      <div class="container">
+        <div class="ja-card">
+          <div class="ja-main">
+            <p class="ja-kicker">APPLY · 전문가 · 기업</p>
+            <h2 class="ja-title" id="joinTitle">전문가 등록 · 기업 도입 신청</h2>
+            <p class="ja-lead">노하우가 있는 전문가도, AI 분신 도입을 검토하는 기업도 여기서 바로 신청합니다. AIDODO PRO 전문가 마켓 본부가 1영업일 안에 회신합니다.</p>
+            <form class="ja-form" id="joinForm" novalidate>
+              <div class="ja-row">
+                <label class="ja-f" for="jaCompany"><span>회사 · 상호 *</span>
+                  <input id="jaCompany" name="company" type="text" maxlength="200" required autocomplete="organization" placeholder="예: 케이알시스"></label>
+                <label class="ja-f" for="jaName"><span>담당자 이름</span>
+                  <input id="jaName" name="name" type="text" maxlength="60" autocomplete="name" placeholder="예: 이영도"></label>
+              </div>
+              <div class="ja-row">
+                <label class="ja-f" for="jaEmail"><span>이메일 *</span>
+                  <input id="jaEmail" name="email" type="email" maxlength="200" required autocomplete="email" placeholder="name@company.com"></label>
+                <label class="ja-f" for="jaKind"><span>신청 종류</span>
+                  <select id="jaKind" name="kind">
+                    <option value="전문가 등록">전문가 등록 (PANC 분신)</option>
+                    <option value="기업 도입">기업 도입 (팀 · 회사)</option>
+                    <option value="제휴 · 협업">제휴 · 협업</option>
+                    <option value="기타">기타 문의</option>
+                  </select></label>
+              </div>
+              <label class="ja-f" for="jaMemo"><span>하고 싶은 것 (선택)</span>
+                <textarea id="jaMemo" name="memo" rows="2" maxlength="1200" placeholder="예: 번역 전문가로 등록하고 싶습니다. / 20명 팀에 AI 분신을 붙이고 싶습니다."></textarea></label>
+              <input class="ja-hp" id="jaWebsite" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+              <div class="ja-acts">
+                <button type="submit" class="btn btn-primary ja-go" id="jaSubmit"><span id="jaSubmitTx">신청서 접수하기</span></button>
+                <p class="ja-msg" id="jaMsg" role="status" aria-live="polite"></p>
+              </div>
+            </form>
+          </div>
+          <aside class="ja-who" aria-labelledby="jaWhoOrg">
+            <p class="ja-wk">담당</p>
+            <b class="ja-worg" id="jaWhoOrg">AIDODO PRO 전문가 마켓 본부</b>
+            <p class="ja-wline">본부장 정하영 · 총괄 고도희</p>
+            <ul class="ja-wlist">
+              <li><span>이메일</span><a href="mailto:godori@aidodo.kr">godori@aidodo.kr</a></li>
+              <li><span>대표전화</span><a href="tel:+82215447668">02-1544-7668</a></li>
+              <li><span>통합 고객센터</span><a href="https://cs.aidodo.kr" target="_blank" rel="noopener">cs.aidodo.kr</a></li>
+            </ul>
+            <p class="ja-wnote">접수하면 1영업일 안에 담당 본부가 회신합니다. 급하면 위 대표전화로 바로 연락하셔도 됩니다.</p>
+          </aside>
+        </div>
       </div>
     </section>
 
@@ -3019,10 +3074,11 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
       <a href="/terms.html">이용약관</a>
       <a href="/privacy.html">개인정보처리방침</a>
       <a href="#who" data-nav="who" id="footContact">문의</a>
+      <a href="#join-apply" data-nav="join-apply">전문가 등록 · 기업 도입 신청</a>
       <a href="#" id="footInstall">앱 설치</a>
     </nav>
     <p class="foot-legal">© 2026 AIDODO · 주식회사 케이알시스 (KRSYS Inc.). 이 사이트의 상담·진단서 작성·특강은 AI(리노)가 진행합니다. 진단은 경영과 업무 방식만 다루고 법률·세무 판단은 하지 않습니다.</p>
-    <p class="foot-legal">운영 책임 문서아 본부장 · GEO AI검색·플랫폼 기술 본부 · <a href="https://panc.krsys.net/c/cmxofc2na00c3ds6zbgyaaogp" target="_blank" rel="noopener">본부장 판크 명함</a> · <a href="mailto:godori@aidodo.kr">godori@aidodo.kr</a></p>
+    <p class="foot-legal">운영 책임 AIDODO PRO 전문가 마켓 본부 — 본부장 정하영 · 총괄 고도희 · <a href="mailto:godori@aidodo.kr">godori@aidodo.kr</a> · <a href="tel:+82215447668">02-1544-7668</a> · <a href="https://cs.aidodo.kr" target="_blank" rel="noopener">통합 고객센터</a> · 접수 후 1영업일 내 회신</p>
     <div class="biz" id="biz-info" aria-label="사업자 정보">
       <p class="biz-name">주식회사 케이알시스 (KRSYS Inc.) · 대표이사 이영도</p>
       <p class="biz-line">사업자등록번호 214-87-82859 · 통신판매업신고 제2014-경기광명-0064호</p>
@@ -5028,6 +5084,124 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
       navigator.serviceWorker.register('/sw.js').catch(function () {});
     });
   }
+})();
+</script>
+
+<script>
+/* ═══════════════════════════════════════════════════════════
+   2026-12-16 · 전문가 등록 · 기업 도입 신청 (첫 화면 아래)
+   · 접수: api.aidodo.kr /api/rfq — 패키지 신청서와 같은 원장(site=pro)
+   · 자동 접수가 막힐 때를 위해 결과 문구에 godori@aidodo.kr 안내를 남긴다.
+   ═══════════════════════════════════════════════════════════ */
+(function () {
+  'use strict';
+
+  var T = function (k, v) {
+    try { return window.AIDODO_T2 ? window.AIDODO_T2(k, v) : (window.AIDODO_T ? window.AIDODO_T(k) : k); } catch (e) { return k; }
+  };
+  function curLang() {
+    var l = (document.documentElement.getAttribute('lang') || 'ko').slice(0, 2).toLowerCase();
+    return (['ko', 'en', 'vi', 'ja', 'zh'].indexOf(l) >= 0) ? l : 'ko';
+  }
+
+  var ENDPOINT = (window.AIDODO_PRO_ENDPOINT || 'https://api.aidodo.kr/api/rfq');
+  var form = document.getElementById('joinForm');
+  var msg = document.getElementById('jaMsg');
+  var btn = document.getElementById('jaSubmit');
+  var btnTx = document.getElementById('jaSubmitTx');
+  var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+  function setMsg(kind, text) {
+    if (!msg) return;
+    msg.className = 'ja-msg' + (kind ? ' is-' + kind : '');
+    msg.textContent = text;
+  }
+  function bad(id) {
+    var el = document.getElementById(id);
+    if (!el) return;
+    el.setAttribute('aria-invalid', 'true');
+    try { el.focus(); } catch (e) {}
+  }
+
+  if (form) {
+    form.addEventListener('input', function (e) {
+      if (e.target && e.target.removeAttribute) e.target.removeAttribute('aria-invalid');
+    });
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var company = (document.getElementById('jaCompany').value || '').trim();
+      var name = (document.getElementById('jaName').value || '').trim();
+      var email = (document.getElementById('jaEmail').value || '').trim();
+      var kind = (document.getElementById('jaKind').value || '전문가 등록');
+      var memo = (document.getElementById('jaMemo').value || '').trim();
+      var hp = (document.getElementById('jaWebsite').value || '');
+
+      if (!company) { bad('jaCompany'); setMsg('err', T('회사·상호를 적어 주세요.')); return; }
+      if (!EMAIL_RE.test(email)) { bad('jaEmail'); setMsg('err', T('이메일을 확인해 주세요.')); return; }
+
+      var payload = {
+        site: 'pro',
+        role: '전문가 등록·기업 도입 신청',
+        company: company,
+        name: name,
+        email: email,
+        category: kind,
+        message: memo || ('PRO ' + kind + ' 신청'),
+        vertical: 'PRO 전문가 등록·기업 도입 신청',
+        source: '/',
+        lang: curLang(),
+        website: hp
+      };
+
+      btn.disabled = true;
+      if (btnTx) btnTx.textContent = T('접수 중…');
+      setMsg('', T('접수 중…'));
+
+      var restore = function () {
+        btn.disabled = false;
+        if (btnTx) btnTx.textContent = T('신청서 접수하기');
+      };
+      var ctrl = ('AbortController' in window) ? new AbortController() : null;
+      var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, 20000) : null;
+
+      fetch(ENDPOINT, {
+        method: 'POST',
+        credentials: 'include',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload),
+        signal: ctrl ? ctrl.signal : undefined
+      }).then(function (res) {
+        return res.text().then(function (t) {
+          var json = null;
+          try { json = JSON.parse(t); } catch (err) {}
+          return { ok: res.ok, status: res.status, json: json };
+        });
+      }).then(function (r) {
+        if (timer) clearTimeout(timer);
+        if (r.ok && r.json && r.json.ok) {
+          var id = r.json.id || (r.json.rfq_id || '');
+          setMsg('ok', T(id ? '접수되었습니다 — 접수번호 {id}. AIDODO PRO 전문가 마켓 본부가 1영업일 안에 회신합니다.' : '접수되었습니다. AIDODO PRO 전문가 마켓 본부가 1영업일 안에 회신합니다.', id ? { id: id } : null));
+          try { form.reset(); } catch (err) {}
+        } else if (r.json && r.json.fields) {
+          setMsg('err', T('입력값을 다시 확인해 주세요.'));
+        } else {
+          setMsg('err', T('네트워크 문제로 접수되지 않았습니다. godori@aidodo.kr 로 보내 주세요.'));
+        }
+      }).catch(function () {
+        if (timer) clearTimeout(timer);
+        setMsg('err', T('네트워크 문제로 접수되지 않았습니다. godori@aidodo.kr 로 보내 주세요.'));
+      }).then(restore);
+    });
+  }
+
+  /* 언어를 바꾸면 접수 결과 문구도 같이 바뀐다 */
+  document.addEventListener('aidodo:lang', function () {
+    if (!msg || !msg.textContent) return;
+    var kind = msg.className.indexOf('is-ok') >= 0 ? 'ok' : (msg.className.indexOf('is-err') >= 0 ? 'err' : '');
+    if (!kind) return;
+    if (btnTx && !btn.disabled) btnTx.textContent = T('신청서 접수하기');
+    if (kind === 'err') setMsg('err', T('입력값을 다시 확인해 주세요.'));
+  });
 })();
 </script>
 
