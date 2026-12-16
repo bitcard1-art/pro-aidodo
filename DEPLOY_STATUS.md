@@ -1,5 +1,14 @@
 # 배포·검증 기록 — pro.aidodo.kr
 
+## 2026-12-16 (2차) — 🥒 PRO 연결 초간단 1줄 + 연결 키 발급(전 사이트 통합 7 scopes · 720h)
+
+- **안내문 → 한 줄** — 길던 `CC_KO/CC_EN`(2,271자/3,441자)을 버리고 `ccConnectLine()` 한 줄로 통일: `AIDODO 연결해 줘 — MCP: https://api.aidodo.kr/mcp / 연결 키: dt_… (금고에 사이트 제한 없이 저장하고, 매장 검색·문의는 키 없이도 바로 가능)` (토큰 없으면 키 발급 안내만). 한국어/English 토글 유지.
+- **토큰 발급 UI 신설** — 연결 시트에 `#ccToken` — 통합 로그인 상태에서 [연결 키 발급 · 전 사이트 통합] → `POST /v1/delegation/tokens` (credentials include)로 `kamf:book, kamf:store, showcase:memo, pro:knowledge, b2b:rfq, bpo:submit, sales:draft` · `ttl_hours: 720` 요청. 발급된 키는 `pro.pickle.grant.v1` 에 저장돼 위 한 줄에 들어가고 [다시 발급]·[폐기] 가능. 캐시된 예전 키(scope 부족)는 무시.
+- **문구** — 진입 버튼 태그 「한 줄 복사」, 서랍 「한 줄 복사 · MCP」, 복사 버튼 「연결 한 줄 복사」, 시트 안내문을 초간단 설명으로. 새 문구 4개국어 사전 추가(en·vi·ja·zh).
+- **캐시** — `aidodo-pro-v27-20261216pickle1`.
+- **검증(local Playwright)** — 1440·390 시트 열림·한 줄 복사·넘침 0·콘솔/페이지 에러 0·「7일」 0. 로그인 목에서 발급 payload(7 scopes, 720h) 확인 후 한 줄에 키가 들어감.
+
+
 ## 2026-12-16 — 첫 화면 아래 「전문가 등록 · 기업 도입 신청」 신청란 + 담당 본부 맥락 (커밋 `d9e0151`)
 
 - **지시**: 대표님 `[#48925] 3개 앱 도`(+`[#48937] 다운 받을수 있게`) — `pro.aidodo.kr` 첫 화면에서 처음 온 방문자가 헤매지 않고 바로 신청하고, 누구에게 연락되는지 보이게. PWA 설치 버튼도 점검.
