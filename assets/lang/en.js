@@ -1993,4 +1993,6 @@ window.AIDODO_I18N.en = {
   "현재는 무료 체험 기간이며, 위 60:40 비율은 정식 오픈 시 적용됩니다.": "This is currently a free trial period; the 60:40 split applies from official launch.",
   "과금은 10초 · 10분 단위와 건 단위로 원장에 기록됩니다. 정산은": "Charges are recorded in the ledger by 10-second · 10-minute and per-case units. Settlement is split",
   "로 나누고, 수취인 몫에서 세무를 구분합니다.": "and tax is separated from the recipient's share.",
+  "정산 비율 — 전문가 60% : 플랫폼 40%": "Settlement split — Expert 60% : Platform 40%",
+  "(정식 기준). 플랫폼 40%에 AI 분신 24시간 응대·5개국어 번역·PG 결제망 수수료·고객 트래픽 유치 비용이 전액 포함됩니다. 현재는 무료 체험 기간이며 정식 오픈 시 적용됩니다.": "(standard rate). The platform's 40% fully covers the AI persona answering 24/7, translation into 5 languages, PG payment-gateway fees and customer traffic acquisition. This is currently a free trial period; the split applies from official launch.",
 };

@@ -1993,4 +1993,6 @@ window.AIDODO_I18N.vi = {
   "현재는 무료 체험 기간이며, 위 60:40 비율은 정식 오픈 시 적용됩니다.": "Hiện là giai đoạn dùng thử miễn phí; tỷ lệ 60:40 áp dụng từ khi chính thức mở cửa.",
   "과금은 10초 · 10분 단위와 건 단위로 원장에 기록됩니다. 정산은": "Việc tính phí được ghi vào sổ theo đơn vị 10 giây · 10 phút và theo đơn. Quyết toán chia",
   "로 나누고, 수취인 몫에서 세무를 구분합니다.": "và phần thuế được tách riêng từ phần của người nhận.",
+  "정산 비율 — 전문가 60% : 플랫폼 40%": "Tỷ lệ quyết toán — Chuyên gia 60% : Nền tảng 40%",
+  "(정식 기준). 플랫폼 40%에 AI 분신 24시간 응대·5개국어 번역·PG 결제망 수수료·고객 트래픽 유치 비용이 전액 포함됩니다. 현재는 무료 체험 기간이며 정식 오픈 시 적용됩니다.": "(mức chính thức). Phần 40% của nền tảng bao gồm toàn bộ chi phí AI phân thân trực 24/7, dịch 5 ngôn ngữ, phí cổng thanh toán PG và chi phí thu hút khách hàng. Hiện là giai đoạn dùng thử miễn phí; tỷ lệ này áp dụng khi chính thức mở cửa.",
 };
