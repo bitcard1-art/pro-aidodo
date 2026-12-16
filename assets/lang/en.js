@@ -1977,6 +1977,7 @@ window.AIDODO_I18N.en = {
   "담당": "OWNER",
   "AIDODO PRO 전문가 마켓 본부": "AIDODO PRO Expert Market Division",
   "본부장 정하영 · 총괄 고도희": "Head Jung Ha-young · General manager Ko Do-hee",
+  "담당 정하영 본부장 · 고도희 총괄": "Owners — head Jung Ha-young · general manager Ko Do-hee",
   "대표전화": "Tel",
   "통합 고객센터": "Help center",
   "접수하면 1영업일 안에 담당 본부가 회신합니다. 급하면 위 대표전화로 바로 연락하셔도 됩니다.": "We reply within one business day. If it is urgent, call the number above.",

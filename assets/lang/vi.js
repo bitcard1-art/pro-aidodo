@@ -1977,6 +1977,7 @@ window.AIDODO_I18N.vi = {
   "담당": "PHỤ TRÁCH",
   "AIDODO PRO 전문가 마켓 본부": "Ban Thị trường chuyên gia AIDODO PRO",
   "본부장 정하영 · 총괄 고도희": "Trưởng ban Jung Ha-young · Tổng quản Ko Do-hee",
+  "담당 정하영 본부장 · 고도희 총괄": "Phụ trách trưởng ban Jung Ha-young · tổng quản Ko Do-hee",
   "대표전화": "Điện thoại",
   "통합 고객센터": "Trung tâm hỗ trợ",
   "접수하면 1영업일 안에 담당 본부가 회신합니다. 급하면 위 대표전화로 바로 연락하셔도 됩니다.": "Chúng tôi phản hồi trong 1 ngày làm việc. Nếu gấp, hãy gọi số trên.",

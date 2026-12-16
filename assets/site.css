@@ -1067,7 +1067,7 @@ body:has(.site-drawer.on) [data-aidodo-cs]{display:none!important}
 
 .join-apply{padding:0 0 8px;background:var(--bg);}
 .ja-card{
-  display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:22px;
+  display:grid;grid-template-columns:minmax(0,1fr);gap:22px;
   padding:22px 24px;border:1px solid #DCE3EC;border-radius:16px;
   background:linear-gradient(180deg,#FBFCFE,#F7FAFD);box-shadow:var(--shadow-sm);
 }
@@ -1111,26 +1111,6 @@ body:has(.site-drawer.on) [data-aidodo-cs]{display:none!important}
   .ja-msg{flex:0 0 auto;}
 }
 
-.ja-who{
-  padding:15px 16px;border:1px solid #D8E2F0;border-radius:14px;
-  background:#fff;min-width:0;
-}
-.ja-wk{margin:0 0 5px;font-size:10.4px;font-weight:800;letter-spacing:.14em;color:var(--accent);}
-.ja-worg{display:block;font-size:15px;font-weight:750;letter-spacing:-.02em;color:var(--navy);line-height:1.4;}
-.ja-wline{margin:4px 0 0;font-size:12.8px;line-height:1.6;color:var(--slate);}
-.ja-wlist{margin:10px 0 0;display:flex;flex-direction:column;gap:5px;}
-.ja-wlist li{display:flex;flex-wrap:wrap;gap:3px 8px;font-size:12.6px;line-height:1.55;min-width:0;}
-.ja-wlist li > span{flex:0 0 auto;min-width:74px;font-size:11.8px;font-weight:650;color:var(--muted-2);}
-.ja-wlist a{color:var(--navy);font-weight:700;text-decoration:none;border-bottom:1px solid #C9D6E6;overflow-wrap:anywhere;}
-.ja-wlist a:hover{border-bottom-color:var(--navy);}
-.ja-wnote{margin:10px 0 0;font-size:11.8px;line-height:1.65;color:var(--muted-2);}
-
 /* 상단 헤더(60~66px)가 신청란 제목을 가리지 않게 */
 #join-apply{scroll-margin-top:76px}
 
-/* 모바일에서 담당 카드가 폼 아래로 내려가므로, 누구에게 연락되는지를 제목 아래 한 줄로 먼저 보여준다 */
-.ja-who-inline{
-  display:none;margin:10px 0 0;padding:9px 12px;border:1px solid #D8E2F0;border-radius:10px;
-  background:#F5F9FF;color:var(--navy);font-size:12.4px;font-weight:600;line-height:1.55;overflow-wrap:anywhere;
-}
-@media (max-width:900px){.ja-who-inline{display:block}}
