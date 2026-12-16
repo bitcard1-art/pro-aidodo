@@ -325,6 +325,7 @@
 - 검증(라이브 https://pro.aidodo.kr, 1440×900 · 390×844, ko/en/ja/vi/zh): 5개 언어 모두 카드 문구 정상, 가로 넘침 **0px**, 콘솔 에러 **0**, 페이지 오류 **0**.
 - 커밋 `39dbbfe`. 자산 `assets/i18n.js?v=20261216fee5`, `assets/lang/*.js?v=20261216fee5`, `sw.js` `aidodo-pro-v25-20261216fee5`.
 - 스크린샷: `downloads/pro-fee-6040-ko-1440.png`, `downloads/pro-fee-6040-ko-390.png`, `downloads/pro-fee-6040-en-1440.png`, `downloads/pro-fee-6040-en-390.png`.
+- 추가(같은 날): 「서비스 안내 · 요금·크레딧」(`#gd-fee`)에도 같은 비율 한 줄 — `정산 비율 — 전문가 60% : 플랫폼 40% (정식 기준). 플랫폼 40%에 AI 분신 24시간 응대·5개국어 번역·PG 결제망 수수료·고객 트래픽 유치 비용이 전액 포함됩니다. 현재는 무료 체험 기간이며 정식 오픈 시 적용됩니다.` (5개국어). 커밋 `0a99b14`, `sw.js` `aidodo-pro-v26-20261216fee6`, `assets/lang/*.js?v=20261216fee6`. 스크린샷 `downloads/pro-guide-fee-6040-1440.png`, `downloads/pro-guide-fee-6040-390.png`.
 
 ## 2026-12-16 — 담당 연락을 신청란에서 빼고 페이지 맨 뒤 한 줄로 (심플)
 
