@@ -6542,7 +6542,13 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
   var ccManual = false;
   function ccLangNow() {
     if (ccManual) return ccLang;
-    var l = (typeof lang === 'function') ? lang() : 'ko';
+    /* 이 IIFE 에는 lang() 이 없어서(자기 스코프 밖) 통합 언어 API 를 직접 읽는다 — 2026-12-17 수정. */
+    var l = '';
+    try { l = (window.AIDODO_LANG && window.AIDODO_LANG()) || ''; } catch (e) { l = ''; }
+    if (!CC_TEXT[l]) {
+      var h = (document.documentElement.getAttribute('lang') || 'ko').slice(0, 2);
+      l = CC_TEXT[h] ? h : 'ko';
+    }
     return CC_TEXT[l] ? l : 'ko';
   }
   function cct(k) {
