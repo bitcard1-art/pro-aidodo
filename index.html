@@ -5349,6 +5349,90 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     })
     .catch(function () { /* API 실패 시 정적 카드만 유지 */ });
 
+  /* ── ♻️ 서버 추천 순위 (RSI 8단계) ─────────────────
+     검색어가 있으면 서버(/v1/pro/match)가 학습된 순위를 돌려준다 —
+     키워드 적합 × 실제 상담 성과(선택·완주·정산). 실제 카드 순서를 그 순위로 맞추고,
+     방문자가 1위 대신 다른 전문가를 고르면 그 선택을 /v1/pro/match/selection 으로 되돌려
+     다음 추천 순위가 스스로 보정된다. 서버가 없거나 실패하면 정적 순서 그대로 둔다. */
+  var matchState = { order: [], seq: 0, timer: null };
+
+  function searchQuery() {
+    var el = document.getElementById('mktSearch');
+    return el ? String(el.value || '').replace(/\s+/g, ' ').trim() : '';
+  }
+
+  /* 라이브 카드를 서버 순위대로 목록 맨 앞에 다시 놓는다 — 예시 카드 순서는 건드리지 않는다 */
+  function orderLiveCards(slugs) {
+    if (!slugs || !slugs.length) return false;
+    var rank = {};
+    slugs.forEach(function (s, i) { rank[s] = i; });
+    var live = [].slice.call(grid.querySelectorAll('.mkt-card.is-live'));
+    if (live.length < 2) return false;
+    var keyed = live.map(function (card) {
+      var btn = card.querySelector('[data-consult]');
+      return { card: card, slug: btn ? btn.getAttribute('data-consult') : '' };
+    });
+    var sorted = keyed.slice().sort(function (a, b) {
+      var ra = rank[a.slug] === undefined ? 999 : rank[a.slug];
+      var rb = rank[b.slug] === undefined ? 999 : rank[b.slug];
+      if (ra !== rb) return ra - rb;
+      return keyed.indexOf(a) - keyed.indexOf(b);
+    });
+    var same = sorted.every(function (x, i) { return x.card === keyed[i].card; });
+    if (same) return false;
+    var frag = document.createDocumentFragment();
+    sorted.forEach(function (x) { frag.appendChild(x.card); });
+    grid.insertBefore(frag, grid.firstChild);
+    return true;
+  }
+
+  function requestMatch() {
+    var q = searchQuery();
+    if (q.length < 2) { matchState.order = []; return; }
+    var seq = ++matchState.seq;
+    fetch(API + "/v1/pro/match?q=" + encodeURIComponent(q) + "&limit=10", { headers: { Accept: "application/json" } })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (d) {
+        if (!d || !d.ok || seq !== matchState.seq) return;
+        matchState.order = (d.experts || []).map(function (e) { return e.slug; });
+        if (orderLiveCards(matchState.order) && window.AIDODO_MARKET_REFRESH) window.AIDODO_MARKET_REFRESH();
+      })
+      .catch(function () { /* 서버 추천 실패 → 정적 순서 유지 */ });
+  }
+
+  var matchSearch = document.getElementById('mktSearch');
+  if (matchSearch) {
+    matchSearch.addEventListener('input', function () {
+      if (matchState.timer) clearTimeout(matchState.timer);
+      matchState.timer = setTimeout(function () { matchState.timer = null; requestMatch(); }, 420);
+    });
+    matchSearch.addEventListener('change', requestMatch);
+    matchSearch.addEventListener('search', requestMatch);
+  }
+
+  /* 추천 → 선택 관측 — 라이브 카드의 '대화하기'를 누른 순간, 그 검색어에서 누가 선택됐는지 */
+  grid.addEventListener('click', function (e) {
+    var el = e.target;
+    while (el && el !== grid && !(el.getAttribute && el.getAttribute('data-consult'))) el = el.parentNode;
+    if (!el || el === grid || !el.getAttribute) return;
+    var card = el.parentNode;
+    while (card && card !== grid && !(card.className && String(card.className).indexOf('is-live') !== -1)) card = card.parentNode;
+    if (!card || card === grid) return;
+    var q = searchQuery();
+    if (q.length < 2) return;
+    var slug = el.getAttribute('data-consult');
+    var order = matchState.order;
+    var idx = order.indexOf(slug);
+    try {
+      fetch(API + "/v1/pro/match/selection", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ query: q, recommended: order, selected: slug, top: order[0] || null, rank: idx >= 0 ? idx + 1 : null }),
+        keepalive: true
+      }).catch(function () {});
+    } catch (err) { /* 관측 실패는 상담 흐름을 막지 않는다 */ }
+  });
+
   // ── AI 분신 상담 ─────────────────────────────────
   var sheet = document.getElementById("consultSheet");
   var msgsEl = document.getElementById("consultMsgs");

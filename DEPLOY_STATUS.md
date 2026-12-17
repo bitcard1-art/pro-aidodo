@@ -366,3 +366,11 @@
 - 검증(라이브, 1440×900 · 390×844, ko/en/ja): 가로 넘침 **0px**, 콘솔 에러 **0**, 페이지 오류 **0**, 담당 줄이 푸터 최하단.
 - 커밋 `31cec2c` (main). 자산 `?v=20261216owner4`, `sw.js` `aidodo-pro-v24-20261216owner4`.
 - 스크린샷: `downloads/pro-clean-390.png`, `downloads/pro-apply-390.png`.
+
+## 2026-12-17 — ♻️ 검색이 서버 추천 순위를 따르고, 선택이 학습으로 돌아간다 (RSI 8단계)
+
+- 마켓 검색창(`#mktSearch`)이 420ms 디바운스로 `GET /v1/pro/match?q=&limit=10` 을 부른다 — 키워드 적합 × 실제 상담 성과(선택·완주·정산)로 매긴 서버 순위가 **실제 상담 가능(라이브) 카드의 순서**가 된다. 예시 카드 순서는 건드리지 않는다.
+- 라이브 카드의 「대화하기」를 누르면 그 검색어에서 **누가 선택됐는지**를 `POST /v1/pro/match/selection` 으로 되돌려 보낸다(추천 1위와 다르면 그 검색어의 분야·전문가 선호가 학습된다).
+- 서버·네트워크가 실패하면 정적 순서 그대로 — 매칭 실패가 목록을 막지 않는다(기존 `GET /v1/pro/experts` 흐름 불변).
+- `sw.js` 캐시 `aidodo-pro-v35-20261217promatch1`. 검증: `qa_match.py`(Playwright 1440×900·390×844, 콘솔 페이지오류 0·가로 넘침 0px, 검색어 입력 시 `/v1/pro/match` 호출 확인).
+- API 쪽: `work/b2b-aidodo-api` 커밋 `5ad68b1` — `pro-matching 1.0.0` · 관리자 `GET /v1/admin/pro/learning` · MCP `pro_match_experts`.
