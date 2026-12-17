@@ -1637,6 +1637,8 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
   .cc-big:active{transform:translateY(1px);}
   .cc-big[data-state="login"]{background:linear-gradient(180deg,#F3C768,#E2AC42);color:#2B2103;}
   .cc-big[data-state="login"]:hover{background:linear-gradient(180deg,#F6D07C,#E2AC42);}
+  .cc-big.is-copied{background:linear-gradient(180deg,#1C9C86,#0F766E);}
+  .cc-big.is-copyfail{background:linear-gradient(180deg,#E07A5F,#B4451F);}
   .cc-big[disabled]{opacity:.62;box-shadow:none;cursor:progress;}
   .cc-big-ic{font-size:19px;line-height:1;}
   .cc-big span:last-child{min-width:0;overflow-wrap:anywhere;}
@@ -6446,6 +6448,9 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
       issueKey: '연결 키 발급 · 전 사이트 통합', issueAgain: '다시 발급', revoke: '폐기', issuing: '발급 중…',
       copy: '연결 한 줄 복사',
       copiedToast: '복사됐어요! 피클 채팅창에 그대로 붙여넣어 주세요',
+      copiedBtn: '✓ 복사됨!',
+      copyFailBtn: '복사 실패 — 직접 복사',
+      copyManual: '아래 상자에서 길게 눌러 복사해 주세요',
       copyFail: '자동 복사가 막혔습니다. 열린 상자에서 직접 선택해 복사해 주세요.',
       revokedToast: '연결 키를 폐기했습니다.',
       readyFailToast: '연결을 준비하지 못했습니다. 버튼을 한 번 더 눌러 주세요.',
@@ -6467,6 +6472,9 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
       issueKey: 'Issue connect key · all sites', issueAgain: 'Issue again', revoke: 'Revoke', issuing: 'Issuing…',
       copy: 'Copy the one line',
       copiedToast: 'Copied! Paste it into your Pickle chat as it is.',
+      copiedBtn: '✓ Copied!',
+      copyFailBtn: 'Copy failed — copy it yourself',
+      copyManual: 'Long-press the text in the box below to copy it.',
       copyFail: 'Auto copy was blocked. Select the text in the box and copy it.',
       revokedToast: 'Connect key revoked.',
       readyFailToast: 'Could not get the link ready. Press the button once more.',
@@ -6488,6 +6496,9 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
       issueKey: 'Cấp khoá kết nối · mọi site', issueAgain: 'Cấp lại', revoke: 'Thu hồi', issuing: 'Đang cấp…',
       copy: 'Sao chép dòng kết nối',
       copiedToast: 'Đã sao chép! Hãy dán nguyên vào khung chat Pickle.',
+      copiedBtn: '✓ Đã sao chép!',
+      copyFailBtn: 'Sao chép thất bại — hãy tự sao chép',
+      copyManual: 'Hãy nhấn giữ văn bản trong ô bên dưới để sao chép.',
       copyFail: 'Tự động sao chép bị chặn. Hãy chọn văn bản trong khung và sao chép.',
       revokedToast: 'Đã thu hồi khoá kết nối.',
       readyFailToast: 'Chưa chuẩn bị được kết nối. Hãy bấm nút thêm một lần.',
@@ -6509,6 +6520,9 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
       issueKey: '接続キーを発行 · 全サイト', issueAgain: '再発行', revoke: '破棄', issuing: '発行中…',
       copy: '接続一行をコピー',
       copiedToast: 'コピーしました！Pickleのチャットにそのまま貼ってください。',
+      copiedBtn: '✓ コピーしました！',
+      copyFailBtn: 'コピー失敗 — 手動でコピー',
+      copyManual: '下の枠内の文を長押ししてコピーしてください。',
       copyFail: '自動コピーがブロックされました。開いた箱の文を選択してコピーしてください。',
       revokedToast: '接続キーを破棄しました。',
       readyFailToast: '接続を準備できませんでした。ボタンをもう一度押してください。',
@@ -6530,6 +6544,9 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
       issueKey: '簽發連接密鑰 · 全站點', issueAgain: '重新簽發', revoke: '廢止', issuing: '簽發中…',
       copy: '複製連接一行',
       copiedToast: '已複製！請原樣貼到 Pickle 對話。',
+      copiedBtn: '✓ 已複製！',
+      copyFailBtn: '複製失敗 — 請手動複製',
+      copyManual: '請長按下方框中的文字進行複製。',
       copyFail: '自動複製被封鎖。請在展開的方框中選取文字後複製。',
       revokedToast: '已廢止連接密鑰。',
       readyFailToast: '未能準備連接。請再按一次按鈕。',
@@ -6711,13 +6728,30 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     });
   }
 
+  /* 원클릭 버튼 텍스트 피드백 — 「✓ 복사됨!」을 2초 보였다가 원래대로. */
+  var ccOneTimer = 0;
+  function ccOneFeedback(ok) {
+    if (!ccOneBtn || !ccOneTx) return;
+    if (ccOneTimer) clearTimeout(ccOneTimer);
+    ccOneBtn.classList.toggle('is-copied', !!ok);
+    ccOneBtn.classList.toggle('is-copyfail', !ok);
+    ccOneTx.textContent = ok ? cct('copiedBtn') : cct('copyFailBtn');
+    ccOneTimer = setTimeout(function () {
+      ccOneTimer = 0;
+      if (!ccOneBtn) return;
+      ccOneBtn.classList.remove('is-copied');
+      ccOneBtn.classList.remove('is-copyfail');
+      if (ccOneTx) ccOneTx.textContent = member() ? cct('oneClick') : cct('loginCta');
+    }, 2000);
+  }
+
   /* 원클릭 — 누르면 연결 한 줄이 클립보드로. 로그인 전이면 통합 로그인으로 이어진다. */
   function ccOneClick() {
     if (!member()) { location.href = CC_LOGIN_URL; return; }
-    if (ccGrant && ccGrant.token) { ccCopy(); return; }
+    if (ccGrant && ccGrant.token) { ccCopy(ccOneFeedback); return; }
     if (ccBusy) return;
     ccIssueToken(true).then(function (ok) {
-      if (ok) ccCopy();
+      if (ok) ccCopy(ccOneFeedback);
       else toast(cct('readyFailToast'));
     });
   }
@@ -6740,7 +6774,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
       ccOneBtn.setAttribute('data-state', mem ? 'copy' : 'login');
       ccOneBtn.disabled = !!(mem && ccBusy && !(ccGrant && ccGrant.token));
     }
-    if (ccOneTx) ccOneTx.textContent = mem ? cct('oneClick') : cct('loginCta');
+    if (ccOneTx && !ccOneTimer) ccOneTx.textContent = mem ? cct('oneClick') : cct('loginCta');
     if (ccOneHint) ccOneHint.textContent = mem ? cct('oneClickHint') : cct('loginHint');
     if (ccAdvEl) {
       var sum = ccAdvEl.querySelector('summary');
@@ -6764,23 +6798,82 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     ccAutoIssue();
   }
 
-  function ccCopy() {
+  /* 화면에 붙인 임시 textarea 로 복사 — Android WebView·모바일에서 navigator.clipboard 가 막히거나
+     닫힌 <details> 안 textarea 를 select 해서 execCommand 가 실패하던 문제를 피한다 (2026-12-17). */
+  function ccLegacyCopy(text) {
+    var ta = null;
+    try {
+      ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.top = '0';
+      ta.style.left = '0';
+      ta.style.width = '2em';
+      ta.style.height = '2em';
+      ta.style.padding = '0';
+      ta.style.border = '0';
+      ta.style.opacity = '0';
+      ta.style.fontSize = '16px';
+      document.body.appendChild(ta);
+      ta.focus();
+      ta.select();
+      try { ta.setSelectionRange(0, text.length); } catch (e) {}
+      var ok = !!(document.execCommand && document.execCommand('copy'));
+      if (ta.parentNode) ta.parentNode.removeChild(ta);
+      return ok;
+    } catch (e) {
+      try { if (ta && ta.parentNode) ta.parentNode.removeChild(ta); } catch (e2) {}
+      return false;
+    }
+  }
+
+  /* 자동 복사가 끝내 막히면 「고급」을 열어 안내문을 보여 주고 선택해 둔다 — 길게 눌러 복사하면 된다. */
+  function ccRevealLine(txt) {
+    try {
+      if (ccAdvEl && !ccAdvEl.open) ccAdvEl.open = true;
+      if (ccTextEl) {
+        if (txt) ccTextEl.value = txt;
+        try { ccTextEl.focus({ preventScroll: true }); } catch (e) { ccTextEl.focus(); }
+        ccTextEl.select();
+        try { ccTextEl.setSelectionRange(0, ccTextEl.value.length); } catch (e) {}
+        try { ccTextEl.scrollIntoView({ block: 'center', behavior: 'smooth' }); } catch (e) {}
+      }
+    } catch (e) {}
+  }
+
+  function ccCopy(done) {
     var txt = ccText();
-    function ok() { toast(cct('copiedToast'), true); }
-    function pick() {
-      try {
-        if (ccTextEl) { ccTextEl.focus(); ccTextEl.select(); }
-        if (document.execCommand && document.execCommand('copy')) { ok(); return; }
-      } catch (e) {}
-      toast(cct('copyFail'));
+    var fin = (typeof done === 'function') ? done : null;
+    var settled = false, fbTried = false, timer = 0;
+    function finish(ok) {
+      if (settled) return;
+      settled = true;
+      if (timer) { clearTimeout(timer); timer = 0; }
+      if (ok) toast(cct('copiedToast'), true);
+      else {
+        ccRevealLine(txt);
+        toast(cct('copyManual'));
+      }
+      if (fin) { try { fin(ok); } catch (e) {} }
+    }
+    function fallback() {
+      if (settled || fbTried) return;
+      fbTried = true;
+      if (timer) { clearTimeout(timer); timer = 0; }
+      finish(ccLegacyCopy(txt));
     }
     try {
       if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(txt).then(function () { ok(); }, pick);
-        return;
+        var p = navigator.clipboard.writeText(txt);
+        if (p && typeof p.then === 'function') {
+          timer = setTimeout(fallback, 1200);
+          p.then(function () { finish(true); }, fallback);
+          return;
+        }
       }
     } catch (e) {}
-    pick();
+    fallback();
   }
 
   var ccOpenBtn = document.getElementById('connectOpen');
@@ -6796,7 +6889,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
   var ccCloseBtn2 = document.getElementById('ccClose');
   if (ccCloseBtn2) ccCloseBtn2.addEventListener('click', function () { closeSheet('connectSheet'); });
   var ccCopyBtn = document.getElementById('ccCopy');
-  if (ccCopyBtn) ccCopyBtn.addEventListener('click', ccCopy);
+  if (ccCopyBtn) ccCopyBtn.addEventListener('click', function () { ccCopy(); });
   if (ccOneBtn) ccOneBtn.addEventListener('click', ccOneClick);
   if (ccTokenEl) ccTokenEl.addEventListener('click', function (e) {
     var el = e.target && e.target.closest ? e.target.closest('button') : null;
