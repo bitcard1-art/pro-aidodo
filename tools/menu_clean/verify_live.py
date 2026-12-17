@@ -40,6 +40,7 @@ with sync_playwright() as p:
         info['catnote_ax_hidden'] = pg.evaluate("document.getElementById('mktCatNone').hidden")
         pg.click('.cat-tab[data-cat="all"]'); pg.wait_for_timeout(300)
         info['ovf_home'] = pg.evaluate(OVF)
+        pg.evaluate("window.scrollTo(0,0)"); pg.wait_for_timeout(250)
         if w == 1440:
             pg.screenshot(path=os.path.join(DL, "pro-menu-clean-1440.png"))
         else:
@@ -96,6 +97,7 @@ with sync_playwright() as p:
     pg.click('.cat-tab[data-cat="tax"]'); pg.wait_for_timeout(350)
     en['catnote'] = pg.evaluate("() => { const e=document.getElementById('mktCatNone'); return e && !e.hidden ? e.textContent.trim() : null }")
     pg.click('.cat-tab[data-cat="all"]'); pg.wait_for_timeout(300)
+    pg.evaluate("window.scrollTo(0,0)"); pg.wait_for_timeout(250)
     pg.screenshot(path=os.path.join(DL, "pro-menu-clean-1440-en.png"))
     pg.goto(BASE + "?lang=en#apply", wait_until="networkidle", timeout=45000); pg.wait_for_timeout(900)
     en['apply_h1'] = pg.evaluate("(document.querySelector('#view-apply h1')||{}).textContent")
