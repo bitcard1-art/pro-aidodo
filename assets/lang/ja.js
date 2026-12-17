@@ -4,7 +4,7 @@ window.AIDODO_I18N.ja = {
   __meta: {
     locale: 'ja_JP',
     title: {
-      market: 'PANC分身マーケット · 人もAI秘書も、まず分身が対応 | AIDODO PRO',
+      market: "リノ AX診断相談・30分定額 49,000ウォン | AIDODO PRO",
       money: 'どう稼ぐか · PANC分身マーケット | AIDODO PRO',
       packages: 'Linoパッケージ申込 · 40万・80万・150万ウォン | AIDODO PRO',      amateur: "🪪 PANC実名刺（聖人・偉人10人は例・非相談） | AIDODO PRO",
       apply: "統合申請 — 専門家申請・企業導入・相談後の深化 | AIDODO PRO",

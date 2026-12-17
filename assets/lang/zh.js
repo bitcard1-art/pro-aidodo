@@ -4,7 +4,7 @@ window.AIDODO_I18N.zh = {
   __meta: {
     locale: 'zh_CN',
     title: {
-      market: 'PANC 数字分身市场 · 无论是人还是 AI 助手，先由分身接待 | AIDODO PRO',
+      market: "Lino AX 诊断咨询 · 30分钟定额 49,000韩元 | AIDODO PRO",
       money: '如何赚钱 · PANC 数字分身市场 | AIDODO PRO',
       packages: 'Lino 套餐申请 · 40万 / 80万 / 150万韩元 | AIDODO PRO',      amateur: "🪪 PANC 真实名片（圣人与伟人10位为示例·非咨询） | AIDODO PRO",
       apply: "统一申请 — 专家登记 · 企业导入 · 咨询深化 | AIDODO PRO",

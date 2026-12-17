@@ -4,7 +4,7 @@ window.AIDODO_I18N.vi = {
   __meta: {
     locale: 'vi_VN',
     title: {
-      market: 'Chợ bản sao PANC · Người hay trợ lý AI đều được trả lời trước | AIDODO PRO',
+      market: "Tư vấn chẩn đoán AX của Lino · 30 phút cố định 49.000 KRW | AIDODO PRO",
       money: 'Kiếm tiền thế nào · Chợ bản sao PANC | AIDODO PRO',
       packages: 'Gói của Lino · 400.000 / 800.000 / 1.500.000 KRW | AIDODO PRO',      amateur: "🪪 Danh thiếp PANC thật (10 hiền triết & danh nhân chỉ là ví dụ, không tư vấn) | AIDODO PRO",
       apply: "Đơn đăng ký hợp nhất — chuyên gia · doanh nghiệp · chuyên sâu sau tư vấn | AIDODO PRO",

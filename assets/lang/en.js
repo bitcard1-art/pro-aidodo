@@ -4,7 +4,7 @@ window.AIDODO_I18N.en = {
   __meta: {
     locale: 'en_US',
     title: {
-      market: 'PANC Twin Market · People and AI assistants get answered first | AIDODO PRO',
+      market: "Lino AX diagnosis consultation · 30 min flat KRW 49,000 | AIDODO PRO",
       money: 'How it earns · PANC Twin Market | AIDODO PRO',
       packages: 'Lino packages · KRW 400k / 800k / 1.5M | AIDODO PRO',      amateur: "🪪 Real PANC cards (10 sages & greats are examples, not for consultation) | AIDODO PRO",
       apply: "Unified application — expert registration · company adoption · advanced programs | AIDODO PRO",
