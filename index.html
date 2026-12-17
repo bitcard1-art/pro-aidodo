@@ -6656,13 +6656,34 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     return 'busy';
   }
 
+  /* 시간이 지나면 스스로 끊는 fetch — 응답이 없는데 ccBusy 가 남아 버튼이 죽는 일을 막는다 (2026-12-17). */
+  function ccFetch(url, opts, ms) {
+    var o = opts || {}; var timer = 0, ctl = null;
+    if (typeof AbortController !== 'undefined') {
+      ctl = new AbortController();
+      o = Object.assign({}, o, { signal: ctl.signal });
+      timer = setTimeout(function () { try { ctl.abort(); } catch (e) {} }, ms || 15000);
+    }
+    var off = function () { if (timer) { clearTimeout(timer); timer = 0; } };
+    return fetch(url, o).then(function (r) { off(); return r; }, function (e) { off(); throw e; });
+  }
+
+  /* 실패 문구 — HTTP 상태를 함께 남긴다. '버튼을 한 번 더'만 보여 주지 않는다. */
+  function ccErrText(status, d) {
+    var tail = String((d && (d.message || d.error)) || '').slice(0, 80);
+    if (status === 401 || status === 403) return cct('sessionEnded') + ' (HTTP ' + status + ')';
+    if (status === 429) return cct('issueFailed') + ' (HTTP 429)';
+    if (status >= 500) return cct('issueFailed') + ' (HTTP ' + status + ')' + (tail ? ' ' + tail : '');
+    return (tail || cct('issueFailed')) + (tail && tail.indexOf('HTTP') < 0 ? ' (HTTP ' + status + ')' : '');
+  }
+
   /* silent=true 면 성공 토스트를 띄우지 않는다(자동 발급·원클릭 복사는 한 번만 알린다). */
   function ccIssueToken(silent) {
     if (ccBusy) return Promise.resolve(!!(ccGrant && ccGrant.token));
     if (!member()) { ccErr = ''; ccPaint(); return Promise.resolve(false); }
     ccBusy = true; ccErr = '';
     ccPaint();
-    return fetch(CC_API + '/v1/delegation/tokens', {
+    return ccFetch(CC_API + '/v1/delegation/tokens', {
       method: 'POST',
       credentials: 'include',
       headers: { 'Content-Type': 'application/json', accept: 'application/json' },
@@ -6681,11 +6702,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
           ccErr = '';
           return true;
         }
-        if (r.status === 401 || r.status === 403) {
-          ccErr = cct('sessionEnded');
-        } else {
-          ccErr = (d && (d.message || d.error)) || cct('issueFailed');
-        }
+        ccErr = ccErrText(r.status, d);
         return false;
       });
     }).catch(function () {
@@ -6715,7 +6732,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     ccBusy = true;
     ccPaint();
     var jti = encodeURIComponent(ccGrant.jti || '');
-    var p = jti ? fetch(CC_API + '/v1/delegation/tokens/' + jti + '/revoke', {
+    var p = jti ? ccFetch(CC_API + '/v1/delegation/tokens/' + jti + '/revoke', {
       method: 'POST', credentials: 'include', headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ reason: 'pro-ui: 사용자가 화면에서 폐기' })
     }).catch(function () { return null; }) : Promise.resolve(null);
