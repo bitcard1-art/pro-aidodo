@@ -2052,4 +2052,19 @@ window.AIDODO_I18N.en = {
   "요금 미정": "Price not set",
   "상담 상품 가격을 적어 주세요. 예: 49,000원 (30분 정액)": "Enter the consultation price. e.g. ₩49,000 (30 min flat)",
   "노하우가 있는 전문가도, AI 분신 도입을 검토하는 기업도 여기서 신청합니다. 지금은 작가 리노 1명만 실제 상담 중이며, 다음 전문가는 검증을 통과한 순서대로 게시합니다. AIDODO PRO 전문가 마켓 본부가 1영업일 안에 회신합니다.": "Experts with know-how and companies reviewing an AI twin both apply here. Only Lino is consulting for real right now; the next experts are published in the order they pass verification. The AIDODO PRO Expert Market Division replies within one business day.",
+
+  /* 2026-12-17 증거 사다리 보강 */
+  "서비스 안내 · 요금·상품": "Service guide · pricing",
+  "상담 상품 하나 · 판크 연결 · 등급": "One consultation product · PANC link · tiers",
+  "상담 상품 · 60:40 배분 구조": "Consultation product · 60:40 split",
+  "상담 뒤 심화 과정": "Deeper work after consultation",
+  "필요할 때만 · 별도 견적": "Only when needed · separate quote",
+  "상담 1건이 끝나면 정산 준비가 됩니다 — 상담 상품은 30분 정액 하나입니다. 필요하면 진단서·본계약으로 이어지고, 정산은 실제 상담이 끝난 건부터 발생하며 금액은 보장되지 않습니다. 현재는 무료 검증 단계로 정산이 없습니다.": "When one consultation ends, settlement preparation begins — there is one product, the flat 30-minute consultation. Diagnostic documents or a contract follow only if needed; settlement arises from consultations actually completed and the amount is not guaranteed. This is a free validation stage with no settlement.",
+  "일본·베트남 고객이 자기 나라 말로 묻고, 같은 30분 정액 상품으로 상담합니다.": "Japanese and Vietnamese clients ask in their own language and consult through the same flat 30-minute product.",
+  "이용법·요금·상품·판크 연결을 바로 물어보세요. 사람 상담이 필요하면 접수해 드립니다.": "Ask right away about how it works, pricing, products or the PANC link. If you need a human, we can take your request.",
+  "검증된 자료로 24시간 상담하는 분신 명함과 상담 상품이 만들어집니다.": "Verified material becomes a twin card that consults 24/7, together with a consultation product.",
+  "대화를 시작하면 상담 기록이 내 계정에 남고, 상대 분신 주인이 로그인 상태일 때 같은 건이 상대 계정 정산으로 기록됩니다. 현재는 무료 검증 파일럿으로 결제가 없습니다.": "When a conversation starts, the consultation record stays in my account, and when the twin's owner is signed in the same case is recorded for settlement on their account. This is a free validation pilot with no payment.",
+  "실제 대화 시작·PANC 요청 연결은 말 거는 사람과 분신 주인 모두 통합 로그인 상태여야 상담 기록과 정산이 함께 남습니다.": "To start a real conversation or send a PANC request, both the person asking and the twin's owner must be signed in so the record and settlement are kept together.",
+  "상담 1건이 끝나면 원장에 기록되고, 정산은": "When one consultation ends it is recorded in the ledger, and settlement is split",
+  "로 나누어 수취인 몫에서 세무를 구분합니다. 현재는 무료 검증 단계로 정산이 없고, 이 배분은 정식 오픈 시 적용됩니다.": "and tax is separated from the recipient's share. There is no settlement during this free validation stage; the split applies from official launch.",
 };

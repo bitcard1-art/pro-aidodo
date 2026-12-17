@@ -2052,4 +2052,19 @@ window.AIDODO_I18N.vi = {
   "요금 미정": "Chưa định giá",
   "상담 상품 가격을 적어 주세요. 예: 49,000원 (30분 정액)": "Vui lòng nhập giá tư vấn. VD: 49.000 KRW (trọn gói 30 phút)",
   "노하우가 있는 전문가도, AI 분신 도입을 검토하는 기업도 여기서 신청합니다. 지금은 작가 리노 1명만 실제 상담 중이며, 다음 전문가는 검증을 통과한 순서대로 게시합니다. AIDODO PRO 전문가 마켓 본부가 1영업일 안에 회신합니다.": "Chuyên gia có bí quyết và doanh nghiệp đang xem xét AI phân thân đều đăng ký ở đây. Hiện chỉ tác giả Lino đang tư vấn thật; các chuyên gia tiếp theo được đăng theo thứ tự vượt qua xác minh. Ban Thị trường Chuyên gia AIDODO PRO phản hồi trong 1 ngày làm việc.",
+
+  /* 2026-12-17 증거 사다리 보강 */
+  "서비스 안내 · 요금·상품": "Hướng dẫn · giá",
+  "상담 상품 하나 · 판크 연결 · 등급": "Một sản phẩm tư vấn · liên kết PANC · hạng",
+  "상담 상품 · 60:40 배분 구조": "Sản phẩm tư vấn · chia 60:40",
+  "상담 뒤 심화 과정": "Quy trình sâu sau tư vấn",
+  "필요할 때만 · 별도 견적": "Chỉ khi cần · báo giá riêng",
+  "상담 1건이 끝나면 정산 준비가 됩니다 — 상담 상품은 30분 정액 하나입니다. 필요하면 진단서·본계약으로 이어지고, 정산은 실제 상담이 끝난 건부터 발생하며 금액은 보장되지 않습니다. 현재는 무료 검증 단계로 정산이 없습니다.": "Khi một buổi tư vấn kết thúc, việc chuẩn bị quyết toán bắt đầu — sản phẩm chỉ có một, tư vấn trọn gói 30 phút. Tài liệu chẩn đoán hay hợp đồng chỉ tiếp nối khi cần; quyết toán phát sinh từ buổi đã hoàn tất và số tiền không được bảo đảm. Hiện là giai đoạn kiểm chứng miễn phí, chưa quyết toán.",
+  "일본·베트남 고객이 자기 나라 말로 묻고, 같은 30분 정액 상품으로 상담합니다.": "Khách Nhật·Việt hỏi bằng tiếng của mình và tư vấn qua cùng sản phẩm trọn gói 30 phút.",
+  "이용법·요금·상품·판크 연결을 바로 물어보세요. 사람 상담이 필요하면 접수해 드립니다.": "Hỏi ngay về cách dùng, giá, sản phẩm hoặc liên kết PANC. Nếu cần người thật, chúng tôi nhận yêu cầu.",
+  "검증된 자료로 24시간 상담하는 분신 명함과 상담 상품이 만들어집니다.": "Tài liệu đã xác minh trở thành danh thiếp phân thân tư vấn 24/7 cùng một sản phẩm tư vấn.",
+  "대화를 시작하면 상담 기록이 내 계정에 남고, 상대 분신 주인이 로그인 상태일 때 같은 건이 상대 계정 정산으로 기록됩니다. 현재는 무료 검증 파일럿으로 결제가 없습니다.": "Khi bắt đầu trò chuyện, hồ sơ tư vấn lưu trong tài khoản của tôi; khi chủ phân thân đăng nhập, cùng vụ việc được ghi quyết toán vào tài khoản họ. Đây là thử nghiệm miễn phí, không thanh toán.",
+  "실제 대화 시작·PANC 요청 연결은 말 거는 사람과 분신 주인 모두 통합 로그인 상태여야 상담 기록과 정산이 함께 남습니다.": "Để bắt đầu trò chuyện thật hoặc gửi yêu cầu PANC, cả người hỏi và chủ phân thân phải đăng nhập để hồ sơ và quyết toán được ghi cùng nhau.",
+  "상담 1건이 끝나면 원장에 기록되고, 정산은": "Khi một buổi tư vấn kết thúc, ghi vào sổ và quyết toán chia",
+  "로 나누어 수취인 몫에서 세무를 구분합니다. 현재는 무료 검증 단계로 정산이 없고, 이 배분은 정식 오픈 시 적용됩니다.": "và thuế được tách từ phần người nhận. Chưa quyết toán trong giai đoạn kiểm chứng miễn phí; tỷ lệ áp dụng khi chính thức mở.",
 };
