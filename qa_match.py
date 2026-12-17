@@ -11,7 +11,7 @@ async def main():
             pg = await b.new_page(viewport={"width": w, "height": h})
             pg.on("console", lambda m: report["console"].append([m.type, m.text[:200]]) if m.type in ("error",) else None)
             pg.on("pageerror", lambda e: report["errors"].append(str(e)[:300]))
-            pg.on("requestfinished", lambda r: report["requests"].append(r.url) if "/v1/pro/" in r.url else None)
+            pg.on("response", lambda r: report["requests"].append([r.status, r.url]) if "/v1/pro/" in r.url else None)
             await pg.goto(BASE + "/index.html?lang=ko", wait_until="load")
             await pg.wait_for_timeout(1500)
             # 가로 넘침
@@ -19,7 +19,7 @@ async def main():
             report["widths"][name] = {"scrollWidth": sw[0], "innerWidth": sw[1], "overflow": sw[0] - sw[1]}
             # 검색어 입력 → 서버 추천 요청이 나가는지
             await pg.evaluate("() => { const el = document.getElementById('mktSearch'); el.scrollIntoView(); el.value='세무 신고'; el.dispatchEvent(new Event('input', {bubbles:true})); }")
-            await pg.wait_for_timeout(2200)
+            await pg.wait_for_timeout(6000)
             q = await pg.evaluate("() => { const el=document.getElementById('mktSearch'); return el ? el.value : null }")
             report.setdefault("searches", []).append({"viewport": name, "value": q})
             await pg.screenshot(path=f"{OUT}/pro-match-{name}.png", full_page=False)
