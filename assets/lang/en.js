@@ -2067,4 +2067,7 @@ window.AIDODO_I18N.en = {
   "실제 대화 시작·PANC 요청 연결은 말 거는 사람과 분신 주인 모두 통합 로그인 상태여야 상담 기록과 정산이 함께 남습니다.": "To start a real conversation or send a PANC request, both the person asking and the twin's owner must be signed in so the record and settlement are kept together.",
   "상담 1건이 끝나면 원장에 기록되고, 정산은": "When one consultation ends it is recorded in the ledger, and settlement is split",
   "로 나누어 수취인 몫에서 세무를 구분합니다. 현재는 무료 검증 단계로 정산이 없고, 이 배분은 정식 오픈 시 적용됩니다.": "and tax is separated from the recipient's share. There is no settlement during this free validation stage; the split applies from official launch.",
+  "상담 1건이 끝나면 정산 준비가 됩니다": "When one consultation ends, settlement preparation begins",
+  "— 상담 상품은 30분 정액 하나입니다. 필요하면 진단서·본계약으로 이어지고, 정산은 실제 상담이 끝난 건부터 발생하며 금액은 보장되지 않습니다. 현재는 무료 검증 단계로 정산이 없습니다.": "— there is one product, the flat 30-minute consultation. Diagnostic documents or a contract follow only if needed; settlement arises from consultations actually completed and the amount is not guaranteed. This is a free validation stage with no settlement.",
+  "지금 열려 있는 상품은 30분 정액 하나이며, 전문가 입장이 열리면 자기 상품의 가격을 정합니다.": "The only product open now is the flat 30-minute consultation; when expert onboarding opens, each expert sets their product price.",
 };

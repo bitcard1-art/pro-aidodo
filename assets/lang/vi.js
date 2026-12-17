@@ -2067,4 +2067,7 @@ window.AIDODO_I18N.vi = {
   "실제 대화 시작·PANC 요청 연결은 말 거는 사람과 분신 주인 모두 통합 로그인 상태여야 상담 기록과 정산이 함께 남습니다.": "Để bắt đầu trò chuyện thật hoặc gửi yêu cầu PANC, cả người hỏi và chủ phân thân phải đăng nhập để hồ sơ và quyết toán được ghi cùng nhau.",
   "상담 1건이 끝나면 원장에 기록되고, 정산은": "Khi một buổi tư vấn kết thúc, ghi vào sổ và quyết toán chia",
   "로 나누어 수취인 몫에서 세무를 구분합니다. 현재는 무료 검증 단계로 정산이 없고, 이 배분은 정식 오픈 시 적용됩니다.": "và thuế được tách từ phần người nhận. Chưa quyết toán trong giai đoạn kiểm chứng miễn phí; tỷ lệ áp dụng khi chính thức mở.",
+  "상담 1건이 끝나면 정산 준비가 됩니다": "Khi một buổi tư vấn kết thúc, chuẩn bị quyết toán",
+  "— 상담 상품은 30분 정액 하나입니다. 필요하면 진단서·본계약으로 이어지고, 정산은 실제 상담이 끝난 건부터 발생하며 금액은 보장되지 않습니다. 현재는 무료 검증 단계로 정산이 없습니다.": "— sản phẩm chỉ có một, tư vấn trọn gói 30 phút. Tài liệu chẩn đoán hay hợp đồng chỉ tiếp nối khi cần; quyết toán phát sinh từ buổi đã hoàn tất và số tiền không được bảo đảm. Hiện là giai đoạn kiểm chứng miễn phí, chưa quyết toán.",
+  "지금 열려 있는 상품은 30분 정액 하나이며, 전문가 입장이 열리면 자기 상품의 가격을 정합니다.": "Sản phẩm đang mở chỉ là tư vấn trọn gói 30 phút; khi mở đăng ký chuyên gia, mỗi người tự định giá.",
 };
