@@ -1,0 +1,66 @@
+  <!-- ==================== 뷰 · 판크(PANC) 실제 명함 + (구분선 뒤) 성인·위인 10인 예시·비상담 ==================== -->
+  <section class="view" id="view-amateur" data-view="amateur" hidden>
+
+    <div class="am-hero">
+      <div class="container">
+        <p class="am-kicker">🪪 판크(PANC) 실제 명함</p>
+        <h1>판크 실제 명함 — 실제 사람과 대화</h1>
+        <p class="am-honest" id="amHonest">판크(PANC)는 내 명함·기록으로 만든 나의 AI 분신입니다. 아래 판크 실제 명함은 본인이 인증한 실제 사람의 AI입니다. 상담 마켓의 상담 상품은 「리노 AX 진단 상담 30분 정액 49,000원 (VAT 포함)」 하나이고, 성인·위인 10인은 상담 상품이 아니라 공개 기록으로 재구성한 예시 · 비상담 AI 역사 페르소나입니다(맨 아래 구분선 뒤).</p>
+      </div>
+    </div>
+
+    <div class="am-panel" data-am-panel="panc" id="amPeople">
+    <section class="am-panc">
+      <div class="container">
+        <div class="am-sec-head">
+          <h2>🪪 판크(PANC) 실제 명함 — 등록하면 PRO에 자동으로 열립니다</h2>
+          <p>판크에 공개한 명함만 조회합니다. 이름·직함·소개로 찾고, 고르면 그 사람의 판크 AI와 바로 대화합니다.</p>
+        </div>
+
+        <div class="am-cta-row">
+          <a class="btn btn-primary btn-sm" href="https://panc.krsys.net/" target="_blank" rel="noopener">🪪 판크에 내 명함 등록하고 PRO 연결하기 →</a>
+        </div>
+
+
+        <p class="am-panc-note" id="pancIndexNote">판크 공개 명함 목록을 불러오는 중입니다…</p>
+        <form class="am-search" id="pancSearchForm" role="search">
+          <label class="am-search-field">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg>
+            <input id="pancSearchQ" type="search" autocomplete="off" placeholder="이름·직함으로 찾기" aria-label="판크 공개 명함 검색">
+          </label>
+          <button class="btn btn-primary" type="submit">판크에서 찾기</button>
+        </form>
+        <p class="am-status" id="pancStatus" role="status" aria-live="polite"></p>
+        <p class="am-status">명함의 이름·직함·소개는 명함 주인이 쓴 <b>원문 그대로</b> 보입니다. 그래서 한국어 명함은 다른 언어 화면에서도 한국어로 보입니다.</p>
+        <div class="am-cards" id="pancResults"></div>
+        <details class="am-direct">
+          <summary>명함 주소나 명함 ID로 직접 불러오기</summary>
+          <div class="am-direct-row">
+            <input id="pancDirectId" type="text" autocomplete="off" placeholder="예: panc.krsys.net/c/cmvv6c7eb009jnbb2hehlkf2u 또는 cmvv6c7eb009jnbb2hehlkf2u" aria-label="판크 명함 주소 또는 ID">
+            <button class="btn btn-outline" type="button" id="pancDirectBtn">명함 불러오기</button>
+          </div>
+          <p class="am-status" id="pancDirectStatus" role="status" aria-live="polite"></p>
+        </details>
+      </div>
+    </section>
+    </div>
+
+    <div class="am-sep" role="separator"><span>여기부터는 상담 상품이 아닙니다 — 예시 · 비상담</span></div>
+
+    <div class="am-panel am-panel--example" data-am-panel="great" id="amGreat">
+      <section class="am-grid-sec">
+        <div class="container">
+          <p class="am-ex-kicker">예시 · 비상담 · AI 역사 페르소나</p>
+          <div class="am-sec-head">
+            <h2>🏛️ 성인 · 위인 10인 (인류 지성 대화 — 예시)</h2>
+            <p>동서양의 성인과 거장 10인입니다. 공개된 기록·저서·어록만으로 재구성한 비상담 예시이며 상담 상품·결제가 없습니다. 지금 내 일과 삶의 문제를 그 사람의 사상으로 되묻는 인사이트 대화입니다.</p>
+          </div>
+          <p class="am-great-note">🏛️ <b>AI 역사 페르소나 · 비영리 인사이트 대화</b> — 실존 인물 본인도, 유족·재단의 대리인도 아닙니다. 공개 문헌으로 확인된 어록만 인용합니다.</p>
+          <p class="am-count" id="greatCount">10명</p>
+          <div class="am-cards" id="greatGridCards">
+            <p class="am-loading" id="greatLoading">성인·위인 10인을 불러오는 중입니다…</p>
+          </div>
+        </div>
+      </section>
+    </div>
+  </section>

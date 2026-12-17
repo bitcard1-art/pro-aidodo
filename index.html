@@ -1069,7 +1069,7 @@
   ]
 }
 </script>
-<script src="assets/i18n.js?v=20261217ladder2"></script>
+<script src="assets/i18n.js?v=20261217menuclean1"></script>
 <link rel="stylesheet" href="/assets/legal.css?v=20261212a">
 <style>
 /* ===== 🏛️ 성인·위인 10인 · 🪪 판크 실제 명함 · 가족 10문항 설문 (2026-12-14) ===== */
@@ -1638,6 +1638,68 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     .cc-text{min-height:200px;font-size:11.1px;}
   }
 </style>
+<style id="menu-clean-20261217">
+  /* ==================================================================
+     2026-12-17 · PRO 메뉴 정리 — 홈=상담 상품 하나 · 통합 신청서 하나 · 성인·위인 예시 분리
+     ================================================================== */
+  .side-link.is-consult{background:#0F172A;border-color:#0F172A;}
+  .side-link.is-consult .sl-t{color:#fff;}
+  .side-link.is-consult .sl-d{color:#C7D2E2;}
+  .side-link.is-consult .sl-ico{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.24);color:#fff;}
+  .side-link.is-consult:hover{background:#1a2742;}
+
+  .mkt-hero .mh-kicker{display:inline-flex;}
+  .mkt-hero .mh-lead{display:block;text-align:center;margin:12px auto 0;max-width:52em;font-size:15px;line-height:1.68;color:var(--muted);word-break:keep-all;}
+  .mkt-hero .mh-lead b{color:var(--navy);font-weight:700;}
+  .mkt-hero .mh-now{margin:14px auto 0;}
+  .mkt-hero .mh-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:18px 0 0;}
+  .mkt-hero .mh-actions .btn{min-width:0;}
+  .mh-gloss{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;max-width:900px;margin:20px auto 0;padding:0;}
+  .mh-gloss > div{margin:0;padding:12px 14px;border:1px solid #E4EAF2;border-radius:14px;background:#fff;min-width:0;}
+  .mh-gloss dt{font-size:12px;font-weight:800;color:var(--navy);letter-spacing:-.01em;}
+  .mh-gloss dd{margin:5px 0 0;font-size:12.3px;line-height:1.55;color:var(--muted);word-break:keep-all;}
+  .mh-gloss dd b{color:var(--navy);font-weight:700;}
+  @media (max-width:760px){.mh-gloss{grid-template-columns:1fr;gap:7px;} .mh-gloss > div{padding:10px 12px;}}
+  .mkt-section .mkt-search{margin:14px auto 0;}
+  .mkt-catnote{margin:12px auto 0;max-width:760px;padding:10px 14px;border:1px solid #F0D9B5;border-left:4px solid var(--gold);border-radius:11px;background:#FFFBF4;font-size:13px;font-weight:700;line-height:1.55;color:#7A4A0E;text-align:center;word-break:keep-all;}
+  .mkt-catnote[hidden]{display:none;}
+  @media (max-width:640px){.mkt-catnote{font-size:12.3px;padding:9px 12px;}}
+
+  .ap-head .ap-quick{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0;}
+  .ap-head .gh-lead b{color:var(--navy);font-weight:700;}
+  .ap-card{background:#fff;border:1px solid #EAEEF4;border-radius:18px;padding:clamp(16px,2.4vw,26px);}
+  .ap-wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:24px;align-items:start;margin-top:14px;}
+  .ap-wrap.is-single{grid-template-columns:minmax(0,1fr);}
+  @media (max-width:980px){.ap-wrap{grid-template-columns:1fr;gap:16px;}}
+  .ap-form{display:flex;flex-direction:column;gap:12px;min-width:0;}
+  .ap-fieldset{border:0;padding:0;margin:0;min-width:0;}
+  .ap-fieldset > legend{padding:0;margin:0 0 8px;font-size:12.5px;font-weight:800;color:var(--slate);}
+  .ap-kinds{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;}
+  .ap-kinds label{display:flex;align-items:flex-start;gap:8px;padding:11px 12px;border:1px solid #D6DEE8;border-radius:12px;background:#fff;cursor:pointer;min-width:0;}
+  .ap-kinds label.is-picked{border-color:var(--navy);box-shadow:0 0 0 2px rgba(15,23,42,.08);background:#F8FAFD;}
+  .ap-kinds input{margin-top:3px;accent-color:var(--navy);flex:0 0 auto;}
+  .ap-kinds b{display:block;font-size:13px;font-weight:750;color:var(--navy);line-height:1.4;word-break:keep-all;}
+  .ap-kinds small{display:block;margin-top:2px;font-size:11px;line-height:1.45;color:var(--muted-2);word-break:keep-all;}
+  @media (max-width:760px){.ap-kinds{grid-template-columns:1fr;}}
+  .ap-row{display:grid;grid-template-columns:1fr 1fr;gap:10px;min-width:0;}
+  @media (max-width:560px){.ap-row{grid-template-columns:1fr;}}
+  .ap-for{display:flex;flex-direction:column;gap:12px;min-width:0;}
+  .ap-for[hidden]{display:none;}
+  .ap-static{margin:0;padding:11px 12px;border:1px dashed #CBD5E1;border-radius:10px;font-size:13.5px;font-weight:650;color:var(--navy);background:#F8FAFD;}
+  .ap-prev-acts{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;}
+  .ap-acts{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;margin-top:4px;}
+  .ap-acts .btn{flex:0 0 auto;}
+  @media (max-width:560px){.ap-acts{flex-direction:column;align-items:stretch;} .ap-acts .btn{width:100%;}}
+  .ap-quick .btn{flex:0 0 auto;}
+
+  .am-sep{display:flex;align-items:center;gap:12px;margin:34px 0 0;padding:0 28px;color:#7A5A22;font-size:12px;font-weight:800;letter-spacing:.02em;}
+  .am-sep::before,.am-sep::after{content:"";flex:1 1 auto;height:1px;background:#E4DCCB;}
+  .am-panel--example{background:#FFFDF8;border-top:1px dashed #E4DCCB;margin-top:14px;}
+  .am-ex-kicker{display:inline-block;margin:0 0 6px;padding:4px 10px;border-radius:999px;background:#FBF5E9;border:1px solid #EADFC8;color:#7A5A22;font-size:11px;font-weight:800;letter-spacing:.04em;}
+  .am-card.is-great{border-style:dashed;}
+  .am-badge.is-example{margin-left:auto;flex:0 0 auto;border-color:#EADFC8;background:#FBF5E9;color:#7A5A22;}
+  @media (max-width:640px){.am-sep{padding:0 16px;}}
+</style>
 </head>
 <body>
 <header class="site-header">
@@ -1651,7 +1713,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
       <span class="brand-pro">PRO</span>
       <span class="brand-sub">AI 분신 마켓</span>
     </a>
-    <a class="hdr-join" href="#join-apply" data-nav="join-apply">전문가 등록 · 기업 도입 신청</a>
+    <a class="hdr-join" href="https://panc.krsys.net/c/cmxb4crzj011d8pn7jvjchriw" target="_blank" rel="noopener">상담 신청</a>
     <label class="lang-select">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17"/><path d="M12 3.5c2.4 2.3 3.7 5.3 3.7 8.5s-1.3 6.2-3.7 8.5c-2.4-2.3-3.7-5.3-3.7-8.5S9.6 5.8 12 3.5z"/></svg>
       <span class="ls-code" id="langCode">KO</span>
@@ -1681,60 +1743,55 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     </button>
   </div>
   <p class="sd-title" id="sideDrawerTitle">메뉴</p>
-  <nav class="side-nav" aria-label="주요 메뉴">
+    <nav class="side-nav" aria-label="주요 메뉴">
+    <p class="sd-group">상담</p>
+    <a class="side-link" href="#market" data-nav="market">
+      <span class="sl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11.5 12 4.5l8 7"/><path d="M6 10v9h12v-9"/></svg></span>
+      <span class="sl-body"><span class="sl-t">홈 · 상담 상품</span><span class="sl-d">리노 AX 진단 상담 30분 · 49,000원 (VAT 포함)</span></span>
+    </a>
+    <a class="side-link is-consult" href="https://panc.krsys.net/c/cmxb4crzj011d8pn7jvjchriw" target="_blank" rel="noopener">
+      <span class="sl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8.6 8.6 0 0 1-12.4 7.6L4 21l1.4-4.6A8.6 8.6 0 1 1 21 12z"/></svg></span>
+      <span class="sl-body"><span class="sl-t">상담 신청</span><span class="sl-d">리노 AX 진단 상담 30분 · 49,000원 (VAT 포함)</span></span>
+    </a>
+    <a class="side-link" href="#amPeople" data-nav="amPeople">
+      <span class="sl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.4"/><circle cx="9" cy="10.8" r="2"/><path d="M6 16.2c.5-1.4 1.7-2 3-2s2.5.6 3 2"/><path d="M15.5 10h2.8"/><path d="M15.5 13.6h2.2"/></svg></span>
+      <span class="sl-body"><span class="sl-t">판크 실제 명함</span><span class="sl-d">판크(PANC) = 내 명함으로 만든 나의 AI 분신</span></span>
+    </a>
+
     <p class="sd-group">내 공간</p>
     <a class="side-link" href="#drawer" data-nav="drawer">
       <span class="sl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4" width="17" height="16" rx="2.2"/><path d="M3.5 9.5h17"/><path d="M9.5 9.5V20"/><path d="M13 13.5h4"/><path d="M13 16.5h2.5"/></svg></span>
-      <span class="sl-body"><span class="sl-t">내 서랍 · 가족 보관함</span><span class="sl-d">가족 분신 · 최근 대화 · 적립</span></span>
+      <span class="sl-body"><span class="sl-t">내 서랍 · 가족 보관함</span><span class="sl-d">완전 비공개 · 통합 로그인 후 열림</span></span>
     </a>
     <a class="side-link" href="https://cloud.aidodo.kr/account/" target="_blank" rel="noopener">
       <span class="sl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="8.2" r="3.4"/><path d="M5 20c0-3.5 3.1-5.6 7-5.6s7 2.1 7 5.6"/></svg></span>
       <span class="sl-body"><span class="sl-t">내 프로필 · 통합 계정</span><span class="sl-d">지갑 · 정산 · 접수 내역</span></span>
     </a>
 
-    <p class="sd-group">찾기 · 대화</p>
-    <a class="side-link" href="#market" data-nav="market" aria-current="page">
-      <span class="sl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.6"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.6"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg></span>
-      <span class="sl-body"><span class="sl-t">AI 전문가 찾기</span><span class="sl-d">검색 · 대화</span></span>
-    </a>
-    <a class="side-link" href="#amateur" data-nav="amateur">
-      <span class="sl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5 12 4l9 5.5"/><path d="M4.5 9.5V19"/><path d="M9.5 9.5V19"/><path d="M14.5 9.5V19"/><path d="M19.5 9.5V19"/><path d="M3 19h18"/></svg></span>
-      <span class="sl-body"><span class="sl-t">성인·위인 · 판크 명함</span><span class="sl-d">인물·명함을 골라 대화</span></span>
-    </a>
-
-    <p class="sd-group">내 분신</p>
-    <a class="side-link" href="#preview" data-nav="preview">
-      <span class="sl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="15" rx="2.4"/><path d="M7.5 9.5h9"/><path d="M7.5 14.5h5"/><path d="M17 14.5h.01"/></svg></span>
-      <span class="sl-body"><span class="sl-t">내 분신 올리기</span><span class="sl-d">노하우 한 줄로 카드 미리보기</span></span>
-    </a>
-    <a class="side-link" href="#who" data-nav="who">
-      <span class="sl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.4"/><circle cx="9" cy="10.8" r="2"/><path d="M6 16.2c.5-1.4 1.7-2 3-2s2.5.6 3 2"/><path d="M15.5 10h2.8"/><path d="M15.5 13.6h2.2"/></svg></span>
-      <span class="sl-body"><span class="sl-t">입점 자격</span><span class="sl-d">개인·사업자·면허 배지</span></span>
-    </a>
-
-    <p class="sd-group">안내 · 상품</p>
+    <p class="sd-group">안내</p>
     <a class="side-link" href="#guide" data-nav="guide">
       <span class="sl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2 2 0 0 1 6 3.5h13v17H6a2 2 0 0 1-2-2z"/><path d="M8 3.5v17"/><path d="M11.5 8.5h4.5"/><path d="M11.5 12h3"/></svg></span>
-      <span class="sl-body"><span class="sl-t">서비스 안내 · 요금·상품</span><span class="sl-d">상담 상품 하나 · 판크 연결 · 등급</span></span>
+      <span class="sl-body"><span class="sl-t">서비스 안내 · 요금·상품</span><span class="sl-d">상담 고객용 · 상담 상품 하나 · 판크 연결</span></span>
     </a>
     <a class="side-link" href="#money" data-nav="money">
       <span class="sl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V9"/><path d="M10 19V5"/><path d="M16 19v-7"/><path d="M21 19H3"/></svg></span>
-      <span class="sl-body"><span class="sl-t">어떻게 돈이 되나?</span><span class="sl-d">상담 상품 · 60:40 배분 구조</span></span>
+      <span class="sl-body"><span class="sl-t">전문가 수익 구조 · 정산</span><span class="sl-d">전문가용 · 어떻게 돈이 되나? · 60:40</span></span>
     </a>
-    <a class="side-link" href="#join-apply" data-nav="join-apply">
+
+    <p class="sd-group">전문가 신청</p>
+    <a class="side-link" href="#apply" data-nav="apply">
       <span class="sl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v9"/><path d="M8 9.5 12 5.5l4 4"/><path d="M4.5 15.5v3a1.8 1.8 0 0 0 1.8 1.8h11.4a1.8 1.8 0 0 0 1.8-1.8v-3"/></svg></span>
-      <span class="sl-body"><span class="sl-t">전문가 등록 · 기업 도입 신청</span><span class="sl-d">1영업일 내 담당 본부 회신</span></span>
+      <span class="sl-body"><span class="sl-t">전문가 신청 · 기업 도입</span><span class="sl-d">입점 자격 안내 + 신청서 하나</span></span>
     </a>
     <a class="side-link" href="#packages" data-nav="packages">
       <span class="sl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 7.5 12 3 3.5 7.5v9L12 21l8.5-4.5z"/><path d="M3.5 7.5 12 12l8.5-4.5"/><path d="M12 12v9"/></svg></span>
-      <span class="sl-body"><span class="sl-t">상담 뒤 심화 과정</span><span class="sl-d">필요할 때만 · 별도 견적</span></span>
+      <span class="sl-body"><span class="sl-t">상담 뒤 심화 과정</span><span class="sl-d">필요할 때만 · 별도 견적 (안내)</span></span>
     </a>
     <button class="side-link" type="button" id="connectMenu" aria-haspopup="dialog" aria-controls="connectSheet">
       <span class="sl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13.5a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1.6 1.6"/><path d="M14 10.5a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1.6-1.6"/></svg></span>
-      <span class="sl-body"><span class="sl-t">내 피클·AI 비서에 연결</span><span class="sl-d">한 줄 복사 · MCP</span></span>
+      <span class="sl-body"><span class="sl-t">내 피클·AI 비서에 연결</span><span class="sl-d">피클(Pickle) = 내 개인 AI 비서 · 한 줄 복사</span></span>
     </button>
-
-  </nav>
+  </nav></nav>
   <div class="sd-foot">
     <button class="side-link side-install" id="installBtn" type="button" aria-label="앱 설치 (홈 화면에 추가)">
       <span class="sl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v11"/><path d="M7.5 10.5 12 15l4.5-4.5"/><path d="M4.5 17.5v1.8a1.7 1.7 0 0 0 1.7 1.7h11.6a1.7 1.7 0 0 0 1.7-1.7v-1.8"/></svg></span>
@@ -1746,12 +1803,14 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
 
 <main id="top">
 
-  <!-- ==================== 뷰 1 · AI 전문가 (첫 화면) ==================== -->
+  <!-- ==================== 뷰 1 · 홈 — 상담 상품 하나 (리노 AX 진단 상담 30분 정액) ==================== -->
   <section class="view" id="view-market" data-view="market">
 
     <section class="mkt-hero">
       <div class="container">
-        <h1>AI 전문가 바로 연결</h1>
+        <p class="mh-kicker">AIDODO PRO · 지금 열려 있는 상담 상품 하나</p>
+        <h1>리노 AX 진단 상담 <em>30분 정액 49,000원</em></h1>
+        <p class="mh-lead">VAT 포함 · 지금 실제로 상담할 수 있는 전문가는 작가 리노(Lino) 1명이고, 상담 상품은 「리노 AX 진단 상담 30분 정액」 49,000원 (VAT 포함) 하나입니다. 나머지 9개 프로필은 마켓 형태를 보여 주는 예시입니다.</p>
         <div class="mh-now" role="note" aria-label="지금 실제 상담 상태">
           <p class="mh-now-k">지금 실제 상담 가능</p>
           <span class="mh-now-live">작가 리노(Lino) · 1명</span>
@@ -1759,6 +1818,33 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
           <p class="mh-now-p">상담 상품은 「리노 AX 진단 상담 30분 정액」 49,000원 (VAT 포함) 하나입니다.</p>
           <p class="mh-now-note">나머지 9개 프로필은 마켓 형태를 보여 주는 예시이며 상담·결제가 없습니다. 현재는 무료 검증 파일럿으로 정산이 없고, 정식 오픈 시 전문가 60% · AIDODO 40%로 배분합니다.</p>
         </div>
+        <p class="mh-actions">
+          <a class="btn btn-primary" href="https://panc.krsys.net/c/cmxb4crzj011d8pn7jvjchriw" target="_blank" rel="noopener">상담 신청하기 · 30분 정액 49,000원</a>
+          <a class="btn btn-outline" href="#apply" data-nav="apply" data-apply-kind="expert">전문가 신청</a>
+        </p>
+        <dl class="mh-gloss" aria-label="용어 한 줄 설명">
+          <div><dt>판크(PANC)</dt><dd>내 명함·기록으로 만든 나의 AI 분신 — 본인 인증한 실제 사람만</dd></div>
+          <div><dt>분신</dt><dd>전문가의 노하우로 24시간 먼저 상담·조율하는 AI</dd></div>
+          <div><dt>피클(Pickle)</dt><dd>내 일을 대신 챙겨 주는 개인 AI 비서</dd></div>
+        </dl>
+        <p class="hero-connect">
+          <button class="hc-btn" type="button" id="connectOpen" aria-haspopup="dialog" aria-controls="connectSheet">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13.5a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1.6 1.6"/><path d="M14 10.5a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1.6-1.6"/></svg>
+            <span>내 피클·AI 비서에 PRO 연결하기</span>
+            <span class="hc-tag">한 줄 복사</span>
+          </button>
+        </p>
+      </div>
+    </section>
+
+    <section class="mkt-section" id="market">
+      <div class="container">
+        <div class="mkt-res">
+          <h2 id="mktTitle">AI 분신 — 실제 상담 1명 · 예시 9종</h2>
+          <p class="mkt-flag" id="mktFlag">지금 실제 상담 가능 1명 · 예시 9종</p>
+          <p class="mkt-query" id="mktQueryNote" hidden></p>
+        </div>
+
         <form class="mkt-search" id="mktSearchForm" role="search">
           <div class="ms-field">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg>
@@ -1766,6 +1852,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
           </div>
           <button class="btn btn-primary" type="submit">검색</button>
         </form>
+
         <div class="hm-chips cat-tabs" role="group" aria-label="분신 분야">
           <button class="cat-tab" type="button" data-cat="all" data-track="work" aria-pressed="true"><span>전체</span></button>
           <button class="cat-tab" type="button" data-cat="ax" data-track="work" aria-pressed="false"><span>AX·경영 컨설팅</span></button>
@@ -1778,64 +1865,10 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
           <button class="cat-tab" type="button" data-cat="creative" data-track="work" aria-pressed="false"><span>디자인·번역</span></button>
           <button class="cat-tab" type="button" data-cat="field" data-track="work" aria-pressed="false"><span>시공·현장</span></button>
         </div>
-        <p class="hero-connect">
-          <button class="hc-btn" type="button" id="connectOpen" aria-haspopup="dialog" aria-controls="connectSheet">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13.5a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1.6 1.6"/><path d="M14 10.5a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1.6-1.6"/></svg>
-            <span>내 피클·AI 비서에 PRO 연결하기</span>
-            <span class="hc-tag">한 줄 복사</span>
-          </button>
-        </p>
-      </div>
-    </section>
 
-    <!-- ═══ 전문가 등록 · 기업 도입 신청 — 첫 화면 바로 아래, 누구에게 연락되는지 함께 ═══ -->
-    <section class="join-apply" id="join-apply" aria-labelledby="joinTitle">
-      <div class="container">
-        <div class="ja-card">
-          <div class="ja-main">
-            <p class="ja-kicker">APPLY · 전문가 · 기업</p>
-            <h2 class="ja-title" id="joinTitle">전문가 등록 · 기업 도입 신청</h2>
-            <p class="ja-lead">노하우가 있는 전문가도, AI 분신 도입을 검토하는 기업도 여기서 신청합니다. 지금은 작가 리노 1명만 실제 상담 중이며, 다음 전문가는 검증을 통과한 순서대로 게시합니다. AIDODO PRO 전문가 마켓 본부가 1영업일 안에 회신합니다.</p>
-            <form class="ja-form" id="joinForm" novalidate>
-              <div class="ja-row">
-                <label class="ja-f" for="jaCompany"><span>회사 · 상호 *</span>
-                  <input id="jaCompany" name="company" type="text" maxlength="200" required autocomplete="organization" placeholder="예: 케이알시스"></label>
-                <label class="ja-f" for="jaName"><span>담당자 이름</span>
-                  <input id="jaName" name="name" type="text" maxlength="60" autocomplete="name" placeholder="예: 이영도"></label>
-              </div>
-              <div class="ja-row">
-                <label class="ja-f" for="jaEmail"><span>이메일 *</span>
-                  <input id="jaEmail" name="email" type="email" maxlength="200" required autocomplete="email" placeholder="name@company.com"></label>
-                <label class="ja-f" for="jaKind"><span>신청 종류</span>
-                  <select id="jaKind" name="kind">
-                    <option value="전문가 등록">전문가 등록 (PANC 분신)</option>
-                    <option value="기업 도입">기업 도입 (팀 · 회사)</option>
-                    <option value="제휴 · 협업">제휴 · 협업</option>
-                    <option value="기타">기타 문의</option>
-                  </select></label>
-              </div>
-              <label class="ja-f" for="jaMemo"><span>하고 싶은 것 (선택)</span>
-                <textarea id="jaMemo" name="memo" rows="2" maxlength="1200" placeholder="예: 번역 전문가로 등록하고 싶습니다. / 20명 팀에 AI 분신을 붙이고 싶습니다."></textarea></label>
-              <input class="ja-hp" id="jaWebsite" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
-              <div class="ja-acts">
-                <button type="submit" class="btn btn-primary ja-go" id="jaSubmit"><span id="jaSubmitTx">신청서 접수하기</span></button>
-                <p class="ja-msg" id="jaMsg" role="status" aria-live="polite"></p>
-              </div>
-            </form>
-          </div>
-        </div>
-      </div>
-    </section>
+        <p class="mkt-catnote" id="mktCatNone" role="status" aria-live="polite" hidden>현재 이 분야의 실제 상담 가능 전문가는 준비 중입니다 · 작가 리노 1명 상담 가능</p>
 
-    <section class="mkt-section" id="market">
-      <div class="container">
-        <div class="mkt-res">
-          <h2 id="mktTitle">AI 분신 — 실제 상담 1명 · 예시 9종</h2>
-          <p id="mktQueryNote" hidden></p>
-          <p class="mkt-flag" id="mktFlag">지금 실제 상담 가능 1명 · 예시 9종</p>
-        </div>
-
-        <div class="mkt-grid" id="mktGrid">
+<div class="mkt-grid" id="mktGrid">
           <article class="mkt-card is-live" data-static-slug="lino" data-cat="ax" data-name="작가 리노 Lino 이영도 AX 경영진단 진단서" data-tags="AX 경영진단 컨설팅 진단서 30분 상담 병목 개선 순서" data-rate="30분 정액 49,000원">
             <div class="mc-top">
               <span class="mc-ava">L</span>
@@ -1958,16 +1991,16 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
           </article>
         </div>
 
+        
+
         <p class="mkt-empty" id="mktEmpty" hidden><b>검색 결과가 없습니다.</b>다른 말로 찾거나 분야를 바꿔 보세요. <button type="button" id="mktReset">전체 보기</button></p>
 
-        <p class="mkt-ask"><button type="button" class="mkt-ask-btn" data-cs-ask="이용법·요금·판크 연결을 알려주세요">이용법·요금·판크 연결이 궁금하면 AI 상담원에게 물어보세요</button></p>
+<p class="mkt-ask"><button type="button" class="mkt-ask-btn" data-cs-ask="이용법·요금·판크 연결을 알려주세요">이용법·요금·판크 연결이 궁금하면 AI 상담원에게 물어보세요</button></p>
       </div>
     </section>
   </section>
-
-
-  <!-- ==================== 뷰 · 내 분신 올리기 (☰) ==================== -->
-  <section class="view" id="view-preview" data-view="preview" hidden>
+  <!-- ==================== 뷰 · 통합 신청 (전문가 신청 · 기업 도입·제휴 · 상담 심화) ==================== -->
+  <section class="view" id="view-apply" data-view="apply" hidden>
 
     <div class="sc-in" id="scIn" hidden>
       <div class="container">
@@ -1978,136 +2011,29 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
           <p class="sc-status" id="scInStatus">쇼케이스 연결 정보가 없습니다 — 초안을 빈칸으로 시작합니다.</p>
         </div>
         <div class="sc-act">
-          <a class="btn btn-light" href="#preview" data-nav="preview" id="scInFill">판단 사례·PPR로 초안 채우기</a>
-          <a class="btn btn-ghost-light" href="#market" id="scInTalk">먼저 리노 분신과 상담하기</a>
+          <a class="btn btn-light" href="#apply-form" data-nav="apply-form" data-apply-kind="expert" id="scInFill">판단 사례·PPR로 초안 채우기</a>
+          <a class="btn btn-ghost-light" href="https://panc.krsys.net/c/cmxb4crzj011d8pn7jvjchriw" target="_blank" rel="noopener" id="scInTalk">먼저 리노 분신과 상담하기</a>
         </div>
       </div>
     </div>
 
-    <section class="section section--soft" id="preview">
+    <div class="guide-head ap-head">
       <div class="container">
-        <div class="section-head">
-          <p class="eyebrow">그럼 나는?</p>
-          <h2>나는 노하우만 올리면 끝입니다</h2>
-        </div>
-
-        <ol class="steps3">
-          <li>
-            <span class="s3n">1</span>
-            <h3>내 노하우 한 줄·문서 올리기</h3>
-            <p>경력, 사례, 자주 받는 질문, 쓰던 양식. 개인은 본인인증·작업물, 사업자는 사업자등록증, 법정 자격 업종은 면허·등록증을 확인해 배지가 붙습니다.</p>
-            <em>10분</em>
-          </li>
-          <li>
-            <span class="s3n">2</span>
-            <h3>사람도 AI 비서도, 24시간 사전 조율·상담</h3>
-            <p>사람 고객이 직접 묻든, 고객의 AI 비서가 대신 오든 내 분신이 범위·일정·견적을 맞춥니다. 상담 상품은 <b style="color:var(--navy);">30분 정액</b> 하나로 시작하고, 상담이 끝나면 기록이 남습니다.</p>
-            <em>자동</em>
-          </li>
-          <li>
-            <span class="s3n">3</span>
-            <h3>나는 최종 확정·수익 수령만</h3>
-            <p>분신이 넘긴 건만 확인해 확정합니다. 상담료와 판매 대금은 <a href="https://pay.aidodo.kr/" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;">pay.aidodo.kr</a>에서 한 번에.</p>
-            <em>확정만</em>
-          </li>
-        </ol>
-
-        <div class="sc-card" id="scCard" hidden>
-          <h3>쇼케이스에서 이어받기</h3>
-          <p>쇼케이스에 쌓은 판단 사례·PPR을 바탕으로 아래 입점 초안(분야·노하우·상담 기준)을 채울 수 있습니다. 지금은 초안 채우기까지 연결되어 있고, 자동 동기화는 준비 중입니다.</p>
-          <div class="sc-row">
-            <button class="btn btn-primary btn-sm" type="button" id="scFillBtn">판단 사례·PPR로 초안 채우기</button>
-            <button class="btn btn-outline btn-sm" type="button" id="scClearBtn">초안 지우기</button>
-          </div>
-          <p class="sc-say" id="scSay" hidden></p>
-        </div>
-
-        <div class="mk-wrap">
-          <form class="mk-form" id="twinForm" novalidate>
-            <div class="field field--full">
-              <label id="twinWhoLabel">활동 유형</label>
-              <div class="bill-choice" id="twinWhoChoice" role="radiogroup" aria-labelledby="twinWhoLabel">
-                <label><input type="radio" name="twinWho" value="person" checked><span><b>개인 프리랜서(무사업자)</b><small>본인인증 + 작업물·경력으로 등록</small></span></label>
-                <label><input type="radio" name="twinWho" value="biz"><span><b>사업자 전문가</b><small>사업자등록증 확인</small></span></label>
-                <label><input type="radio" name="twinWho" value="license"><span><b>면허·등록 전문가</b><small>법정 면허·등록증 확인</small></span></label>
-              </div>
-              <p class="mk-hint">도배·장판·철거(소규모)·디자인·번역은 사업자 없이 신청합니다. 세무·법무·노무·전문건설업처럼 법이 자격을 정한 일은 면허·등록증을 확인합니다.</p>
-            </div>
-            <div class="field">
-              <label for="twinCat">분야</label>
-              <select id="twinCat">
-                <option>AX · 경영진단</option>
-                <option>세무 · 지방세</option>
-                <option>K-뷰티 · 무역</option>
-                <option>법무 · 특허</option>
-                <option>노무 · 인사</option>
-                <option>IT · 아키텍처</option>
-                <option>마케팅 · SNS</option>
-                <option>크리에이티브 · 번역</option>
-                <option>생활 · 시공(도배·장판)</option>
-                <option>철거 · 폐기 · 설비</option>
-              </select>
-            </div>
-            <div class="field">
-              <label for="twinName">카드에 표시할 이름</label>
-              <input id="twinName" maxlength="60" placeholder="예: 작가 리노(Lino) · 이영도" autocomplete="name">
-            </div>
-            <div class="field">
-              <label for="twinPrice" id="twinPriceLabel">상담 상품 가격 (30분 정액)</label>
-              <input id="twinPrice" maxlength="20" placeholder="예: 49,000원 (VAT 포함)" autocomplete="off">
-            </div>
-            <div class="field field--full">
-              <label for="twinKnow">내 노하우 한 줄</label>
-              <input id="twinKnow" maxlength="120" placeholder="예: 소규모 사업자의 신고 전 점검. 15년 400건. 신고는 하지 않고 점검표만 만듭니다." autocomplete="off">
-              <p class="mk-hint">잘 쓴 문장이 아니어도 됩니다. 누구를, 무엇까지, 어디서 멈추는지가 들어가면 충분합니다.</p>
-            </div>
-            <div class="field field--full" id="twinCertField">
-              <label for="twinCertInfo" id="twinCertLabel">자격증 · 면허 · 사업자등록번호</label>
-              <input id="twinCertInfo" maxlength="120" placeholder="예: 사업자등록번호 123-45-67890 · 도배·실내장식 / 세무사 등록번호 1234" autocomplete="off">
-              <div class="cert-box">
-                <input type="file" class="cert-file-input" id="twinCertFile" accept="image/*,.pdf,application/pdf" multiple>
-                <label class="cert-pick" for="twinCertFile" id="twinCertPick" tabindex="0">
-                  <span class="cert-add"><b>증명서류 사진·PDF 첨부</b></span>
-                  <small id="twinCertPickHint">사업자등록증 · 자격증 · 면허증 · 최대 3장, 장당 1.5MB (사진은 자동으로 줄여 올립니다)</small>
-                </label>
-                <ul class="cert-list" id="twinCertList" aria-live="polite"></ul>
-                <p class="cert-count" id="twinCertCount" hidden></p>
-              </div>
-              <p class="mk-hint" id="twinCertHint">사업자·면허 전문가는 자격 정보나 증명서류 중 하나가 있어야 접수됩니다. 제출한 서류는 관리자만 확인하고 카드·마켓에는 표시하지 않습니다.</p>
-            </div>
-            <div class="field field--full">
-              <label id="twinBillLabel">상품 방식</label>
-              <div class="bill-choice" id="twinBillChoice" role="radiogroup" aria-labelledby="twinBillLabel">
-                <label><input type="radio" name="twinBill" value="time" checked><span><b>30분 정액</b><small>상담 1건 · 30분 정액</small></span></label>
-              </div>
-              <p class="mk-hint">활동 유형에 맞는 서류(본인인증·사업자등록증·면허·등록증)를 확인한 뒤 배지가 붙습니다. 통과 전에는 마켓에 게시되지 않습니다.</p>
-            </div>
-            <div class="mk-actions field--full">
-              <button class="btn btn-primary" type="submit">내 AI 분신 카드 미리보기</button>
-              <button class="btn btn-outline" type="button" id="twinApply">이 내용으로 실제 마켓에 등록 신청</button>
-              <label style="display:flex;gap:8px;align-items:flex-start;font-size:11.5px;line-height:1.55;color:var(--muted);margin-top:4px;"><input type="checkbox" id="twinAgree" style="margin-top:3px;accent-color:var(--navy);"><span>입점 신청 내용이 실제이며, 확인에 필요한 서류(본인인증·사업자등록증·면허)를 제출하고 이용약관·개인정보처리방침에 동의합니다. 관리자 승인 뒤 마켓에 게시됩니다.</span></label>
-              <button class="mk-reset" type="button" id="twinReset">처음부터 다시</button>
-            </div>
-            <p class="mk-hint field--full" id="twinApplyMsg" role="status" aria-live="polite"></p>
-          </form>
-
-          <aside class="mk-preview" id="twinPreview" aria-live="polite">
-            <p class="mp-k">Preview · 내 분신 카드</p>
-            <p class="mk-empty"><b>아직 카드가 없습니다.</b><br>분야·노하우·과금 방식을 채우고 <b>미리보기</b>를 누르면, 이 자리에 24시간 조율하는 분신 카드가 그려집니다. 입력한 내용은 서버로 보내지 않습니다.</p>
-          </aside>
-        </div>
+        <p class="gh-k">전문가 신청 · 기업 도입 · 상담 심화 — 신청서 하나</p>
+        <h1>신청은 이 한 곳에서 합니다</h1>
+        <p class="gh-lead">전문가 등록(내 분신 올리기), 기업 도입·제휴, 상담 뒤 심화 과정 신청을 하나의 신청서로 받습니다. 신청 종류를 고르면 그에 맞는 칸만 열리고, 입점 자격은 바로 아래 안내를 그대로 이어서 확인합니다.</p>
+        <p class="ap-quick">
+          <a class="btn btn-primary btn-sm" href="#apply-form" data-nav="apply-form">통합 신청서로 바로 가기</a>
+          <a class="btn btn-outline btn-sm" href="https://panc.krsys.net/c/cmxb4crzj011d8pn7jvjchriw" target="_blank" rel="noopener">상담 신청 — 리노 AX 진단 상담 30분</a>
+        </p>
       </div>
-    </section>
+    </div>
 
-  </section>
-
-  <!-- ==================== 뷰 · 입점 자격 (☰) ==================== -->
-  <section class="view" id="view-who" data-view="who" hidden>
-
-    <section class="section" id="who">
+    <!-- ═══ 신청 전 안내 · 입점 자격 (옛 「입점 자격」 메뉴를 통합 신청서 앞 안내로 흡수) ═══ -->
+    <section class="section section--soft" id="who">
       <div class="container">
         <div class="section-head">
-          <p class="eyebrow">입점 자격 · 개인도, 사업자도</p>
+          <p class="eyebrow">신청 전 안내 · 입점 자격 — 개인도, 사업자도</p>
           <h2>사업자등록증이 없어도,<br>올릴 수 있습니다</h2>
           <p class="section-lead">법이 자격을 정한 일이 아니면 사업자 없이 시작합니다. 도배·장판·철거(소규모)·청소·수리·디자인·번역은 본인인증과 작업물·경력으로 등록하고, 세무·법무·노무처럼 면허가 필요한 일은 면허·등록증을 확인한 뒤 게시합니다.</p>
         </div>
@@ -2152,13 +2078,204 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
           <p><b>등록이 필요한 일.</b> 전문건설업(1,500만 원 이상 도급), 폐기물 처리업, 세무·법무·노무 같은 법정 자격 업종은 등록증·면허를 확인한 뒤 게시합니다. 해당되는지 애매하면 신청서에 적어 주시면 확인해서 안내합니다.</p>
         </div>
         <div class="who-cta">
-          <a class="btn btn-primary btn-sm" href="#preview" data-nav="preview" id="whoApplyBtn">입점 신청 · 서류 제출하기</a>
+          <a class="btn btn-primary btn-sm" href="#apply-form" data-nav="apply-form" id="whoApplyBtn">이 안내대로 아래 신청서 작성하기</a>
           <button class="btn btn-outline btn-sm" type="button" id="whoAskBtn">AI 상담으로 문의하기</button>
         </div>
-        <p class="who-cta-note" id="whoAskNote" role="status" aria-live="polite">앱 안에서는 메일 앱이 열리지 않습니다. 서류는 「입점 신청 · 서류 제출하기」에서 바로 올리고, 문의는 「AI 상담으로 문의하기」로 하실 수 있습니다.</p>
+        <p class="who-cta-note" id="whoAskNote" role="status" aria-live="polite">앱 안에서는 메일 앱이 열리지 않습니다. 서류는 아래 「통합 신청서」에서 바로 올리고, 문의는 「AI 상담으로 문의하기」로 하실 수 있습니다.</p>
       </div>
     </section>
 
+    <!-- ═══ 통합 신청서 — 전문가 등록(내 분신 올리기) · 상담 뒤 심화 과정 · 기업 도입·제휴 ═══ -->
+    <section class="section section--tight" id="apply-form">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">통합 신청서 · 1분</p>
+          <h2 id="joinTitle">신청 종류를 고르고, 필요한 칸만 채워 주세요</h2>
+          <p class="section-lead">전문가 등록, 상담 뒤 심화 과정, 기업 도입·제휴가 모두 이 신청서 하나로 접수됩니다. AIDODO PRO 전문가 마켓 본부가 1영업일 안에 회신하며, 신청 단계에서 결제하지 않습니다.</p>
+        </div>
+
+        <div class="ap-card" id="join-apply">
+          <div class="ap-wrap">
+            <form class="ap-form" id="applyForm" novalidate>
+
+              <fieldset class="ap-fieldset">
+                <legend>신청 종류 <span class="req">*</span></legend>
+                <div class="ap-kinds" id="apKinds" role="radiogroup" aria-label="신청 종류">
+                  <label><input type="radio" name="apKind" value="expert" checked><span><b>전문가 등록 (내 분신 올리기)</b><small>노하우·자격을 올려 마켓 입점 신청 · 확인 뒤 게시</small></span></label>
+                  <label><input type="radio" name="apKind" value="package"><span><b>상담 뒤 심화 과정 신청</b><small>40만 · 80만 · 150만 원 중 선택 · 별도 견적</small></span></label>
+                  <label><input type="radio" name="apKind" value="biz"><span><b>기업 도입 · 제휴·협업</b><small>팀·회사 도입, 제휴·협업 문의</small></span></label>
+                </div>
+              </fieldset>
+
+              <div class="ap-row">
+                <label class="ja-f" for="apCompany"><span>회사 · 상호 / 활동명 <span class="req">*</span></span>
+                  <input id="apCompany" name="company" type="text" maxlength="200" autocomplete="organization" placeholder="예: 케이알시스 · 활동명"></label>
+                <label class="ja-f" for="apName"><span>담당자 이름 <span class="req">*</span></span>
+                  <input id="apName" name="name" type="text" maxlength="60" autocomplete="name" placeholder="예: 이영도"></label>
+              </div>
+              <div class="ap-row">
+                <label class="ja-f" for="apEmail"><span>이메일 <span class="req">*</span></span>
+                  <input id="apEmail" name="email" type="email" maxlength="200" autocomplete="email" placeholder="name@company.com"></label>
+                <label class="ja-f" for="apPhone"><span>연락처</span>
+                  <input id="apPhone" name="phone" type="tel" maxlength="40" autocomplete="tel" inputmode="tel" placeholder="010-0000-0000"></label>
+              </div>
+              <div class="ap-row">
+                <label class="ja-f" for="apBiz"><span>사업자등록번호 (선택)</span>
+                  <input id="apBiz" name="biz" type="text" maxlength="40" inputmode="numeric" placeholder="000-00-00000"></label>
+                <label class="ja-f" for="apTax"><span>세금계산서 수취 이메일 (선택)</span>
+                  <input id="apTax" name="tax_email" type="email" maxlength="200" inputmode="email" placeholder="tax@company.co.kr"></label>
+              </div>
+
+              <!-- ── 전문가 등록 전용 ── -->
+              <div class="ap-for" data-ap-for="expert">
+                <fieldset class="ap-fieldset">
+                  <legend>입점 자격 · 활동 유형</legend>
+                  <div class="bill-choice" id="twinWhoChoice" role="radiogroup" aria-label="활동 유형">
+                    <label><input type="radio" name="twinWho" value="person" checked><span><b>개인 프리랜서(무사업자)</b><small>본인인증 + 작업물·경력으로 등록</small></span></label>
+                    <label><input type="radio" name="twinWho" value="biz"><span><b>사업자 전문가</b><small>사업자등록증 확인</small></span></label>
+                    <label><input type="radio" name="twinWho" value="license"><span><b>면허·등록 전문가</b><small>법정 면허·등록증 확인</small></span></label>
+                  </div>
+                  <p class="mk-hint">도배·장판·철거(소규모)·디자인·번역은 사업자 없이 신청합니다. 세무·법무·노무·전문건설업처럼 법이 자격을 정한 일은 면허·등록증을 확인합니다.</p>
+                </fieldset>
+
+                <div class="ap-row">
+                  <label class="ja-f" for="twinCat"><span>분야</span>
+                    <select id="twinCat">
+                      <option>AX · 경영진단</option>
+                      <option>세무 · 지방세</option>
+                      <option>K-뷰티 · 무역</option>
+                      <option>법무 · 특허</option>
+                      <option>노무 · 인사</option>
+                      <option>IT · 아키텍처</option>
+                      <option>마케팅 · SNS</option>
+                      <option>크리에이티브 · 번역</option>
+                      <option>생활 · 시공(도배·장판)</option>
+                      <option>철거 · 폐기 · 설비</option>
+                    </select></label>
+                  <label class="ja-f" for="twinName"><span>카드에 표시할 이름 <span class="req">*</span></span>
+                    <input id="twinName" maxlength="60" placeholder="예: 작가 리노(Lino) · 이영도" autocomplete="name"></label>
+                </div>
+                <div class="ap-row">
+                  <label class="ja-f" for="twinPrice"><span><span id="twinPriceLabel">상담 상품 가격 (30분 정액)</span> <span class="req">*</span></span>
+                    <input id="twinPrice" maxlength="20" placeholder="예: 49,000원 (VAT 포함)" autocomplete="off"></label>
+                  <div class="ja-f"><span>상품 방식</span>
+                    <p class="ap-static">30분 정액 — 상담 1건 · 30분 정액</p>
+                  </div>
+                </div>
+                <label class="ja-f" for="twinKnow"><span>내 노하우 한 줄 <span class="req">*</span></span>
+                  <input id="twinKnow" maxlength="120" placeholder="예: 소규모 사업자의 신고 전 점검. 15년 400건. 신고는 하지 않고 점검표만 만듭니다." autocomplete="off"></label>
+                <p class="mk-hint">잘 쓴 문장이 아니어도 됩니다. 누구를, 무엇까지, 어디서 멈추는지가 들어가면 충분합니다.</p>
+
+                <div id="twinCertField">
+                  <label class="ja-f" for="twinCertInfo"><span id="twinCertLabel">자격증 · 면허 · 사업자등록번호</span>
+                    <input id="twinCertInfo" maxlength="120" placeholder="예: 사업자등록번호 123-45-67890 · 도배·실내장식 / 세무사 등록번호 1234" autocomplete="off"></label>
+                  <div class="cert-box">
+                    <input type="file" class="cert-file-input" id="twinCertFile" accept="image/*,.pdf,application/pdf" multiple>
+                    <label class="cert-pick" for="twinCertFile" id="twinCertPick" tabindex="0">
+                      <span class="cert-add"><b>증명서류 사진·PDF 첨부</b></span>
+                      <small id="twinCertPickHint">사업자등록증 · 자격증 · 면허증 · 최대 3장, 장당 1.5MB (사진은 자동으로 줄여 올립니다)</small>
+                    </label>
+                    <ul class="cert-list" id="twinCertList" aria-live="polite"></ul>
+                    <p class="cert-count" id="twinCertCount" hidden></p>
+                  </div>
+                  <p class="mk-hint" id="twinCertHint">사업자·면허 전문가는 자격 정보나 증명서류 중 하나가 있어야 접수됩니다. 제출한 서류는 관리자만 확인하고 카드·마켓에는 표시하지 않습니다.</p>
+                </div>
+
+                <div class="ap-prev-acts">
+                  <button class="btn btn-outline btn-sm" type="button" id="twinPreviewBtn">내 AI 분신 카드 미리보기</button>
+                  <span class="mk-hint">미리보기는 입력한 내용을 이 브라우저 안에서만 그립니다. 전송은 아래 「신청서 접수하기」를 눌러야 됩니다.</span>
+                </div>
+
+                <label class="consent" for="twinAgree">
+                  <input type="checkbox" id="twinAgree" style="accent-color:var(--navy);">
+                  <span>입점 신청 내용이 실제이며, 확인에 필요한 서류(본인인증·사업자등록증·면허)를 제출하고 이용약관·개인정보처리방침에 동의합니다. 관리자 승인 뒤 마켓에 게시됩니다.</span>
+                </label>
+                <p class="mk-hint" id="twinApplyMsg" role="status" aria-live="polite"></p>
+
+                <div class="sc-card" id="scCard" hidden>
+                  <h3>쇼케이스에서 이어받기</h3>
+                  <p>쇼케이스에 쌓은 판단 사례·PPR을 바탕으로 아래 입점 초안(분야·노하우·상담 기준)을 채울 수 있습니다. 지금은 초안 채우기까지 연결되어 있고, 자동 동기화는 준비 중입니다.</p>
+                  <div class="sc-row">
+                    <button class="btn btn-primary btn-sm" type="button" id="scFillBtn">판단 사례·PPR로 초안 채우기</button>
+                    <button class="btn btn-outline btn-sm" type="button" id="scClearBtn">초안 지우기</button>
+                  </div>
+                  <p class="sc-say" id="scSay" hidden></p>
+                </div>
+              </div>
+
+              <!-- ── 상담 뒤 심화 과정 전용 ── -->
+              <div class="ap-for" data-ap-for="package" hidden>
+                <fieldset class="ap-fieldset">
+                  <legend>신청 상품 <span class="req">*</span></legend>
+                  <div class="choice" id="productChoice">
+                    <label>
+                      <input type="radio" name="apProduct" value="p40">
+                      <span><span class="cl-t">40만 원 · 비동기 AX 심화 리포트</span><span class="cl-d">네 축 전체 진단 · 서류 1~3종 반영 · 문서로 진행</span></span>
+                    </label>
+                    <label>
+                      <input type="radio" name="apProduct" value="p80">
+                      <span><span class="cl-t">80만 원 · AI 리노 런치 패키지 (90분)</span><span class="cl-d">심화 리포트 전량 + 워크숍 90분 + 실행 키트 3종 + 서면 보정 2회</span></span>
+                    </label>
+                    <label>
+                      <input type="radio" name="apProduct" value="p150">
+                      <span><span class="cl-t">150만 원 · 경영진 60분 라이브 특강</span><span class="cl-d">정가 200만 원 · 런칭 2건 한정 · 심화 진단보고서 포함</span></span>
+                    </label>
+                  </div>
+                </fieldset>
+                <label class="ja-f" for="apTask"><span>고민 업무 설명 <span class="req">*</span></span>
+                  <textarea id="apTask" name="task" rows="4" maxlength="4000" placeholder="예) 견적서를 만들고 결재를 받아 고객에게 보내기까지 사흘이 걸립니다. 누가 무엇을 확인하는지 정해져 있지 않아 대표 결재에서 매번 멈춥니다."></textarea></label>
+                <p class="mk-hint">가장 자주 멈추는 업무 하나를, 지금 어떻게 처리하는지 그대로 적어 주세요. 잘 쓴 문장이 아니어도 됩니다.</p>
+                <label class="ja-f" for="apWhen"><span>희망 일정 (선택)</span>
+                  <input id="apWhen" name="when" type="text" maxlength="120" placeholder="예) 12월 3주 화요일 오후 / 1월 중"></label>
+                <p class="mk-hint">희망만 적어 주세요. 확정은 회신에서 합니다. 원화 금액은 부가세 별도이며, 선금 50% · 잔금 50%로 진행합니다.</p>
+              </div>
+
+              <!-- ── 기업 도입 · 제휴·협업 전용 ── -->
+              <div class="ap-for" data-ap-for="biz" hidden>
+                <label class="ja-f" for="apMemo"><span>하고 싶은 것 (선택)</span>
+                  <textarea id="apMemo" name="memo" rows="4" maxlength="1200" placeholder="예: 20명 팀에 AI 분신을 붙이고 싶습니다. / 번역 전문가 제휴를 제안하고 싶습니다."></textarea></label>
+                <p class="mk-hint">회사 규모·도입하고 싶은 업무·일정을 적어 주시면 담당 본부가 1영업일 안에 회신합니다.</p>
+              </div>
+
+              <div id="apConsentWrap">
+                <label class="consent" for="apConsent">
+                  <input id="apConsent" name="consent" type="checkbox">
+                  <span>위 정보를 이 신청 건의 접수·회신 목적으로 AIDODO가 사용하는 데 동의합니다. 진단 외 목적으로 쓰지 않고, 요청하시면 파기합니다. <span style="color:#B4472F;">*</span></span>
+                </label>
+              </div>
+
+              <div class="hp" aria-hidden="true">
+                <label for="apWebsite">website</label>
+                <input id="apWebsite" name="website" type="text" tabindex="-1" autocomplete="off">
+              </div>
+
+              <div class="ap-acts">
+                <button class="btn btn-primary" type="submit" id="apSubmit"><span id="apSubmitTx">신청서 접수하기</span></button>
+                <a class="btn btn-outline" href="https://panc.krsys.net/c/cmxb4crzj011d8pn7jvjchriw" target="_blank" rel="noopener">상담 신청은 리노 명함으로</a>
+              </div>
+              <p class="form-err" id="apErr" role="alert"></p>
+              <p class="privacy">접수되면 서버에 신청 내용이 저장되고, 등록하신 이메일로 접수 확인 메일이 발송됩니다. 메일은 AIDODO 접수 시스템의 공통 서식이며, 신청 종류·회사명·담당자가 함께 표시됩니다.</p>
+
+              <div class="result" id="apResult" hidden aria-live="polite">
+                <h3 id="apResultTitle">접수되었습니다</h3>
+                <p id="apResultMsg"></p>
+                <pre id="apResultSummary" hidden></pre>
+                <div class="result-actions">
+                  <button class="btn btn-outline btn-sm" type="button" id="apCopy">신청 내용 복사</button>
+                  <a class="btn btn-outline btn-sm" id="apMail" href="mailto:godori@aidodo.kr">메일로도 보내기</a>
+                </div>
+              </div>
+
+              <noscript>
+                <div class="form-err">이 신청서는 브라우저에서 접수 내용을 만들어 전송합니다. JavaScript가 꺼져 있으면 전송되지 않습니다. 같은 항목을 적어 godori@aidodo.kr 으로 보내 주세요.</div>
+              </noscript>
+            </form>
+
+            <aside class="mk-preview" id="twinPreview" aria-live="polite"></aside>
+          </div>
+        </div>
+      </div>
+    </section>
   </section>
 
   <!-- ==================== 뷰 · 서비스 안내 · 요금·크레딧 (☰) ==================== -->
@@ -2166,7 +2283,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
 
     <div class="guide-head">
       <div class="container">
-        <p class="gh-k">서비스 안내</p>
+        <p class="gh-k">서비스 안내 · 상담 고객용</p>
         <h1>서비스 안내 · 요금·상품</h1>
         <p class="gh-lead">궁금한 것만 골라 보세요. 더 궁금하면 오른쪽 아래 AI 상담을 눌러 바로 물어보실 수 있습니다.</p>
       </div>
@@ -2179,7 +2296,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
           <h2>요금 · 상담 상품 하나</h2>
           <p class="am-price">상담 상품 — 「리노 AX 진단 상담 30분 정액」 49,000원 (VAT 포함) 하나입니다. 지금은 무료 검증 파일럿 기간으로 결제 없이 신청을 받고, 정식 오픈 시 이 가격으로 과금합니다.</p>
           <p class="shelf-note"><b>지금 실제로 열려 있는 상담은 이 하나입니다.</b> 작가 리노(Lino)의 30분 정액 상담이며, 마켓의 나머지 9개 프로필은 서비스 모습을 보여 주는 예시로 상담·결제가 없습니다.</p>
-          <p class="shelf-note"><b>배분 — 전문가 60% : AIDODO 40%</b> (정식 오픈 시 적용 예정). 플랫폼 40%에 AI 분신 24시간 응대·5개국어 번역·PG 결제망 수수료·고객 트래픽 유치 비용이 전액 포함됩니다. 현재는 무료 체험·검증 단계로 정산이 없습니다.</p>
+          <p class="shelf-note"><b>전문가 정산 배분은 「전문가 수익 구조」 메뉴에서 안내합니다.</b> 이 화면은 상담 고객이 보는 안내·요금이며, 상담 상품과 요금만 적습니다. <a href="#money" data-nav="money" style="color:var(--accent);font-weight:650;">전문가 수익 구조 · 정산 보기 →</a></p>
         </section>
 
         <section class="gd-block" id="gd-panc">
@@ -2275,28 +2392,18 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     </div>
   </section>
 
-  <!-- ==================== 뷰 · 사람과 지성 (판크 실제 명함 + 성인·위인 10인) ==================== -->
+  <!-- ==================== 뷰 · 판크(PANC) 실제 명함 + (구분선 뒤) 성인·위인 10인 예시·비상담 ==================== -->
   <section class="view" id="view-amateur" data-view="amateur" hidden>
 
     <div class="am-hero">
       <div class="container">
-        <p class="am-kicker">🪪 판크 실제 명함 · 🏛️ 성인 · 위인 10인</p>
-        <h1>성인·위인 · 판크 명함</h1>
-        <p class="am-honest" id="amHonest"><b>구분해서 보여 드립니다.</b> 판크 실제 명함은 본인이 인증한 실제 사람의 AI이고, 성인·위인 10인은 공개 기록으로 재구성한 AI 역사 페르소나입니다 — 실존 인물 본인·유족의 대리인이 아니며 비영리 인사이트 대화입니다.</p>
-        <div class="am-tabs" role="tablist" aria-label="누구와 이야기할까요?">
-          <button class="am-tab is-on" type="button" role="tab" id="amTabGreat" aria-selected="true" aria-controls="amGreat" data-am-tab="great">
-            <span class="at-ico" aria-hidden="true">🏛️</span>
-            <span class="at-body"><span class="at-t">성인 · 위인 10인</span><span class="at-d">공자·세종대왕·아인슈타인 — 사상·어록 대화</span></span>
-          </button>
-          <button class="am-tab" type="button" role="tab" id="amTabPanc" aria-selected="false" aria-controls="amPeople" data-am-tab="panc">
-            <span class="at-ico" aria-hidden="true">🪪</span>
-            <span class="at-body"><span class="at-t">판크 실제 명함 (자동 연결)</span><span class="at-d">본인 인증한 실제 사람 — 등록하면 PRO에 자동 연결</span></span>
-          </button>
-        </div>
+        <p class="am-kicker">🪪 판크(PANC) 실제 명함</p>
+        <h1>판크 실제 명함 — 실제 사람과 대화</h1>
+        <p class="am-honest" id="amHonest">판크(PANC)는 내 명함·기록으로 만든 나의 AI 분신입니다. 아래 판크 실제 명함은 본인이 인증한 실제 사람의 AI입니다. 상담 마켓의 상담 상품은 「리노 AX 진단 상담 30분 정액 49,000원 (VAT 포함)」 하나이고, 성인·위인 10인은 상담 상품이 아니라 공개 기록으로 재구성한 예시 · 비상담 AI 역사 페르소나입니다(맨 아래 구분선 뒤).</p>
       </div>
     </div>
 
-    <div class="am-panel" data-am-panel="panc" id="amPeople" hidden>
+    <div class="am-panel" data-am-panel="panc" id="amPeople">
     <section class="am-panc">
       <div class="container">
         <div class="am-sec-head">
@@ -2332,12 +2439,15 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     </section>
     </div>
 
-    <div class="am-panel" data-am-panel="great" id="amGreat">
+    <div class="am-sep" role="separator"><span>여기부터는 상담 상품이 아닙니다 — 예시 · 비상담</span></div>
+
+    <div class="am-panel am-panel--example" data-am-panel="great" id="amGreat">
       <section class="am-grid-sec">
         <div class="container">
+          <p class="am-ex-kicker">예시 · 비상담 · AI 역사 페르소나</p>
           <div class="am-sec-head">
-            <h2>🏛️ 성인 · 위인 10인 (인류 지성 대화)</h2>
-            <p>동서양의 성인과 거장 10인입니다. 공개된 기록·저서·어록만으로 재구성해, 지금 내 일과 삶의 문제를 그 사람의 사상으로 되묻습니다.</p>
+            <h2>🏛️ 성인 · 위인 10인 (인류 지성 대화 — 예시)</h2>
+            <p>동서양의 성인과 거장 10인입니다. 공개된 기록·저서·어록만으로 재구성한 비상담 예시이며 상담 상품·결제가 없습니다. 지금 내 일과 삶의 문제를 그 사람의 사상으로 되묻는 인사이트 대화입니다.</p>
           </div>
           <p class="am-great-note">🏛️ <b>AI 역사 페르소나 · 비영리 인사이트 대화</b> — 실존 인물 본인도, 유족·재단의 대리인도 아닙니다. 공개 문헌으로 확인된 어록만 인용합니다.</p>
           <p class="am-count" id="greatCount">10명</p>
@@ -2357,8 +2467,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
         <p class="eyebrow">내 서랍 · My Family &amp; Private</p>
         <h1>내 서랍 · <em>가족 보관함</em></h1>
         <div class="shelf-bar">
-          <span class="shelf-who" id="shelfWho">비로그인 — 둘러보기만</span>
-    <button class="btn btn-outline btn-sm" type="button" id="shelfDemoBtn" data-shelf-demo aria-pressed="false">로그인 체험</button>
+          <span class="shelf-who" id="shelfWho">비로그인 — 완전 비공개 · 로그인 후 열림</span>
           <a class="btn btn-primary btn-sm" href="https://cloud.aidodo.kr/account/?next=https%3A%2F%2Fpro.aidodo.kr%2F%23drawer" data-login-go>통합 로그인</a>
         </div>
       </div>
@@ -2366,14 +2475,13 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
 
     <div class="container">
       <div class="shelf-locked" id="shelfLocked">
-        <h2>내 서랍은 통합 로그인 후 열립니다</h2>
-        <p>가족 보관함과 최근 대화는 내 계정에만 남는 기록입니다. 통합 로그인(cloud.aidodo.kr)을 하면 어느 기기에서든 이어지고, 대화·과금·정산도 같은 계정으로 기록됩니다.</p>
-        <p>먼저 화면을 확인하려면 아래 <b>로그인 체험</b>을 눌러 주세요. 체험 기록은 이 브라우저에만 저장되고 서버로 보내지 않습니다.</p>
+        <h2>내 서랍 · 가족 보관함은 완전 비공개입니다</h2>
+        <p>가족 보관함과 최근 대화는 내 계정에만 남는 기록입니다. 로그인 전에는 이 안내만 보이고, 가족 모델·최근 대화·등록 관리 같은 예시 데이터와 입력 폼은 통합 로그인(cloud.aidodo.kr) 뒤에만 열립니다.</p>
+        <p>통합 로그인을 하면 어느 기기에서든 이어지고, 대화·과금·정산도 같은 계정으로 기록됩니다.</p>
         <div class="auth-foot">
           <a class="btn btn-primary" href="https://cloud.aidodo.kr/account/?next=https%3A%2F%2Fpro.aidodo.kr%2F%23drawer" data-login-go>통합 로그인</a>
-          <button class="btn btn-outline" type="button" data-shelf-demo>로그인 체험으로 먼저 보기</button>
         </div>
-        <p class="auth-note">체험 중에는 실제 결제·PANC 전송이 일어나지 않습니다.</p>
+        <p class="auth-note">공개 방문자에게는 예시 데이터도 보여 드리지 않습니다.</p>
       </div>
 
       <div id="shelfBody" hidden>
@@ -2402,7 +2510,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
             <p>정산은 실제 상담이 끝난 건부터 · 현재는 무료 검증 단계</p>
           </div>
           <div class="shelf-links">
-            <a class="btn btn-primary btn-sm" href="#preview" data-nav="preview">내 분신 카드 만들기</a>
+            <a class="btn btn-primary btn-sm" href="#apply" data-nav="apply" data-apply-kind="expert">내 분신 카드 만들기</a>
             <a class="btn btn-outline btn-sm" href="https://cloud.aidodo.kr/account/?tab=payouts" target="_blank" rel="noopener">적립·정산 명세서</a>
             <a class="btn btn-outline btn-sm" href="https://cloud.aidodo.kr/account/?tab=wallet" target="_blank" rel="noopener">내 지갑</a>
             <a class="btn btn-outline btn-sm" href="https://cloud.aidodo.kr/account/?tab=inquiries" target="_blank" rel="noopener">내 문의·접수</a>
@@ -2417,7 +2525,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
 
     <div class="page-head">
       <div class="container">
-        <p class="eyebrow">어떻게 돈이 되나?</p>
+        <p class="eyebrow">어떻게 돈이 되나? · 전문가용</p>
         <h1>상담 한 건부터,<br>정산이 시작됩니다</h1>
       </div>
     </div>
@@ -2603,7 +2711,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
             <p><b>먼저 시장을 보셨다면</b> 다음은 내 카드가 어떻게 보일지 확인하는 순서입니다.</p>
             <div class="cta-row">
               <a class="btn btn-outline btn-sm" href="#market" data-nav="market">시장 다시 보기</a>
-              <a class="btn btn-primary btn-sm" href="#preview" data-nav="preview">내 분신 미리보기</a>
+              <a class="btn btn-primary btn-sm" href="#apply" data-nav="apply" data-apply-kind="expert">내 분신 미리보기</a>
             </div>
           </div>
         </div>
@@ -2873,154 +2981,6 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
       </div>
     </section>
 
-    <section class="section section--navy" id="apply">
-      <div class="container apply-grid">
-        <div class="apply-side">
-          <p class="eyebrow">신청서 · 1분</p>
-          <h2>상품 하나 고르고, 고민 업무 한 건만 적어 주세요</h2>
-          <p class="lead">진단은 서류를 많이 받는다고 좋아지지 않습니다. 담당자가 그 업무를 한 문장으로 말할 수 있으면 시작할 수 있습니다. 나머지는 회신에서 하나씩 확인합니다.</p>
-          <ul class="apply-facts">
-            <li><b>결제 없음</b> — 신청 단계에서 카드·계좌 정보를 받지 않습니다.</li>
-            <li><b>세금계산서</b> — 사업자등록번호와 수취 이메일을 적어 두시면 회신 때 바로 확인합니다. (선택)</li>
-            <li><b>서류는 나중에</b> — 2단계는 서류 1~3종. 회신 후에 보내셔도 됩니다.</li>
-            <li><b>가려서 보내도 됩니다</b> — 고객 실명·계좌번호·단가·거래처명은 가려 주세요.</li>
-            <li><b>AI가 읽고 회신합니다</b> — 접수와 1차 회신은 AI 리노가 맡고, 계약·금액 확정은 대표가 승인합니다.</li>
-          </ul>
-          <p class="apply-contact">바로 대화가 필요하면 <a href="https://panc.krsys.net/c/cmxb4crzj011d8pn7jvjchriw" target="_blank" rel="noopener">리노 AI 명함(24시간)</a> 또는 godori@aidodo.kr. 영문으로 진행하시려면 <a href="https://aidodo.kr/en/" target="_blank" rel="noopener">영문 안내(/en/)</a>를 보시고 같은 양식으로 메일 주셔도 됩니다.</p>
-        </div>
-
-        <div class="form-card">
-          <div class="form-head">
-            <h3>2단계 상품 신청서</h3>
-            <p><span style="color:#B4472F;">*</span> 표시는 필수입니다. 접수 확인 메일이 등록하신 주소로 발송되니 이메일을 정확히 적어 주세요.</p>
-          </div>
-
-          <form id="proForm" novalidate>
-            <fieldset style="border:0;padding:0;margin:18px 0 0;">
-              <legend style="font-size:12px;font-weight:660;letter-spacing:.02em;color:var(--slate);padding:0;">신청 상품 <span style="color:#B4472F;">*</span></legend>
-              <div class="choice" id="productChoice">
-                <label>
-                  <input type="radio" name="product" value="p40">
-                  <span><span class="cl-t">40만 원 · 비동기 AX 심화 리포트</span><span class="cl-d">네 축 전체 진단 · 서류 1~3종 반영 · 문서로 진행</span></span>
-                </label>
-                <label>
-                  <input type="radio" name="product" value="p80">
-                  <span><span class="cl-t">80만 원 · AI 리노 런치 패키지 (90분)</span><span class="cl-d">심화 리포트 전량 + 워크숍 90분 + 실행 키트 3종 + 서면 보정 2회</span></span>
-                </label>
-                <label>
-                  <input type="radio" name="product" value="p150">
-                  <span><span class="cl-t">150만 원 · 경영진 60분 라이브 특강</span><span class="cl-d">정가 200만 원 · 런칭 2건 한정 · 심화 진단보고서 포함</span></span>
-                </label>
-              </div>
-            </fieldset>
-
-            <fieldset style="border:0;padding:0;margin:18px 0 0;">
-              <legend style="font-size:12px;font-weight:660;letter-spacing:.02em;color:var(--slate);padding:0;">활동 유형 <span class="opt">(선택 · 전문가로 입점하는 경우)</span></legend>
-              <div class="choice" id="whoChoice">
-                <label>
-                  <input type="radio" name="actType" value="person">
-                  <span><span class="cl-t">개인 프리랜서(무사업자)</span><span class="cl-d">본인인증 + 작업물·경력으로 등록 · 개인 전문가 배지</span></span>
-                </label>
-                <label>
-                  <input type="radio" name="actType" value="biz">
-                  <span><span class="cl-t">사업자 전문가</span><span class="cl-d">사업자등록증 확인 · 사업자 인증 배지</span></span>
-                </label>
-                <label>
-                  <input type="radio" name="actType" value="license">
-                  <span><span class="cl-t">면허·등록 전문가</span><span class="cl-d">법정 면허·등록증 확인 · 면허 인증 배지</span></span>
-                </label>
-              </div>
-              <p style="margin:7px 0 0;font-size:11.5px;line-height:1.6;color:#5B6675;word-break:keep-all;">패키지만 신청하시면 비워 두셔도 됩니다. 도배·장판·철거(소규모)·디자인·번역은 사업자 없이 신청하고, 세무·법무·노무·전문건설업(1,500만 원 이상 도급)은 면허·등록증을 확인합니다.</p>
-            </fieldset>
-
-            <div class="form-row">
-              <div class="field">
-                <label for="f_company">회사명 / 활동명 <span class="req">*</span></label>
-                <input data-aidodo-prefill="company" id="f_company" name="company" type="text" maxlength="200" autocomplete="organization" placeholder="(주)회사명 또는 활동명">
-              </div>
-              <div class="field">
-                <label for="f_name">담당자 <span class="req">*</span></label>
-                <input data-aidodo-prefill="name" id="f_name" name="name" type="text" maxlength="120" autocomplete="name" placeholder="홍길동 대표">
-              </div>
-            </div>
-
-            <div class="form-row">
-              <div class="field">
-                <label for="f_email">이메일 <span class="req">*</span></label>
-                <input data-aidodo-prefill="email" id="f_email" name="email" type="email" maxlength="320" autocomplete="email" placeholder="name@company.co.kr" inputmode="email">
-              </div>
-              <div class="field">
-                <label for="f_phone">연락처 <span class="req">*</span></label>
-                <input id="f_phone" name="phone" type="tel" maxlength="40" autocomplete="tel" placeholder="010-0000-0000" inputmode="tel">
-              </div>
-            </div>
-
-            <div class="form-row">
-              <div class="field">
-                <label for="f_biz">사업자등록번호 <span class="opt">(선택)</span></label>
-                <input id="f_biz" name="biz" type="text" maxlength="40" placeholder="000-00-00000" inputmode="numeric">
-                <span class="hint" id="f_biz_hint">세금계산서 발행용입니다. 회신 때 확인합니다.</span>
-              </div>
-              <div class="field">
-                <label for="f_tax">세금계산서 수취 이메일 <span class="opt">(선택)</span></label>
-                <input id="f_tax" name="tax_email" type="email" maxlength="320" placeholder="tax@company.co.kr" inputmode="email">
-                <span class="hint">담당자 이메일과 같으면 비워 두세요.</span>
-              </div>
-            </div>
-
-            <div class="field field--full" style="margin-top:14px;">
-              <label for="f_license">면허·등록증 <span class="opt">(선택)</span></label>
-              <input id="f_license" name="license" type="text" maxlength="160" placeholder="예: 세무사 등록번호 / 전문건설업(도장·습식·방수) 등록번호 / 없음">
-              <span class="hint">면허·등록이 필요한 업종만 확인합니다. 개인 프리랜서는 비워 두셔도 됩니다.</span>
-            </div>
-
-            <div class="field field--full" style="margin-top:14px;">
-              <label for="f_task">고민 업무 설명 <span class="req">*</span></label>
-              <textarea id="f_task" name="task" maxlength="4000" placeholder="예) 견적서를 만들고 결재를 받아 고객에게 보내기까지 사흘이 걸립니다. 누가 무엇을 확인하는지 정해져 있지 않아 대표 결재에서 매번 멈춥니다."></textarea>
-              <span class="hint">가장 자주 멈추는 업무 하나를, 지금 어떻게 처리하는지 그대로 적어 주세요. 잘 쓴 문장이 아니어도 됩니다.</span>
-            </div>
-
-            <div class="field field--full" style="margin-top:14px;">
-              <label for="f_when">희망 일정 <span class="opt">(선택)</span></label>
-              <input id="f_when" name="when" type="text" maxlength="120" placeholder="예) 12월 3주 화요일 오후 / 1월 중">
-              <span class="hint">희망만 적어 주세요. 확정은 회신에서 합니다.</span>
-            </div>
-
-            <label class="consent" for="f_consent">
-              <input id="f_consent" name="consent" type="checkbox">
-              <span>위 정보를 이 신청 건의 접수·회신 목적으로 AIDODO가 사용하는 데 동의합니다. 진단 외 목적으로 쓰지 않고, 요청하시면 파기합니다. <span style="color:#B4472F;">*</span></span>
-            </label>
-
-            <div class="hp" aria-hidden="true">
-              <label for="f_website">website</label>
-              <input id="f_website" name="website" type="text" tabindex="-1" autocomplete="off">
-            </div>
-
-            <div class="form-foot">
-              <button class="btn btn-primary" type="submit" id="submitBtn">신청서 접수하기</button>
-              <a class="btn btn-outline" href="https://panc.krsys.net/c/cmxb4crzj011d8pn7jvjchriw" target="_blank" rel="noopener">신청 대신 명함으로 문의</a>
-            </div>
-            <p class="form-err" id="formErr" role="alert"></p>
-            <p class="privacy">접수되면 서버에 신청 내용이 저장되고, 등록하신 이메일로 접수 확인 메일이 발송됩니다. 메일은 AIDODO 접수 시스템의 공통 서식이며, 상품·회사명·담당자가 함께 표시됩니다.</p>
-
-            <div class="result" id="applyResult" hidden aria-live="polite">
-              <h3 id="resultTitle">접수되었습니다</h3>
-              <p id="resultMsg"></p>
-              <pre id="resultSummary" hidden></pre>
-              <div class="result-actions">
-                <button class="btn btn-outline btn-sm" type="button" id="copyBtn">신청 내용 복사</button>
-                <a class="btn btn-outline btn-sm" id="mailBtn" href="mailto:godori@aidodo.kr">메일로도 보내기</a>
-              </div>
-            </div>
-
-            <noscript>
-              <div class="form-err">이 신청서는 브라우저에서 접수 내용을 만들어 전송합니다. JavaScript가 꺼져 있으면 전송되지 않습니다. 같은 항목을 적어 godori@aidodo.kr 으로 보내 주세요.</div>
-            </noscript>
-          </form>
-        </div>
-      </div>
-    </section>
-
     <section class="section section--tight" id="terms">
       <div class="container">
         <div class="section-head">
@@ -3108,14 +3068,13 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
   <div class="container foot-slim">
     <p class="foot-brand">AIDODO PRO</p>
     <nav class="foot-links" aria-label="바로가기">
-      <a href="#market" data-nav="market">AI 전문가</a>
-      <a href="#preview" data-nav="preview">내 분신 올리기</a>
-      <a href="#who" data-nav="who">입점 자격</a>
+      <a href="#market" data-nav="market">홈</a>
+      <a href="#apply" data-nav="apply">전문가 신청</a>
+      <a href="#packages" data-nav="packages">상담 뒤 심화 과정</a>
       <a href="#guide" data-nav="guide">서비스 안내</a>
       <a href="/terms.html">이용약관</a>
       <a href="/privacy.html">개인정보처리방침</a>
       <a href="#who" data-nav="who" id="footContact">문의</a>
-      <a href="#join-apply" data-nav="join-apply">전문가 등록 · 기업 도입 신청</a>
       <a href="#" id="footInstall">앱 설치</a>
     </nav>
     <p class="foot-legal">© 2026 AIDODO · 주식회사 케이알시스 (KRSYS Inc.). 이 사이트의 상담·진단서 작성·특강은 AI(리노)가 진행합니다. 진단은 경영과 업무 방식만 다루고 법률·세무 판단은 하지 않습니다.</p>
@@ -3641,23 +3600,23 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
 (function () {
   var VIEW_OF = {
     market: 'market', money: 'money', packages: 'packages', drawer: 'drawer', amateur: 'amateur',
-    preview: 'preview', who: 'who', guide: 'guide',
-    /* 뷰 안의 섹션 해시 → 뷰 */
+    apply: 'apply', guide: 'guide',
+    /* 뷰 안의 섹션 해시 → 뷰 (옛 해시도 통합 신청·판크 명함으로 잇는다) */
     experts: 'market', join: 'money',
     products: 'packages', process: 'packages', run: 'packages',
-    apply: 'packages', terms: 'packages', faq: 'packages', compare: 'packages',
+    terms: 'packages', faq: 'packages', compare: 'packages',
+    preview: 'apply', who: 'apply', 'join-apply': 'apply', 'apply-form': 'apply',
     shelf: 'drawer', family: 'drawer', myshelf: 'drawer',
     amPeople: 'amateur', amGrid: 'amateur', amGreat: 'amateur'
   };
   var TITLES = {
-    market: 'AI 전문가 바로 연결 · PANC AI 분신 마켓 | AIDODO PRO',
-    money: '어떻게 돈이 되나? · AI 분신 마켓 | AIDODO PRO',
+    market: '리노 AX 진단 상담 30분 정액 49,000원 · AIDODO PRO',
+    money: '전문가 수익 구조 · 정산 (전문가용) | AIDODO PRO',
     packages: '상담 뒤 심화 과정 | AIDODO PRO',
     drawer: '내 서랍 · 가족 보관함 (완전 비공개) | AIDODO PRO',
-    amateur: '🏛️ 성인 · 위인 10인 · 판크 실제 명함 | AIDODO PRO',
-    preview: '내 분신 올리기 · 카드 미리보기 | AIDODO PRO',
-    who: '입점 자격 · 개인·사업자·면허 | AIDODO PRO',
-    guide: '서비스 안내 · 요금·상품 | AIDODO PRO'
+    amateur: '🪪 판크 실제 명함 (성인·위인 10인은 예시·비상담) | AIDODO PRO',
+    apply: '통합 신청 — 전문가 신청 · 기업 도입 · 상담 심화 | AIDODO PRO',
+    guide: '서비스 안내 · 요금·상품 (상담 고객용) | AIDODO PRO'
   };
   var links = [].slice.call(document.querySelectorAll('.side-nav a[data-nav]'));
 
@@ -3665,7 +3624,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
   function markActive(view, target) {
     var hasTargetItem = !!target && links.some(function (a) { return a.getAttribute('data-nav') === target; });
     /* #amateur 뷰는 '🏛️ 성인·위인 10인' 메뉴 항목을 현재 위치로 본다 */
-    var activeNav = hasTargetItem ? target : (view === 'amateur' ? 'amateur' : view);
+    var activeNav = hasTargetItem ? target : (view === 'amateur' ? 'amPeople' : view);
     links.forEach(function (a) {
       var on = a.getAttribute('data-nav') === activeNav;
       if (on) a.setAttribute('aria-current', 'page');
@@ -3674,7 +3633,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
   }
 
   function show(view, target) {
-    ['market', 'money', 'packages', 'drawer', 'amateur', 'preview', 'who', 'guide'].forEach(function (v) {
+    ['market', 'money', 'packages', 'drawer', 'amateur', 'apply', 'guide'].forEach(function (v) {
       var el = document.getElementById('view-' + v);
       if (el) el.hidden = (v !== view);
     });
@@ -3723,10 +3682,13 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     } else if (prod) {
       e.preventDefault();
       go('apply');
-      var input = document.querySelector('#proForm input[name="product"][value="' + prod + '"]');
-      if (input) { input.checked = true; paintChoices(); }
+      var kin = document.querySelector('#applyForm input[name="apKind"][value="package"]');
+      if (kin) kin.checked = true;
+      var input = document.querySelector('#applyForm input[name="apProduct"][value="' + prod + '"]');
+      if (input) input.checked = true;
+      paintChoices();
       setTimeout(function () {
-        var t = document.getElementById('apply');
+        var t = document.getElementById('apply-form');
         if (t) t.scrollIntoView({ behavior: 'smooth', block: 'start' });
       }, 60);
       closeSide(false);
@@ -3827,6 +3789,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
 
   /* 상품 선택 표시 (신청서) */
   function paintChoices() {
+    if (window.AIDODO_APPLY_PAINT) { window.AIDODO_APPLY_PAINT(); return; }
     var wrap = document.getElementById('productChoice');
     if (!wrap) return;
     [].slice.call(wrap.querySelectorAll('label')).forEach(function (label) {
@@ -3835,15 +3798,6 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     });
   }
   window.paintChoices = paintChoices;
-
-  /* URL ?product=p80 로 들어오면 미리 선택 */
-  try {
-    var q = new URLSearchParams(location.search).get('product') || '';
-    if (q) {
-      var input = document.querySelector('#proForm input[name="product"][value="' + q + '"]');
-      if (input) input.checked = true;
-    }
-  } catch (err) {}
   paintChoices();
 
   route();
@@ -3865,6 +3819,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
   var noticeBadge = document.getElementById('mktNoticeBadge');
   var noticeText = document.getElementById('mktNoticeText');
   var flagEl = document.getElementById('mktFlag');
+  var catNoteEl = document.getElementById('mktCatNone');
   var branchFind = document.querySelector('[data-branch="find"] .br-d');
   var activeCat = 'all';
   /* 2대 트랙 — 💼 일·전문가(work) / ☕ 일상·친구·마음(life). 서로 섞이지 않게 카드 단위로 나눈다. */
@@ -3948,6 +3903,12 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
       noteEl.hidden = !noteTxt;
     }
     if (emptyEl) emptyEl.hidden = shown !== 0;
+    /* 8. 분야 필터 — 실제 상담 가능 전문가가 없는 분야면 그 사실을 바로 보여준다 */
+    if (catNoteEl) {
+      var noLive = activeCat !== 'all' && liveShown === 0;
+      catNoteEl.textContent = T('현재 이 분야의 실제 상담 가능 전문가는 준비 중입니다 · 작가 리노 1명 상담 가능');
+      catNoteEl.hidden = !noLive;
+    }
   }
 
   /* 트랙별 카드 수 — 탭 배지와 칩 숫자를 실제 카드에서 센다 */
@@ -4383,36 +4344,26 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     if (sheet && !sheet.hidden) renderDemo();
   });
 
-  /* ---------- 내 분신 카드 미리보기 (3칸 + 과금 방식) ---------- */
-  var form = document.getElementById('twinForm');
+
+  /* ---------- 통합 신청서 · 내 분신 카드 미리보기 + 증명서류 (전문가 등록) ---------- */
+  var apForm = document.getElementById('applyForm');
   var preview = document.getElementById('twinPreview');
-  if (!form || !preview) return;
+  if (!apForm || !preview) return;
 
   var priceLabel = document.getElementById('twinPriceLabel');
   var priceInput = document.getElementById('twinPrice');
-  var billWrap = document.getElementById('twinBillChoice');
-  var twinState = null; /* {cat, know, price, type} — 언어를 바꿔도 같은 카드를 다시 그린다 */
+  var twinState = null; /* {cat, know, price, who} — 언어를 바꿔도 같은 카드를 다시 그린다 */
 
-  function esc(s) {
-    return String(s).replace(/[&<>"']/g, function (c) {
+  function escT(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
     });
   }
-
-  function billType() {
-    var picked = form.querySelector('input[name="twinBill"]:checked');
-    return picked ? picked.value : 'time';
-  }
-
   function syncBill() {
-    var t = billType();
     if (priceLabel) priceLabel.textContent = T('상담 상품 가격 (30분 정액)');
     if (priceInput) priceInput.placeholder = T('예: 49,000원 (VAT 포함)');
   }
-  if (billWrap) {
-    billWrap.addEventListener('change', syncBill);
-    syncBill();
-  }
+  syncBill();
 
   /* ---------- 입점 자격 증명서류 (자격증·면허·사업자등록증) ---------- */
   var CERT_MAX = 3;
@@ -4438,11 +4389,6 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     var pad = m.slice(-2) === '==' ? 2 : m.slice(-1) === '=' ? 1 : 0;
     return Math.max(0, Math.round(m.length * 3 / 4) - pad);
   }
-  function escCert(s) {
-    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
-      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
-    });
-  }
 
   function renderCerts() {
     if (certList) {
@@ -4451,9 +4397,9 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
           ? '<span class="cert-chip-thumb is-pdf">PDF</span>'
           : '<span class="cert-chip-thumb" style="background-image:url(\'' + f.dataUrl + '\')"></span>';
         return '<li><span class="cert-chip">' + thumb +
-          '<span class="cert-chip-body"><span class="cert-chip-n">' + escCert(f.name) + '</span>' +
-          '<span class="cert-chip-s">' + escCert(fileSizeText(f.size)) + (f.reduced ? ' · ' + T('자동 축소') : '') + '</span></span>' +
-          '<button type="button" class="cert-del" data-cert-del="' + i + '" aria-label="' + escCert(T('이 서류 빼기')) + ' ' + escCert(f.name) + '">×</button></span></li>';
+          '<span class="cert-chip-body"><span class="cert-chip-n">' + escT(f.name) + '</span>' +
+          '<span class="cert-chip-s">' + escT(fileSizeText(f.size)) + (f.reduced ? ' · ' + T('자동 축소') : '') + '</span></span>' +
+          '<button type="button" class="cert-del" data-cert-del="' + i + '" aria-label="' + escT(T('이 서류 빼기')) + ' ' + escT(f.name) + '">×</button></span></li>';
       }).join('');
     }
     if (certCount) {
@@ -4495,7 +4441,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
         canvas.height = ch;
         var ctx = canvas.getContext('2d');
         if (!ctx) return null;
-        ctx.fillStyle = '#ffffff'; /* 투명 PNG 서류도 읽히게 흰 배경 */
+        ctx.fillStyle = '#ffffff';
         ctx.fillRect(0, 0, cw, ch);
         ctx.drawImage(img, 0, 0, cw, ch);
         var q = 0.84;
@@ -4590,13 +4536,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
   };
 
   function emptyHTML() {
-    return '<p class="mp-k">' + T('Preview · 내 분신 카드') + '</p><p class="mk-empty"><b>' + T('아직 카드가 없습니다.') + '</b><br>' + T('분야·노하우·과금 방식을 채우고 <b>미리보기</b>를 누르면, 이 자리에 24시간 조율하는 분신 카드가 그려집니다. 입력한 내용은 서버로 보내지 않습니다.') + '</p>';
-  }
-
-  function billMeta(type) {
-    if (type === 'sec') return { cls: 'is-second', tag: T('초 단위'), note: T('10초마다 정산 · 짧은 질문에'), small: T('10초 기준 · 초 단위 자동 정산'), unset: T('10초 요금 미정'), mail: T('초 단위(10초당)') };
-    if (type === 'time') return { cls: 'is-time', tag: T('30분 정액'), note: T('상담 1건 · 30분 정액'), small: T('30분 정액 · 상담 1건'), unset: T('요금 미정'), mail: T('30분 정액') };
-    return { cls: 'is-case', tag: T('건당'), note: T('1건 납품 단위로 결제'), small: T('1건 기준 · 상담 포함'), unset: T('건당 요금 미정'), mail: T('건당') };
+    return '<p class="mp-k">' + T('Preview · 내 분신 카드') + '</p><p class="mk-empty"><b>' + T('아직 카드가 없습니다.') + '</b><br>' + T('분야·노하우·상담 가격을 채우고 <b>카드 미리보기</b>를 누르면, 이 자리에 24시간 조율하는 분신 카드가 그려집니다. 입력한 내용은 서버로 보내지 않습니다.') + '</p>';
   }
 
   /* 활동 유형 — 개인 전문가 / 사업자 인증 / 면허 인증 */
@@ -4607,41 +4547,36 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
   }
 
   function renderTwin(state) {
-    var cat = state.cat, know = state.know, price = state.price, type = state.type, who = state.who || 'person';
-    var m = billMeta(type);
+    var cat = state.cat, know = state.know, price = state.price, who = state.who || 'person';
     var wm = whoMeta(who);
-    var priceText = price || m.unset;
+    var priceText = price || T('요금 미정');
     var nameText = cat + ' (' + T('AI 분신 카드') + ')';
     var initial = cat.charAt(0);
 
     preview.innerHTML =
       '<p class="mp-k">' + T('Preview · 내 분신 카드') + '</p>' +
-      '<div class="mp-top"><span class="mp-ava">' + esc(initial) + '</span>' +
-      '<div><div class="mp-name">' + esc(nameText) + '</div><div class="mp-cat">' + esc(cat) + '</div></div>' +
+      '<div class="mp-top"><span class="mp-ava">' + escT(initial) + '</span>' +
+      '<div><div class="mp-name">' + escT(nameText) + '</div><div class="mp-cat">' + escT(cat) + '</div></div>' +
       '<span class="mp-state">' + T('24시간 조율') + '</span></div>' +
-      '<p class="mp-know">' + esc(know) + '</p>' +
-      '<p class="mp-price">' + esc(priceText) + '<small>' + esc(m.small) + '</small></p>' +
-      '<div class="mp-bill"><span class="mc-bill-tag ' + m.cls + '">' + m.tag + '</span><span>' + m.note + '</span></div>' +
+      '<p class="mp-know">' + escT(know) + '</p>' +
+      '<p class="mp-price">' + escT(priceText) + '<small>' + escT(T('30분 정액 · 상담 1건')) + '</small></p>' +
+      '<div class="mp-bill"><span class="mc-bill-tag is-time">' + T('30분 정액') + '</span><span>' + T('상담 1건 · 30분 정액') + '</span></div>' +
       '<div class="mp-badges"><span class="' + wm.cls + '">' + wm.tag + '</span><span>' + wm.small + '</span><span>' + T('사람·AI 비서 사전 조율') + '</span><span>' + T('TRACE 검증(예정)') + '</span></div>' +
       '<div class="mp-foot"><a class="btn btn-light btn-sm" href="https://panc.krsys.net/" target="_blank" rel="noopener">' + T('PANC 명함 만들기') + '</a>' +
-      '<a class="btn btn-ghost-light btn-sm" id="twinInquiry" href="#preview">' + T('자격 정보·서류 넣고 입점 신청') + '</a></div>' +
+      '<a class="btn btn-ghost-light btn-sm" id="twinInquiry" href="#apply-form">' + T('자격 정보·서류 넣고 입점 신청') + '</a></div>' +
       '<p class="mp-note">' + T('화면 예시입니다. 입력은 저장·전송되지 않고 이 브라우저 안에서만 그려집니다.') + '</p>';
 
-    var body = T('PANC AI 분신 마켓 입점 문의') + '\n\n' + T('활동 유형') + ': ' + wm.mail + '\n' + T('분야') + ': ' + cat + '\n' + T('노하우') + ': ' + know +
-      '\n' + T('과금 방식') + ': ' + m.mail +
-      '\n' + T('요금') + ': ' + (price || T('미정')) + '\n\n(pro.aidodo.kr ' + T('미리보기 카드에서 보냄') + ')';
     var inq = document.getElementById('twinInquiry');
     if (inq) inq.setAttribute('aria-label', T('자격 정보·서류 넣고 입점 신청') + ' · ' + cat);
   }
 
-  /* 미리보기 카드의 입점 신청 — 메일(mailto) 대신 바로 아래 신청 버튼으로 데려간다 */
   if (preview) {
     preview.addEventListener('click', function (e) {
       var a = e.target && e.target.closest ? e.target.closest('#twinInquiry') : null;
       if (!a) return;
       e.preventDefault();
-      var btn = document.getElementById('twinApply');
-      if (!btn) { location.hash = 'preview'; return; }
+      var btn = document.getElementById('apSubmit');
+      if (!btn) return;
       btn.scrollIntoView({ behavior: 'smooth', block: 'center' });
       btn.classList.add('is-hl');
       setTimeout(function () { btn.classList.remove('is-hl'); }, 2400);
@@ -4653,65 +4588,50 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     });
   }
 
-  form.addEventListener('submit', function (e) {
-    e.preventDefault();
-    var cat = document.getElementById('twinCat').value;
-    var know = document.getElementById('twinKnow').value.trim();
-    var price = document.getElementById('twinPrice').value.trim();
-    var type = billType();
-    var whoPicked = form.querySelector('input[name="twinWho"]:checked');
-    var who = whoPicked ? whoPicked.value : 'person';
-
-    if (!know) {
-      preview.innerHTML = '<p class="mp-k">' + T('Preview · 내 분신 카드') + '</p><p class="mk-empty"><b>' + T('노하우 한 줄만 있으면 됩니다.') + '</b><br>' + T('무엇을, 어디까지 해 주는지 한 문장으로 적어 보세요.') + '</p>';
-      document.getElementById('twinKnow').focus();
-      return;
-    }
-
-    twinState = { cat: cat, know: know, price: price, type: type, who: who };
-    renderTwin(twinState);
-  });
+  var previewBtn = document.getElementById('twinPreviewBtn');
+  if (previewBtn) {
+    previewBtn.addEventListener('click', function () {
+      var catEl = document.getElementById('twinCat');
+      var knowEl = document.getElementById('twinKnow');
+      var priceEl = document.getElementById('twinPrice');
+      var know = knowEl ? knowEl.value.trim() : '';
+      var price = priceEl ? priceEl.value.trim() : '';
+      var whoPicked = apForm.querySelector('input[name="twinWho"]:checked');
+      var who = whoPicked ? whoPicked.value : 'person';
+      if (!know) {
+        preview.innerHTML = '<p class="mp-k">' + T('Preview · 내 분신 카드') + '</p><p class="mk-empty"><b>' + T('노하우 한 줄만 있으면 됩니다.') + '</b><br>' + T('무엇을, 어디까지 해 주는지 한 문장으로 적어 보세요.') + '</p>';
+        if (knowEl) knowEl.focus();
+        return;
+      }
+      twinState = { cat: catEl ? catEl.value : '', know: know, price: price, who: who };
+      renderTwin(twinState);
+    });
+  }
 
   document.addEventListener('aidodo:lang', function () {
     syncBill();
-    if (twinState) renderTwin(twinState);
-    else if (preview && preview.querySelector('.mk-empty')) preview.innerHTML = emptyHTML();
-  });
-
-  var resetBtn = document.getElementById('twinReset');
-  if (resetBtn) {
-    resetBtn.addEventListener('click', function () {
-      form.reset();
-      twinState = null;
-      certFiles = [];
-      renderCerts();
-      certSay('');
-      var msg = document.getElementById('twinApplyMsg');
-      if (msg) { msg.textContent = ''; msg.style.color = ''; }
-      var applyBtnEl = document.getElementById('twinApply');
-      if (applyBtnEl) applyBtnEl.textContent = T('이 내용으로 실제 마켓에 등록 신청');
-      syncBill();
+    if (twinState) {
+      if (preview && !preview.hidden) renderTwin(twinState);
+    } else if (preview && preview.querySelector('.mk-empty')) {
       preview.innerHTML = emptyHTML();
-      document.getElementById('twinKnow').focus();
-    });
-  }
-  if (preview && !preview.querySelector('.mp-name')) {
-    /* 첫 화면의 빈 상태 문구도 언어에 맞춰 다시 그린다 */
-    preview.innerHTML = emptyHTML();
-  }
-})();
-</script>
+    }
+  });
+  if (preview && !preview.querySelector('.mp-name')) preview.innerHTML = emptyHTML();
+})();</script>
 
 <script>
-/* ============ 패키지 신청서 (접수 = 저장 + 확인 메일) ============ */
+/* ============ 통합 신청서 — 전문가 등록(내 분신 올리기) · 상담 뒤 심화 과정 · 기업 도입·제휴 ============ */
 (function () {
   "use strict";
 
+  var API = (window.AIDODO_PRO_API || "https://api.aidodo.kr").replace(/\/+$/, "");
   var ENDPOINT = (window.AIDODO_PRO_ENDPOINT || "https://api.aidodo.kr/api/rfq");
   var MAIL_TO = "godori@aidodo.kr";
   var VERTICAL = "AX Consulting Package";
-  var T = function (k) { return window.AIDODO_T ? window.AIDODO_T(k) : k; };
-  var TV = function (k, v) { return window.AIDODO_T2 ? window.AIDODO_T2(k, v) : k; };
+  var T = function (k, v) {
+    try { return window.AIDODO_T2 ? window.AIDODO_T2(k, v) : (window.AIDODO_T ? window.AIDODO_T(k) : k); } catch (e) { return k; }
+  };
+  var TV = T;
   function curLang() {
     var l = (document.documentElement.getAttribute("lang") || "ko").slice(0, 2).toLowerCase();
     return (["ko", "en", "vi", "ja", "zh"].indexOf(l) >= 0) ? l : "ko";
@@ -4722,124 +4642,48 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     p80:  { label: "80만 원 · AI 리노 런치 패키지(90분)",         short: "AI 리노 런치 패키지 (80만 원)" },
     p150: { label: "150만 원 · 경영진 60분 라이브 특강",          short: "경영진 60분 라이브 특강 (150만 원)" }
   };
-
-  /* 활동 유형 — 개인(무사업자) · 사업자 · 면허·등록 */
   var ACTS = {
     person:  { label: "개인 프리랜서(무사업자)", badge: "개인 전문가", docs: "본인인증 · 작업물·경력" },
     biz:     { label: "사업자 전문가",           badge: "사업자 인증", docs: "사업자등록증 · 진위확인" },
     license: { label: "면허·등록 전문가",         badge: "면허 인증",   docs: "법정 면허·등록증" }
   };
+  var CAT_MAP = {
+    "AX · 경영진단": "ax", "세무 · 지방세": "tax", "K-뷰티 · 무역": "trade", "법무 · 특허": "legal",
+    "노무 · 인사": "labor", "IT · 아키텍처": "it", "마케팅 · SNS": "marketing",
+    "크리에이티브 · 번역": "creative", "생활 · 시공(도배·장판)": "field", "철거 · 폐기 · 설비": "field"
+  };
+  var WHO_MAP = { person: "personal", biz: "business", license: "license" };
 
-  var form = document.getElementById("proForm");
+  var form = document.getElementById("applyForm");
   if (!form) return;
 
-  var errEl = document.getElementById("formErr");
-  var resultEl = document.getElementById("applyResult");
-  var resultTitle = document.getElementById("resultTitle");
-  var resultMsg = document.getElementById("resultMsg");
-  var resultSummary = document.getElementById("resultSummary");
-  var submitBtn = document.getElementById("submitBtn");
-  var copyBtn = document.getElementById("copyBtn");
-  var mailBtn = document.getElementById("mailBtn");
+  var errEl = document.getElementById("apErr");
+  var resultEl = document.getElementById("apResult");
+  var resultTitle = document.getElementById("apResultTitle");
+  var resultMsg = document.getElementById("apResultMsg");
+  var resultSummary = document.getElementById("apResultSummary");
+  var submitBtn = document.getElementById("apSubmit");
+  var submitTx = document.getElementById("apSubmitTx");
+  var copyBtn = document.getElementById("apCopy");
+  var mailBtn = document.getElementById("apMail");
+  var kindWrap = document.getElementById("apKinds");
   var choiceWrap = document.getElementById("productChoice");
-  var whoWrap = document.getElementById("whoChoice");
-  var bizHint = document.getElementById("f_biz_hint");
+  var whoWrap = document.getElementById("twinWhoChoice");
+  var consentWrap = document.getElementById("apConsentWrap");
+  var previewBox = document.getElementById("twinPreview");
   var lastSummary = "";
+  var lastPaint = null;
 
-  function paint() {
-    var labels = choiceWrap.querySelectorAll("label");
-    for (var i = 0; i < labels.length; i++) {
-      var input = labels[i].querySelector("input");
-      labels[i].classList.toggle("is-picked", !!(input && input.checked));
-    }
+  var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+  function kind() {
+    var p = form.querySelector('input[name="apKind"]:checked');
+    return p ? p.value : "expert";
   }
-
-  function actType() {
-    var picked = form.querySelector('input[name="actType"]:checked');
-    return picked ? picked.value : "";
-  }
-
-  function paintWho() {
-    if (!whoWrap) return;
-    var t = actType();
-    var labels = whoWrap.querySelectorAll("label");
-    for (var i = 0; i < labels.length; i++) {
-      var input = labels[i].querySelector("input");
-      labels[i].classList.toggle("is-picked", !!(input && input.checked));
-    }
-    if (bizHint) {
-      bizHint.textContent = (t === "person")
-        ? T("개인 프리랜서는 비워 두셔도 됩니다. 세금계산서가 필요할 때만 적어 주세요.")
-        : T("세금계산서 발행용입니다. 회신 때 확인합니다.");
-    }
-  }
-  if (whoWrap) {
-    whoWrap.addEventListener("change", paintWho);
-    paintWho();
-  }
-
-  choiceWrap.addEventListener("change", function () {
-    paint();
-    var picked = form.querySelector('input[name="product"]:checked');
-    if (picked) {
-      var p = PRODUCTS[picked.value];
-      if (p) liveStatus(TV("{p} 선택됨", { p: p.short }));
-    }
-  });
-
-  var jumpLinks = document.querySelectorAll('[data-product]');
-  for (var j = 0; j < jumpLinks.length; j++) {
-    jumpLinks[j].addEventListener("click", function () {
-      var key = this.getAttribute("data-product");
-      var input = form.querySelector('input[name="product"][value="' + key + '"]');
-      if (input) { input.checked = true; paint(); }
-    });
-  }
-
-  (function () {
-    var q = "";
-    try { q = new URLSearchParams(location.search).get("product") || ""; } catch (e) {}
-    if (q && PRODUCTS[q]) {
-      var input = form.querySelector('input[name="product"][value="' + q + '"]');
-      if (input) input.checked = true;
-    }
-    paint();
-  })();
-
-  function liveStatus(text) {
-    errEl.textContent = "";
-    errEl.style.color = "";
-    if (text) {
-      errEl.style.color = "#0F766E";
-      errEl.textContent = text;
-    }
-  }
-
   function val(id) {
     var el = document.getElementById(id);
     return el ? String(el.value || "").trim() : "";
   }
-
-  function read() {
-    var picked = form.querySelector('input[name="product"]:checked');
-    return {
-      product: picked ? picked.value : "",
-      actType: actType(),
-      company: val("f_company"),
-      name: val("f_name"),
-      email: val("f_email"),
-      phone: val("f_phone"),
-      biz: val("f_biz"),
-      license: val("f_license"),
-      taxEmail: val("f_tax"),
-      task: val("f_task"),
-      when: val("f_when"),
-      consent: !!(document.getElementById("f_consent") || {}).checked,
-      honeypot: val("f_website"),
-      at: stamp()
-    };
-  }
-
   function pad(n) { return n < 10 ? "0" + n : "" + n; }
   function stamp() {
     var d = new Date();
@@ -4847,36 +4691,274 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     return d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate()) + " " +
            pad(d.getHours()) + ":" + pad(d.getMinutes()) + " (UTC" + (off >= 0 ? "+" : "") + off + ")";
   }
-
-  var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
-
-  function validate(d) {
-    var bad = [];
-    if (!d.product) bad.push(["product", T("신청할 상품을 하나 골라 주세요.")]);
-    if (!d.company) bad.push(["f_company", T("회사명 또는 활동명을 적어 주세요.")]);
-    if (!d.name) bad.push(["f_name", T("담당자 이름을 적어 주세요.")]);
-    if (!d.email || !EMAIL_RE.test(d.email)) bad.push(["f_email", T("이메일 주소를 확인해 주세요.")]);
-    if (!d.phone || String(d.phone).replace(/[^0-9]/g, "").length < 8) bad.push(["f_phone", T("연락처를 확인해 주세요 (숫자 8자리 이상).")]);
-    if (d.taxEmail && !EMAIL_RE.test(d.taxEmail)) bad.push(["f_tax", T("세금계산서 수취 이메일 주소를 확인해 주세요.")]);
-    if (!d.task || d.task.length < 10) bad.push(["f_task", T("고민 업무를 두어 줄 이상 적어 주세요.")]);
-    if (!d.consent) bad.push(["f_consent", T("정보 사용 동의에 체크해 주세요.")]);
-    return bad;
+  function escapeHtml(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
   }
+  function money(n, cur) {
+    var v = Math.max(0, Math.round(Number(n) || 0));
+    if (String(cur || "KRW").toUpperCase() === "KRW") return "₩" + v.toLocaleString("ko-KR");
+    return v.toLocaleString("en-US") + " " + String(cur).toUpperCase();
+  }
+  function parsePrice(raw) {
+    var s = String(raw || "").trim();
+    if (!s) return null;
+    var currency = /[$]|usd|달러/i.test(s) ? "USD" : "KRW";
+    var m = s.replace(/,/g, "").match(/(\d+(?:\.\d+)?)/);
+    if (!m) return null;
+    var n = Number(m[1]);
+    if (/만/.test(s)) n = n * 10000;
+    if (!isFinite(n) || n <= 0) return null;
+    return { amount: Math.round(n), currency: currency };
+  }
+
+  function paintPicked(wrap) {
+    if (!wrap) return;
+    var labels = wrap.querySelectorAll("label");
+    for (var i = 0; i < labels.length; i++) {
+      var input = labels[i].querySelector("input");
+      labels[i].classList.toggle("is-picked", !!(input && input.checked));
+    }
+  }
+
+  function paintKind() {
+    var k = kind();
+    [].slice.call(form.querySelectorAll("[data-ap-for]")).forEach(function (el) {
+      el.hidden = el.getAttribute("data-ap-for") !== k;
+    });
+    if (consentWrap) consentWrap.hidden = (k === "expert");
+    if (previewBox) previewBox.hidden = (k !== "expert");
+    var wrap = form.parentNode;
+    if (wrap && wrap.classList) wrap.classList.toggle("is-single", k !== "expert");
+    paintPicked(kindWrap); paintPicked(choiceWrap); paintPicked(whoWrap);
+    var phone = document.getElementById("apPhone");
+    if (phone) {
+      if (k === "package") phone.setAttribute("required", "");
+      else phone.removeAttribute("required");
+    }
+  }
+  window.AIDODO_APPLY_PAINT = paintKind;
+
+  function setKind(k) {
+    var input = form.querySelector('input[name="apKind"][value="' + k + '"]');
+    if (input) input.checked = true;
+    paintKind();
+  }
+  window.AIDODO_APPLY_KIND = setKind;
+
+  form.addEventListener("change", function (e) {
+    if (e.target && e.target.name === "apKind") paintKind();
+    paintPicked(kindWrap); paintPicked(choiceWrap); paintPicked(whoWrap);
+  });
+  form.addEventListener("input", function (e) {
+    if (e.target && e.target.removeAttribute) e.target.removeAttribute("aria-invalid");
+  });
+
+  /* 링크에서 신청 종류 미리 고르기 — data-apply-kind="expert|package|biz" · data-product="p40|p80|p150" */
+  document.addEventListener("click", function (e) {
+    var a = e.target && e.target.closest ? e.target.closest("[data-apply-kind], [data-product]") : null;
+    if (!a) return;
+    var k = a.getAttribute("data-apply-kind");
+    if (k) setKind(k);
+    var prod = a.getAttribute("data-product");
+    if (prod) {
+      setKind("package");
+      var input = form.querySelector('input[name="apProduct"][value="' + prod + '"]');
+      if (input) input.checked = true;
+      paintKind();
+    }
+  });
+
+  /* URL ?product=p80 / ?kind=expert 로 들어오면 미리 선택 */
+  try {
+    var qs = new URLSearchParams(location.search);
+    var qk = (qs.get("kind") || "").toLowerCase();
+    if (qk === "expert" || qk === "package" || qk === "biz") setKind(qk);
+    var q = qs.get("product") || "";
+    if (q && PRODUCTS[q]) {
+      setKind("package");
+      var qinput = form.querySelector('input[name="apProduct"][value="' + q + '"]');
+      if (qinput) qinput.checked = true;
+    }
+  } catch (err) {}
+  paintKind();
 
   function clearInvalid() {
     var marks = form.querySelectorAll('[aria-invalid="true"]');
     for (var i = 0; i < marks.length; i++) marks[i].removeAttribute("aria-invalid");
   }
+  function showErr(text) {
+    errEl.style.color = "";
+    errEl.textContent = text || "";
+    resultEl.hidden = true;
+    lastPaint = null;
+  }
+  function showResult(kindName, title, msgHtml, summary) {
+    resultEl.hidden = false;
+    resultEl.classList.toggle("is-warn", kindName === "warn");
+    resultTitle.textContent = title;
+    resultMsg.innerHTML = msgHtml;
+    if (summary) {
+      resultSummary.hidden = false;
+      resultSummary.textContent = summary;
+    } else {
+      resultSummary.hidden = true;
+      resultSummary.textContent = "";
+    }
+    try { resultEl.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+  }
+  function fail(bad) {
+    for (var i = 0; i < bad.length; i++) {
+      var el = document.getElementById(bad[i][0]);
+      if (el) el.setAttribute("aria-invalid", "true");
+    }
+    errEl.style.color = "";
+    errEl.textContent = bad[0][1];
+    var first = document.getElementById(bad[0][0]);
+    if (!first) first = form.querySelector('input[name="apKind"]:checked') || form.querySelector("input,select,textarea");
+    if (first && first.focus) {
+      try { first.focus(); } catch (e) {}
+    }
+    resultEl.hidden = true;
+    lastPaint = null;
+  }
+  function busy(on, label) {
+    if (submitBtn) submitBtn.disabled = !!on;
+    if (submitTx) submitTx.textContent = on ? (label || T("접수 중…")) : T("신청서 접수하기");
+    errEl.style.color = "";
+    errEl.textContent = on ? T("접수 서버로 보내는 중입니다…") : "";
+  }
 
-  function apiMessage(d) {
+  function readCommon() {
+    return {
+      kind: kind(),
+      company: val("apCompany"), name: val("apName"), email: val("apEmail"), phone: val("apPhone"),
+      biz: val("apBiz"), taxEmail: val("apTax"), honeypot: val("apWebsite"), at: stamp()
+    };
+  }
+
+  function commonBad(d, needPhone) {
+    var bad = [];
+    if (!d.company) bad.push(["apCompany", T("회사명 또는 활동명을 적어 주세요.")]);
+    if (!d.name) bad.push(["apName", T("담당자 이름을 적어 주세요.")]);
+    if (!d.email || !EMAIL_RE.test(d.email)) bad.push(["apEmail", T("이메일 주소를 확인해 주세요.")]);
+    if (needPhone && (!d.phone || String(d.phone).replace(/[^0-9]/g, "").length < 8)) bad.push(["apPhone", T("연락처를 확인해 주세요 (숫자 8자리 이상).")]);
+    if (d.taxEmail && !EMAIL_RE.test(d.taxEmail)) bad.push(["apTax", T("세금계산서 수취 이메일 주소를 확인해 주세요.")]);
+    return bad;
+  }
+
+  /* ---------- 전문가 등록 (내 분신 올리기) ---------- */
+  function submitExpert(d) {
+    var certPayload = d.certFiles.map(function (f) { return { name: f.name, type: f.type, size: f.size, dataUrl: f.dataUrl }; });
+    var certNote = d.certInfo || (certPayload.length ? "증명서류 " + certPayload.length + "장 제출" : "");
+    var note = [certNote, d.company, d.name, d.email, d.phone].filter(Boolean).join(" · ");
+    var payload = {
+      displayName: d.displayName,
+      roleTitle: d.catLabel,
+      category: CAT_MAP[d.catLabel] || "ax",
+      bio: d.know,
+      knowledgeSummary: d.know,
+      verifyType: WHO_MAP[d.who] || "personal",
+      rateMode: "time",
+      rateAmount: d.price.amount,
+      currency: d.price.currency,
+      certInfo: d.certInfo || undefined,
+      certFiles: certPayload.length ? certPayload : undefined,
+      applyNote: note || undefined,
+      agree: true
+    };
+    var summary = [
+      T("[AIDODO PRO 전문가 등록 신청]"),
+      T("신청 시각") + " : " + d.at,
+      T("활동 유형") + " : " + (whoLabel(d.who)),
+      T("분야") + " : " + d.catLabel,
+      T("카드에 표시할 이름") + " : " + d.displayName,
+      T("내 노하우 한 줄") + " : " + d.know,
+      T("상담 상품 가격 (30분 정액)") + " : " + d.priceRaw,
+      T("회사명") + " : " + d.company,
+      T("담당자") + " : " + d.name,
+      T("이메일") + " : " + d.email,
+      T("연락처") + " : " + (d.phone || "—"),
+      T("자격증 · 면허 · 사업자등록번호") + " : " + (d.certInfo || "—"),
+      T("출처: pro.aidodo.kr/ · 이 화면에서는 결제하지 않았습니다.")
+    ].join("\n");
+    lastSummary = summary;
+
+    busy(true, T("접수 중…"));
+    var ctrl = ("AbortController" in window) ? new AbortController() : null;
+    var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, 20000) : null;
+
+    fetch(API + "/v1/pro/experts/apply", {
+      method: "POST",
+      credentials: "include",
+      headers: { "Content-Type": "application/json", Accept: "application/json" },
+      body: JSON.stringify(payload),
+      signal: ctrl ? ctrl.signal : undefined
+    })
+      .then(function (r) {
+        return r.json().then(function (j) { return { status: r.status, d: j }; }).catch(function () { return { status: r.status, d: {} }; });
+      })
+      .then(function (res) {
+        if (timer) clearTimeout(timer);
+        busy(false);
+        if (res.status === 201 && res.d && res.d.ok) {
+          var ex = res.d.expert || {};
+          var slug = ex.slug || "";
+          var msg = T("접수 완료! 제출하신 자격증·증명서 확인 후 관리자가 승인하면 마켓이 열립니다.")
+            + " — " + escapeHtml(d.displayName) + " · " + escapeHtml(d.catLabel) + " · " + T("30분 정액") + " " + escapeHtml(money(d.price.amount, d.price.currency))
+            + (certPayload.length ? " · " + TV("증명서류 {n}장", { n: certPayload.length }) : (d.certInfo ? " · " + T("자격 정보 접수") : ""))
+            + (slug ? " (" + T("신청") + " " + escapeHtml(slug) + ")" : "");
+          lastPaint = { kind: "ok", d: d, id: slug, mailOk: null, summary: summary };
+          showResult("ok", T("신청이 접수되었습니다"), msg, summary + (slug ? "\n" + T("접수 번호") + " : " + slug : ""));
+          setMail("expert", d, slug, summary);
+          if (window.AIDODO_TWIN_CERT && typeof window.AIDODO_TWIN_CERT.clear === "function") window.AIDODO_TWIN_CERT.clear();
+          var twMsg = document.getElementById("twinApplyMsg");
+          if (twMsg) { twMsg.textContent = ""; twMsg.style.color = ""; }
+          return;
+        }
+        if (res.status === 401) {
+          showErr(T("로그인 후 신청할 수 있습니다. cloud.aidodo.kr/account/ 에서 통합 로그인한 뒤 다시 눌러 주세요."));
+          return;
+        }
+        if (res.status === 409 && res.d && res.d.error === "expert_application_pending") {
+          showResult("ok", T("신청이 접수되었습니다"), T("이미 심사 중인 신청이 있습니다. 관리자 승인을 기다려 주세요."), "");
+          return;
+        }
+        if (res.status === 409 && res.d && res.d.error === "expert_already_listed") {
+          showResult("ok", T("신청이 접수되었습니다"), T("이미 마켓에 게시된 전문가입니다. 수정은 관리자에게 요청해 주세요."), "");
+          return;
+        }
+        var fk = res.d && Array.isArray(res.d.fields) ? res.d.fields.join(" ") : "";
+        if (/certFiles/i.test(fk)) {
+          showErr(T("증명서류를 보내지 못했습니다 — 사진은 장당 1.5MB 이하·최대 3장(이미지·PDF)까지입니다. 줄여서 다시 올려 주세요."));
+          return;
+        }
+        if (/certInfo_or_certFiles/i.test(fk)) {
+          showErr(T("사업자·면허 전문가는 자격 정보나 증명서류 중 하나가 있어야 접수됩니다."));
+          return;
+        }
+        var f = res.d && res.d.fields ? " (" + res.d.fields.join(", ") + ")" : "";
+        showErr(T("신청을 접수하지 못했습니다. ") + (res.d && res.d.error ? res.d.error : res.status) + f);
+      })
+      .catch(function () {
+        if (timer) clearTimeout(timer);
+        busy(false);
+        showErr(T("API에 연결하지 못했습니다. 잠시 뒤 다시 시도해 주세요."));
+      });
+  }
+  function whoLabel(who) {
+    var a = ACTS[who] || ACTS.person;
+    return T(a.label) + " (" + T(a.badge) + " " + T("배지") + " · 확인: " + T(a.docs) + ")";
+  }
+
+  /* ---------- 상담 뒤 심화 과정 · 기업 도입·제휴 → 접수 원장(/api/rfq) ---------- */
+  function packageApiMessage(d) {
     var p = PRODUCTS[d.product];
-    var a = ACTS[d.actType];
     return [
       "■ 신청 상품: " + (p ? p.label : "-"),
-      "■ 활동 유형: " + (a ? (T(a.label) + " (" + T(a.badge) + " 배지 · 확인: " + T(a.docs) + ")") : T("패키지 신청만")),
-      "■ 연락처: " + d.phone,
+      "■ 연락처: " + (d.phone || "미입력"),
       "■ 사업자등록번호: " + (d.biz || "미입력"),
-      "■ 면허·등록증: " + (d.license || "미입력"),
       "■ 세금계산서 수취 이메일: " + (d.taxEmail || "담당자 이메일과 동일"),
       "■ 희망 일정: " + (d.when || "미정 — 회신으로 조정"),
       "",
@@ -4884,21 +4966,17 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
       d.task
     ].join("\n");
   }
-
-  function readableSummary(d) {
+  function packageSummary(d) {
     var p = PRODUCTS[d.product];
-    var a = ACTS[d.actType];
     return [
       T("[AIDODO 2단계 패키지 신청]"),
       T("신청 시각") + " : " + d.at,
       T("상품") + "      : " + (p ? p.label : "-"),
-      T("활동 유형") + " : " + (a ? (T(a.label) + " · " + T(a.badge) + " " + T("배지")) : T("패키지 신청만")),
       T("회사명") + "    : " + d.company,
       T("담당자") + "    : " + d.name,
       T("이메일") + "    : " + d.email,
-      T("연락처") + "    : " + d.phone,
+      T("연락처") + "    : " + (d.phone || "—"),
       T("사업자번호") + ": " + (d.biz || "—"),
-      T("면허·등록증") + " : " + (d.license || "—"),
       T("세금계산서") + ": " + (d.taxEmail || T("담당자 이메일과 동일")),
       T("희망 일정") + " : " + (d.when || T("미정")),
       "",
@@ -4909,32 +4987,34 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
       T("금액·일정·계약은 회신으로 확정합니다.")
     ].join("\n");
   }
-
-  function setMail(d) {
-    var p = PRODUCTS[d.product];
-    var subject = "[AIDODO 패키지 신청] " + d.company + " · " + (p ? p.short : "상품 미선택");
-    mailBtn.setAttribute("href", "mailto:" + MAIL_TO +
-      "?subject=" + encodeURIComponent(subject) +
-      "&body=" + encodeURIComponent(lastSummary));
+  function bizSummary(d) {
+    return [
+      T("[AIDODO PRO 기업 도입 · 제휴 신청]"),
+      T("신청 시각") + " : " + d.at,
+      T("회사명") + "    : " + d.company,
+      T("담당자") + "    : " + d.name,
+      T("이메일") + "    : " + d.email,
+      T("연락처") + "    : " + (d.phone || "—"),
+      T("사업자번호") + ": " + (d.biz || "—"),
+      "",
+      T("하고 싶은 것") + " :",
+      d.memo || "—",
+      "",
+      T("출처: pro.aidodo.kr/ · 이 화면에서는 결제하지 않았습니다.")
+    ].join("\n");
+  }
+  function setMail(mode, d, id, summary) {
+    if (!mailBtn) return;
+    var subject;
+    if (mode === "expert") subject = "[AIDODO PRO 전문가 등록 신청] " + d.company + " · " + d.displayName;
+    else if (mode === "package") subject = "[AIDODO 패키지 신청] " + d.company + " · " + (PRODUCTS[d.product] ? PRODUCTS[d.product].short : "상품 미선택");
+    else subject = "[AIDODO PRO 기업 도입·제휴 신청] " + d.company;
+    mailBtn.setAttribute("href", "mailto:" + MAIL_TO + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(lastSummary || summary || ""));
   }
 
-  function showResult(kind, title, msg, summary) {
-    resultEl.hidden = false;
-    resultEl.classList.toggle("is-warn", kind === "warn");
-    resultTitle.textContent = title;
-    resultMsg.innerHTML = msg;
-    if (summary) {
-      resultSummary.hidden = false;
-      resultSummary.textContent = summary;
-    }
-    resultEl.scrollIntoView({ behavior: "smooth", block: "nearest" });
-  }
-
-  var lastPaint = null; /* {kind, d, id, mailOk, why} — 언어를 바꾸면 다시 그린다 */
-
-  function showSuccess(d, id, mailOk) {
-    lastPaint = { kind: "ok", d: d, id: id, mailOk: mailOk };
-    lastSummary = readableSummary(d) + (id ? "\n" + T("접수 번호") + " : " + id : "");
+  function showSuccessRfq(d, id, mailOk) {
+    lastPaint = { kind: "rfq-ok", d: d, id: id, mailOk: mailOk, summary: null };
+    lastSummary = (d.kind === "package" ? packageSummary(d) : bizSummary(d)) + (id ? "\n" + T("접수 번호") + " : " + id : "");
     var lines = [
       TV("접수 번호 {id}", { id: '<span class="ref">' + escapeHtml(id || "—") + "</span>" }),
       mailOk === false
@@ -4943,80 +5023,46 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
       T("다음 순서: AI 리노가 고민 업무를 읽고 <strong>범위·일정·세금계산서 정보</strong>를 회신합니다. 그 회신에서 금액과 일정이 확정되고, 그 뒤에 세금계산서 발행과 선금 50%가 진행됩니다. 이 화면에서는 결제하지 않았습니다.")
     ];
     showResult("ok", T("신청이 접수되었습니다"), lines.join("<br>"), lastSummary);
-    setMail(d);
-    liveStatus("");
+    setMail(d.kind, d, id);
   }
-
   function showFallback(d, why) {
-    lastPaint = { kind: "warn", d: d, why: why };
-    lastSummary = readableSummary(d);
+    lastPaint = { kind: "rfq-warn", d: d, why: why, summary: null };
+    lastSummary = d.kind === "package" ? packageSummary(d) : bizSummary(d);
     var lines = [
       escapeHtml(why || T("자동 접수에 실패했습니다.")),
       TV("<strong>아직 접수되지 않았습니다.</strong> 아래 ‘메일로도 보내기’를 누르면 신청 내용이 그대로 담긴 메일이 열립니다. 보내 주시면 같은 순서로 처리합니다. 메일 앱이 열리지 않으면 ‘신청 내용 복사’로 내용을 복사해 {mail} 로 보내 주세요.", { mail: MAIL_TO })
     ];
     showResult("warn", T("자동 접수에 실패했습니다 — 메일로 보내 주세요"), lines.join("<br>"), lastSummary);
-    setMail(d);
+    setMail(d.kind, d, "");
   }
 
-  function escapeHtml(s) {
-    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
-      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
-    });
-  }
-
-  form.addEventListener("submit", function (e) {
-    e.preventDefault();
-    clearInvalid();
-    errEl.textContent = "";
-    errEl.style.color = "";
-
-    var d = read();
-    var bad = validate(d);
-    if (bad.length) {
-      for (var i = 0; i < bad.length; i++) {
-        var el = document.getElementById(bad[i][0]);
-        if (el) el.setAttribute("aria-invalid", "true");
-      }
-      errEl.textContent = bad[0][1];
-      var first = document.getElementById(bad[0][0]) || form.querySelector('input[name="product"]');
-      if (first && first.focus) first.focus();
-      resultEl.hidden = true;
-      return;
-    }
-
-    var payload = {
+  function submitRfq(d) {
+    var isPkg = d.kind === "package";
+    var payload = isPkg ? {
       role: "AX 패키지 신청",
-      company: d.company,
-      name: d.name,
-      email: d.email,
+      company: d.company, name: d.name, email: d.email,
       category: PRODUCTS[d.product].label,
-      market: "",
-      quantity: "",
-      message: apiMessage(d),
+      market: "", quantity: "",
+      message: packageApiMessage(d),
       vertical: VERTICAL,
-      source: "/",
-      lang: curLang(),
-      at: d.at,
-      website: d.honeypot
+      source: "/", lang: curLang(), at: d.at, website: d.honeypot
+    } : {
+      role: "전문가 등록·기업 도입 신청",
+      company: d.company, name: d.name, email: d.email,
+      category: "기업 도입 · 제휴·협업",
+      market: "", quantity: "",
+      message: d.memo || ("PRO 기업 도입 신청"),
+      vertical: "PRO 전문가 등록·기업 도입 신청",
+      source: "/", lang: curLang(), at: d.at, website: d.honeypot
     };
 
-    submitBtn.disabled = true;
-    submitBtn.textContent = T("접수 중…");
-    errEl.style.color = "";
-    errEl.textContent = T("접수 서버로 보내는 중입니다…");
-
-    var restore = function () {
-      submitBtn.disabled = false;
-      submitBtn.textContent = T("신청서 접수하기");
-    };
-
-    var timer = null;
+    busy(true, T("접수 중…"));
     var ctrl = ("AbortController" in window) ? new AbortController() : null;
-    if (ctrl) timer = setTimeout(function () { ctrl.abort(); }, 20000);
+    var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, 20000) : null;
 
     fetch(ENDPOINT, {
       method: "POST",
-      credentials: "include", /* .aidodo.kr SSO 쿠키 → 로그인 회원 member_id 귀속 */
+      credentials: "include",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(Object.assign({ site: "pro" }, payload)),
       signal: ctrl ? ctrl.signal : undefined
@@ -5028,10 +5074,10 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
       });
     }).then(function (r) {
       if (timer) clearTimeout(timer);
-      errEl.textContent = "";
+      busy(false);
       if (r.ok && r.json && r.json.ok) {
         var mailOk = (r.json.mail && typeof r.json.mail.confirmation === "boolean") ? r.json.mail.confirmation : null;
-        showSuccess(d, r.json.id, mailOk);
+        showSuccessRfq(d, r.json.id, mailOk);
       } else if (r.json && r.json.fields) {
         showFallback(d, "입력값 확인이 필요합니다 (" + Object.keys(r.json.fields).join(", ") + ").");
       } else {
@@ -5039,17 +5085,82 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
       }
     }).catch(function () {
       if (timer) clearTimeout(timer);
-      errEl.textContent = "";
+      busy(false);
       showFallback(d, "네트워크 문제로 전송이 끝나지 않았습니다.");
-    }).then(restore);
+    });
+  }
+
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    clearInvalid();
+    errEl.textContent = "";
+    errEl.style.color = "";
+    var d = readCommon();
+
+    if (d.kind === "expert") {
+      d.who = (form.querySelector('input[name="twinWho"]:checked') || {}).value || "person";
+      d.catLabel = (document.getElementById("twinCat") || {}).value || "";
+      d.displayName = val("twinName");
+      d.know = val("twinKnow");
+      d.priceRaw = val("twinPrice");
+      d.price = parsePrice(d.priceRaw);
+      d.certInfo = val("twinCertInfo");
+      d.certFiles = (window.AIDODO_TWIN_CERT && typeof window.AIDODO_TWIN_CERT.files === "function") ? window.AIDODO_TWIN_CERT.files() : [];
+      d.agree = !!(document.getElementById("twinAgree") || {}).checked;
+      var bad = commonBad(d, false);
+      if (!d.displayName) bad.push(["twinName", T("카드에 표시할 이름을 적어 주세요.")]);
+      if (!d.know) bad.push(["twinKnow", T("내 노하우 한 줄을 적어 주세요.")]);
+      if (!d.price) bad.push(["twinPrice", T("상담 상품 가격을 적어 주세요. 예: 49,000원 (30분 정액)")]);
+      if ((d.who === "biz" || d.who === "license") && !d.certInfo && !d.certFiles.length) {
+        bad.push(["twinCertInfo", d.who === "biz"
+          ? T("사업자 전문가는 사업자등록번호를 적거나 사업자등록증을 첨부해야 접수됩니다.")
+          : T("면허·등록 전문가는 면허·등록번호를 적거나 면허증을 첨부해야 접수됩니다.")]);
+      }
+      if (!d.agree) bad.push(["twinAgree", T("아래 동의 항목을 확인해 주세요.")]);
+      if (bad.length) { fail(bad); return; }
+      submitExpert(d);
+      return;
+    }
+
+    if (d.kind === "package") {
+      var picked = form.querySelector('input[name="apProduct"]:checked');
+      d.product = picked ? picked.value : "";
+      d.task = val("apTask");
+      d.when = val("apWhen");
+      d.consent = !!(document.getElementById("apConsent") || {}).checked;
+      var bad2 = commonBad(d, true);
+      if (!d.product) bad2.push(["productChoice", T("신청할 상품을 하나 골라 주세요.")]);
+      if (!d.task || d.task.length < 10) bad2.push(["apTask", T("고민 업무를 두어 줄 이상 적어 주세요.")]);
+      if (!d.consent) bad2.push(["apConsent", T("정보 사용 동의에 체크해 주세요.")]);
+      if (bad2.length) { fail(bad2); return; }
+      submitRfq(d);
+      return;
+    }
+
+    d.memo = val("apMemo");
+    d.consent = !!(document.getElementById("apConsent") || {}).checked;
+    var bad3 = commonBad(d, false);
+    if (!d.consent) bad3.push(["apConsent", T("정보 사용 동의에 체크해 주세요.")]);
+    if (bad3.length) { fail(bad3); return; }
+    submitRfq(d);
   });
 
-  document.addEventListener("aidodo:lang", function () {
-    paintWho();
+  function repaint() {
     if (!lastPaint || resultEl.hidden) return;
-    if (lastPaint.kind === "ok") showSuccess(lastPaint.d, lastPaint.id, lastPaint.mailOk);
-    else showFallback(lastPaint.d, lastPaint.why);
-    if (submitBtn && !submitBtn.disabled) submitBtn.textContent = T("신청서 접수하기");
+    if (lastPaint.kind === "rfq-ok") showSuccessRfq(lastPaint.d, lastPaint.id, lastPaint.mailOk);
+    else if (lastPaint.kind === "rfq-warn") showFallback(lastPaint.d, lastPaint.why);
+    else if (lastPaint.kind === "ok") {
+      var d = lastPaint.d;
+      var msg = T("접수 완료! 제출하신 자격증·증명서 확인 후 관리자가 승인하면 마켓이 열립니다.")
+        + " — " + escapeHtml(d.displayName) + " · " + escapeHtml(d.catLabel) + " · " + T("30분 정액") + " " + escapeHtml(money(d.price.amount, d.price.currency));
+      showResult("ok", T("신청이 접수되었습니다"), msg, lastPaint.summary);
+    }
+  }
+
+  document.addEventListener("aidodo:lang", function () {
+    paintKind();
+    if (submitBtn && !submitBtn.disabled && submitTx) submitTx.textContent = T("신청서 접수하기");
+    repaint();
   });
 
   function fallbackCopy(text, done) {
@@ -5063,20 +5174,21 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     try { document.execCommand("copy"); done(); } catch (e) {}
     document.body.removeChild(ta);
   }
-
-  copyBtn.addEventListener("click", function () {
-    if (!lastSummary) return;
-    var done = function () {
-      var original = copyBtn.textContent;
-      copyBtn.textContent = T("복사했습니다");
-      setTimeout(function () { copyBtn.textContent = original; }, 1600);
-    };
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(lastSummary).then(done, function () { fallbackCopy(lastSummary, done); });
-    } else {
-      fallbackCopy(lastSummary, done);
-    }
-  });
+  if (copyBtn) {
+    copyBtn.addEventListener("click", function () {
+      if (!lastSummary) return;
+      var done = function () {
+        var original = copyBtn.textContent;
+        copyBtn.textContent = T("복사했습니다");
+        setTimeout(function () { copyBtn.textContent = original; }, 1600);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(lastSummary).then(done, function () { fallbackCopy(lastSummary, done); });
+      } else {
+        fallbackCopy(lastSummary, done);
+      }
+    });
+  }
 })();
 </script>
 
@@ -5131,124 +5243,6 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
       navigator.serviceWorker.register('/sw.js').catch(function () {});
     });
   }
-})();
-</script>
-
-<script>
-/* ═══════════════════════════════════════════════════════════
-   2026-12-16 · 전문가 등록 · 기업 도입 신청 (첫 화면 아래)
-   · 접수: api.aidodo.kr /api/rfq — 패키지 신청서와 같은 원장(site=pro)
-   · 자동 접수가 막힐 때를 위해 결과 문구에 godori@aidodo.kr 안내를 남긴다.
-   ═══════════════════════════════════════════════════════════ */
-(function () {
-  'use strict';
-
-  var T = function (k, v) {
-    try { return window.AIDODO_T2 ? window.AIDODO_T2(k, v) : (window.AIDODO_T ? window.AIDODO_T(k) : k); } catch (e) { return k; }
-  };
-  function curLang() {
-    var l = (document.documentElement.getAttribute('lang') || 'ko').slice(0, 2).toLowerCase();
-    return (['ko', 'en', 'vi', 'ja', 'zh'].indexOf(l) >= 0) ? l : 'ko';
-  }
-
-  var ENDPOINT = (window.AIDODO_PRO_ENDPOINT || 'https://api.aidodo.kr/api/rfq');
-  var form = document.getElementById('joinForm');
-  var msg = document.getElementById('jaMsg');
-  var btn = document.getElementById('jaSubmit');
-  var btnTx = document.getElementById('jaSubmitTx');
-  var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
-
-  function setMsg(kind, text) {
-    if (!msg) return;
-    msg.className = 'ja-msg' + (kind ? ' is-' + kind : '');
-    msg.textContent = text;
-  }
-  function bad(id) {
-    var el = document.getElementById(id);
-    if (!el) return;
-    el.setAttribute('aria-invalid', 'true');
-    try { el.focus(); } catch (e) {}
-  }
-
-  if (form) {
-    form.addEventListener('input', function (e) {
-      if (e.target && e.target.removeAttribute) e.target.removeAttribute('aria-invalid');
-    });
-    form.addEventListener('submit', function (e) {
-      e.preventDefault();
-      var company = (document.getElementById('jaCompany').value || '').trim();
-      var name = (document.getElementById('jaName').value || '').trim();
-      var email = (document.getElementById('jaEmail').value || '').trim();
-      var kind = (document.getElementById('jaKind').value || '전문가 등록');
-      var memo = (document.getElementById('jaMemo').value || '').trim();
-      var hp = (document.getElementById('jaWebsite').value || '');
-
-      if (!company) { bad('jaCompany'); setMsg('err', T('회사·상호를 적어 주세요.')); return; }
-      if (!EMAIL_RE.test(email)) { bad('jaEmail'); setMsg('err', T('이메일을 확인해 주세요.')); return; }
-
-      var payload = {
-        site: 'pro',
-        role: '전문가 등록·기업 도입 신청',
-        company: company,
-        name: name,
-        email: email,
-        category: kind,
-        message: memo || ('PRO ' + kind + ' 신청'),
-        vertical: 'PRO 전문가 등록·기업 도입 신청',
-        source: '/',
-        lang: curLang(),
-        website: hp
-      };
-
-      btn.disabled = true;
-      if (btnTx) btnTx.textContent = T('접수 중…');
-      setMsg('', T('접수 중…'));
-
-      var restore = function () {
-        btn.disabled = false;
-        if (btnTx) btnTx.textContent = T('신청서 접수하기');
-      };
-      var ctrl = ('AbortController' in window) ? new AbortController() : null;
-      var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, 20000) : null;
-
-      fetch(ENDPOINT, {
-        method: 'POST',
-        credentials: 'include',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(payload),
-        signal: ctrl ? ctrl.signal : undefined
-      }).then(function (res) {
-        return res.text().then(function (t) {
-          var json = null;
-          try { json = JSON.parse(t); } catch (err) {}
-          return { ok: res.ok, status: res.status, json: json };
-        });
-      }).then(function (r) {
-        if (timer) clearTimeout(timer);
-        if (r.ok && r.json && r.json.ok) {
-          var id = r.json.id || (r.json.rfq_id || '');
-          setMsg('ok', T(id ? '접수되었습니다 — 접수번호 {id}. AIDODO PRO 전문가 마켓 본부가 1영업일 안에 회신합니다.' : '접수되었습니다. AIDODO PRO 전문가 마켓 본부가 1영업일 안에 회신합니다.', id ? { id: id } : null));
-          try { form.reset(); } catch (err) {}
-        } else if (r.json && r.json.fields) {
-          setMsg('err', T('입력값을 다시 확인해 주세요.'));
-        } else {
-          setMsg('err', T('네트워크 문제로 접수되지 않았습니다. godori@aidodo.kr 로 보내 주세요.'));
-        }
-      }).catch(function () {
-        if (timer) clearTimeout(timer);
-        setMsg('err', T('네트워크 문제로 접수되지 않았습니다. godori@aidodo.kr 로 보내 주세요.'));
-      }).then(restore);
-    });
-  }
-
-  /* 언어를 바꾸면 접수 결과 문구도 같이 바뀐다 */
-  document.addEventListener('aidodo:lang', function () {
-    if (!msg || !msg.textContent) return;
-    var kind = msg.className.indexOf('is-ok') >= 0 ? 'ok' : (msg.className.indexOf('is-err') >= 0 ? 'err' : '');
-    if (!kind) return;
-    if (btnTx && !btn.disabled) btnTx.textContent = T('신청서 접수하기');
-    if (kind === 'err') setMsg('err', T('입력값을 다시 확인해 주세요.'));
-  });
 })();
 </script>
 
@@ -5762,126 +5756,6 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
   });
   wireStart();
 
-  // ── 미리보기 → 실제 마켓 등록 신청 ────────────────
-  var CAT_MAP = {
-    "AX · 경영진단": "ax", "세무 · 지방세": "tax", "K-뷰티 · 무역": "trade", "법무 · 특허": "legal",
-    "노무 · 인사": "labor", "IT · 아키텍처": "it", "마케팅 · SNS": "marketing",
-    "크리에이티브 · 번역": "creative", "생활 · 시공(도배·장판)": "field", "철거 · 폐기 · 설비": "field",
-  };
-  var WHO_MAP = { person: "personal", biz: "business", license: "license" };
-  var applyBtn = document.getElementById("twinApply");
-  var applyMsg = document.getElementById("twinApplyMsg");
-  function sayApply(text, kind) {
-    if (!applyMsg) return;
-    applyMsg.textContent = text;
-    applyMsg.style.color = kind === "err" ? "#B42318" : kind === "ok" ? "#0F766E" : "var(--muted-2)";
-  }
-  function parsePrice(raw) {
-    var s = String(raw || "").trim();
-    if (!s) return null;
-    var currency = /[$]|usd|달러/i.test(s) ? "USD" : "KRW";
-    var m = s.replace(/,/g, "").match(/(\d+(?:\.\d+)?)/);
-    if (!m) return null;
-    var n = Number(m[1]);
-    if (/만/.test(s)) n = n * 10000;
-    if (!isFinite(n) || n <= 0) return null;
-    return { amount: Math.round(n), currency: currency };
-  }
-  if (applyBtn) {
-    applyBtn.addEventListener("click", function () {
-      var agree = document.getElementById("twinAgree");
-      var name = (document.getElementById("twinName").value || "").trim();
-      var catLabel = document.getElementById("twinCat").value;
-      var know = (document.getElementById("twinKnow").value || "").trim();
-      var price = parsePrice(document.getElementById("twinPrice").value);
-      var picked = document.querySelector('input[name="twinBill"]:checked');
-      var rateMode = picked ? picked.value : "time";
-      var whoPicked = document.querySelector('input[name="twinWho"]:checked');
-      var who = whoPicked ? whoPicked.value : "person";
-
-      if (!agree || !agree.checked) { sayApply("아래 동의 항목을 확인해 주세요.", "err"); return; }
-      if (!name) { sayApply("카드에 표시할 이름을 적어 주세요.", "err"); document.getElementById("twinName").focus(); return; }
-      if (!know) { sayApply("내 노하우 한 줄을 적어 주세요.", "err"); document.getElementById("twinKnow").focus(); return; }
-      if (!price) { sayApply("상담 상품 가격을 적어 주세요. 예: 49,000원 (30분 정액)", "err"); document.getElementById("twinPrice").focus(); return; }
-      var modeLabel = "30분 정액";
-
-      /* 자격증·면허·사업자등록번호 + 증명서류 */
-      var certInfoEl = document.getElementById("twinCertInfo");
-      var certInfo = certInfoEl ? String(certInfoEl.value || "").trim() : "";
-      var certStore = window.AIDODO_TWIN_CERT;
-      var certList = certStore && typeof certStore.files === "function" ? certStore.files() : [];
-      if ((who === "biz" || who === "license") && !certInfo && !certList.length) {
-        sayApply(who === "biz"
-          ? T("사업자 전문가는 사업자등록번호를 적거나 사업자등록증을 첨부해야 접수됩니다.")
-          : T("면허·등록 전문가는 면허·등록번호를 적거나 면허증을 첨부해야 접수됩니다."), "err");
-        if (certInfoEl) { certInfoEl.focus(); certInfoEl.scrollIntoView({ behavior: "smooth", block: "center" }); }
-        return;
-      }
-      var certPayload = certList.map(function (f) { return { name: f.name, type: f.type, size: f.size, dataUrl: f.dataUrl }; });
-      var certNote = certInfo || (certPayload.length ? "증명서류 " + certPayload.length + "장 제출" : "");
-
-      sayApply(certPayload.length ? "증명서류 " + certPayload.length + "장과 신청 내용을 보내는 중…" : "신청 내용을 보내는 중…");
-      applyBtn.disabled = true;
-      fetch(API + "/v1/pro/experts/apply", {
-        method: "POST",
-        credentials: "include",
-        headers: { "Content-Type": "application/json", Accept: "application/json" },
-        body: JSON.stringify({
-          displayName: name,
-          roleTitle: catLabel,
-          category: CAT_MAP[catLabel] || "ax",
-          bio: know,
-          knowledgeSummary: know,
-          verifyType: WHO_MAP[who] || "personal",
-          rateMode: rateMode,
-          rateAmount: price.amount,
-          currency: price.currency,
-          certInfo: certInfo || undefined,
-          certFiles: certPayload.length ? certPayload : undefined,
-          applyNote: certNote || undefined,
-          agree: true,
-        }),
-      })
-        .then(function (r) { return r.json().then(function (d) { return { status: r.status, d: d }; }).catch(function () { return { status: r.status, d: {} }; }); })
-        .then(function (res) {
-          applyBtn.disabled = false;
-          if (res.status === 201 && res.d && res.d.ok) {
-            var ex = res.d.expert || {};
-            sayApply(T("접수 완료! 제출하신 자격증·증명서 확인 후 관리자가 승인하면 마켓이 열립니다.")
-              + " — " + name + " · " + catLabel + " · " + modeLabel + " " + money(price.amount, price.currency)
-              + (certPayload.length ? " · 증명서류 " + certPayload.length + "장" : (certInfo ? " · 자격 정보 접수" : ""))
-              + ". (신청 " + (ex.slug || "") + ")", "ok");
-            applyBtn.textContent = "신청 접수됨 · 관리자 승인 대기";
-            if (certStore && typeof certStore.clear === "function") certStore.clear();
-            return;
-          }
-          if (res.status === 401) {
-            sayApply("로그인 후 신청할 수 있습니다. cloud.aidodo.kr/account/ 에서 통합 로그인한 뒤 다시 눌러 주세요.", "err");
-            return;
-          }
-          if (res.status === 409 && res.d && res.d.error === "expert_application_pending") {
-            sayApply("이미 심사 중인 신청이 있습니다. 관리자 승인을 기다려 주세요.", "ok");
-            return;
-          }
-          if (res.status === 409 && res.d && res.d.error === "expert_already_listed") {
-            sayApply("이미 마켓에 게시된 전문가입니다. 수정은 관리자에게 요청해 주세요.", "ok");
-            return;
-          }
-          var f = res.d && res.d.fields ? " (" + res.d.fields.join(", ") + ")" : "";
-          var fk = res.d && Array.isArray(res.d.fields) ? res.d.fields.join(" ") : "";
-          if (/certFiles/i.test(fk)) {
-            sayApply(T("증명서류를 보내지 못했습니다 — 사진은 장당 1.5MB 이하·최대 3장(이미지·PDF)까지입니다. 줄여서 다시 올려 주세요."), "err");
-            return;
-          }
-          if (/certInfo_or_certFiles/i.test(fk)) {
-            sayApply(T("사업자·면허 전문가는 자격 정보나 증명서류 중 하나가 있어야 접수됩니다."), "err");
-            return;
-          }
-          sayApply("신청을 접수하지 못했습니다. " + (res.d && res.d.error ? res.d.error : res.status) + f, "err");
-        })
-        .catch(function () { applyBtn.disabled = false; sayApply("API에 연결하지 못했습니다. 잠시 뒤 다시 시도해 주세요.", "err"); });
-    });
-  }
 })();
 </script>
 <script>
@@ -5970,6 +5844,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
         '<span class="am-ava is-great" aria-hidden="true">' + esc(p.emoji || '🏛️') + '</span>' +
         '<div class="am-id"><p class="am-name">' + esc(p.name) + '</p>' +
         '<p class="am-loc">' + esc(meta) + '</p></div>' +
+        '<span class="am-badge is-example">' + T('예시 · 비상담') + '</span>' +
       '</div>' +
       '<p class="am-tagline">' + esc(loc(p, 'tagline')) + '</p>' +
       '<p class="am-bio">' + esc(loc(p, 'bio')) + '</p>' +
@@ -6354,8 +6229,10 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     );
   }
 
+  /* 판크 실제 명함(위)과 성인·위인 10인(아래 구분선 뒤 · 예시·비상담)을 함께 연다 — 상담 메뉴에는 판크 실제 명함만 */
   window.AIDODO_AMATEUR_VIEW = function () {
-    setTab(tabFromHash());
+    if (!AM.panc.loaded) pancSearch('');
+    loadGreats();
   };
   if (document.getElementById('view-amateur') && !document.getElementById('view-amateur').hidden) {
     window.AIDODO_AMATEUR_VIEW();
@@ -6488,13 +6365,13 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     }
     if (shelfWho) {
       shelfWho.className = 'shelf-who' + (mem ? ' is-on' : (demo ? ' is-demo' : ''));
-      shelfWho.textContent = mem ? (memberName() ? TV('{name} 님 · 통합 로그인', { name: memberName() }) : T('통합 로그인')) : (demo ? T('로그인 체험 중 · 이 브라우저에만 저장') : T('비로그인 — 둘러보기만'));
+      shelfWho.textContent = mem ? (memberName() ? TV('{name} 님 · 통합 로그인', { name: memberName() }) : T('통합 로그인')) : T('비로그인 — 완전 비공개 · 로그인 후 열림');
     }
     if (shelfDemoBtn) {
       shelfDemoBtn.setAttribute('aria-pressed', demo ? 'true' : 'false');
       shelfDemoBtn.textContent = demo ? T('체험 끄기') : T('로그인 체험');
     }
-    var unlocked = isAuthed();
+    var unlocked = member(); /* 완전 비공개 — 통합 로그인(실제 회원) 후에만 예시 데이터·입력 폼을 연다 */
     if (shelfLocked) shelfLocked.hidden = unlocked;
     if (shelfBody) shelfBody.hidden = !unlocked;
     if (typeof ccPaint === 'function') ccPaint();
@@ -7871,7 +7748,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     } else {
       say(T("채울 칸을 찾지 못했습니다. 아래 입력란에 직접 적어 주세요."));
     }
-    var box = document.getElementById("preview");
+    var box = document.getElementById("apply-form");
     if (box) setTimeout(function () { try { box.scrollIntoView({ behavior: "smooth", block: "start" }); } catch (e) { box.scrollIntoView(); } }, 30);
     if (knowEl) setTimeout(function () { try { knowEl.focus({ preventScroll: true }); } catch (e) {} }, 380);
   }

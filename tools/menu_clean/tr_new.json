@@ -1,0 +1,542 @@
+{
+ "30분 정액 49,000원": {
+  "en": "30-min flat rate KRW 49,000",
+  "vi": "Cố định 30 phút 49.000 KRW",
+  "ja": "30分定額 49,000ウォン",
+  "zh": "30分钟定额 49,000韩元"
+ },
+ "30분 정액 — 상담 1건 · 30분 정액": {
+  "en": "30-min flat rate — 1 consultation · 30 minutes",
+  "vi": "Cố định 30 phút — 1 buổi tư vấn · 30 phút",
+  "ja": "30分定額 — 相談1件・30分定額",
+  "zh": "30分钟定额 — 1次咨询 · 30分钟定额"
+ },
+ "40만 · 80만 · 150만 원 중 선택 · 별도 견적": {
+  "en": "Choose KRW 400k · 800k · 1.5M · separate quote",
+  "vi": "Chọn 400 nghìn · 800 nghìn · 1,5 triệu KRW · báo giá riêng",
+  "ja": "40万・80万・150万ウォンから選択・別途見積",
+  "zh": "40万 · 80万 · 150万韩元中选择 · 另行报价"
+ },
+ "AIDODO PRO · 지금 열려 있는 상담 상품 하나": {
+  "en": "AIDODO PRO · The one consultation product open now",
+  "vi": "AIDODO PRO · Sản phẩm tư vấn duy nhất đang mở",
+  "ja": "AIDODO PRO · いま開いている相談商品は一つ",
+  "zh": "AIDODO PRO · 目前唯一开放的咨询商品"
+ },
+ "API에 연결하지 못했습니다. 잠시 뒤 다시 시도해 주세요.": {
+  "en": "Could not reach the API. Please try again in a moment.",
+  "vi": "Không kết nối được API. Vui lòng thử lại sau giây lát.",
+  "ja": "APIに接続できませんでした。しばらくしてからもう一度お試しください。",
+  "zh": "无法连接 API。请稍后再试。"
+ },
+ "VAT 포함 · 지금 실제로 상담할 수 있는 전문가는 작가 리노(Lino) 1명이고, 상담 상품은 「리노 AX 진단 상담 30분 정액」 49,000원 (VAT 포함) 하나입니다. 나머지 9개 프로필은 마켓 형태를 보여 주는 예시입니다.": {
+  "en": "VAT included · Right now the only expert you can actually consult is writer Lino, and the consultation product is the Lino AX diagnosis consultation, 30 minutes at a flat KRW 49,000 (VAT included). The other 9 profiles are examples showing how the market looks.",
+  "vi": "Đã gồm VAT · Hiện chuyên gia duy nhất có thể tư vấn thực tế là tác giả Lino, và sản phẩm tư vấn là buổi tư vấn chẩn đoán AX của Lino, 30 phút cố định 49.000 KRW (đã gồm VAT). 9 hồ sơ còn lại là ví dụ minh họa cho chợ.",
+  "ja": "VAT込み · いま実際に相談できる専門家は作家リノ1名で、相談商品は「リノ AX診断相談 30分定額 49,000ウォン（VAT込み）」の一つです。残りの9プロフィールはマーケットの見え方を示す例です。",
+  "zh": "含增值税 · 目前真正可以咨询的专家只有作家 Lino 1位，咨询商品是「Lino AX 诊断咨询 30分钟定额 49,000韩元（含增值税）」这一项。其余9个简介只是展示市场样貌的示例。"
+ },
+ "[AIDODO PRO 기업 도입 · 제휴 신청]": {
+  "en": "[AIDODO PRO — Company adoption / partnership request]",
+  "vi": "[AIDODO PRO — Đăng ký doanh nghiệp triển khai · hợp tác]",
+  "ja": "[AIDODO PRO 企業導入・提携申込]",
+  "zh": "[AIDODO PRO 企业导入 · 合作申请]"
+ },
+ "[AIDODO PRO 전문가 등록 신청]": {
+  "en": "[AIDODO PRO — Expert registration request]",
+  "vi": "[AIDODO PRO — Đăng ký chuyên gia]",
+  "ja": "[AIDODO PRO 専門家登録申込]",
+  "zh": "[AIDODO PRO 专家登记申请]"
+ },
+ "가족 보관함과 최근 대화는 내 계정에만 남는 기록입니다. 로그인 전에는 이 안내만 보이고, 가족 모델·최근 대화·등록 관리 같은 예시 데이터와 입력 폼은 통합 로그인(cloud.aidodo.kr) 뒤에만 열립니다.": {
+  "en": "Family vault and recent conversations are records kept only in my account. Before sign-in only this notice is shown; sample data and input forms such as family models, recent conversations, and registration management open only after unified sign-in (cloud.aidodo.kr).",
+  "vi": "Kho gia đình và cuộc trò chuyện gần đây là dữ liệu chỉ lưu trong tài khoản của tôi. Trước khi đăng nhập chỉ hiển thị thông báo này; dữ liệu mẫu và biểu mẫu nhập như mô hình gia đình, trò chuyện gần đây, quản lý đăng ký chỉ mở sau khi đăng nhập hợp nhất (cloud.aidodo.kr).",
+  "ja": "家族保管庫と最近の会話は私のアカウントにだけ残る記録です。ログイン前はこの案内だけが表示され、家族モデル・最近の会話・登録管理などの例データと入力フォームは統合ログイン（cloud.aidodo.kr）後にだけ開きます。",
+  "zh": "家庭保管箱和最近对话是只保存在我账户里的记录。登录前只显示此说明，家庭模型、最近对话、登记管理等示例数据和输入表单只有在统一登录（cloud.aidodo.kr）后才开放。"
+ },
+ "공개 방문자에게는 예시 데이터도 보여 드리지 않습니다.": {
+  "en": "Public visitors are not shown any sample data.",
+  "vi": "Khách công khai không được xem dữ liệu mẫu.",
+  "ja": "公開訪問者には例データも表示しません。",
+  "zh": "不会向公开访客显示任何示例数据。"
+ },
+ "기업 도입 · 제휴·협업": {
+  "en": "Company adoption · partnership",
+  "vi": "Doanh nghiệp triển khai · hợp tác",
+  "ja": "企業導入・提携・協業",
+  "zh": "企业导入 · 合作·协作"
+ },
+ "내 노하우 한 줄을 적어 주세요.": {
+  "en": "Please write your know-how in one line.",
+  "vi": "Vui lòng viết một dòng bí quyết của bạn.",
+  "ja": "ノウハウを一行で書いてください。",
+  "zh": "请用一行写下您的专长。"
+ },
+ "내 명함·기록으로 만든 나의 AI 분신 — 본인 인증한 실제 사람만": {
+  "en": "My AI twin made from my card and records — only real, identity-verified people",
+  "vi": "AI phân thân của tôi tạo từ danh thiếp và ghi chép — chỉ người thật đã xác minh danh tính",
+  "ja": "私の名刺・記録で作った私のAI分身 — 本人認証した実在の人のみ",
+  "zh": "用我的名片和记录打造的我自己的AI分身 — 仅限完成本人认证的真实人物"
+ },
+ "내 서랍 · 가족 보관함은 완전 비공개입니다": {
+  "en": "My Drawer · Family vault is completely private",
+  "vi": "Ngăn của tôi · Kho gia đình hoàn toàn riêng tư",
+  "ja": "マイ引き出し・家族保管庫は完全非公開です",
+  "zh": "我的抽屉 · 家庭保管箱完全私密"
+ },
+ "내 일을 대신 챙겨 주는 개인 AI 비서": {
+  "en": "A personal AI assistant that takes care of my work",
+  "vi": "Trợ lý AI cá nhân lo giúp công việc của tôi",
+  "ja": "私の仕事を代わりに世話する個人AI秘書",
+  "zh": "替我打理事务的个人AI秘书"
+ },
+ "노하우·자격을 올려 마켓 입점 신청 · 확인 뒤 게시": {
+  "en": "Upload know-how and credentials to apply for the market · listed after review",
+  "vi": "Đăng bí quyết và chứng chỉ để xin vào chợ · công bố sau khi duyệt",
+  "ja": "ノウハウ・資格を上げてマーケット入店申請 · 確認後に掲載",
+  "zh": "上传专长和资质申请入驻市场 · 审核后发布"
+ },
+ "동서양의 성인과 거장 10인입니다. 공개된 기록·저서·어록만으로 재구성한 비상담 예시이며 상담 상품·결제가 없습니다. 지금 내 일과 삶의 문제를 그 사람의 사상으로 되묻는 인사이트 대화입니다.": {
+  "en": "Ten sages and greats of East and West. Reconstructed only from public records, books, and sayings — an example not for consultation, with no consultation product or payment. An insight dialogue that asks back about your work and life through their thought.",
+  "vi": "Mười bậc hiền triết và danh nhân Đông Tây. Được dựng lại chỉ từ ghi chép, sách và lời nói công khai — ví dụ không dùng để tư vấn, không có sản phẩm tư vấn hay thanh toán. Cuộc trò chuyện sâu sắc phản chiếu công việc và đời sống của bạn qua tư tưởng của họ.",
+  "ja": "東西の聖人と偉人10人です。公開された記録・著書・語録だけから再構成した非相談の例で、相談商品・決済はありません。いまの仕事と暮らしの悩みをその人の思想で問い返すインサイト対話です。",
+  "zh": "东西方圣人与伟人10位。仅根据公开记录、著作、语录重构的非咨询示例，没有咨询商品或付款。用他们的思想反问你当下工作与生活中的问题，是一场洞见对话。"
+ },
+ "로그인 후 신청할 수 있습니다. cloud.aidodo.kr/account/ 에서 통합 로그인한 뒤 다시 눌러 주세요.": {
+  "en": "You can apply after signing in. Sign in with unified login at cloud.aidodo.kr/account/ and press again.",
+  "vi": "Bạn có thể đăng ký sau khi đăng nhập. Hãy đăng nhập hợp nhất tại cloud.aidodo.kr/account/ rồi nhấn lại.",
+  "ja": "ログイン後に申請できます。cloud.aidodo.kr/account/ で統合ログインしてからもう一度押してください。",
+  "zh": "登录后即可申请。请在 cloud.aidodo.kr/account/ 统一登录后再次点击。"
+ },
+ "리노 AX 진단 상담": {
+  "en": "Lino AX diagnosis consultation",
+  "vi": "Tư vấn chẩn đoán AX của Lino",
+  "ja": "リノ AX診断相談",
+  "zh": "Lino AX 诊断咨询"
+ },
+ "리노 AX 진단 상담 30분 · 49,000원 (VAT 포함)": {
+  "en": "Lino AX diagnosis consultation, 30 min · KRW 49,000 (VAT included)",
+  "vi": "Tư vấn chẩn đoán AX của Lino 30 phút · 49.000 KRW (đã gồm VAT)",
+  "ja": "リノ AX診断相談 30分 · 49,000ウォン（VAT込み）",
+  "zh": "Lino AX 诊断咨询 30分钟 · 49,000韩元（含增值税）"
+ },
+ "미리보기는 입력한 내용을 이 브라우저 안에서만 그립니다. 전송은 아래 「신청서 접수하기」를 눌러야 됩니다.": {
+  "en": "The preview draws your input only inside this browser. It is sent only when you press 「Submit application」 below.",
+  "vi": "Bản xem trước chỉ vẽ nội dung bạn nhập trong trình duyệt này. Chỉ được gửi khi bạn nhấn 「Gửi đơn đăng ký」 bên dưới.",
+  "ja": "プレビューは入力内容をこのブラウザ内だけで描きます。送信は下の「申請書を送信」を押したときだけです。",
+  "zh": "预览只在您的浏览器内绘制输入内容。按下方的「提交申请」后才会发送。"
+ },
+ "분신": {
+  "en": "Twin",
+  "vi": "Phân thân",
+  "ja": "分身",
+  "zh": "分身"
+ },
+ "분야·노하우·상담 가격을 채우고 <b>카드 미리보기</b>를 누르면, 이 자리에 24시간 조율하는 분신 카드가 그려집니다. 입력한 내용은 서버로 보내지 않습니다.": {
+  "en": "Fill in field, know-how, and consultation price and press <b>Preview card</b>; a twin card that coordinates 24/7 will appear here. Your input is not sent to the server.",
+  "vi": "Điền lĩnh vực, bí quyết và giá tư vấn rồi nhấn <b>Xem trước thẻ</b>; thẻ phân thân điều phối 24/7 sẽ hiện ở đây. Nội dung nhập không gửi lên máy chủ.",
+  "ja": "分野・ノウハウ・相談価格を入れ、<b>カードプレビュー</b>を押すと、24時間調整する分身カードがここに描かれます。入力内容はサーバーに送信されません。",
+  "zh": "填入场域、专长和咨询价格后按 <b>卡片预览</b>，这里会画出24小时协调的分身卡片。输入内容不会发送到服务器。"
+ },
+ "비로그인 — 완전 비공개 · 로그인 후 열림": {
+  "en": "Not signed in — fully private · opens after sign-in",
+  "vi": "Chưa đăng nhập — hoàn toàn riêng tư · mở sau khi đăng nhập",
+  "ja": "未ログイン — 完全非公開・ログイン後に開く",
+  "zh": "未登录 — 完全私密 · 登录后开放"
+ },
+ "사업자등록번호 (선택)": {
+  "en": "Business registration number (optional)",
+  "vi": "Mã số đăng ký kinh doanh (tùy chọn)",
+  "ja": "事業者登録番号（任意）",
+  "zh": "营业执照号（可选）"
+ },
+ "상담 고객용 · 상담 상품 하나 · 판크 연결": {
+  "en": "For consultees · one consultation product · PANC connect",
+  "vi": "Dành cho khách tư vấn · một sản phẩm tư vấn · kết nối PANC",
+  "ja": "相談者向け・相談商品は一つ・PANC連携",
+  "zh": "面向咨询客户 · 一项咨询商品 · PANC 连接"
+ },
+ "상담 뒤 심화 과정 신청": {
+  "en": "Advanced program after consultation",
+  "vi": "Chương trình chuyên sâu sau tư vấn",
+  "ja": "相談後の深化プログラム",
+  "zh": "咨询后的深化课程"
+ },
+ "상담 신청": {
+  "en": "Request consultation",
+  "vi": "Đăng ký tư vấn",
+  "ja": "相談申込",
+  "zh": "申请咨询"
+ },
+ "상담 신청 — 리노 AX 진단 상담 30분": {
+  "en": "Request consultation — Lino AX diagnosis, 30 min",
+  "vi": "Đăng ký tư vấn — chẩn đoán AX của Lino 30 phút",
+  "ja": "相談申込 — リノ AX診断 30分",
+  "zh": "申请咨询 — Lino AX 诊断 30分钟"
+ },
+ "상담 신청은 리노 명함으로": {
+  "en": "Request consultation via Lino's card",
+  "vi": "Đăng ký tư vấn qua danh thiếp của Lino",
+  "ja": "相談申込はリノ名刺から",
+  "zh": "通过 Lino 名片申请咨询"
+ },
+ "상담 신청하기 · 30분 정액 49,000원": {
+  "en": "Request consultation · 30 min flat KRW 49,000",
+  "vi": "Đăng ký tư vấn · 30 phút cố định 49.000 KRW",
+  "ja": "相談を申し込む · 30分定額 49,000ウォン",
+  "zh": "申请咨询 · 30分钟定额 49,000韩元"
+ },
+ "서비스 안내 · 상담 고객용": {
+  "en": "Service guide · for consultees",
+  "vi": "Hướng dẫn dịch vụ · dành cho khách tư vấn",
+  "ja": "サービス案内・相談者向け",
+  "zh": "服务指南 · 面向咨询客户"
+ },
+ "세금계산서 수취 이메일 (선택)": {
+  "en": "Tax invoice email (optional)",
+  "vi": "Email nhận hóa đơn (tùy chọn)",
+  "ja": "請求書受取メール（任意）",
+  "zh": "发票接收邮箱（可选）"
+ },
+ "신청 전 안내 · 입점 자격 — 개인도, 사업자도": {
+  "en": "Before you apply · listing eligibility — individuals and businesses",
+  "vi": "Trước khi đăng ký · điều kiện vào chợ — cá nhân và doanh nghiệp",
+  "ja": "申込前の案内・入店資格 — 個人も事業者も",
+  "zh": "申请前说明 · 入驻资格 — 个人和企业均可"
+ },
+ "신청 종류를 고르고, 필요한 칸만 채워 주세요": {
+  "en": "Choose the application type and fill in only the fields you need",
+  "vi": "Chọn loại đăng ký và chỉ điền các ô cần thiết",
+  "ja": "申込種類を選び、必要な欄だけ記入してください",
+  "zh": "选择申请类型，只填写需要的栏目"
+ },
+ "신청은 이 한 곳에서 합니다": {
+  "en": "Everything starts with this one application",
+  "vi": "Mọi đăng ký đều bắt đầu tại một nơi này",
+  "ja": "申込はこの一か所で行います",
+  "zh": "所有申请都在此处一站完成"
+ },
+ "신청을 접수하지 못했습니다.": {
+  "en": "Could not submit the application.",
+  "vi": "Không thể gửi đơn đăng ký.",
+  "ja": "申請を受け付けられませんでした。",
+  "zh": "未能提交申请。"
+ },
+ "아래 동의 항목을 확인해 주세요.": {
+  "en": "Please check the consent box below.",
+  "vi": "Vui lòng tích ô đồng ý bên dưới.",
+  "ja": "下の同意項目にチェックしてください。",
+  "zh": "请勾选下方的同意项。"
+ },
+ "안내": {
+  "en": "Guide",
+  "vi": "Hướng dẫn",
+  "ja": "案内",
+  "zh": "指南"
+ },
+ "앱 안에서는 메일 앱이 열리지 않습니다. 서류는 아래 「통합 신청서」에서 바로 올리고, 문의는 「AI 상담으로 문의하기」로 하실 수 있습니다.": {
+  "en": "Email apps do not open inside the app. Upload documents directly in the 「Unified application」 below, and ask questions through 「Ask via AI chat」.",
+  "vi": "Trong ứng dụng không mở được ứng dụng email. Hãy tải giấy tờ trực tiếp ở 「Đơn đăng ký hợp nhất」 bên dưới, hỏi điều qua 「Hỏi qua AI chat」.",
+  "ja": "アプリ内ではメールアプリが開きません。書類は下の「統合申請書」からそのまま上げ、問い合わせは「AI相談で問い合わせる」からできます。",
+  "zh": "在应用内无法打开邮件应用。请在下方的「统一申请书」直接上传文件，咨询请用「通过AI咨询提问」。"
+ },
+ "어떻게 돈이 되나? · 전문가용": {
+  "en": "How it earns · for experts",
+  "vi": "Cách tạo thu nhập · dành cho chuyên gia",
+  "ja": "どう稼ぐか・専門家向け",
+  "zh": "如何赚钱 · 专家版"
+ },
+ "여기부터는 상담 상품이 아닙니다 — 예시 · 비상담": {
+  "en": "Below this line is not a consultation product — example · not for consultation",
+  "vi": "Từ đây trở xuống không phải sản phẩm tư vấn — ví dụ · không tư vấn",
+  "ja": "ここから先は相談商品ではありません — 例・非相談",
+  "zh": "以下内容不是咨询商品 — 示例 · 非咨询"
+ },
+ "예: 20명 팀에 AI 분신을 붙이고 싶습니다. / 번역 전문가 제휴를 제안하고 싶습니다.": {
+  "en": "e.g. I'd like to add an AI twin to my 20-person team. / I'd like to propose a partnership as a translation expert.",
+  "vi": "VD: Tôi muốn gắn AI phân thân cho đội 20 người. / Tôi muốn đề nghị hợp tác với vai trò chuyên gia dịch thuật.",
+  "ja": "例：20人のチームにAI分身を付けたいです。／翻訳専門家として提携を提案したいです。",
+  "zh": "例：想给20人的团队配上AI分身。／想以翻译专家身份提出合作。"
+ },
+ "예: 케이알시스 · 활동명": {
+  "en": "e.g. KRSYS · activity name",
+  "vi": "VD: KRSYS · tên hoạt động",
+  "ja": "例：KRSYS・活動名",
+  "zh": "例：KRSYS · 活动名称"
+ },
+ "예시 · 비상담": {
+  "en": "Example · not for consultation",
+  "vi": "Ví dụ · không tư vấn",
+  "ja": "例・非相談",
+  "zh": "示例 · 非咨询"
+ },
+ "예시 · 비상담 · AI 역사 페르소나": {
+  "en": "Example · not for consultation · AI historical persona",
+  "vi": "Ví dụ · không tư vấn · nhân vật lịch sử AI",
+  "ja": "例・非相談・AI歴史ペルソナ",
+  "zh": "示例 · 非咨询 · AI 历史人物"
+ },
+ "완전 비공개 · 통합 로그인 후 열림": {
+  "en": "Fully private · opens after unified sign-in",
+  "vi": "Hoàn toàn riêng tư · mở sau khi đăng nhập hợp nhất",
+  "ja": "完全非公開・統合ログイン後に開く",
+  "zh": "完全私密 · 统一登录后开放"
+ },
+ "용어 한 줄 설명": {
+  "en": "Terms in one line",
+  "vi": "Giải thích thuật ngữ một dòng",
+  "ja": "用語を一行で説明",
+  "zh": "术语一行说明"
+ },
+ "이 안내대로 아래 신청서 작성하기": {
+  "en": "Fill in the application below with this guide",
+  "vi": "Điền đơn đăng ký bên dưới theo hướng dẫn này",
+  "ja": "この案内のまま下の申請書を記入する",
+  "zh": "按此说明填写下方申请书"
+ },
+ "이 화면은 상담 고객이 보는 안내·요금이며, 상담 상품과 요금만 적습니다.": {
+  "en": "This page is the guide and pricing for consultees and covers only the consultation product and its price.",
+  "vi": "Trang này là hướng dẫn và giá cho khách tư vấn, chỉ ghi sản phẩm tư vấn và giá.",
+  "ja": "この画面は相談者が見る案内・料金で、相談商品と料金だけを書いています。",
+  "zh": "此页面是咨询客户查看的指南与费用，只列出咨询商品和价格。"
+ },
+ "이미 마켓에 게시된 전문가입니다. 수정은 관리자에게 요청해 주세요.": {
+  "en": "There is already an application under review. Please wait for the administrator's approval.",
+  "vi": "Đã có đơn đang được xét duyệt. Vui lòng chờ quản trị viên phê duyệt.",
+  "ja": "すでに審査中の申請があります。管理者の承認をお待ちください。",
+  "zh": "已有正在审核的申请。请等待管理员批准。"
+ },
+ "이미 심사 중인 신청이 있습니다. 관리자 승인을 기다려 주세요.": {
+  "en": "This expert is already listed on the market. Ask the administrator for changes.",
+  "vi": "Chuyên gia này đã được đăng trên chợ. Hãy nhờ quản trị viên sửa đổi.",
+  "ja": "すでにマーケットに掲載された専門家です。修正は管理者にご依頼ください。",
+  "zh": "该专家已在市场上架。修改请向管理员申请。"
+ },
+ "입점 자격 · 활동 유형": {
+  "en": "Listing eligibility · activity type",
+  "vi": "Điều kiện vào chợ · loại hoạt động",
+  "ja": "入店資格・活動タイプ",
+  "zh": "入驻资格 · 活动类型"
+ },
+ "입점 자격 안내 + 신청서 하나": {
+  "en": "Eligibility guide + one application",
+  "vi": "Hướng dẫn điều kiện + một đơn đăng ký",
+  "ja": "入店資格案内＋申請書一つ",
+  "zh": "入驻资格说明 + 一份申请书"
+ },
+ "자격 정보 접수": {
+  "en": "Credential info received",
+  "vi": "Đã nhận thông tin chứng chỉ",
+  "ja": "資格情報を受け付けました",
+  "zh": "已接收资质信息"
+ },
+ "전문가 등록 (내 분신 올리기)": {
+  "en": "Expert registration (upload my twin)",
+  "vi": "Đăng ký chuyên gia (đưa phân thân của tôi lên)",
+  "ja": "専門家登録（私の分身を載せる）",
+  "zh": "专家登记（上传我的分身）"
+ },
+ "전문가 등록(내 분신 올리기), 기업 도입·제휴, 상담 뒤 심화 과정 신청을 하나의 신청서로 받습니다. 신청 종류를 고르면 그에 맞는 칸만 열리고, 입점 자격은 바로 아래 안내를 그대로 이어서 확인합니다.": {
+  "en": "One application covers expert registration (uploading my twin), company adoption/partnership, and advanced program requests after consultation. Choose a type and only the matching fields open; listing eligibility is explained just above.",
+  "vi": "Một đơn này nhận cả đăng ký chuyên gia (đưa phân thân của tôi lên), triển khai doanh nghiệp/hợp tác và chương trình chuyên sâu sau tư vấn. Chọn loại đăng ký thì chỉ mở các ô tương ứng; điều kiện vào chợ được giải thích ngay bên trên.",
+  "ja": "専門家登録（私の分身を載せる）、企業導入・提携、相談後の深化プログラムの申込を一つの申請書で受けます。種類を選ぶと対応する欄だけが開き、入店資格はすぐ上の案内で確認できます。",
+  "zh": "专家登记（上传我的分身）、企业导入·合作、咨询后的深化课程申请都用这一份申请书受理。选择类型后只开放对应栏目，入驻资格请见上方说明。"
+ },
+ "전문가 등록, 상담 뒤 심화 과정, 기업 도입·제휴가 모두 이 신청서 하나로 접수됩니다. AIDODO PRO 전문가 마켓 본부가 1영업일 안에 회신하며, 신청 단계에서 결제하지 않습니다.": {
+  "en": "Expert registration, advanced programs after consultation, and company adoption/partnership are all received through this one application. The AIDODO PRO expert market team replies within 1 business day, and nothing is paid at application.",
+  "vi": "Đăng ký chuyên gia, chương trình chuyên sâu sau tư vấn và triển khai doanh nghiệp/hợp tác đều được tiếp nhận qua một đơn này. Bộ phận chợ chuyên gia AIDODO PRO phản hồi trong vòng 1 ngày làm việc và không thanh toán gì khi đăng ký.",
+  "ja": "専門家登録、相談後の深化プログラム、企業導入・提携は、すべてこの申請書一つで受け付けます。AIDODO PRO専門家マーケット本部が1営業日以内に返信し、申込段階では決済しません。",
+  "zh": "专家登记、咨询后的深化课程、企业导入·合作都通过这一份申请书受理。AIDODO PRO 专家市场本部会在1个工作日内回复，申请阶段不付款。"
+ },
+ "전문가 수익 구조 · 정산": {
+  "en": "Expert earnings & settlement",
+  "vi": "Thu nhập chuyên gia · quyết toán",
+  "ja": "専門家の収益構造・精算",
+  "zh": "专家收益结构 · 结算"
+ },
+ "전문가 수익 구조 · 정산 보기 →": {
+  "en": "See expert earnings & settlement →",
+  "vi": "Xem cấu trúc thu nhập · quyết toán →",
+  "ja": "専門家の収益構造・精算を見る →",
+  "zh": "查看专家收益结构 · 结算 →"
+ },
+ "전문가 신청": {
+  "en": "Expert application",
+  "vi": "Đăng ký chuyên gia",
+  "ja": "専門家申請",
+  "zh": "专家申请"
+ },
+ "전문가 신청 · 기업 도입": {
+  "en": "Expert application · company adoption",
+  "vi": "Đăng ký chuyên gia · triển khai doanh nghiệp",
+  "ja": "専門家申請・企業導入",
+  "zh": "专家申请 · 企业导入"
+ },
+ "전문가 신청 · 기업 도입 · 상담 심화 — 신청서 하나": {
+  "en": "Expert application · company adoption · consultation advanced — one application",
+  "vi": "Đăng ký chuyên gia · triển khai doanh nghiệp · chuyên sâu sau tư vấn — một đơn",
+  "ja": "専門家申請・企業導入・相談後の深化 — 申請書一つ",
+  "zh": "专家申请 · 企业导入 · 咨询深化 — 一份申请书"
+ },
+ "전문가 정산 배분은 「전문가 수익 구조」 메뉴에서 안내합니다.": {
+  "en": "Expert settlement split is explained in the 「Expert earnings」 menu.",
+  "vi": "Tỷ lệ quyết toán cho chuyên gia được giải thích tại menu 「Thu nhập chuyên gia」.",
+  "ja": "専門家の精算配分は「専門家の収益構造」メニューで案内します。",
+  "zh": "专家结算比例请在「专家收益结构」菜单查看。"
+ },
+ "전문가용 · 어떻게 돈이 되나? · 60:40": {
+  "en": "For experts · how it earns · 60:40",
+  "vi": "Dành cho chuyên gia · cách tạo thu nhập · 60:40",
+  "ja": "専門家向け・どう稼ぐか・60:40",
+  "zh": "专家版 · 如何赚钱 · 60:40"
+ },
+ "전문가의 노하우로 24시간 먼저 상담·조율하는 AI": {
+  "en": "An AI that consults and coordinates first, 24 hours a day, with the expert's know-how",
+  "vi": "AI dùng bí quyết của chuyên gia để tư vấn và điều phối trước, 24 giờ mỗi ngày",
+  "ja": "専門家のノウハウで24時間まず相談・調整するAI",
+  "zh": "用专家的专长24小时先咨询、先协调的AI"
+ },
+ "접수되면 서버에 신청 내용이 저장되고, 등록하신 이메일로 접수 확인 메일이 발송됩니다. 메일은 AIDODO 접수 시스템의 공통 서식이며, 신청 종류·회사명·담당자가 함께 표시됩니다.": {
+  "en": "After submission, your application is saved on the server and a confirmation email is sent to your address. The email uses the common AIDODO intake format and shows the application type, company, and contact name.",
+  "vi": "Sau khi gửi, nội dung được lưu trên máy chủ và email xác nhận sẽ được gửi tới địa chỉ của bạn. Email theo mẫu tiếp nhận chung của AIDODO, hiển thị loại đăng ký, tên công ty, người phụ trách.",
+  "ja": "送信すると申請内容がサーバーに保存され、ご登録のメールに受付確認メールが送られます。メールはAIDODO受付システムの共通様式で、申込種類・会社名・担当者が一緒に表示されます。",
+  "zh": "提交后申请内容会保存到服务器，并向您登记的邮箱发送确认邮件。邮件采用 AIDODO 受理系统的通用格式，同时显示申请类型、公司名和负责人。"
+ },
+ "증명서류 {n}장": {
+  "en": "{n} document(s)",
+  "vi": "{n} tài liệu",
+  "ja": "証明書類{n}枚",
+  "zh": "{n}份证明文件"
+ },
+ "카드에 표시할 이름을 적어 주세요.": {
+  "en": "Please enter the name to show on the card.",
+  "vi": "Vui lòng nhập tên hiển thị trên thẻ.",
+  "ja": "カードに表示する名前を入力してください。",
+  "zh": "请输入卡片上显示的名称。"
+ },
+ "통합 로그인을 하면 어느 기기에서든 이어지고, 대화·과금·정산도 같은 계정으로 기록됩니다.": {
+  "en": "Once you sign in with unified login, it follows you across devices, and conversations, charges, and settlement are recorded under the same account.",
+  "vi": "Sau khi đăng nhập hợp nhất, dữ liệu theo bạn trên mọi thiết bị, và hội thoại, phí, quyết toán đều ghi vào cùng một tài khoản.",
+  "ja": "統合ログインするとどの端末でも引き継がれ、会話・課金・精算も同じアカウントに記録されます。",
+  "zh": "统一登录后可在任何设备上继续，对话、计费、结算都记录在同一账户下。"
+ },
+ "통합 신청서 · 1분": {
+  "en": "Unified application · 1 minute",
+  "vi": "Đơn đăng ký hợp nhất · 1 phút",
+  "ja": "統合申請書・1分",
+  "zh": "统一申请书 · 1分钟"
+ },
+ "통합 신청서로 바로 가기": {
+  "en": "Go straight to the unified application",
+  "vi": "Đến ngay đơn đăng ký hợp nhất",
+  "ja": "統合申請書へすぐ移動",
+  "zh": "直接前往统一申请书"
+ },
+ "팀·회사 도입, 제휴·협업 문의": {
+  "en": "Team/company adoption, partnership inquiry",
+  "vi": "Triển khai đội/nhóm · doanh nghiệp, hợp tác",
+  "ja": "チーム・会社への導入、提携・協業の相談",
+  "zh": "团队、公司导入，合作咨询"
+ },
+ "판크 실제 명함 — 실제 사람과 대화": {
+  "en": "Real PANC cards — talk to real people",
+  "vi": "Danh thiếp PANC thật — trò chuyện với người thật",
+  "ja": "PANC実名刺 — 実在の人と対話",
+  "zh": "PANC 真实名片 — 与真实的人对话"
+ },
+ "판크(PANC)": {
+  "en": "PANC",
+  "vi": "PANC",
+  "ja": "PANC",
+  "zh": "PANC"
+ },
+ "판크(PANC) = 내 명함으로 만든 나의 AI 분신": {
+  "en": "PANC = my AI twin made from my card and records",
+  "vi": "PANC = phân thân AI của tôi tạo từ danh thiếp và ghi chép",
+  "ja": "PANC＝私の名刺で作った私のAI分身",
+  "zh": "PANC = 用我的名片打造的我的AI分身"
+ },
+ "판크(PANC)는 내 명함·기록으로 만든 나의 AI 분신입니다. 아래 판크 실제 명함은 본인이 인증한 실제 사람의 AI입니다. 상담 마켓의 상담 상품은 「리노 AX 진단 상담 30분 정액 49,000원 (VAT 포함)」 하나이고, 성인·위인 10인은 상담 상품이 아니라 공개 기록으로 재구성한 예시 · 비상담 AI 역사 페르소나입니다(맨 아래 구분선 뒤).": {
+  "en": "PANC is my AI twin made from my card and records. The real PANC cards below are AI of real people who verified themselves. The only consultation product in the market is the Lino AX diagnosis consultation, 30 minutes at a flat KRW 49,000 (VAT included); the 10 sages and greats are examples not for consultation — AI historical personas reconstructed from public records (behind the divider at the bottom).",
+  "vi": "PANC là AI phân thân của tôi tạo từ danh thiếp và ghi chép. Các danh thiếp PANC thật bên dưới là AI của người thật đã tự xác minh. Sản phẩm tư vấn duy nhất của chợ là buổi tư vấn chẩn đoán AX của Lino 30 phút cố định 49.000 KRW (đã gồm VAT); 10 bậc hiền triết và danh nhân là ví dụ không tư vấn — nhân vật lịch sử AI dựng từ ghi chép công khai (sau đường phân cách dưới cùng).",
+  "ja": "PANCは私の名刺・記録で作った私のAI分身です。下のPANC実名刺は本人が認証した実在の人のAIです。マーケットの相談商品は「リノ AX診断相談 30分定額 49,000ウォン（VAT込み）」の一つで、聖人・偉人10人は相談商品ではなく、公開記録から再構成した例・非相談のAI歴史ペルソナです（一番下の区切り線の先）。",
+  "zh": "PANC 是用我的名片和记录打造的我的AI分身。下方的 PANC 真实名片是完成本人认证的真实人物的AI。市场的咨询商品只有「Lino AX 诊断咨询 30分钟定额 49,000韩元（含增值税）」一项；圣人与伟人10位不是咨询商品，而是根据公开记录重构的示例·非咨询 AI 历史人物（在最下方分隔线之后）。"
+ },
+ "피클(Pickle)": {
+  "en": "Pickle",
+  "vi": "Pickle",
+  "ja": "Pickle",
+  "zh": "Pickle"
+ },
+ "피클(Pickle) = 내 개인 AI 비서 · 한 줄 복사": {
+  "en": "Pickle = my personal AI assistant · copy one line",
+  "vi": "Pickle = trợ lý AI cá nhân · sao chép một dòng",
+  "ja": "Pickle＝私の個人AI秘書・一言コピー",
+  "zh": "Pickle = 我的个人AI秘书 · 复制一行"
+ },
+ "필요할 때만 · 별도 견적 (안내)": {
+  "en": "Only when needed · separate quote (guide)",
+  "vi": "Chỉ khi cần · báo giá riêng (hướng dẫn)",
+  "ja": "必要なときだけ・別途見積（案内）",
+  "zh": "仅在需要时 · 另行报价（说明）"
+ },
+ "하고 싶은 것": {
+  "en": "What you want to do",
+  "vi": "Điều bạn muốn làm",
+  "ja": "やりたいこと",
+  "zh": "想做的事"
+ },
+ "현재 이 분야의 실제 상담 가능 전문가는 준비 중입니다 · 작가 리노 1명 상담 가능": {
+  "en": "No real expert is available in this field yet · writer Lino (1) is available",
+  "vi": "Lĩnh vực này chưa có chuyên gia tư vấn thực tế · tác giả Lino (1) có thể tư vấn",
+  "ja": "この分野の実相談可能な専門家は準備中です · 作家リノ1名が相談可能",
+  "zh": "该领域的真实可咨询专家正在准备中 · 作家 Lino 1位可咨询"
+ },
+ "홈": {
+  "en": "Home",
+  "vi": "Trang chủ",
+  "ja": "ホーム",
+  "zh": "首页"
+ },
+ "홈 · 상담 상품": {
+  "en": "Home · consultation product",
+  "vi": "Trang chủ · sản phẩm tư vấn",
+  "ja": "ホーム・相談商品",
+  "zh": "首页 · 咨询商品"
+ },
+ "회사 · 상호 / 활동명": {
+  "en": "Company / activity name",
+  "vi": "Công ty / tên hoạt động",
+  "ja": "会社・屋号／活動名",
+  "zh": "公司 · 商号／活动名称"
+ },
+ "회사 규모·도입하고 싶은 업무·일정을 적어 주시면 담당 본부가 1영업일 안에 회신합니다.": {
+  "en": "Tell us your company size, the work you want to adopt, and your schedule, and the responsible team will reply within 1 business day.",
+  "vi": "Cho biết quy mô công ty, công việc muốn triển khai và lịch mong muốn, bộ phận phụ trách sẽ phản hồi trong 1 ngày làm việc.",
+  "ja": "会社規模・導入したい業務・日程を書いていただければ、担当本部が1営業日以内に返信します。",
+  "zh": "请写下公司规模、想导入的业务和时间安排，负责本部会在1个工作日内回复。"
+ },
+ "희망 일정 (선택)": {
+  "en": "Preferred schedule (optional)",
+  "vi": "Lịch mong muốn (tùy chọn)",
+  "ja": "希望日程（任意）",
+  "zh": "希望日程（可选）"
+ },
+ "희망만 적어 주세요. 확정은 회신에서 합니다. 원화 금액은 부가세 별도이며, 선금 50% · 잔금 50%로 진행합니다.": {
+  "en": "Just your preference. We confirm in the reply. KRW amounts exclude VAT, paid 50% deposit and 50% balance.",
+  "vi": "Chỉ là mong muốn, sẽ xác nhận trong thư phản hồi. Số tiền KRW chưa gồm VAT, thanh toán 50% cọc và 50% còn lại.",
+  "ja": "希望のみ記入してください。確定は返信で行います。ウォン金額はVAT別、前金50％・残金50％で進めます。",
+  "zh": "只写希望即可，确定在回复中确认。韩元金额不含增值税，按前款50%、余款50%进行。"
+ },
+ "🏛️ 성인 · 위인 10인 (인류 지성 대화 — 예시)": {
+  "en": "🏛️ 10 sages & greats (insight dialogue — example)",
+  "vi": "🏛️ 10 hiền triết & danh nhân (đối thoại sâu — ví dụ)",
+  "ja": "🏛️ 聖人・偉人10人（インサイト対話 — 例）",
+  "zh": "🏛️ 圣人与伟人10位（洞见对话 — 示例）"
+ },
+ "🪪 판크(PANC) 실제 명함": {
+  "en": "🪪 Real PANC cards",
+  "vi": "🪪 Danh thiếp PANC thật",
+  "ja": "🪪 PANC実名刺",
+  "zh": "🪪 PANC 真实名片"
+ }
+}

@@ -8,20 +8,63 @@
   "scope": "/",
   "id": "/",
   "display": "standalone",
-  "display_override": ["standalone", "minimal-ui", "browser"],
+  "display_override": [
+    "standalone",
+    "minimal-ui",
+    "browser"
+  ],
   "orientation": "portrait-primary",
   "background_color": "#0F172A",
   "theme_color": "#0F172A",
-  "categories": ["business", "productivity", "shopping"],
+  "categories": [
+    "business",
+    "productivity",
+    "shopping"
+  ],
   "icons": [
-    { "src": "/assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "/assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "/assets/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    {
+      "src": "/assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
   ],
   "shortcuts": [
-    { "name": "AI 분신 마켓", "short_name": "마켓", "url": "/#market", "description": "지금 팔리고 있는 AI 분신 보기" },
-    { "name": "내 분신 미리보기", "short_name": "미리보기", "url": "/#preview", "description": "세 칸으로 내 AI 분신 카드 만들기" },
-    { "name": "입점 자격", "short_name": "입점 자격", "url": "/#who", "description": "개인(무사업자)·사업자·면허 검증 기준" },
-    { "name": "리노 패키지 신청", "short_name": "패키지", "url": "/#packages", "description": "40·80·150만 원 심화 진단 신청" }
+    {
+      "name": "홈 · 상담 상품",
+      "short_name": "상담 상품",
+      "url": "/#market",
+      "description": "리노 AX 진단 상담 30분 정액 49,000원"
+    },
+    {
+      "name": "상담 신청",
+      "short_name": "상담 신청",
+      "url": "https://panc.krsys.net/c/cmxb4crzj011d8pn7jvjchriw",
+      "description": "리노 AX 진단 상담 신청"
+    },
+    {
+      "name": "통합 신청",
+      "short_name": "신청",
+      "url": "/#apply",
+      "description": "전문가 등록 · 기업 도입 · 상담 심화 신청서 하나"
+    },
+    {
+      "name": "상담 뒤 심화 과정",
+      "short_name": "심화 과정",
+      "url": "/#packages",
+      "description": "40·80·150만 원 심화 진단 안내"
+    }
   ]
 }
