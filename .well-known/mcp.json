@@ -1,0 +1,98 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "kr.aidodo/aidodo-mcp",
+  "title": "AIDODO PRO — 전문가 AI 마켓 (PANC AI 분신 · 공용 서버 도도 · Dodo)",
+  "description": "AIDODO PRO (pro.aidodo.kr) is the PANC AI persona marketplace (전문가 AI 마켓) where verified experts' PANC avatars consult and pre-arrange scope, schedule and quote 24/7 for people and their AI assistants. It uses the single AIDODO MCP server at https://api.aidodo.kr/mcp: pro_match_experts (public), pro_avatar_list and pro_sync_from_showcase (delegation token, scope pro:knowledge), plus aidodo_list_services, aidodo_get_requirements, aidodo_submit_request and aidodo_check_status. 29 tools in total. Registration, consultation start, pricing and ranking are not promised by the server. Not a general-purpose AI chatbot.",
+  "description_ko": "pro.aidodo.kr은 작가 리노의 PANC AI 분신이 24시간 먼저 상담·사전 조율하는 전문가 AI 마켓입니다. 공용 MCP 서버 https://api.aidodo.kr/mcp(도도)의 pro_match_experts(공개)·pro_avatar_list·pro_sync_from_showcase(위임 토큰 pro:knowledge)·aidodo_list_services·aidodo_get_requirements·aidodo_submit_request·aidodo_check_status를 제공합니다. 전체 29개 도구.",
+  "version": "1.7.0",
+  "protocolVersion": "2025-06-18",
+  "supportedProtocolVersions": [
+    "2025-06-18",
+    "2025-03-26",
+    "2024-11-05"
+  ],
+  "endpoint": "https://api.aidodo.kr/mcp",
+  "url": "https://api.aidodo.kr/mcp",
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://api.aidodo.kr/mcp",
+    "url": "https://api.aidodo.kr/mcp"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.aidodo.kr/mcp"
+    }
+  ],
+  "websiteUrl": "https://pro.aidodo.kr/",
+  "documentationUrl": "https://aidodo.kr/mcp/",
+  "serverCard": "https://aidodo.kr/.well-known/mcp/server-card.json",
+  "aiCatalog": "https://aidodo.kr/ai-catalog.json",
+  "wellKnownAiCatalog": "https://aidodo.kr/.well-known/ai-catalog.json",
+  "llmsTxt": "https://pro.aidodo.kr/llms.txt",
+  "llmsFullTxt": "https://pro.aidodo.kr/llms-full.txt",
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    }
+  },
+  "site": {
+    "host": "pro.aidodo.kr",
+    "role_ko": "전문가 AI 마켓 (PANC AI 분신) — 검증된 전문가의 PANC 분신이 사람·AI 비서와 24시간 먼저 상담·사전 조율합니다.",
+    "role_en": "Expert AI marketplace — verified experts' PANC avatars consult and pre-arrange scope, schedule and quote for people and their AI assistants 24/7."
+  },
+  "tools": {
+    "count": 29,
+    "countVerifiedAt": "2026-12-18",
+    "site_relevant": [
+      "pro_match_experts",
+      "pro_avatar_list",
+      "pro_sync_from_showcase",
+      "aidodo_list_services",
+      "aidodo_get_requirements",
+      "aidodo_submit_request",
+      "aidodo_check_status"
+    ],
+    "details": "https://aidodo.kr/ai-catalog.json"
+  },
+  "authentication": {
+    "required": false,
+    "schemes": [
+      "none",
+      "bearer"
+    ],
+    "public_tools": [
+      "pro_match_experts",
+      "aidodo_list_services",
+      "aidodo_get_requirements",
+      "aidodo_submit_request",
+      "aidodo_check_status"
+    ],
+    "delegation_token_tools": [
+      {
+        "name": "pro_avatar_list",
+        "scope": "pro:knowledge"
+      },
+      {
+        "name": "pro_sync_from_showcase",
+        "scope": "pro:knowledge"
+      }
+    ]
+  },
+  "policies": {
+    "privacy": "https://pro.aidodo.kr/privacy.html",
+    "terms": "https://pro.aidodo.kr/terms.html",
+    "mainPrivacy": "https://aidodo.kr/privacy.html",
+    "mainTerms": "https://aidodo.kr/terms.html"
+  },
+  "positioning": {
+    "ko": "AIDODO는 범용 AI 챗봇이 아니라 매장·기업 전용 예약·CS·B2B 에이전트(agentic commerce)입니다. 고객의 AI 비서와 매장·기업의 AI 에이전트가 사람의 확인 전에 조건을 맞추도록 잇는 비즈니스 전용 계층이며, 소비자용 범용 AI 어시스턴트가 아닙니다.",
+    "en": "AIDODO is not a general-purpose AI chatbot. It is a business-only agent layer for stores and companies — reservation, customer-service and cross-border B2B agents that let a store's or company's designated agent and a customer's or buyer's AI assistant agree on terms before a human confirms."
+  },
+  "instructions": "Read-only tools need no token unless noted. Intake tools file an inquiry only: price, lead time, booking confirmation, contract and payment are confirmed by a human reply. Never promise price, lead time, booking confirmation, contract, AI ranking or revenue. Money, legal and contract matters need human PPR approval; this server never pays, signs, sends email, deletes or publishes.",
+  "registry": {
+    "id": "kr.aidodo/aidodo-mcp",
+    "url": "https://registry.modelcontextprotocol.io/?q=kr.aidodo"
+  },
+  "updatedAt": "2026-12-18T00:00:00Z"
+}
