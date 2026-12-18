@@ -453,6 +453,7 @@ window.AIDODO_I18N.en = {
   "신청 상품": "Product",
   "신청 시각": "Submitted at",
   "신청 전에 확인하실 여섯 가지": "Six things to check before you request",
+  "신청 전에 확인하실 열 가지": "Ten things to check before you request",
   "신청 절차": "How to request",
   "신청서 · 1분": "Request · 1 minute",
   "신청서 접수": "Request received",

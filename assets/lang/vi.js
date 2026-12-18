@@ -453,6 +453,7 @@ window.AIDODO_I18N.vi = {
   "신청 상품": "Sản phẩm đăng ký",
   "신청 시각": "Thời điểm gửi",
   "신청 전에 확인하실 여섯 가지": "Sáu điều cần xem trước khi đăng ký",
+  "신청 전에 확인하실 열 가지": "Mười điều cần xem trước khi đăng ký",
   "신청 절차": "Quy trình đăng ký",
   "신청서 · 1분": "Phiếu đăng ký · 1 phút",
   "신청서 접수": "Tiếp nhận phiếu đăng ký",
