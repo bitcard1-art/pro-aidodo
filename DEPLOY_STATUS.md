@@ -6,7 +6,7 @@
 - **FAQPage JSON-LD**: 화면 `details` FAQ 6문항(결제 시점 · 40만/80만 차이 · 150만 원 조건 · 이영도 의장 직접 여부 · 준비 자료 · 세금계산서·일정)을 원문 그대로 `index.html` `<head>`에 추가.
 - **llms.txt**: `## 자주 묻는 질문 (FAQ)` 6문항 절 + `최종 갱신: 2026-12-18` 추가(기존 내용 보존).
 - **llms-full.txt 신규**: `llms.txt` 전문 + `index.html` 본문 발췌(h2 절) + 생성 고지(새 사실 없음).
-- **검증(라이브)**: `scripts/geo-monitor.mjs` **86 → 100/100 A** · AI 인용 기술 준비도 72 → 100% · 미통과 0 · 제안 0. `scripts/geo-audit.mjs` audit 모델 100/100 A.
+- **검증(라이브)**: `scripts/geo-monitor.mjs` **86 → 100/100 A** · AI 인용 기술 준비도 72 → 100% · 미통과 0 · 제안 0. `scripts/geo-audit.mjs` audit 모델은 94/100 A(조직·업체 JSON-LD 없음 — 이번 범위 아님 · 기존 상태 그대로).
 - **커밋**: `9d1d46b feat(geo): …` → main push · Pages built.
 
 ## 2026-12-17 (2차) — 🥒 피클 연결 = 원클릭 통일 (로그인하면 키 자동 발급 · 버튼 하나로 한 줄 복사)
