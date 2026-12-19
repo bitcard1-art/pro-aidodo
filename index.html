@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>AI 전문가 바로 연결 · PANC AI 분신 마켓 | AIDODO PRO</title>
+<title>오픈테스트 기간 무료 · AI 전문가 바로 연결 · PANC AI 분신 마켓 | AIDODO PRO</title>
 <meta name="description" content="지금 실제 상담할 수 있는 전문가는 작가 리노(Lino) 1명입니다. 상담 상품은 「리노 AX 진단 상담 30분 정액」 49,000원(VAT 포함) 하나이며, 나머지 9개 프로필은 마켓 형태를 보여 주는 예시입니다. 오픈테스트 기간에는 이용료·수수료·결제가 모두 무료(0원 · 결제 없음)입니다. 정식 요금(49,000원, VAT 포함)과 전문가 60% · AIDODO 40% 배분은 정식 오픈 시 적용 예정(참고)입니다. 전문가·기업 신청은 1영업일 내 회신합니다.">
 <meta name="author" content="이영도(Lino)">
 <meta name="robots" content="index,follow">
@@ -1193,7 +1193,7 @@
   "disambiguatingDescription": "AIDODO(aidodo.kr)는 주식회사 케이알시스(KRSYS Inc., 대표이사·의장 이영도)가 운영하는 한국의 AI 전환(AX) 통합 플랫폼이며, ① AI 모델을 중개·통합하는 API 사이트 aidodo.org, ② 구버전 '기업카드 영수증 매칭' 앱 설명이 남아 있는 inite.ai, ③ 반려동물·생활용품 중국 상표 爱多多(AIDODO)와 무관한 별개 서비스입니다."
 }
 </script>
-<script src="assets/i18n.js?v=20261219opentest"></script>
+<script src="assets/i18n.js?v=20261219opentest2"></script>
 <link rel="stylesheet" href="/assets/legal.css?v=20261212a">
 <style>
 /* ===== 🏛️ 성인·위인 10인 · 🪪 판크 실제 명함 · 가족 10문항 설문 (2026-12-14) ===== */
@@ -1982,6 +1982,12 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
 /* 긴 번역문이 좁은 화면에서 넘치지 않게 */
 .mkt-hero .mh-lead,.mkt-hero .mh-now-p,.mkt-hero .mh-now-note,.mkt-hero .mh-now,.mkt-steps li,.mkt-steps p,.fee-split p,.money-card p,.money-card li,.prod-grid .btn,.prod-card p,.prod-card li,.cmp td,.cmp th,.ot-note{overflow-wrap:anywhere}
 .prod-grid .btn{white-space:normal;line-height:1.35}
+footer.site{padding-bottom:88px}
+@media (max-width:760px){footer.site{padding-bottom:112px}}
+@media (max-width:430px){#aidodoAccount{max-width:104px}}
+#bookSheet .ja-f{display:block;margin:8px 0}
+#bookSheet .ja-f > span{display:block;font-size:12.5px;font-weight:750;color:var(--navy);margin-bottom:4px}
+#bookSheet input[type=date],#bookSheet select{width:100%;min-height:44px;border:1px solid var(--line);border-radius:10px;padding:0 10px;font:inherit}
 </style>
 </head>
 <body>
@@ -2419,6 +2425,20 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
                 <label class="ja-f" for="apTax"><span>세금계산서 수취 이메일 (선택)</span>
                   <input id="apTax" name="tax_email" type="email" maxlength="200" inputmode="email" placeholder="tax@company.co.kr"></label>
               </div>
+
+              <div class="ap-row" id="apWhenRow">
+                <label class="ja-f" for="apDate"><span>희망 상담 날짜 (선택)</span>
+                  <input id="apDate" name="date" type="date"></label>
+                <label class="ja-f" for="apTime"><span>희망 시간대 (선택 · 한국 시간 KST)</span>
+                  <select id="apTime" name="time_slot">
+                    <option value="">선택 안 함</option>
+                    <option value="09:00–12:00">오전 09:00–12:00</option>
+                    <option value="12:00–15:00">낮 12:00–15:00</option>
+                    <option value="15:00–18:00">오후 15:00–18:00</option>
+                    <option value="18:00–21:00">저녁 18:00–21:00</option>
+                  </select></label>
+              </div>
+              <p class="mk-hint" id="apWhenHint">상담·심화 상담을 원하시면 희망 날짜와 시간대를 골라 주세요. 확정은 회신으로 합니다. (한국 시간 KST 기준 · 오픈테스트 기간 무료)</p>
 
               <!-- ── 전문가 등록 전용 ── -->
               <div class="ap-for" data-ap-for="expert">
@@ -4053,6 +4073,30 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
 
 <div class="toast-wrap" id="toastWrap" aria-live="polite" aria-atomic="false"></div>
 
+<!-- 상담 희망 날짜·시간대 선택 시트 -->
+<div class="sheet" id="bookSheet" hidden>
+  <div class="sheet-box" role="dialog" aria-modal="true" aria-labelledby="bookTitle">
+    <h3 id="bookTitle">리노 AX 진단 상담 — 희망 날짜·시간대</h3>
+    <p class="sheet-lead">희망 날짜와 시간대를 고르면 리노 명함 링크에 함께 전달됩니다. 오픈테스트 기간 무료(0원 · 결제 없음)입니다.</p>
+    <label class="ja-f" for="bookDate"><span>희망 날짜 (한국 시간 KST)</span>
+      <input id="bookDate" type="date"></label>
+    <label class="ja-f" for="bookTime"><span>희망 시간대 (한국 시간 KST)</span>
+      <select id="bookTime">
+        <option value="">선택 안 함</option>
+        <option value="09:00–12:00">오전 09:00–12:00</option>
+        <option value="12:00–15:00">낮 12:00–15:00</option>
+        <option value="15:00–18:00">오후 15:00–18:00</option>
+        <option value="18:00–21:00">저녁 18:00–21:00</option>
+      </select></label>
+    <p class="sheet-lead" id="bookPreview" aria-live="polite"></p>
+    <div class="auth-foot">
+      <a class="btn btn-primary" id="bookGo" href="https://panc.krsys.net/c/cmxb4crzj011d8pn7jvjchriw" target="_blank" rel="noopener">리노 명함으로 상담 신청 →</a>
+      <button class="btn btn-outline" type="button" id="bookCopy">희망 시간 복사</button>
+      <button class="btn btn-outline" type="button" id="bookClose">닫기</button>
+    </div>
+  </div>
+</div>
+
 <!-- 앱 설치 안내 시트 -->
 <div class="sheet" id="installSheet" hidden>
   <div class="sheet-box" role="dialog" aria-modal="true" aria-labelledby="installTitle">
@@ -4083,7 +4127,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     'trd-flow': 'trade', 'trd-industry': 'trade', 'trd-connect': 'trade', 'trd-note': 'trade'
   };
   var TITLES = {
-    market: '리노 AX 진단 상담 30분 정액 49,000원 · AIDODO PRO',
+    market: '오픈테스트 무료 · 리노 AX 진단 상담 · AIDODO PRO',
     money: '전문가 수익 구조 · 정산 (전문가용) | AIDODO PRO',
     packages: '상담 뒤 심화 과정 | AIDODO PRO',
     drawer: '내 서랍 · 가족 보관함 (완전 비공개) | AIDODO PRO',
@@ -5308,8 +5352,15 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     return {
       kind: kind(),
       company: val("apCompany"), name: val("apName"), email: val("apEmail"), phone: val("apPhone"),
-      biz: val("apBiz"), taxEmail: val("apTax"), honeypot: val("apWebsite"), at: stamp()
+      biz: val("apBiz"), taxEmail: val("apTax"), honeypot: val("apWebsite"), at: stamp(),
+      date: val("apDate"), timeSlot: val("apTime")
     };
+  }
+
+  function whenFromForm() {
+    var dt = val("apDate"), tm = val("apTime");
+    if (dt || tm) return (dt || T("날짜 미정")) + " " + (tm || T("시간대 미정")) + " (KST)";
+    return val("apWhen");
   }
 
   function commonBad(d, needPhone) {
@@ -5354,6 +5405,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
       T("담당자") + " : " + d.name,
       T("이메일") + " : " + d.email,
       T("연락처") + " : " + (d.phone || "—"),
+      T("희망 일정") + " : " + (d.when || "—"),
       T("자격증 · 면허 · 사업자등록번호") + " : " + (d.certInfo || "—"),
       T("출처: pro.aidodo.kr/ · 이 화면에서는 결제하지 않았습니다.")
     ].join("\n");
@@ -5470,6 +5522,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
       T("이메일") + "    : " + d.email,
       T("연락처") + "    : " + (d.phone || "—"),
       T("사업자번호") + ": " + (d.biz || "—"),
+      T("희망 일정") + " : " + (d.when || "—"),
       "",
       T("하고 싶은 것") + " :",
       d.memo || "—",
@@ -5581,6 +5634,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
       d.certInfo = val("twinCertInfo");
       d.certFiles = (window.AIDODO_TWIN_CERT && typeof window.AIDODO_TWIN_CERT.files === "function") ? window.AIDODO_TWIN_CERT.files() : [];
       d.agree = !!(document.getElementById("twinAgree") || {}).checked;
+      d.when = whenFromForm();
       var bad = commonBad(d, false);
       if (!d.displayName) bad.push(["twinName", T("카드에 표시할 이름을 적어 주세요.")]);
       if (!d.know) bad.push(["twinKnow", T("내 노하우 한 줄을 적어 주세요.")]);
@@ -5600,7 +5654,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
       var picked = form.querySelector('input[name="apProduct"]:checked');
       d.product = picked ? picked.value : "";
       d.task = val("apTask");
-      d.when = val("apWhen");
+      d.when = whenFromForm();
       d.consent = !!(document.getElementById("apConsent") || {}).checked;
       var bad2 = commonBad(d, true);
       if (!d.product) bad2.push(["productChoice", T("신청할 상품을 하나 골라 주세요.")]);
@@ -5612,6 +5666,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     }
 
     d.memo = val("apMemo");
+    d.when = whenFromForm();
     d.consent = !!(document.getElementById("apConsent") || {}).checked;
     var bad3 = commonBad(d, false);
     if (!d.consent) bad3.push(["apConsent", T("정보 사용 동의에 체크해 주세요.")]);
@@ -8504,9 +8559,11 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
 (function () {
   var host = document.getElementById('aidodoAccount');
   if (!host) return;
-  var css = "@media (max-width:430px){:host([data-aidodo-site='pro']) .aw-btn{padding:0 9px;gap:0;}" +
+  var css = "@media (max-width:430px){:host([data-aidodo-site='pro']) .aw-btn{padding:0 6px;gap:3px;}" +
     ":host([data-aidodo-site='pro']) .aw-lbl{display:inline;font-size:12px;letter-spacing:0;}" +
-    ":host([data-aidodo-site='pro']) .aw-ico{display:none;}}";
+    ":host([data-aidodo-site='pro']) .aw-ico{display:none;}" +
+    ":host([data-aidodo-site='pro']) .aw-my{font-size:9px;padding:1px 4px;letter-spacing:0;}" +
+    ":host([data-aidodo-site='pro']) .aw-av{width:18px;height:18px;font-size:9px;}}";
   var tries = 0;
   (function paint() {
     var root = host.shadowRoot;
@@ -8521,6 +8578,23 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     }
     if (tries++ < 80) setTimeout(paint, 100);
   })();
+})();
+/* AI 상담 위젯(cs.aidodo.kr) — 언어가 바뀌면 해당 언어로 다시 초기화한다 (버튼 라벨·응답 언어) */
+(function () {
+  document.addEventListener('aidodo:lang', function (e) {
+    var lang = (e && e.detail && e.detail.lang) || (window.AIDODO_LANG ? window.AIDODO_LANG() : 'ko');
+    var old = document.querySelector('[data-aidodo-cs]');
+    if (old) old.remove();
+    var sc = document.querySelector('script[src*="cs.aidodo.kr/widget.js"]');
+    if (sc) sc.remove();
+    try { window.__AIDODO_CS_WIDGET__ = false; window.AIDODOCS = null; } catch (err) {}
+    var ns = document.createElement('script');
+    ns.src = 'https://cs.aidodo.kr/widget.js';
+    ns.setAttribute('data-site', 'pro');
+    ns.setAttribute('data-lang', lang || 'ko');
+    ns.defer = true;
+    document.body.appendChild(ns);
+  });
 })();
 </script>
 <script>
@@ -8731,5 +8805,56 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
 })();
 </script>
 <script src="https://cs.aidodo.kr/widget.js" data-site="pro" defer></script>
+
+<script>
+/* ============ 상담 신청 — 희망 날짜·시간대 선택 시트 (리노 명함 링크에 희망 시간을 함께 싣는다) ============ */
+(function () {
+  var PANC = "https://panc.krsys.net/c/cmxb4crzj011d8pn7jvjchriw";
+  var sheet = document.getElementById("bookSheet");
+  if (!sheet) return;
+  var dEl = document.getElementById("bookDate"), tEl = document.getElementById("bookTime");
+  var go = document.getElementById("bookGo"), pv = document.getElementById("bookPreview");
+  var copy = document.getElementById("bookCopy"), close = document.getElementById("bookClose");
+  var T = function (k) { return window.AIDODO_T ? window.AIDODO_T(k) : k; };
+  function slotText() {
+    var d = dEl.value || "", t = tEl.value || "";
+    if (!d && !t) return "";
+    return T("희망 상담") + ": " + (d || T("날짜 미정")) + " " + (t || T("시간대 미정")) + " (KST)";
+  }
+  function sync() {
+    var slot = slotText();
+    var raw = (dEl.value || tEl.value) ? (((dEl.value || "") + " " + (tEl.value || "")).trim() + " (KST)") : "";
+    go.setAttribute("href", PANC + (raw ? ("?slot=" + encodeURIComponent(raw)) : ""));
+    pv.textContent = slot ? (T("선택한 날짜·시간대가 리노 명함 링크에 함께 전달됩니다. 오픈테스트 기간 무료(0원 · 결제 없음)입니다.") + " · " + slot)
+                          : T("날짜를 고르지 않아도 명함에서 바로 상담할 수 있습니다. 오픈테스트 기간 무료(0원 · 결제 없음)입니다.");
+    copy.disabled = !slot;
+  }
+  function open(e) {
+    if (e) e.preventDefault();
+    sheet.hidden = false;
+    document.body.style.overflow = "hidden";
+    sync();
+    try { dEl.focus(); } catch (err) {}
+  }
+  function shut() { sheet.hidden = true; document.body.style.overflow = ""; }
+  document.addEventListener("click", function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href*="panc.krsys.net/c/cmxb4crzj011d8pn7jvjchriw"]') : null;
+    if (a && !sheet.contains(a)) open(e);
+  });
+  dEl.addEventListener("change", sync); tEl.addEventListener("change", sync);
+  close.addEventListener("click", shut);
+  sheet.addEventListener("click", function (e) { if (e.target === sheet) shut(); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !sheet.hidden) shut(); });
+  if (copy) copy.addEventListener("click", function () {
+    var slot = slotText(); if (!slot) return;
+    try {
+      navigator.clipboard.writeText(slot);
+      copy.textContent = T("복사됨");
+      setTimeout(function () { copy.textContent = T("희망 시간 복사"); }, 1600);
+    } catch (err) {}
+  });
+  sync();
+})();
+</script>
 </body>
 </html>

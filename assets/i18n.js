@@ -53,6 +53,7 @@ window.AIDODO_I18N = window.AIDODO_I18N || {};
   }
 
   var lang = pick();
+  try { document.documentElement.setAttribute('lang', HTML_LANG[lang]); } catch (e) {}
   var dictReady = { ko: true };
   var domReady = false;
   var booted = false;
