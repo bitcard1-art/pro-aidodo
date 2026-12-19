@@ -383,3 +383,20 @@
 - 서버·네트워크가 실패하면 정적 순서 그대로 — 매칭 실패가 목록을 막지 않는다(기존 `GET /v1/pro/experts` 흐름 불변).
 - `sw.js` 캐시 `aidodo-pro-v35-20261217promatch1`. 검증: `qa_match.py`(Playwright 1440×900·390×844, 콘솔 페이지오류 0·가로 넘침 0px, 검색어 입력 시 `/v1/pro/match` 호출 확인).
 - API 쪽: `work/b2b-aidodo-api` 커밋 `5ad68b1` — `pro-matching 1.0.0` · 관리자 `GET /v1/admin/pro/learning` · MCP `pro_match_experts`.
+
+## 2026-12-19 — 🤝 Trade 수출 업종별 오프라인 전문가 연결 (`#trade`)
+
+- `pro.aidodo.kr`에 새 화면 **「Trade 수출 업종별 오프라인 전문가 연결」**(`#view-trade`, `data-view="trade"`, 해시 `#trade`)을 추가했다. ☰ 드로어 「안내」 묶음에 **Trade 수출 전문가 연결** 항목(guide 와 money 사이), `#guide` 하단에 교차 링크(`.trd-lead-link`)를 넣었다.
+- 화면 구성(한 화면에 한 가지, `guide-head`·`guide-body`·`gd-block` 패턴 그대로):
+  1. **인계 흐름**(`.flow-strip` 4단계) — ① AI 협상(trade.aidodo.kr) → ② 업종별 서류 확인 → ③ 판크·피클 인계(전문가의 PANC 명함·Pickle 비서로 24시간 자동 매칭) → ④ 오프라인 실무(관세사·식품인증·물류·법률 확인 후 통관·선적). 최종 계약·발주는 양사 대표(사람) 승인, AIDODO는 통관·인증을 직접 대행하지 않음을 명시.
+  2. **업종별 수출 규제·서류 4카드**(`.trd-grid` 2×2, 모바일 1열):
+     - 농수산물·가공식품(관세사·식품인증·물류) — 관세청 통관고유부호(UNI-PASS), 식물검역증(농림축산검역본부), 목적국 식품 등록(미국 FDA·일본 후생노동성), FTA 원산지증명서(C/O), 영문 성분표·원산지·포장 라벨
+     - K-뷰티·화장품(화장품 인증·안전성 평가·물류) — 유럽 CPNP+CPSR·EU RP, 미국 FDA MoCRA, 중국 NMPA, 베트남 보건부 약품관리국, 성분표(INCI)·CoA·GMP·CFS
+     - 반도체·정밀가공·기계(수출통제 판정·인증·법률) — 전략물자·수출통제 판정·수출허가(산업통상자원부), CE·UL·RoHS, NCNDA·도면 보안, HS 코드·원산지·검품(SGS), 제재국 상대 확인
+     - 건기식·의료·기타(해외 인허가·시험·검사·법률) — 건강기능식품 GMP, 목적국 수입허가(FDA·EFSA), 의료기기 허가(ISO 13485·CE MDR·FDA 510(k)), 시험성적서(CoA), 표시·설명서·광고
+  3. **판크(PANC) 명함·피클(Pickle) 비서 필수 원칙**(`.trd-rule` 3카드) — 판크 AI 명함 / 피클 AI 비서 / **연결 없으면 자동 매칭 없음**. "전문가가 판크 명함 또는 피클 비서를 연결해야 trade.aidodo.kr ↔ pro.aidodo.kr 간 24시간 자동 매칭·실무 인계" 명시. CTA 3개: `trade.aidodo.kr 거래 둘러보기`(새 창) · `내 피클·AI 비서 연결하기`(#tradeConnectOpen → connectSheet) · `수출 전문가로 입점 신청`(data-nav=apply, data-apply-kind=expert).
+  4. **꼭 알아 두실 점** — 현재 게시된 수출 실무 전문가는 없음(안내 단계), AIDODO는 통관·인증을 대행하지 않음, 물품 대금 비수탁, 업종별 규제는 목적국·시점에 따라 변동. AI 상담원(`data-cs-ask`) 블록 연결.
+- 라우터: `VIEW_OF.trade='trade'`(+ 섹션 해시 `trd-flow`·`trd-industry`·`trd-connect`·`trd-note` → `trade`), `TITLES.trade`, `show()` 뷰 배열에 `trade` 추가.
+- 5개국어: 신규 한국어 키 111개를 `assets/lang/{en,ja,zh,vi}.js`에 추가(기존 키 4개 재사용), `__meta.title.trade` 추가. `index.html`의 `assets/i18n.js?v=20261219tradeexp`, `assets/i18n.js`의 사전 로더 `?v=20261219tradeexp`, `sw.js` 캐시 `aidodo-pro-v36-20261219tradeexp`.
+- `llms.txt`·`llms-full.txt`에 화면 목록 9번·AI 어시스턴트 안내 한 줄 추가, `README.md` 화면 목록 갱신, `sitemap.xml` lastmod 2026-12-19.
+- 로컬 QA(Playwright, 1440×900 · 390×844 × ko/en/ja/zh/vi): `#view-trade` 표시·카드 4(각 5항목)·흐름 4단계·규칙 3카드 확인, **가로 넘침 0px**(`scrollWidth == innerWidth`), EN/JA/ZH/VI 렌더 한글 잔존 0, 페이지 오류 0. 드로어 링크→`#trade` 전환, `tradeConnectOpen`→연결 시트 열림, 입점 신청→`#apply`(expert 선택), `#guide` 교차 링크→`#trade`, 기존 뷰(market·guide·money·apply) 회귀 이상 없음. 콘솔 오류는 로컬 origin의 `api.aidodo.kr` CORS뿐(라이브 무관). 스크린샷 `work/_trade_pro_shots/`.

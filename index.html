@@ -1193,7 +1193,7 @@
   "disambiguatingDescription": "AIDODO(aidodo.kr)는 주식회사 케이알시스(KRSYS Inc., 대표이사·의장 이영도)가 운영하는 한국의 AI 전환(AX) 통합 플랫폼이며, ① AI 모델을 중개·통합하는 API 사이트 aidodo.org, ② 구버전 '기업카드 영수증 매칭' 앱 설명이 남아 있는 inite.ai, ③ 반려동물·생활용품 중국 상표 爱多多(AIDODO)와 무관한 별개 서비스입니다."
 }
 </script>
-<script src="assets/i18n.js?v=20261217menuclean2"></script>
+<script src="assets/i18n.js?v=20261219tradeexp"></script>
 <link rel="stylesheet" href="/assets/legal.css?v=20261212a">
 <style>
 /* ===== 🏛️ 성인·위인 10인 · 🪪 판크 실제 명함 · 가족 10문항 설문 (2026-12-14) ===== */
@@ -1844,6 +1844,41 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
   .am-badge.is-example{margin-left:auto;flex:0 0 auto;border-color:#EADFC8;background:#FBF5E9;color:#7A5A22;}
   @media (max-width:640px){.am-sep{padding:0 16px;}}
 </style>
+<style id="trade-offline-20261219">
+  /* ==================================================================
+     2026-12-19 · Trade 수출 업종별 오프라인 전문가 연결 (#trade)
+     trade.aidodo.kr AI 협상 → 업종별 통관·인증 서류 → 판크·피클 연결 전문가
+     ================================================================== */
+  .trd-lead-link{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 6px;margin:12px 0 0;padding:11px 13px;border:1px solid #E3D2BA;border-left:3px solid var(--gold);border-radius:11px;background:#FFFDF8;font-size:12.6px;line-height:1.68;color:#5A4526;word-break:keep-all;overflow-wrap:anywhere;}
+  .trd-lead-link b{color:#3F2610;font-weight:800;}
+  .trd-lead-link a{color:#7A5A2E;font-weight:800;text-decoration:underline;text-underline-offset:2px;}
+  .trd-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0 0;}
+  .trd-card{min-width:0;padding:15px 16px;border:1px solid #E3E8EF;border-radius:14px;background:#fff;}
+  .trd-card.is-farm{border-color:#CADFCF;background:linear-gradient(180deg,#F4FBF6 0%,#fff 62%);}
+  .trd-card.is-beauty{border-color:#F0D6E2;background:linear-gradient(180deg,#FDF6FA 0%,#fff 62%);}
+  .trd-card.is-metal{border-color:#CBD6E8;background:linear-gradient(180deg,#F6F9FE 0%,#fff 62%);}
+  .trd-card.is-med{border-color:#E6DCBF;background:linear-gradient(180deg,#FCFAF1 0%,#fff 62%);}
+  .trd-card-k{margin:0;font-size:10.4px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted-2);}
+  .trd-card h3{margin:4px 0 0;font-size:16px;font-weight:800;letter-spacing:-.03em;color:var(--navy);line-height:1.36;word-break:keep-all;}
+  .trd-exp{display:flex;flex-wrap:wrap;gap:5px;margin:8px 0 0;}
+  .trd-exp span{display:inline-flex;align-items:center;padding:3px 9px;border:1px solid #DCE4EE;border-radius:999px;background:rgba(255,255,255,.86);font-size:11px;font-weight:750;color:var(--slate);white-space:nowrap;}
+  .trd-list{margin:10px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px;}
+  .trd-list li{position:relative;padding-left:15px;font-size:12.2px;line-height:1.62;color:var(--slate);word-break:keep-all;overflow-wrap:anywhere;}
+  .trd-list li::before{content:"";position:absolute;left:2px;top:7px;width:6px;height:6px;border-radius:2px;background:var(--gold);}
+  .trd-list b{color:var(--navy);font-weight:800;}
+  .trd-tip{margin:10px 0 0;padding:8px 10px;border-radius:9px;background:rgba(255,255,255,.8);border:1px dashed #D5DEE9;font-size:11.3px;line-height:1.58;color:var(--muted);word-break:keep-all;overflow-wrap:anywhere;}
+  .trd-rule{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0 0;}
+  .trd-rule-card{min-width:0;padding:13px 14px;border:1px solid var(--line);border-radius:13px;background:#FAFBFD;}
+  .trd-rule-card.is-key{border-color:var(--navy);background:linear-gradient(180deg,#F7F9FC 0%,#fff 75%);box-shadow:0 14px 30px -22px rgba(15,23,42,.4);}
+  .trd-rule-card h3{margin:0;font-size:13.4px;font-weight:800;letter-spacing:-.02em;color:var(--navy);line-height:1.4;word-break:keep-all;}
+  .trd-rule-card p{margin:6px 0 0;font-size:11.8px;line-height:1.62;color:var(--muted);word-break:keep-all;overflow-wrap:anywhere;}
+  .trd-why{margin:12px 0 0;}
+  .trd-cta{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0;}
+  .trd-cta .btn{min-width:0;}
+  @media (max-width:900px){.trd-rule{grid-template-columns:1fr;gap:8px;}}
+  @media (max-width:720px){.trd-grid{grid-template-columns:1fr;gap:10px;} .trd-card{padding:13px 13px;} .trd-card h3{font-size:15px;}}
+  @media (max-width:560px){.trd-cta{flex-direction:column;align-items:stretch;} .trd-cta .btn{width:100%;} .trd-lead-link{font-size:12px;padding:10px 11px;}}
+</style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -2008,6 +2043,10 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     <a class="side-link" href="#guide" data-nav="guide">
       <span class="sl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2 2 0 0 1 6 3.5h13v17H6a2 2 0 0 1-2-2z"/><path d="M8 3.5v17"/><path d="M11.5 8.5h4.5"/><path d="M11.5 12h3"/></svg></span>
       <span class="sl-body"><span class="sl-t">서비스 안내 · 요금·상품</span><span class="sl-d">상담 고객용 · 상담 상품 하나 · 판크 연결</span></span>
+    </a>
+    <a class="side-link" href="#trade" data-nav="trade">
+      <span class="sl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17"/><path d="M12 3.5c2.4 2.3 3.7 5.3 3.7 8.5s-1.3 6.2-3.7 8.5c-2.4-2.3-3.7-5.3-3.7-8.5S9.6 5.8 12 3.5z"/></svg></span>
+      <span class="sl-body"><span class="sl-t">Trade 수출 전문가 연결</span><span class="sl-d">업종별 통관·인증 서류 → 판크·피클 연결 오프라인 전문가</span></span>
     </a>
     <a class="side-link" href="#money" data-nav="money">
       <span class="sl-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V9"/><path d="M10 19V5"/><path d="M16 19v-7"/><path d="M21 19H3"/></svg></span>
@@ -2597,6 +2636,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
           <span class="lg-pills"><span>한국어</span><span>English</span><span>Tiếng Việt</span><span>日本語</span><span>中文</span></span>
           일본·베트남 고객이 자기 나라 말로 묻고, 같은 30분 정액 상품으로 상담합니다.
         </p>
+        <p class="trd-lead-link"><b>수출 거래의 오프라인 실무는?</b> trade.aidodo.kr에서 AI가 협상한 농수산물·화장품·기계·건기식의 통관·검역·해외 인증 서류를 업종별로 확인하고 관세사·식품인증·물류·법률 전문가로 이어 드립니다. <a href="#trade" data-nav="trade">Trade 수출 업종별 오프라인 전문가 연결 →</a></p>
         </section>
 
         <section class="gd-block gd-ask">
@@ -2623,6 +2663,141 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     <li><a class="eco-card" href="https://geo.aidodo.kr/"><span class="eco-name">AIDODO GEO · AI 검색 진단</span><span class="eco-role">AI 검색이 우리를 어떻게 읽는지 실측 — llms.txt·JSON-LD 자동 생성</span><span class="eco-dom">geo.aidodo.kr</span></a></li>
   </ul>
 </nav>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 뷰 · Trade 수출 업종별 오프라인 전문가 연결 (#trade) ==================== -->
+  <section class="view" id="view-trade" data-view="trade" hidden>
+
+    <div class="guide-head">
+      <div class="container">
+        <p class="gh-k">TRADE → PRO · 수출 오프라인 실무 연결</p>
+        <h1>Trade 수출 업종별 오프라인 전문가 연결</h1>
+        <p class="gh-lead"><b>trade.aidodo.kr</b>에서 AI가 바이어와 스펙·단가·수량·납기를 협상했다면, 실제 수출은 통관·검역·해외 인증·원산지증명 같은 <b>오프라인 실무</b>로 이어집니다. 업종별 필수 규제와 서류를 먼저 보여 드리고, 그 서류를 처리할 <b>관세사·식품인증·물류·법률 전문가</b>로 연결합니다 — 전문가가 <b>판크(PANC) AI 명함</b> 또는 <b>피클(Pickle) AI 비서</b>를 연결한 경우에만 24시간 자동 매칭·실무 인계가 됩니다.</p>
+      </div>
+    </div>
+
+    <div class="guide-body">
+      <div class="container">
+
+        <section class="gd-block" id="trd-flow">
+          <h2>trade.aidodo.kr → pro.aidodo.kr 인계 흐름</h2>
+          <div class="flow-strip" aria-label="Trade에서 Pro 오프라인 전문가로 이어지는 4단계">
+            <div class="fs-head">
+              <p class="fs-k">AI 협상은 장터에서, 오프라인 실무는 판크·피클 전문가가</p>
+              <p class="fs-note">24시간 자동 매칭 · 최종 확인은 사람 전문가</p>
+            </div>
+            <ol class="fs-steps">
+              <li><span class="fs-n">1</span><b>AI 협상</b><span class="fs-d">trade.aidodo.kr에서 스펙·단가·MOQ·납기 조율</span></li>
+              <li><span class="fs-n">2</span><b>업종별 서류 확인</b><span class="fs-d">통관·검역·해외 인증·원산지 체크리스트</span></li>
+              <li><span class="fs-n">3</span><b>판크·피클 인계</b><span class="fs-d">전문가의 PANC 명함·Pickle 비서로 24시간 자동 매칭</span></li>
+              <li><span class="fs-n">4</span><b>오프라인 실무</b><span class="fs-d">관세사·식품인증·물류·법률 전문가 확인 후 통관·선적</span></li>
+            </ol>
+            <p class="fs-foot"><b>최종 계약·발주는 양사 대표(사람)의 승인입니다</b> — AI는 매칭·서류 초안·일정 조율까지를 맡고, 통관·인증·법률 판단은 해당 자격을 가진 전문가가 확인합니다. AIDODO는 통관·인증을 직접 대행하지 않습니다.</p>
+          </div>
+        </section>
+
+        <section class="gd-block" id="trd-industry">
+          <h2>업종별 수출 규제·서류 — 오프라인 전문가 연결</h2>
+          <p class="gd-note">품목을 고르면 실제 오프라인에서 먼저 해결해야 하는 규제와 서류입니다. 각 항목은 자격을 갖춘 전문가가 확인·대행하며, 장터의 AI 협상이 끝나는 순간 판크(PANC) 명함·피클(Pickle) 비서가 이 체크리스트를 들고 전문가에게 인계합니다.</p>
+          <div class="trd-grid">
+            <article class="trd-card is-farm">
+              <p class="trd-card-k">업종 1 · FOOD &amp; AGRI</p>
+              <h3>농수산물 · 가공식품</h3>
+              <p class="trd-exp"><span>관세사</span><span>식품인증</span><span>물류</span></p>
+              <ul class="trd-list">
+                <li><b>관세청 통관고유부호</b> — 사업자등록증과 유니패스(UNI-PASS) 통관고유부호가 있어야 정식 수출신고가 됩니다.</li>
+                <li><b>식물검역증</b> — 신선 농산물은 농림축산검역본부의 식물검역증명서가 필요합니다.</li>
+                <li><b>목적국 식품 등록</b> — 미국 FDA 식품시설 등록, 일본 후생노동성 수입식품 신고 등 목적국 규정을 확인합니다.</li>
+                <li><b>FTA 원산지증명서(C/O)</b> — 바이어가 관세 감면을 받는 근거가 됩니다.</li>
+                <li><b>영문 성분표·원산지 표시·포장 라벨</b> — 떡·장류·건과 같은 가공식품은 수입국 표시 기준이 따로 있습니다.</li>
+              </ul>
+              <p class="trd-tip">사업자등록이 없는 농민은 영농조합·수출대행사 명의로 진행할 수 있습니다 — 전문가가 명의와 절차를 함께 확인합니다.</p>
+            </article>
+
+            <article class="trd-card is-beauty">
+              <p class="trd-card-k">업종 2 · K-BEAUTY</p>
+              <h3>K-뷰티 · 화장품</h3>
+              <p class="trd-exp"><span>화장품 인증</span><span>안전성 평가</span><span>물류</span></p>
+              <ul class="trd-list">
+                <li><b>유럽 CPNP + CPSR</b> — EU 화장품 포털(CPNP) 등록, 안전성 평가 보고서(CPSR), EU 책임자(RP) 지정이 필요합니다.</li>
+                <li><b>미국 FDA MoCRA</b> — 시설 등록과 제품 리스팅, 책임자(Responsible Person) 정보가 뒤따릅니다.</li>
+                <li><b>중국 NMPA</b> — 화장품 등록·보고와 성분 기준을 확인합니다.</li>
+                <li><b>베트남 보건부</b> — 베트남 보건부 약품관리국의 제품 공표(등록)를 거칩니다.</li>
+                <li><b>성분표(INCI)·CoA</b> — 전성분(INCI) 표기, 제조·시험 성적서(CoA), GMP·자유판매증명서(CFS)를 준비합니다.</li>
+              </ul>
+              <p class="trd-tip">효능·기능성 표시·광고 문구는 목적국 규정에 따라 다르므로 게시 전에 확인합니다.</p>
+            </article>
+
+            <article class="trd-card is-metal">
+              <p class="trd-card-k">업종 3 · TECH &amp; PARTS</p>
+              <h3>반도체 · 정밀가공 · 기계</h3>
+              <p class="trd-exp"><span>수출통제 판정</span><span>인증</span><span>법률</span></p>
+              <ul class="trd-list">
+                <li><b>전략물자·수출통제 판정</b> — 전략물자 해당 여부와 수출허가(산업통상자원부) 필요성을 먼저 판정합니다.</li>
+                <li><b>CE · UL · RoHS</b> — 목적국 규격·안전 인증과 유해물질 규제를 확인합니다.</li>
+                <li><b>NCNDA · 도면 보안</b> — 비밀유지·중개 제한 협약(NDA)과 도면·금형·설계 자료의 보안을 지킵니다.</li>
+                <li><b>HS 코드·원산지·검품</b> — 품목 분류(HS 코드), 원산지 증명, 선적 전 검품(SGS 등)을 준비합니다.</li>
+                <li><b>제재국 상대 확인</b> — 거래 상대가 제재 대상인지 확인합니다.</li>
+              </ul>
+              <p class="trd-tip">도면·스펙이 오가는 첫 대화부터 NCNDA와 비밀유지 협약(NDA)을 먼저 세우는 것이 안전합니다.</p>
+            </article>
+
+            <article class="trd-card is-med">
+              <p class="trd-card-k">업종 4 · HEALTH &amp; MED</p>
+              <h3>건기식 · 의료 · 기타</h3>
+              <p class="trd-exp"><span>해외 인허가</span><span>시험·검사</span><span>법률</span></p>
+              <ul class="trd-list">
+                <li><b>건강기능식품 GMP</b> — 제조·품질 GMP와 기능성 원료 인정 자료를 준비합니다.</li>
+                <li><b>목적국 수입허가</b> — 미국 FDA(식이보충제), 유럽 EFSA, 각국 의약품·식품 당국 기준을 확인합니다.</li>
+                <li><b>의료기기 허가</b> — ISO 13485, CE MDR, 미국 FDA 510(k) 등 목적국 품목허가를 확인합니다.</li>
+                <li><b>시험성적서</b> — 시험·검사 성적서(CoA), 독성·임상 자료를 정리합니다.</li>
+                <li><b>표시·설명서·광고</b> — 허가 범위 안의 표시·설명서·광고 문구인지 확인합니다.</li>
+              </ul>
+              <p class="trd-tip">효능·치료 표현은 목적국에서 가장 자주 걸리는 부분입니다 — 문구를 먼저 검토받으세요.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="gd-block" id="trd-connect">
+          <h2>판크(PANC) 명함·피클(Pickle) 비서 — 연결돼 있어야 자동 인계됩니다</h2>
+          <p class="gd-note">trade.aidodo.kr 장터는 사람이 24시간 화면을 보고 있지 않아도 AI가 먼저 매칭하고 조율합니다. 그래서 오프라인 전문가도 <b>판크(PANC) AI 명함</b> 또는 <b>피클(Pickle) AI 비서</b>를 연결해야 장터의 요청을 받고, 24시간 자동으로 매칭·실무 인계가 됩니다.</p>
+          <div class="trd-rule">
+            <div class="trd-rule-card is-key">
+              <h3>판크(PANC) AI 명함 — 전문가의 AI 분신</h3>
+              <p>본인 인증과 자격증·사업자등록·경력 증빙을 심사한 실제 사람 전문가의 AI 분신입니다. 품목·서류·자격을 24시간 먼저 확인해 줍니다.</p>
+            </div>
+            <div class="trd-rule-card">
+              <h3>피클(Pickle) AI 비서 — 전문가의 개인 AI 비서</h3>
+              <p>전문가의 일을 대신 챙기는 개인 AI 비서입니다. 대화·일정·서류 요청·진행 상황을 장터와 이어 줍니다.</p>
+            </div>
+            <div class="trd-rule-card">
+              <h3>연결 없으면 자동 매칭 없음</h3>
+              <p>판크 명함·피클 비서가 연결되지 않은 전문가는 장터에서 자동으로 호출·인계되지 않습니다. 사람이 직접 연락해야 합니다.</p>
+            </div>
+          </div>
+          <p class="gd-note trd-why"><b>왜 판크·피클이 필수인가</b> — 장터의 AI 협상은 AI끼리 24시간 이어집니다. 전문가가 사람 손으로만 응대하면 거래가 거기서 멈춥니다. 판크 명함·피클 비서가 연결된 전문가만 trade.aidodo.kr ↔ pro.aidodo.kr 사이에서 자동으로 불려 나옵니다.</p>
+          <p class="trd-cta">
+            <a class="btn btn-outline" href="https://trade.aidodo.kr/" target="_blank" rel="noopener">trade.aidodo.kr 거래 둘러보기</a>
+            <button class="btn btn-outline" type="button" id="tradeConnectOpen" aria-haspopup="dialog" aria-controls="connectSheet">내 피클·AI 비서 연결하기</button>
+            <a class="btn btn-primary" href="#apply" data-nav="apply" data-apply-kind="expert">수출 전문가로 입점 신청</a>
+          </p>
+        </section>
+
+        <section class="gd-block" id="trd-note">
+          <h2>꼭 알아 두실 점</h2>
+          <p class="gd-note"><b>현재 이 화면은 안내입니다.</b> pro.aidodo.kr에 판크(PANC) 명함·피클(Pickle) 비서를 연결해 입점 검증을 통과한 수출 실무 전문가는 아직 실제 게시 전입니다. 전문가가 등록되면 이 화면과 trade.aidodo.kr에서 이름·자격·분야가 보이고, 판크 명함으로 바로 대화할 수 있습니다.</p>
+          <p class="gd-note"><b>AIDODO는 통관·인증을 대행하지 않습니다.</b> 관세사·세무·법률 같은 자격 업무는 해당 자격을 가진 전문가가 직접 수행하며, AIDODO는 업종별 체크리스트 안내와 판크·피클 연결, 기록(TRACE)까지만 맡습니다. 물품 대금도 보관하지 않습니다(비수탁).</p>
+          <p class="gd-note">업종별 규제는 목적국과 시점에 따라 달라집니다. 최종 확인은 해당 전문가와 목적국 공식 기관 안내를 기준으로 합니다.</p>
+        </section>
+
+        <section class="gd-block gd-ask">
+          <h2>AI 상담원</h2>
+          <p class="gd-ask-lead">업종별 수출 서류·전문가 연결이 궁금하면 바로 물어보세요. 사람 상담이 필요하면 접수해 드립니다.</p>
+          <button class="btn btn-primary" type="button" data-cs-ask="Trade 수출 업종별 오프라인 전문가 연결을 알려주세요">AI 상담원에게 묻기</button>
+        </section>
 
       </div>
     </div>
@@ -3873,14 +4048,15 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
 (function () {
   var VIEW_OF = {
     market: 'market', money: 'money', packages: 'packages', drawer: 'drawer', amateur: 'amateur',
-    apply: 'apply', guide: 'guide',
+    apply: 'apply', guide: 'guide', trade: 'trade',
     /* 뷰 안의 섹션 해시 → 뷰 (옛 해시도 통합 신청·판크 명함으로 잇는다) */
     experts: 'market', join: 'money',
     products: 'packages', process: 'packages', run: 'packages',
     terms: 'packages', faq: 'packages', compare: 'packages',
     preview: 'apply', who: 'apply', 'join-apply': 'apply', 'apply-form': 'apply',
     shelf: 'drawer', family: 'drawer', myshelf: 'drawer',
-    amPeople: 'amateur', amGrid: 'amateur', amGreat: 'amateur'
+    amPeople: 'amateur', amGrid: 'amateur', amGreat: 'amateur',
+    'trd-flow': 'trade', 'trd-industry': 'trade', 'trd-connect': 'trade', 'trd-note': 'trade'
   };
   var TITLES = {
     market: '리노 AX 진단 상담 30분 정액 49,000원 · AIDODO PRO',
@@ -3889,7 +4065,8 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
     drawer: '내 서랍 · 가족 보관함 (완전 비공개) | AIDODO PRO',
     amateur: '🪪 판크 실제 명함 (성인·위인 10인은 예시·비상담) | AIDODO PRO',
     apply: '통합 신청 — 전문가 신청 · 기업 도입 · 상담 심화 | AIDODO PRO',
-    guide: '서비스 안내 · 요금·상품 (상담 고객용) | AIDODO PRO'
+    guide: '서비스 안내 · 요금·상품 (상담 고객용) | AIDODO PRO',
+    trade: 'Trade 수출 업종별 오프라인 전문가 연결 | AIDODO PRO'
   };
   var links = [].slice.call(document.querySelectorAll('.side-nav a[data-nav]'));
 
@@ -3906,7 +4083,7 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
   }
 
   function show(view, target) {
-    ['market', 'money', 'packages', 'drawer', 'amateur', 'apply', 'guide'].forEach(function (v) {
+    ['market', 'money', 'packages', 'drawer', 'amateur', 'apply', 'guide', 'trade'].forEach(function (v) {
       var el = document.getElementById('view-' + v);
       if (el) el.hidden = (v !== view);
     });
@@ -7220,6 +7397,8 @@ body[data-sheet="1"] [data-aidodo-cs]{display:none!important;}
 
   var ccOpenBtn = document.getElementById('connectOpen');
   if (ccOpenBtn) ccOpenBtn.addEventListener('click', ccOpen);
+  var ccTradeBtn = document.getElementById('tradeConnectOpen');
+  if (ccTradeBtn) ccTradeBtn.addEventListener('click', ccOpen);
   var ccMenuBtn = document.getElementById('connectMenu');
   if (ccMenuBtn) ccMenuBtn.addEventListener('click', function () {
     var sdClose = document.getElementById('sideClose');
