@@ -1,5 +1,11 @@
 # 배포·검증 기록 — pro.aidodo.kr
 
+## 2026-12-19 (foot1) — 🦶 공용 푸터 정리(운영 법인 + 사이트 한 줄 · 5개국어) · 모바일 플로팅 AI 버튼 가림 해소
+
+- **공용 푸터(aidodo-official)**: 전 플랫폼 요금표 벽·실증·브랜드 구분 문단을 빼고 **운영 법인 + PRO 한 줄 안내**로 정리. ko/en/ja/vi/zh 자동 전환(`<html lang>`), 모바일 잘림 방지 스타일.
+- **플로팅 AI 버튼 가림**: cs 위젯 `data-mobile-fab="hide"`(≤768px) + 히어로에 「AI 상담원에게 묻기」 버튼 추가(기존 `data-cs-ask` 연결). 390px 첫 화면 제출·신청 버튼 가림 0.
+- 캐시: `sw.js` `aidodo-pro-v39-20261219foot1` · cs 위젯 `?v=20261219foot1`.
+
 ## 2026-12-18 — 🧭 GEO 보강 — FAQPage JSON-LD(6문항) · llms.txt FAQ 절 · llms-full.txt 신규
 
 - **요청**: 핸드오프 `🚀 aidodo.kr 1단계 GEO 보강 실행`(패밀리 하위 도메인 감점 해소).
