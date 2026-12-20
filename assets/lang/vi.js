@@ -2401,5 +2401,13 @@ window.AIDODO_I18N.vi = {
   "누구와 아마추어 대화를 시작할까요?": "Bạn muốn bắt đầu trò chuyện với ai?",
   "아마추어 10인은 AI가 만든 가상의 로컬 메이트입니다. 실제 사람 인증 명함(PANC)이 아니며, 대화 내용은 서버에 저장하지 않습니다.": "10 người nghiệp dư là những người bạn địa phương hư cấu do AI tạo. Không phải danh thiếp người thật đã xác minh (PANC), và nội dung trò chuyện không được lưu trên máy chủ.",
   "대화 종료 · 정산": "Kết thúc · quyết toán",
-  "잔액 —": "Số dư —"
+  "잔액 —": "Số dư —",
+  "같은 사람과 같은 엔진이 운영하는 열세 개의 사이트입니다.": "Mười ba trang do cùng một người và cùng một engine vận hành.",
+  "열세 개 사이트를 한 계정으로 잇는 대표 허브 — 목적별 안내·지식센터": "Hub đại diện nối mười ba site bằng một tài khoản — hướng dẫn theo mục đích · trung tâm tri thức",
+  "AIDODO Trade · 글로벌 AI 무역장터": "AIDODO Trade · Chợ thương mại AI toàn cầu",
+  "AI 비서가 24시간 공급 오퍼·RFQ를 매칭·협상 — 입점·매칭 무료, 성사 시 FOB 2~3% 비수탁": "Trợ lý AI ghép nối·đàm phán chào bán và RFQ 24/7 — đăng ký·ghép nối miễn phí, thành công thu 2–3% FOB không giữ tiền",
+  "AIDODO Job · 글로벌 고용·체류": "AIDODO Job · Việc làm & lưu trú toàn cầu",
+  "국가별 비자·체류·출입국 사례와 경험 리뷰 — 1단계 안전 오픈(무료)": "Trường hợp thị thực·lưu trú·xuất nhập cảnh theo quốc gia và đánh giá trải nghiệm — mở an toàn giai đoạn 1 (miễn phí)",
+  "AIDODO CS · 통합 고객센터": "AIDODO CS · Trung tâm khách hàng tích hợp",
+  "도리(Dori) — 16개 AI 상담 에이전트가 5개국어로 1차 응대·접수번호 발급": "Dori — 16 đại lý tư vấn AI tiếp nhận đầu tiên bằng 5 ngôn ngữ·cấp số tiếp nhận"
 };

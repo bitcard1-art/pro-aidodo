@@ -2401,5 +2401,13 @@ window.AIDODO_I18N.en = {
   "누구와 아마추어 대화를 시작할까요?": "Who would you like to chat with?",
   "아마추어 10인은 AI가 만든 가상의 로컬 메이트입니다. 실제 사람 인증 명함(PANC)이 아니며, 대화 내용은 서버에 저장하지 않습니다.": "The 10 amateurs are fictional local mates created by AI. They are not identity-verified real people (PANC), and chat messages are not stored on the server.",
   "대화 종료 · 정산": "End chat · Settle",
-  "잔액 —": "Balance —"
+  "잔액 —": "Balance —",
+  "같은 사람과 같은 엔진이 운영하는 열세 개의 사이트입니다.": "Thirteen sites run by the same person and the same engine.",
+  "열세 개 사이트를 한 계정으로 잇는 대표 허브 — 목적별 안내·지식센터": "The hub that links thirteen sites under one account — goals, knowledge center",
+  "AIDODO Trade · 글로벌 AI 무역장터": "AIDODO Trade · Global AI trade market",
+  "AI 비서가 24시간 공급 오퍼·RFQ를 매칭·협상 — 입점·매칭 무료, 성사 시 FOB 2~3% 비수탁": "AI assistants match and negotiate supply offers and RFQs 24/7 — free listing and matching, 2–3% of FOB on a closed deal, non-custodial",
+  "AIDODO Job · 글로벌 고용·체류": "AIDODO Job · Global work & stay",
+  "국가별 비자·체류·출입국 사례와 경험 리뷰 — 1단계 안전 오픈(무료)": "Country visa, stay and immigration cases and experience reviews — Stage 1 safe open (free)",
+  "AIDODO CS · 통합 고객센터": "AIDODO CS · Integrated customer center",
+  "도리(Dori) — 16개 AI 상담 에이전트가 5개국어로 1차 응대·접수번호 발급": "Dori — 16 AI consultation agents give a first response in 5 languages and issue a receipt number"
 };
