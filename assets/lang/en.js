@@ -195,6 +195,7 @@ window.AIDODO_I18N.en = {
   "llms.txt·MCP로 외부 AI가 조건을 읽고 호출합니다. 결제는 x402 초소액 레일, 사람이 없어도 거래가 남습니다.": "External AI reads the terms and calls through llms.txt and MCP. Payment runs on the x402 micro-payment rail, so a transaction is recorded even with no human involved.",
   "pay.aidodo.kr — 카드·계좌이체, 기업은 0.5% 월말 인보이스": "pay.aidodo.kr — cards and bank transfer; companies get a 0.5% month-end invoice",
   "{p} 선택됨": "{p} selected",
+  "AIDODO Pay Hub — 12개 플랫폼 정산 연결 현황 →": "AIDODO Pay Hub — settlement links across 12 platforms →",
   "© 2026 AIDODO · 이영도(작가 리노). All rights reserved.": "© 2026 AIDODO · Lee Yeong-do (Lino). All rights reserved.",
   "— 10초·10분 단위 또는 건당 초소액 정산, 필요하면 1차 진단 문서·본계약으로 연결합니다.": "— micro-billing per 10 seconds, per 10 minutes or per case, leading on to a triage document or a main contract.",
   "— 2단계는 서류 1~3종. 회신 후에 보내셔도 됩니다.": "— Step 2 needs one to three documents. You can send them after our reply.",

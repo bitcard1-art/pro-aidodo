@@ -195,6 +195,7 @@ window.AIDODO_I18N.vi = {
   "llms.txt·MCP로 외부 AI가 조건을 읽고 호출합니다. 결제는 x402 초소액 레일, 사람이 없어도 거래가 남습니다.": "AI bên ngoài đọc điều kiện và gọi qua llms.txt và MCP. Thanh toán bằng đường vi mô x402, không có người vẫn để lại giao dịch.",
   "pay.aidodo.kr — 카드·계좌이체, 기업은 0.5% 월말 인보이스": "pay.aidodo.kr — thẻ, chuyển khoản; doanh nghiệp hóa đơn 0,5% cuối tháng",
   "{p} 선택됨": "Đã chọn {p}",
+  "AIDODO Pay Hub — 12개 플랫폼 정산 연결 현황 →": "AIDODO Pay Hub — tình trạng kết nối thanh toán của 12 nền tảng →",
   "© 2026 AIDODO · 이영도(작가 리노). All rights reserved.": "© 2026 AIDODO · Lee Yeong-do (Lino). All rights reserved.",
   "— 10초·10분 단위 또는 건당 초소액 정산, 필요하면 1차 진단 문서·본계약으로 연결합니다.": "— quyết toán vi mô theo 10 giây, 10 phút hoặc theo đầu việc, khi cần nối sang văn bản chẩn đoán và hợp đồng chính.",
   "— 2단계는 서류 1~3종. 회신 후에 보내셔도 됩니다.": "— Bước 2 cần 1–3 loại tài liệu. Gửi sau khi có phản hồi cũng được.",
