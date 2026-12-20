@@ -406,3 +406,16 @@
 - 5개국어: 신규 한국어 키 111개를 `assets/lang/{en,ja,zh,vi}.js`에 추가(기존 키 4개 재사용), `__meta.title.trade` 추가. `index.html`의 `assets/i18n.js?v=20261219tradeexp`, `assets/i18n.js`의 사전 로더 `?v=20261219tradeexp`, `sw.js` 캐시 `aidodo-pro-v36-20261219tradeexp`.
 - `llms.txt`·`llms-full.txt`에 화면 목록 9번·AI 어시스턴트 안내 한 줄 추가, `README.md` 화면 목록 갱신, `sitemap.xml` lastmod 2026-12-19.
 - 로컬 QA(Playwright, 1440×900 · 390×844 × ko/en/ja/zh/vi): `#view-trade` 표시·카드 4(각 5항목)·흐름 4단계·규칙 3카드 확인, **가로 넘침 0px**(`scrollWidth == innerWidth`), EN/JA/ZH/VI 렌더 한글 잔존 0, 페이지 오류 0. 드로어 링크→`#trade` 전환, `tradeConnectOpen`→연결 시트 열림, 입점 신청→`#apply`(expert 선택), `#guide` 교차 링크→`#trade`, 기존 뷰(market·guide·money·apply) 회귀 이상 없음. 콘솔 오류는 로컬 origin의 `api.aidodo.kr` CORS뿐(라이브 무관). 스크린샷 `work/_trade_pro_shots/`.
+
+## 2026-12-20 — ⏱️ 아마추어 대화 · 초당 0.1원 과금 테스트 케이스 (`#amMeter`)
+
+- **화면**: 첫 화면 히어로 버튼 `⏱ 아마추어 대화 · 초당 0.1원 (테스트)` 및 ☰ 드로어 「상담」 그룹 `아마추어 대화 · 초당 0.1원` → `#view-amMeter`.
+  - 안내: 초당 0.1원(분당 6원 · 시간당 360원), **실제 결제가 아닌 테스트 포인트입니다**(realMoney:false · settlementRail: x402_test_points), 목적(대화 습관 → 전문가 상담 입구 · x402 실제 케이스 증거).
+  - **내 테스트 포인트 지갑**: 첫 방문 +100.0P 적립·`+100.0P 테스트 포인트 받기` 적립 버튼(상한 1,000.0P)·원장 내역(+적립 / −사용 → 잔액).
+  - **아마추어 10인 카드**: `/v1/pro/amateur-meter/config`(5개국어 카탈로그) → `대화 시작 · 초당 0.1원`.
+- **대화 시트(`#meterSheet`)**: 머리 아래 **실시간 카운터** `00:42 · 4.2원`(250ms마다 서버 시작 시각 기준으로 계산, 매초 0.1원 증가) + `초당 0.1원 · 테스트 포인트 차감 (실제 결제 아님)` + `잔액 100.0P`. 입력·`대화 종료 · 정산` 버튼은 통일 메신저 감춤 규칙에서 제외(이 시트 전용).
+- **정산 영수증 패널**: 사용 시간(`00:07 (7초)`), 단가, 계산(`7초 × 0.1원/초 = 0.7원`), 테스트 포인트 차감(`0.7P (잔액 100.0P → 99.3P)`), 정산 레일(`x402_test_points · meteringMode: per_second · realMoney: false`), `실제 결제가 아닌 테스트 포인트입니다. 실제 금액은 청구·이체되지 않습니다.`, 영수증·세션 ID, 확인·다시 대화하기.
+- **백엔드**: `b2b-aidodo-api` 커밋 `acfb0ee` (pro-amateur-meter 1.0.0) — `/v1/pro/amateur-meter/{config,health,wallet/ensure,wallet/grant,wallet/:id,sessions,sessions/:id,sessions/:id/messages,sessions/:id/end}`. 저장 `var/pro-amateur-meter.json`(파일). 테스트 3/3 + 관련 75/75. 서울 Lightsail 배포·`api.aidodo.kr` 라이브 확인.
+- **i18n**: 신규 키 62개 + `__meta.title.amMeter`를 `en·ja·zh·vi` 사전에 추가. `assets/i18n.js?v=20261220meter1`, `assets/lang/*.js?v=20261220meter1`, `sw.js` `aidodo-pro-v40-20261220meter1`.
+- **라이브 검증(Playwright 390×844 · 1440×900, `qa_meter_live.py`)**: 히어로·드로어 진입 → 카운터 `00:01 · 0.1원` → `00:04 · 0.4원`(초당 0.1원 일치) → 메시지 1턴(Gemini 응답) → 종료 정산 `7초 × 0.1원/초 = 0.7원`·잔액 100.0P→99.3P → 적립 +100.0P(199.3P). 가로 넘침 0px, 콘솔/페이지 오류 0. EN 모드 넘침 0·번역 확인.
+- **증거**: `downloads/pro-meter-live-{390,1440}-{view,chat,receipt,wallet}.png`, `downloads/pro-meter-live-qa.json`(`pro-meter-live-qa.json`), `qa_meter_live.py`.
