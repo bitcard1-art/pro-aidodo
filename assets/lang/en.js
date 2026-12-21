@@ -2409,5 +2409,13 @@ window.AIDODO_I18N.en = {
   "AIDODO Job · 글로벌 고용·체류": "AIDODO Job · Global work & stay",
   "국가별 비자·체류·출입국 사례와 경험 리뷰 — 1단계 안전 오픈(무료)": "Country visa, stay and immigration cases and experience reviews — Stage 1 safe open (free)",
   "AIDODO CS · 통합 고객센터": "AIDODO CS · Integrated customer center",
-  "도리(Dori) — 16개 AI 상담 에이전트가 5개국어로 1차 응대·접수번호 발급": "Dori — 16 AI consultation agents give a first response in 5 languages and issue a receipt number"
+  "도리(Dori) — 16개 AI 상담 에이전트가 5개국어로 1차 응대·접수번호 발급": "Dori — 16 AI consultation agents give a first response in 5 languages and issue a receipt number",
+  "전문 영업 · PRO 전문가 마켓 본부 · 2026-12-21 신설": "Specialist sales · PRO Expert Marketplace Division · added 2026-12-21",
+  "전문 영업 AI 명함 — 세무·회계·노무·법무 BPO·Pro": "Specialist sales AI card — tax, accounting, labor & legal BPO·Pro",
+  "세무·회계·노무·법무 BPO와 PRO 전문가 매칭을 먼저 찾아 제안하고 미팅을 연결하는 최전방 전문 영업입니다. 전문가 매칭 실행·상담 배정·계약·요금 확정은 본부장 → 고도희 총괄 → 의장 승인선(PPR)을 거칩니다.": "A front-line specialist sales card that finds tax, accounting, labor and legal BPO or PRO expert-matching prospects, makes the first proposal and connects the meeting. Expert matching, consultation assignment, contracts and pricing stay with the division head → Dohee Go, General Director → the chair's PPR approval line.",
+  "임건우": "Im Geonwoo",
+  "세무·회계·노무·법무 BPO·Pro 영업 대표": "Tax, Accounting, Labor & Legal BPO·Pro Sales Lead",
+  "PANC 명함 열기 ↗": "Open the PANC card ↗",
+  "AIDODO 판크 AI 명함 100명 체제(의장 포함 · AI 직원 99명 · 전문 영업 39명) —": "AIDODO PANC AI name cards — 100 cards (chair + 99 AI staff incl. 39 specialist sales) —",
+  "panc.krsys.net 전체 디렉터리 ↗": "panc.krsys.net full directory ↗"
 };

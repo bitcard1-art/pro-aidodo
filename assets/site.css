@@ -1114,3 +1114,17 @@ body:has(.site-drawer.on) [data-aidodo-cs]{display:none!important}
 /* 상단 헤더(60~66px)가 신청란 제목을 가리지 않게 */
 #join-apply{scroll-margin-top:76px}
 
+
+/* 2026-12-21 전문 영업 AI 명함 — PRO 전문가 마켓 본부 */
+.pro-sales{padding:52px 0 8px;border-top:1px solid #E2E8F0;background:#fff;}
+.ps-kicker{margin:0 0 5px;font-size:10.8px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:#B08344;}
+.pro-sales h2{margin:0 0 6px;font-size:clamp(20px,2.6vw,28px);font-weight:850;line-height:1.3;letter-spacing:-.02em;color:#0F172A;}
+.ps-lead{margin:0 0 16px;max-width:760px;font-size:13.6px;line-height:1.68;color:#475569;}
+.ps-card{display:flex;flex-direction:column;gap:3px;max-width:360px;padding:15px 17px;border:1px solid #E6D9C4;border-radius:13px;background:#FFFDF8;text-decoration:none;color:inherit;transition:border-color .18s ease,box-shadow .18s ease;}
+.ps-card:hover,.ps-card:focus-visible{border-color:#B08344;box-shadow:0 14px 30px -24px rgba(15,23,42,.4);outline:none;}
+.ps-card b{font-size:16px;font-weight:820;color:#0F172A;line-height:1.3;}
+.ps-card small{font-size:12.5px;line-height:1.5;color:#475569;}
+.ps-card span{margin-top:5px;font-size:11.4px;font-weight:800;color:#B08344;}
+.ps-dir{margin:16px 0 0;font-size:11.8px;line-height:1.65;color:#64748B;}
+.ps-dir a{color:#B08344;text-decoration:underline;}
+@media (max-width:620px){.pro-sales{padding:38px 0 4px;}.ps-card{max-width:none;}}
