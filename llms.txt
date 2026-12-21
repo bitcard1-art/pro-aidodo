@@ -32,8 +32,8 @@
 ## 다른 사람의 피클·외부 AI에 연결 (MCP)
 - 화면에서: 첫 화면(https://pro.aidodo.kr/)의 「내 피클·AI 비서에 PRO 연결하기」 버튼(또는 ☰ → 「내 피클·AI 비서에 연결」)을 누르면 이 사이트의 주소·화면·MCP 연결 방법·로그인 조건을 한 장으로 복사할 수 있습니다(한국어·English).
 - MCP 엔드포인트: `https://api.aidodo.kr/mcp` — MCP Streamable HTTP(JSON-RPC 2.0). GET은 스트림을 열지 않고 POST 본문으로 요청합니다. 헤더: `Content-Type: application/json`, `Accept: application/json, text/event-stream`.
-- 서버: `aidodo-mcp-server` · 「도도(Dodo) — AIDODO AI 연결창구」 v1.8.0 · 도구 34개. 호출 순서: `initialize` → `tools/list` → `tools/call`.
-- 토큰 없이 되는 조회·진단: `aidodo_list_services`(9개 플랫폼 서비스·가격) · `aidodo_get_requirements`(접수 서류·체크리스트) · `kamf_search_stores`(한국 매장 2.75M건·해외 46개 도시) · `geo_audit_site`(AI 검색 준비도 진단).
+- 서버: `aidodo-mcp-server` · 「도도(Dodo) — AIDODO AI 연결창구」 v1.9.0 · 도구 44개. 호출 순서: `initialize` → `tools/list` → `tools/call`.
+- 토큰 없이 되는 조회·진단: `aidodo_list_services`(13개 도메인 서비스·가격) · `aidodo_get_requirements`(접수 서류·체크리스트) · `kamf_search_stores`(한국 매장 2.75M건·해외 46개 도시) · `geo_audit_site`(AI 검색 준비도 진단).
 - 게스트로 접수되는 도구(실제 문의로 남습니다): `aidodo_submit_request` · `b2b_request_quote` · `aidodo_check_status`(접수번호로 진행 확인).
 - 위임 토큰이 필요한 도구(위임한 사람의 계정에 쓰기): `kamf_book` · `kamf_store_upsert` · `bpo_submit_task` · `showcase_memo_save` · `pro_avatar_list` · `pro_sync_from_showcase` · `sales_draft_opportunity` · `sales_pipeline_summary` · `admin_overview`.
 - 로그인: 위 조회 도구는 로그인 없이 응답합니다. 대화 시작·과금·정산, 가족 보관함 저장, 내 접수 확인은 AIDODO 통합 회원 로그인(https://cloud.aidodo.kr/account/)이 필요합니다. 화면 표시는 「둘러보기만」(비로그인·미리보기) · 「로그인 체험」(이 브라우저에만 저장·실제 결제 없음) · 「통합 로그인됨」(계정에 저장·정산 기록) 세 가지입니다.
@@ -83,7 +83,7 @@
 ### 세금계산서 발행과 일정 조정은 어떻게 하나요?
 신청서의 사업자등록번호·수취 이메일·희망 일정을 보고 회신에서 확인합니다. 사업자등록번호를 나중에 주셔도 되고, 일정은 회신에서 조정합니다. 특강은 사내 일정에 맞춰 날짜를 정하고, 녹화 여부도 그때 정하시면 됩니다.
 
-- 최종 갱신: 2026-12-18 (FAQ 10문항 · 법인·요금·실증·오인방지 보강 · FAQPage JSON-LD 추가 · MCP v1.8.0/도구 34개 — PANC 5종(공개·무토큰, 설명 첫머리 AIDODO(아이도도) PANC: panc_card_lookup·panc_consult·panc_pre_negotiate·panc_meeting_request·panc_check_status) 포함 정정 · .well-known/mcp.json · ai-catalog · 개인정보처리방침·이용약관 링크)
+- 최종 갱신: 2026-12-18 (FAQ 10문항 · 법인·요금·실증·오인방지 보강 · FAQPage JSON-LD 추가 · MCP v1.9.0/도구 44개 — PANC 5종(공개·무토큰, 설명 첫머리 AIDODO(아이도도) PANC: panc_card_lookup·panc_consult·panc_pre_negotiate·panc_meeting_request·panc_check_status) 포함 정정 · .well-known/mcp.json · ai-catalog · 개인정보처리방침·이용약관 링크)
 
 ### AIDODO를 운영하는 법인과 대표, 주소, 문의처는 어디인가요?
 운영법인은 주식회사 케이알시스(KRSYS Inc., krsys.net, 2006년 설립), 대표이사·의장은 이영도(Youngdo Lee, 작가 리노)입니다. 사업자등록번호 214-87-82859 · 통신판매업신고 제2014-경기광명-0064호 · 본사 경기도 광명시 하안로 60(소하동, 광명SK테크노파크 B동 1008호, 우편번호 14322) · 대표전화 1544-7668(02-1544-7668) · 문의 cs@krsys.net · 공식 홈페이지 https://www.krsys.net 입니다.
@@ -99,14 +99,14 @@ AIDODO(aidodo.kr)는 주식회사 케이알시스(KRSYS Inc., 대표이사·의�
 
 ## AI · MCP 발견 파일
 
-- MCP 엔드포인트: https://api.aidodo.kr/mcp (단일 공용 서버 도도 · v1.8.0 · 도구 34개 — PANC 5종(공개·무토큰, 설명 첫머리 AIDODO(아이도도) PANC: panc_card_lookup·panc_consult·panc_pre_negotiate·panc_meeting_request·panc_check_status) 포함)
+- MCP 엔드포인트: https://api.aidodo.kr/mcp (단일 공용 서버 도도 · v1.9.0 · 도구 44개 — PANC 5종(공개·무토큰, 설명 첫머리 AIDODO(아이도도) PANC: panc_card_lookup·panc_consult·panc_pre_negotiate·panc_meeting_request·panc_check_status) 포함)
 - MCP 발견 파일: https://pro.aidodo.kr/.well-known/mcp.json
 - AI 카탈로그: https://aidodo.kr/ai-catalog.json
 - llms.txt: https://pro.aidodo.kr/llms.txt · llms-full.txt: https://pro.aidodo.kr/llms-full.txt
 - robots.txt: https://pro.aidodo.kr/robots.txt · sitemap.xml: https://pro.aidodo.kr/sitemap.xml
 - 개인정보처리방침: https://pro.aidodo.kr/privacy.html · 이용약관: https://pro.aidodo.kr/terms.html
 
-English: Single MCP endpoint https://api.aidodo.kr/mcp (Dodo, v1.8.0, 34 tools — incl. 5 PANC tools: panc_card_lookup, panc_consult, panc_pre_negotiate, panc_meeting_request, panc_check_status); site discovery file https://pro.aidodo.kr/.well-known/mcp.json; shared AI catalog https://aidodo.kr/ai-catalog.json; privacy https://pro.aidodo.kr/privacy.html; terms https://pro.aidodo.kr/terms.html.
+English: Single MCP endpoint https://api.aidodo.kr/mcp (Dodo, v1.9.0, 44 tools — incl. 5 PANC tools: panc_card_lookup, panc_consult, panc_pre_negotiate, panc_meeting_request, panc_check_status); site discovery file https://pro.aidodo.kr/.well-known/mcp.json; shared AI catalog https://aidodo.kr/ai-catalog.json; privacy https://pro.aidodo.kr/privacy.html; terms https://pro.aidodo.kr/terms.html.
 
 ## PANC(판크) × AIDODO MCP 상호 연결 — 61명 AI 명함 (2026-12-21)
 
