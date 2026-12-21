@@ -2,9 +2,9 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "kr.aidodo/aidodo-mcp",
   "title": "AIDODO PRO — 전문가 AI 마켓 (PANC AI 분신 · 공용 서버 도도 · Dodo)",
-  "description": "AIDODO PRO (pro.aidodo.kr) is the PANC AI persona marketplace (전문가 AI 마켓) where verified experts' PANC avatars consult and pre-arrange scope, schedule and quote 24/7 for people and their AI assistants. It uses the single AIDODO MCP server at https://api.aidodo.kr/mcp: pro_match_experts (public), pro_avatar_list and pro_sync_from_showcase (delegation token, scope pro:knowledge), plus aidodo_list_services, aidodo_get_requirements, aidodo_submit_request and aidodo_check_status. 44 tools in total. Registration, consultation start, pricing and ranking are not promised by the server. Not a general-purpose AI chatbot.",
-  "description_ko": "pro.aidodo.kr은 작가 리노의 PANC AI 분신이 24시간 먼저 상담·사전 조율하는 전문가 AI 마켓입니다. 공용 MCP 서버 https://api.aidodo.kr/mcp(도도)의 pro_match_experts(공개)·pro_avatar_list·pro_sync_from_showcase(위임 토큰 pro:knowledge)·aidodo_list_services·aidodo_get_requirements·aidodo_submit_request·aidodo_check_status를 제공합니다. 전체 44개 도구.",
-  "version": "1.9.1",
+  "description": "AIDODO PRO (pro.aidodo.kr) is the PANC AI persona marketplace (전문가 AI 마켓) where verified experts' PANC avatars consult and pre-arrange scope, schedule and quote 24/7 for people and their AI assistants. It uses the single AIDODO MCP server at https://api.aidodo.kr/mcp: pro_match_experts (public), pro_avatar_list and pro_sync_from_showcase (delegation token, scope pro:knowledge), plus aidodo_list_services, aidodo_get_requirements, aidodo_submit_request and aidodo_check_status. 46 tools in total. Registration, consultation start, pricing and ranking are not promised by the server. Not a general-purpose AI chatbot.",
+  "description_ko": "pro.aidodo.kr은 작가 리노의 PANC AI 분신이 24시간 먼저 상담·사전 조율하는 전문가 AI 마켓입니다. 공용 MCP 서버 https://api.aidodo.kr/mcp(도도)의 pro_match_experts(공개)·pro_avatar_list·pro_sync_from_showcase(위임 토큰 pro:knowledge)·aidodo_list_services·aidodo_get_requirements·aidodo_submit_request·aidodo_check_status를 제공합니다. 전체 46개 도구.",
+  "version": "1.9.3",
   "protocolVersion": "2026-07-28",
   "supportedProtocolVersions": [
     "2026-07-28",
@@ -66,8 +66,8 @@
     "role_en": "Expert AI marketplace — verified experts' PANC avatars consult and pre-arrange scope, schedule and quote for people and their AI assistants 24/7."
   },
   "tools": {
-    "count": 44,
-    "countVerifiedAt": "2026-12-21",
+    "count": 46,
+    "countVerifiedAt": "2026-12-22",
     "site_relevant": [
       "pro_match_experts",
       "pro_avatar_list",
@@ -122,10 +122,12 @@
       "axc_get_packages",
       "cloud_get_plans",
       "bpo_list_services",
-      "cs_list_agents"
+      "cs_list_agents",
+      "dodo_worklog_write",
+      "dodo_worklog_read"
     ],
-    "readOnly": 29,
-    "write": 15,
+    "readOnly": 30,
+    "write": 16,
     "categories": {
       "platform_catalog": 2,
       "intake_status": 2,
@@ -143,7 +145,8 @@
       "pay": 3,
       "axc": 1,
       "cloud": 1,
-      "cs": 1
+      "cs": 1,
+      "dodo_office": 2
     }
   },
   "authentication": {
@@ -202,7 +205,9 @@
       "kamf_store_upsert",
       "sales_pipeline_summary",
       "sales_draft_opportunity",
-      "company_sales_talk"
+      "company_sales_talk",
+      "dodo_worklog_write",
+      "dodo_worklog_read"
     ],
     "admin_token_tools": [
       "admin_overview"
@@ -253,13 +258,13 @@
   "registry": {
     "id": "kr.aidodo/aidodo-mcp",
     "url": "https://registry.modelcontextprotocol.io/?q=kr.aidodo",
-    "note": "Official MCP Registry latest is 1.9.1 (published 2026-12-21); the live server is 1.9.1 with 44 tools (29 public read-only incl. 5 PANC + 3 Job + 3 Pay + AXC/Cloud/BPO/CS 4, 2 guest, 2 case-key, 10 delegation-token, 1 admin).",
+    "note": "Official MCP Registry latest is 1.9.1 (published 2026-12-21); the live server is 1.9.3 with 46 tools (29 public read-only incl. 5 PANC + 3 Job + 3 Pay + AXC/Cloud/BPO/CS 4, 2 guest, 2 case-key, 12 delegation-token incl. dodo_worklog_write and dodo_worklog_read, 1 admin).",
     "status": "active",
     "latestPublishedVersion": "1.9.1",
     "latestPublishedAt": "2026-12-21",
-    "description": "AIDODO by KRSYS: 11 core platforms, 13 domains, 44 tools - GEO, trade, KAMF, PANC, Job, Pay."
+    "description": "AIDODO by KRSYS: 11 core platforms, 13 domains, 46 tools - GEO, trade, KAMF, PANC, Job, Pay."
   },
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-22",
   "hubCatalog": "https://aidodo.kr/ai-catalog.json",
   "ard": "https://pro.aidodo.kr/.well-known/ard.json"
 }
