@@ -1,0 +1,62 @@
+/* AIDODO PRO — 2026-12-22 Showcase·PRO 6대 보완점
+   무료 시작 범위 · 로그인 없이 한 줄 판단 메모 연결 · 5단계 연결 흐름 · 공개 익명 사례 / 고객 전용 원문 분리 */
+.p6-free{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;margin:10px 0 0;padding:9px 11px;border:1px solid #E7DCC0;border-radius:11px;background:#FFFBF2;font-size:12.6px;line-height:1.55;color:#5C4B22;word-break:keep-all;overflow-wrap:anywhere;}
+.p6-free b{flex:0 0 auto;font-size:10.8px;font-weight:800;letter-spacing:.04em;color:#8A641F;background:#F6E7BF;border-radius:6px;padding:2px 7px;white-space:nowrap;}
+.p6-memo-cta{margin:12px 0 0;}
+.p6-memo-cta a{display:flex;flex-direction:column;gap:1px;padding:11px 13px;border:1.5px solid #BFE0D8;border-radius:12px;background:linear-gradient(180deg,#F3FBF8 0%,#fff 100%);text-decoration:none;color:#0B3B35;}
+.p6-memo-cta a:hover{border-color:#0E7A6C;}
+.p6m-t{font-size:14px;font-weight:800;letter-spacing:-.02em;color:#0B5A54;line-height:1.4;}
+.p6m-d{font-size:11.5px;line-height:1.5;color:#5D6E6B;word-break:keep-all;}
+
+.p6-sec{padding:30px 0 8px;border-top:1px solid var(--line-2);}
+.p6-k{margin:0;font-size:11px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:#1D4ED8;}
+.p6-h{margin:5px 0 0;font-size:clamp(19px,2.4vw,25px);font-weight:800;letter-spacing:-.035em;color:var(--navy);line-height:1.3;word-break:keep-all;}
+.p6-lead{margin:7px 0 0;font-size:13.2px;line-height:1.65;color:var(--muted);word-break:keep-all;}
+.p6-steps{list-style:none;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:13px 0 0;padding:0;}
+.p6-step{position:relative;display:flex;flex-direction:column;gap:3px;min-width:0;padding:11px 11px 10px;border:1px solid #DCE6F3;border-radius:12px;background:#fff;}
+.p6-step:not(:last-child)::after{content:"→";position:absolute;right:-8px;top:50%;transform:translateY(-50%);font-size:12px;font-weight:800;color:#8AA4C8;background:#fff;padding:0 1px;line-height:1;z-index:1;}
+.p6-n{display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:50%;background:#E8F0FD;color:#1D4ED8;font-size:11px;font-weight:800;}
+.p6-st{margin:0;font-size:13px;font-weight:780;letter-spacing:-.01em;color:var(--navy);line-height:1.35;word-break:keep-all;}
+.p6-sd{margin:0;flex:1 1 auto;font-size:11.3px;line-height:1.55;color:#4A5A72;word-break:keep-all;overflow-wrap:anywhere;}
+.p6-ss{margin:3px 0 0;align-self:flex-start;padding:2px 6px;border-radius:5px;font-size:9.6px;font-weight:750;white-space:nowrap;border:1px solid transparent;}
+.p6-step.is-live .p6-ss{background:#E6F6EF;color:#0B6B4F;border-color:#BFE5D3;}
+.p6-step.is-part .p6-ss{background:#FFF4DC;color:#8A5A09;border-color:#F0DFB4;}
+.p6-step.is-soon .p6-ss{background:#F1F3F6;color:#5C6A80;border-color:#DDE3EC;}
+.p6-step.is-live .p6-n{background:#E0F3EA;color:#0B6B4F;}
+.p6-step.is-soon{border-style:dashed;background:#FBFCFE;}
+.p6-honest{margin:9px 0 0;font-size:11.6px;line-height:1.6;color:#6A7A90;word-break:keep-all;}
+.p6-links{display:flex;flex-wrap:wrap;gap:6px 14px;margin:10px 0 0;font-size:12.4px;font-weight:700;}
+.p6-links a{color:#1D4ED8;text-decoration:underline;text-underline-offset:2px;}
+
+.p6-badges{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0 0;}
+.p6-badge{display:inline-block;font-size:11px;font-weight:780;border-radius:999px;padding:4px 10px;line-height:1.4;}
+.p6-badge.is-public{background:#E6F6EF;border:1px solid #BFE5D3;color:#0B6B4F;}
+.p6-badge.is-private{background:#F1F3F6;border:1px solid #DDE3EC;color:#475569;}
+
+.p6-cases{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:13px 0 0;padding:0;}
+.p6-cases li{min-width:0;}
+.p6-cases a{display:flex;align-items:flex-start;gap:8px;padding:11px 13px;border:1px solid #D8E4E1;border-radius:11px;background:#fff;text-decoration:none;color:#0B3B35;font-size:13.2px;font-weight:720;line-height:1.5;letter-spacing:-.015em;word-break:keep-all;overflow-wrap:anywhere;}
+.p6-cases a::before{content:"공개 익명";flex:0 0 auto;margin-top:1px;font-size:9.5px;font-weight:780;color:#8A641F;background:#FBF1D8;border-radius:5px;padding:2px 5px;white-space:nowrap;}
+.p6-cases a:hover{border-color:#0E7A6C;background:#F6FBF9;}
+.p6-priv{margin:14px 0 0;padding:13px 15px;border:1px dashed #C9D2DF;border-radius:13px;background:#FAFBFD;}
+.p6-priv b{display:block;font-size:13.4px;font-weight:780;color:#334155;letter-spacing:-.01em;}
+.p6-priv p{margin:4px 0 8px;font-size:12.4px;line-height:1.65;color:#5B6A80;word-break:keep-all;}
+.p6-priv a{font-size:12px;font-weight:750;color:#1D4ED8;text-decoration:underline;text-underline-offset:2px;}
+
+@media (max-width:900px){
+  .p6-steps{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .p6-step:not(:last-child)::after{display:none;}
+  .p6-step:nth-child(5){grid-column:1 / -1;}
+}
+@media (max-width:640px){
+  .p6-steps{grid-template-columns:1fr;}
+  .p6-step:nth-child(5){grid-column:auto;}
+  .p6-cases{grid-template-columns:1fr;}
+  .p6-sec{padding:24px 0 6px;}
+  .p6-k{font-size:10.4px;}
+}
+
+.p6-flowline{margin:10px 0 0;padding:8px 11px;border:1px solid #D6E3F5;border-radius:10px;background:#F6FAFF;font-size:11.6px;font-weight:750;color:#1E3A8A;line-height:1.6;word-break:keep-all;}
+
+/* JA/ZH 긴 문자열이 컨테이너를 넘지 않게 (keep-all 보완) */
+.p6-k,.p6-h,.p6-lead,.p6-free,.p6-st,.p6-ss,.p6-honest,.p6-badges,.p6-priv b,.p6-priv p,.p6-flowline,.p6m-t,.p6m-d,.p6-cases a{overflow-wrap:anywhere;}

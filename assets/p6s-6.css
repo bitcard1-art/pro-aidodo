@@ -1,0 +1,88 @@
+
+/* ⏱️ 아마추어 대화 초당 0.1원 테스트 과금 — 뷰 + 대화 시트 (x402_test_points · realMoney:false) */
+#view-amMeter .amm-hero{background:linear-gradient(180deg,#F7F9FC 0%,#FFFFFF 100%);border-bottom:1px solid var(--line-2);padding:26px 0 20px;}
+#view-amMeter .amm-kicker{display:inline-flex;align-items:center;gap:7px;margin:0;font-size:11.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);}
+#view-amMeter h1{margin:8px 0 0;font-size:clamp(22px,2.5vw,32px);font-weight:800;letter-spacing:-.04em;line-height:1.25;color:var(--navy);word-break:keep-all;}
+#view-amMeter h1 em{font-style:normal;background:linear-gradient(180deg,transparent 62%,rgba(176,131,68,.28) 62%);padding-bottom:2px;}
+#view-amMeter .amm-lead{margin:10px 0 0;max-width:52em;font-size:14.5px;line-height:1.68;color:var(--muted);word-break:keep-all;overflow-wrap:anywhere;}
+#view-amMeter .amm-price{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 0;}
+#view-amMeter .amm-price span{padding:5px 11px;border:1px solid #DCE4EE;border-radius:999px;background:#fff;font-size:12px;font-weight:700;color:#3D4C63;line-height:1.4;}
+#view-amMeter .amm-price span b{font-weight:800;color:var(--navy);}
+#view-amMeter .amm-warn{margin:12px 0 0;padding:10px 12px;max-width:56em;border:1px solid #E7D6C1;border-left:4px solid #B08344;border-radius:10px;background:#FBF7F1;color:#5B4522;font-size:12.6px;line-height:1.62;word-break:keep-all;overflow-wrap:anywhere;}
+#view-amMeter .amm-warn b{color:#7A4E10;font-weight:800;}
+#view-amMeter .amm-purpose{margin:8px 0 0;font-size:11.8px;line-height:1.6;color:var(--muted-2);word-break:keep-all;}
+#view-amMeter .amm-section{padding:18px 0 46px;}
+#view-amMeter .amm-wallet{max-width:720px;border:1.5px solid #DCE6F3;border-radius:14px;background:#F7FAFF;padding:14px 16px;}
+#view-amMeter .amm-wallet-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 12px;}
+#view-amMeter .amm-wallet-k{margin:0;font-size:10.8px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#1D4ED8;}
+#view-amMeter .amm-wallet-bal{margin:3px 0 0;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px;}
+#view-amMeter .amm-wallet-bal b{font-size:24px;font-weight:800;letter-spacing:-.03em;color:var(--navy);font-variant-numeric:tabular-nums;}
+#view-amMeter .amm-wallet-bal span{font-size:11.5px;color:var(--muted);}
+#view-amMeter .amm-wallet-id{margin:6px 0 0;font-size:10.8px;color:var(--muted-2);font-family:ui-monospace,SFMono-Regular,Menlo,monospace;overflow-wrap:anywhere;}
+#view-amMeter .amm-ledger{margin:10px 0 0;display:grid;gap:5px;}
+#view-amMeter .amm-ledger li{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:7px 10px;border:1px solid #E3EAF3;border-radius:9px;background:#fff;font-size:12px;line-height:1.45;color:var(--slate);min-width:0;}
+#view-amMeter .amm-ledger li span{min-width:0;overflow-wrap:anywhere;}
+#view-amMeter .amm-ledger li.is-grant .amm-l-amt{color:#0F766E;}
+#view-amMeter .amm-ledger li.is-usage .amm-l-amt{color:#B45309;}
+#view-amMeter .amm-l-amt{font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap;}
+#view-amMeter .amm-ledger-empty{font-size:11.5px;color:var(--muted-2);}
+#view-amMeter .amm-wallet-note{margin:8px 0 0;font-size:11px;line-height:1.55;color:var(--muted-2);word-break:keep-all;}
+#view-amMeter .amm-sec-head{margin:22px 0 0;}
+#view-amMeter .amm-sec-head h2{font-size:18px;color:var(--navy);}
+#view-amMeter .amm-sec-head p{margin:5px 0 0;font-size:12.5px;line-height:1.6;color:var(--muted);word-break:keep-all;}
+#view-amMeter .amm-status{margin:10px 0 0;font-size:12px;line-height:1.5;color:var(--muted-2);}
+#view-amMeter .amm-status.is-err{color:#B42318;}
+#view-amMeter .amm-status.is-ok{color:#0F766E;}
+#view-amMeter .amm-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:12px 0 0;}
+#view-amMeter .amm-card{display:flex;flex-direction:column;gap:7px;padding:13px 14px;border:1px solid var(--line);border-radius:13px;background:#fff;box-shadow:var(--shadow-sm);min-width:0;}
+#view-amMeter .amm-card-top{display:flex;align-items:center;gap:9px;min-width:0;}
+#view-amMeter .amm-card-ava{display:flex;align-items:center;justify-content:center;width:38px;height:38px;flex:0 0 auto;border-radius:50%;background:#EEF2F7;font-size:18px;}
+#view-amMeter .amm-card-id{min-width:0;flex:1 1 auto;}
+#view-amMeter .amm-card-name{margin:0;font-size:14px;font-weight:800;color:var(--navy);line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+#view-amMeter .amm-card-loc{margin:1px 0 0;font-size:11px;color:var(--muted-2);line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+#view-amMeter .amm-card-tag{margin:0;font-size:12px;line-height:1.55;color:var(--muted);word-break:keep-all;overflow-wrap:anywhere;}
+#view-amMeter .amm-card .btn{margin-top:auto;width:100%;justify-content:center;}
+#view-amMeter .amm-loading{margin:12px 0 0;font-size:12.5px;color:var(--muted-2);}
+@media (max-width:640px){
+  #view-amMeter .amm-hero{padding:18px 0 14px;}
+  #view-amMeter .amm-cards{grid-template-columns:1fr;gap:8px;}
+  #view-amMeter .amm-wallet{padding:12px 12px;}
+  #view-amMeter .amm-wallet-bal b{font-size:21px;}
+}
+/* 대화 시트 — 실시간 카운터·종료 버튼·정산 영수증은 통일 메신저 규칙(감춤)에서 제외한다 */
+#meterSheet{z-index:245;}
+#meterSheet .meter-head{padding-bottom:8px;}
+#meterSheet .meter-live{display:block;margin:8px 0 0;padding:8px 11px;border:1.5px solid #BBE7DF;border-radius:11px;background:#F0FBF8;}
+#meterSheet .meter-live-main{display:flex;align-items:center;gap:7px;}
+#meterSheet .meter-live-dot{width:8px;height:8px;border-radius:50%;background:#0F766E;flex:0 0 auto;animation:meterPulse 1.2s ease-in-out infinite;}
+@keyframes meterPulse{0%,100%{opacity:1}50%{opacity:.25}}
+#meterSheet .meter-clock{font-size:19px;font-weight:800;letter-spacing:-.02em;color:#0B5A54;font-variant-numeric:tabular-nums;line-height:1.25;}
+#meterSheet .meter-live-sub{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:3px 10px;margin-top:3px;font-size:11px;line-height:1.45;color:#245E58;}
+#meterSheet .meter-live-bal{font-weight:800;white-space:nowrap;font-variant-numeric:tabular-nums;}
+#meterSheet .meter-live.is-ended{border-color:#DCE4EE;background:#F5F7FA;}
+#meterSheet .meter-live.is-ended .meter-live-dot{animation:none;background:#7C8A9C;}
+#meterSheet .meter-live.is-ended .meter-clock{color:var(--navy);}
+#meterSheet .meter-live.is-ended .meter-live-sub{color:var(--muted);}
+#meterSheet .meter-msgs{background:#F5F6F8;}
+#meterSheet .meter-form{display:block;}
+#meterSheet .meter-actions{display:flex;margin-top:8px;gap:8px;}
+#meterSheet .meter-actions .btn{flex:1 1 0;width:auto;margin:0;padding:10px 12px;font-size:12.5px;border-radius:10px;}
+#meterSheet .consult-status{display:block;margin:7px 0 0;font-size:11px;line-height:1.45;color:var(--muted-2);text-align:center;}
+#meterSheet .consult-status.is-err{color:#B42318;}
+#meterSheet .consult-status.is-ok{color:#0F766E;}
+#meterSheet .meter-form[hidden]{display:none;}
+#meterSheet .meter-receipt{flex:0 0 auto;max-height:48vh;overflow:auto;padding:13px 14px calc(13px + env(safe-area-inset-bottom));border-top:1px solid var(--line-2);background:#FBFCFE;}
+#meterSheet .meter-receipt[hidden]{display:none;}
+.meter-receipt-head{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;}
+.meter-receipt-badge{font-size:13px;font-weight:800;color:var(--navy);letter-spacing:-.02em;}
+.meter-receipt-warn{display:inline-flex;align-items:center;padding:3px 8px;border-radius:999px;background:#FBF0DA;border:1px solid #E7D6B8;color:#7A4E10;font-size:10.8px;font-weight:800;line-height:1.35;}
+.meter-receipt-rows{display:grid;gap:5px;margin:9px 0 0;}
+.meter-receipt-rows > div{display:flex;flex-wrap:wrap;gap:2px 8px;align-items:baseline;font-size:12px;line-height:1.5;}
+.meter-receipt-rows dt{flex:0 0 auto;min-width:88px;color:var(--muted);font-weight:600;}
+.meter-receipt-rows dd{margin:0;flex:1 1 140px;min-width:0;color:var(--navy);font-weight:700;overflow-wrap:anywhere;font-variant-numeric:tabular-nums;}
+.meter-receipt-rows dd.is-big{font-size:15px;font-weight:800;color:#0B5A54;}
+.meter-receipt-note{margin:9px 0 0;padding:8px 10px;border:1px solid #E7D6C1;border-radius:9px;background:#FBF7F1;color:#5B4522;font-size:11.2px;line-height:1.55;word-break:keep-all;}
+.meter-receipt-meta{margin:6px 0 0;font-size:10.5px;line-height:1.5;color:var(--muted-2);font-family:ui-monospace,SFMono-Regular,Menlo,monospace;overflow-wrap:anywhere;}
+.meter-receipt-acts{display:flex;gap:8px;margin:10px 0 0;}
+.meter-receipt-acts .btn{flex:1 1 0;width:auto;margin:0;padding:10px 12px;font-size:12.5px;}
+@media (max-width:400px){.meter-receipt-rows dt{min-width:76px;}}

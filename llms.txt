@@ -8,6 +8,17 @@
 - 운영: AIDODO / 주식회사 케이알시스 (https://www.krsys.net) · GEO AI검색·플랫폼 기술 본부 (본부장 문서아, 23년 차) · 판크 명함 https://panc.krsys.net/c/cmxofc2na00c3ds6zbgyaaogp · godori@aidodo.kr
 - 통합 회원: AIDODO 열 개 사이트(aidodo.kr · axc · cloud · bpo · b2b · pay · kamf · pro · showcase · geo) 공통 계정 — 가입·로그인, 내 접수 내역, 프로필 수정, 포인트 지갑·정산 현황은 https://cloud.aidodo.kr/account/ 에서 본인 이메일로만 조회됩니다. 이 사이트의 상단 내 계정 버튼·드로어·푸터가 같은 주소로 연결됩니다.
 - 문의: godori@aidodo.kr
+
+## 2026-12-22 업데이트 — Showcase·PRO 6대 보완점 반영 (중요)
+
+- **비로그인 한 줄 판단 메모 연결**: PRO 첫 화면에 `로그인 없이 한 줄 판단 메모 남기기 →` 링크(`https://showcase.aidodo.kr/#oneline`). Showcase 첫 화면의 한 줄 판단 메모(로그인·가입 없이 입력·저장, 이 기기 localStorage 임시 저장, 로그인하면 계정·PANC 동기화)로 바로 이어집니다.
+- **공개 익명 사례 9건 (판단 질문형)**: PRO 홈 새 섹션 `#publicCases` — 예: "납기를 줄여 달라는 주문을 어떤 조건에서 수락했나", "단가 인하 요청이 왔을 때 무엇을 먼저 확인했나", "예외 할인을 해 줄지 말지 어떤 기준으로 결정했나". 공개 익명 사례(누구나·AI 열람 가능) vs 고객 전용 원문(비공개 · 로그인/권한 필요)을 배지·섹션으로 분리.
+- **5단계 연결 흐름**: `1. 메모 → 2. 책임자 검토 → 3. PPR 승인 → 4. PANC 참조 → 5. TRACE 버전 기록` — 첫 화면(`#flow5`)·공개 사례 섹션에 표시. 지금 실제로 동작하는 범위를 솔직하게 표기: 메모·PPR 저장은 동작, PANC 자동 참조·TRACE 버전 자동 기록은 연동 준비 중.
+- **무료 시작 범위 (첫 화면 명시)**: 공개 익명 사례 열람 무료 · AI 상담 체험 무료 · 오픈테스트 기간 상담·수수료 0원 (정식 오픈 요금 참고: 리노 AX 진단 상담 30분 정액 49,000원 VAT 포함).
+- **경량 공개 사례 페이지**: `https://pro.aidodo.kr/cases/` — JS 없이 읽는 정적 HTML(약 24KB)로 판단 질문형 사례 9건·5단계 흐름 전문·무료 범위·공개/비공개 구분을 담았습니다. 메인 `index.html`도 인라인 CSS·JS를 외부 파일로 분리해 619KB → 약 199KB로 줄였습니다(기능·디자인 동일).
+- 외부 AI 크롤러 허용 확인: robots.txt에서 GPTBot · OAI-SearchBot · ChatGPT-User · ClaudeBot · PerplexityBot 모두 Allow.
+
+English: 2026-12-22 — PRO first screen links to the Showcase one-line decision memo (no sign-in); new `#publicCases` section with nine anonymised cases titled as judgment questions; public anonymous cases (open to anyone and AI) separated from customer-only originals (private, sign-in/permission required); five-step flow (memo → owner review → PPR approval → PANC reference → TRACE version record) shown on the first screen with honest status labels; free-to-start scope stated on the first screen (public cases · AI consultation trial free; open test consultation and fees 0 KRW); lightweight static cases page at https://pro.aidodo.kr/cases/ (readable without JS); main index.html slimmed from ~619KB to ~199KB by extracting inline CSS/JS.
 - AIDODO 생태계(같은 사람·같은 엔진): https://aidodo.kr/ · https://showcase.aidodo.kr/ · https://b2b.aidodo.kr/ · https://cloud.aidodo.kr/ · https://bpo.aidodo.kr/ · https://pay.aidodo.kr/ · https://kamf.aidodo.kr/
 - 짝 사이트: https://showcase.aidodo.kr/ — AIDODO Showcase, 메모 한 줄을 정리해 판단 사례·시장조사·채용 매칭으로 잇는 쇼케이스(5개국어·PWA). pro는 전문가의 시간을 팔고, showcase는 지난 경험을 기록으로 쌓습니다.
 
@@ -104,7 +115,7 @@ AIDODO(aidodo.kr)는 주식회사 케이알시스(KRSYS Inc., 대표이사·의�
 - MCP 발견 파일: https://pro.aidodo.kr/.well-known/mcp.json
 - AI 카탈로그: https://aidodo.kr/ai-catalog.json
 - llms.txt: https://pro.aidodo.kr/llms.txt · llms-full.txt: https://pro.aidodo.kr/llms-full.txt
-- robots.txt: https://pro.aidodo.kr/robots.txt · sitemap.xml: https://pro.aidodo.kr/sitemap.xml
+- robots.txt: https://pro.aidodo.kr/robots.txt · sitemap.xml: https://pro.aidodo.kr/sitemap.xml · 경량 공개 사례 페이지: https://pro.aidodo.kr/cases/
 - 개인정보처리방침: https://pro.aidodo.kr/privacy.html · 이용약관: https://pro.aidodo.kr/terms.html
 
 English: Single MCP endpoint https://api.aidodo.kr/mcp (Dodo, v1.9.1, 44 tools — incl. 5 PANC tools: panc_card_lookup, panc_consult, panc_pre_negotiate, panc_meeting_request, panc_check_status); site discovery file https://pro.aidodo.kr/.well-known/mcp.json; shared AI catalog https://aidodo.kr/ai-catalog.json; privacy https://pro.aidodo.kr/privacy.html; terms https://pro.aidodo.kr/terms.html.

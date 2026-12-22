@@ -1,0 +1,34 @@
+
+  /* ==================================================================
+     2026-12-19 · Trade 수출 업종별 오프라인 전문가 연결 (#trade)
+     trade.aidodo.kr AI 협상 → 업종별 통관·인증 서류 → 판크·피클 연결 전문가
+     ================================================================== */
+  .trd-lead-link{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 6px;margin:12px 0 0;padding:11px 13px;border:1px solid #E3D2BA;border-left:3px solid var(--gold);border-radius:11px;background:#FFFDF8;font-size:12.6px;line-height:1.68;color:#5A4526;word-break:keep-all;overflow-wrap:anywhere;}
+  .trd-lead-link b{color:#3F2610;font-weight:800;}
+  .trd-lead-link a{color:#7A5A2E;font-weight:800;text-decoration:underline;text-underline-offset:2px;}
+  .trd-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0 0;}
+  .trd-card{min-width:0;padding:15px 16px;border:1px solid #E3E8EF;border-radius:14px;background:#fff;}
+  .trd-card.is-farm{border-color:#CADFCF;background:linear-gradient(180deg,#F4FBF6 0%,#fff 62%);}
+  .trd-card.is-beauty{border-color:#F0D6E2;background:linear-gradient(180deg,#FDF6FA 0%,#fff 62%);}
+  .trd-card.is-metal{border-color:#CBD6E8;background:linear-gradient(180deg,#F6F9FE 0%,#fff 62%);}
+  .trd-card.is-med{border-color:#E6DCBF;background:linear-gradient(180deg,#FCFAF1 0%,#fff 62%);}
+  .trd-card-k{margin:0;font-size:10.4px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted-2);}
+  .trd-card h3{margin:4px 0 0;font-size:16px;font-weight:800;letter-spacing:-.03em;color:var(--navy);line-height:1.36;word-break:keep-all;}
+  .trd-exp{display:flex;flex-wrap:wrap;gap:5px;margin:8px 0 0;}
+  .trd-exp span{display:inline-flex;align-items:center;padding:3px 9px;border:1px solid #DCE4EE;border-radius:999px;background:rgba(255,255,255,.86);font-size:11px;font-weight:750;color:var(--slate);white-space:nowrap;}
+  .trd-list{margin:10px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px;}
+  .trd-list li{position:relative;padding-left:15px;font-size:12.2px;line-height:1.62;color:var(--slate);word-break:keep-all;overflow-wrap:anywhere;}
+  .trd-list li::before{content:"";position:absolute;left:2px;top:7px;width:6px;height:6px;border-radius:2px;background:var(--gold);}
+  .trd-list b{color:var(--navy);font-weight:800;}
+  .trd-tip{margin:10px 0 0;padding:8px 10px;border-radius:9px;background:rgba(255,255,255,.8);border:1px dashed #D5DEE9;font-size:11.3px;line-height:1.58;color:var(--muted);word-break:keep-all;overflow-wrap:anywhere;}
+  .trd-rule{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0 0;}
+  .trd-rule-card{min-width:0;padding:13px 14px;border:1px solid var(--line);border-radius:13px;background:#FAFBFD;}
+  .trd-rule-card.is-key{border-color:var(--navy);background:linear-gradient(180deg,#F7F9FC 0%,#fff 75%);box-shadow:0 14px 30px -22px rgba(15,23,42,.4);}
+  .trd-rule-card h3{margin:0;font-size:13.4px;font-weight:800;letter-spacing:-.02em;color:var(--navy);line-height:1.4;word-break:keep-all;}
+  .trd-rule-card p{margin:6px 0 0;font-size:11.8px;line-height:1.62;color:var(--muted);word-break:keep-all;overflow-wrap:anywhere;}
+  .trd-why{margin:12px 0 0;}
+  .trd-cta{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0;}
+  .trd-cta .btn{min-width:0;}
+  @media (max-width:900px){.trd-rule{grid-template-columns:1fr;gap:8px;}}
+  @media (max-width:720px){.trd-grid{grid-template-columns:1fr;gap:10px;} .trd-card{padding:13px 13px;} .trd-card h3{font-size:15px;}}
+  @media (max-width:560px){.trd-cta{flex-direction:column;align-items:stretch;} .trd-cta .btn{width:100%;} .trd-lead-link{font-size:12px;padding:10px 11px;}}
