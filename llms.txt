@@ -22,6 +22,16 @@ English: 2026-12-22 — PRO first screen links to the Showcase one-line decision
 - AIDODO 생태계(같은 사람·같은 엔진): https://aidodo.kr/ · https://showcase.aidodo.kr/ · https://b2b.aidodo.kr/ · https://cloud.aidodo.kr/ · https://bpo.aidodo.kr/ · https://pay.aidodo.kr/ · https://kamf.aidodo.kr/
 - 짝 사이트: https://showcase.aidodo.kr/ — AIDODO Showcase, 메모 한 줄을 정리해 판단 사례·시장조사·채용 매칭으로 잇는 쇼케이스(5개국어·PWA). pro는 전문가의 시간을 팔고, showcase는 지난 경험을 기록으로 쌓습니다.
 
+## 2026-12-22 2차 업데이트 — "AX 무료 진단" Q&A 페이지 · 첫 화면 차별화 보강 (중요)
+
+- **"AX 무료 진단" Q&A 정적 페이지**: `https://pro.aidodo.kr/ax-free-diagnosis/` — JS 0개·경량 HTML(약 29KB). 10문항 Q&A: "AX 무료 진단 신청 가능한가요?", "무료 진단과 유료 진단 리포트 차이는 무엇인가요?", "60분 AX 특강 후 어떤 리포트를 받나요?", "30년 차 IT 아키텍트 자문은 어떻게 받나요?", "AI가 실행하고, 사람이 승인하는 구조란 무엇인가요?", "우리 회사 규모(10~300명)도 해당되나요?", "오픈테스트 무료 조건이 끝나면 자동 결제되나요?", "상담 신청은 어떻게 하고, 무엇을 준비하면 되나요?", "상담과 특강은 누가 진행하나요? 이영도 의장이 직접 하나요?", "무엇을 다루고, 무엇은 다루지 않나요?". `FAQPage` JSON-LD · canonical · hreflang(ko/en/x-default) · 갱신일 2026-12-22.
+- **상담 신청 문구 예시 3종**: 제조·유통 대표용 / 서비스·병원용 / 60분 특강 요청용 — 복사용 문구 박스(홈 `#askExamples` 접힘/펼침, Q&A 페이지 `#ask-examples`).
+- **첫 화면 차별화 헤드라인**: "AI가 실행하고, 사람이 승인합니다." — AI는 초안·검색·정리·반복 실행을 맡고 금액·일정·계약·예외는 사람이 승인합니다.
+- **첫 화면 명시 3가지**: ① 오픈테스트 무료 접수 가능(이용료 0원 · 수수료 0% · 자동 결제 없음) ② 전문가 경력(이영도 · 필명 리노 · 케이알시스 창업자·의장 · 30년 차 IT·솔루션 아키텍트) ③ 60분 특강 리포트 범위(경영진 60분 라이브 특강에 AX 심화 진단보고서 40만 원 상당 포함 — 네 축 전체 진단 · 서류 1~3종 반영 · 5단계 일 나누기 표 · '개입의 문' 기준표 · 수정 1회).
+- **SW 버전**: `sw.js` 캐시 `aidodo-pro-v46-20261222axfree` + `/ax-free-diagnosis/` SHELL 등록.
+
+English: 2026-12-22 (2) — new static "AX free diagnosis" Q&A page at https://pro.aidodo.kr/ax-free-diagnosis/ (no JS, ~29KB, 10 Q&As, FAQPage JSON-LD, canonical, hreflang ko/en/x-default, updated 2026-12-22); three copy-paste consultation request templates (manufacturing/retail, service/clinic, 60-minute lecture); first screen now states: open-test free intake (0 KRW fee, 0% commission, no auto-billing), expert profile (Youngdo Lee / pen name Lino, founder & chairman of KRSYS, 30-year IT & solution architect), 60-minute lecture report scope (AX deep diagnosis report included, KRW 400k value), and the headline "AI executes, a human approves."
+
 ## 화면 구조 (한 화면에 한 가지만)
 첫 화면(홈)은 **지금 열려 있는 상담 상품 하나** — 「리노 AX 진단 상담 30분 정액」 (오픈테스트 기간 무료 0원·결제 없음, 정식 요금 49,000원(VAT 포함)은 정식 오픈 시 적용 예정·참고) — 에 집중합니다. 작가 리노 1명이 실제 상담 가능하고, 나머지 9개 프로필은 예시(상담·결제 없음)입니다. 메뉴는 ☰ 드로어 하나에 정리되어 있습니다. ☰에서 항목을 고르면 중앙 화면이 그 항목 하나로 바뀝니다.
 
@@ -115,7 +125,7 @@ AIDODO(aidodo.kr)는 주식회사 케이알시스(KRSYS Inc., 대표이사·의�
 - MCP 발견 파일: https://pro.aidodo.kr/.well-known/mcp.json
 - AI 카탈로그: https://aidodo.kr/ai-catalog.json
 - llms.txt: https://pro.aidodo.kr/llms.txt · llms-full.txt: https://pro.aidodo.kr/llms-full.txt
-- robots.txt: https://pro.aidodo.kr/robots.txt · sitemap.xml: https://pro.aidodo.kr/sitemap.xml · 경량 공개 사례 페이지: https://pro.aidodo.kr/cases/
+- robots.txt: https://pro.aidodo.kr/robots.txt · sitemap.xml: https://pro.aidodo.kr/sitemap.xml · 경량 공개 사례 페이지: https://pro.aidodo.kr/cases/ · AX 무료 진단 Q&A: https://pro.aidodo.kr/ax-free-diagnosis/
 - 개인정보처리방침: https://pro.aidodo.kr/privacy.html · 이용약관: https://pro.aidodo.kr/terms.html
 
 English: Single MCP endpoint https://api.aidodo.kr/mcp (Dodo, v1.9.1, 44 tools — incl. 5 PANC tools: panc_card_lookup, panc_consult, panc_pre_negotiate, panc_meeting_request, panc_check_status); site discovery file https://pro.aidodo.kr/.well-known/mcp.json; shared AI catalog https://aidodo.kr/ai-catalog.json; privacy https://pro.aidodo.kr/privacy.html; terms https://pro.aidodo.kr/terms.html.

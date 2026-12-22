@@ -2311,6 +2311,7 @@ window.AIDODO_I18N.en = {
   "합니다. 금액·일정·계약은 회신으로 확정하고, 그 뒤에 세금계산서와 선금이 오갑니다. 신청 단계에서 카드 결제나 계좌 이체를 요구하지 않습니다. 오픈테스트 기간에는 신청·이용이 모두 무료(0원 · 결제 없음)입니다.": "Amount, schedule and contract are confirmed in our reply, and only then do the tax invoice and advance payment follow. We never ask for a card payment or bank transfer at the application stage. During the open test, application and use are all free (0 KRW · no payment).",
   "🆓 오픈테스트 기간 무료": "🆓 Free during the open test",
   "이용료 0원 · 수수료 0% · 결제 없음 (당분간) — 표시된 요금·요율은 정식 오픈 시 적용 예정(참고)": "0 KRW usage fee · 0% commission · no payment (for now) — rates shown apply at official launch (reference)",
+  "이용료 0원 · 수수료 0% · 자동 결제 없음 (당분간) — 표시된 요금·요율은 정식 오픈 시 적용 예정(참고)": "0 KRW usage fee · 0% commission · no auto-billing (for now) — rates shown apply at official launch (reference)",
   "정식 요금(정식 오픈 시 적용 예정 · 참고): 30분 정액 49,000원 (VAT 포함)": "Formal rate (applies at official launch · reference): 30 min flat KRW 49,000 (VAT included)",
   "🆓 오픈테스트 기간 무료 — 지금은 상담·이용·결제가 모두 무료(0원 · 결제 없음)입니다. 아래 요금은 정식 오픈 시 적용 예정인 참고 기준입니다.": "🆓 Free during the open test — consultations, use and payments are all free for now (0 KRW · no payment). The rates below are reference figures to apply at official launch.",
   "🆓 오픈테스트 기간 무료 — 지금은 이용료·수수료·결제가 모두 무료(0원 · 결제 없음)이고 정산이 없습니다. 아래 비율·요금은 정식 오픈 시 적용 예정인 참고 기준입니다.": "🆓 Free during the open test — usage fees, commissions and payments are all free (0 KRW · no payment) and there is no settlement for now. The split and rates below are reference figures to apply at official launch.",

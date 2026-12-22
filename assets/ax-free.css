@@ -1,0 +1,38 @@
+/* AIDODO PRO — 2026-12-22 'AX 무료 진단' Q&A 페이지 · 첫 화면 차별화 보강
+   차별화 헤드라인 · 무료 접수/전문가 경력/60분 특강 리포트 범위 · 상담 신청 문구 예시 3종(접힘/펼침) */
+.ax-diff{margin:10px 0 0;padding:11px 14px;border-radius:13px;background:#0F172A;color:#fff;max-width:52em;}
+.ax-diff strong{display:block;font-size:clamp(19px,2.05vw,26px);font-weight:800;letter-spacing:-.035em;line-height:1.28;word-break:keep-all;overflow-wrap:anywhere;}
+.ax-diff span{display:block;margin-top:4px;font-size:12.4px;line-height:1.58;color:#CBD5E1;word-break:keep-all;overflow-wrap:anywhere;}
+.ax-hero-facts{display:grid;gap:6px;margin:11px 0 0;max-width:52em;}
+.ax-fact{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 8px;margin:0;padding:8px 11px;border:1px solid #DCE6F3;border-radius:10px;background:#fff;font-size:12.6px;line-height:1.58;color:#334155;word-break:keep-all;overflow-wrap:anywhere;}
+.ax-fact b{flex:0 0 auto;font-size:10.8px;font-weight:800;letter-spacing:.03em;color:#1D4ED8;background:#E8F0FD;border-radius:6px;padding:2px 7px;white-space:nowrap;}
+.ax-fact span{flex:1 1 14em;min-width:0;}
+.ax-fact.is-open{border-color:#E7DCC0;background:#FFFBF2;color:#5C4B22;}
+.ax-fact.is-open b{color:#8A641F;background:#F6E7BF;}
+.ax-fact.is-open span{font-weight:800;color:#8A641F;}
+
+.ax-ask{padding:26px 0 10px;border-top:1px solid var(--line-2);}
+.ax-k{margin:0;font-size:11px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:#1D4ED8;}
+.ax-h{margin:5px 0 0;font-size:clamp(19px,2.4vw,25px);font-weight:800;letter-spacing:-.035em;color:var(--navy);line-height:1.3;word-break:keep-all;overflow-wrap:anywhere;}
+.ax-ask-lead{margin:7px 0 0;font-size:13.2px;line-height:1.65;color:var(--muted);word-break:keep-all;overflow-wrap:anywhere;}
+.ax-ask-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:12px 0 0;}
+.ax-ask-card{border:1px solid #DCE6F3;border-radius:12px;background:#fff;overflow:hidden;min-width:0;}
+.ax-ask-card summary{cursor:pointer;list-style:none;padding:11px 12px;position:relative;padding-right:74px;}
+.ax-ask-card summary::-webkit-details-marker{display:none;}
+.ax-ask-card summary b{display:block;font-size:13.2px;font-weight:800;letter-spacing:-.01em;color:#1E3A8A;line-height:1.4;word-break:keep-all;}
+.ax-ask-card summary span{display:block;margin-top:2px;font-size:11.4px;line-height:1.5;color:#5C6A7E;word-break:keep-all;overflow-wrap:anywhere;}
+.ax-ask-card summary::after{content:"펼쳐 보기 ▾";position:absolute;right:11px;top:12px;font-size:10.5px;font-weight:750;color:#1D4ED8;background:#E8F0FD;border-radius:6px;padding:2px 6px;white-space:nowrap;}
+.ax-ask-card[open] summary::after{content:"접기 ▴";}
+.ax-ask-card pre{margin:0;padding:10px 12px 12px;border-top:1px solid #DCE6F3;background:#F8FAFD;white-space:pre-wrap;word-break:break-word;overflow-wrap:anywhere;font:12.2px/1.65 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;color:#1F2B3D;user-select:all;-webkit-user-select:all;}
+.ax-ask-more{margin:10px 0 0;font-size:12.4px;font-weight:700;}
+.ax-ask-more a{color:#1D4ED8;text-decoration:underline;text-underline-offset:2px;}
+
+@media (max-width:860px){
+  .ax-ask-grid{grid-template-columns:1fr;}
+}
+@media (max-width:640px){
+  .ax-diff{padding:10px 12px;}
+  .ax-diff span{font-size:11.8px;}
+  .ax-fact{font-size:12px;padding:8px 10px;}
+  .ax-ask{padding:22px 0 8px;}
+}
