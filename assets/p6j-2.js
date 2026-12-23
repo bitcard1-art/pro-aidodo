@@ -55,7 +55,11 @@
     document.title = ttl || TITLES[view] || TITLES.market;
     if (target) {
       var t = document.getElementById(target);
-      if (t) { setTimeout(function () { t.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 30); return; }
+      if (t) {
+        /* 4차(2026-12-23): #publicCases 처럼 기본 접힌 <details> 로 이동하면 자동으로 펼친다 */
+        if (t.tagName === 'DETAILS') t.open = true;
+        setTimeout(function () { t.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 30); return;
+      }
     }
     /* 뷰를 바꾸면 항상 맨 위부터 — CSS smooth를 잠깐 꺼서 즉시 이동 */
     var root = document.documentElement;
