@@ -1,0 +1,75 @@
+/* ============================================================================
+   AIDODO PRO · pro.aidodo.kr — 2026-12-23 홈 UI 중복 정리 · 첫 화면 CTA 정리
+   ----------------------------------------------------------------------------
+   · 원칙: 문구는 HTML에서 지우지 않는다(중복은 접거나 1회만 노출).
+     → i18n 키(한국어 원문)·GEO 본문/소제목·MCP·구조화 데이터 그대로 유지.
+   · 첫 화면 동선: ① 상담 신청 ② 내 명함(분크 명함) 등록 ③ 전문가 신청
+     + 바로 아래 #market(전문가 검색·카드).
+   ============================================================================ */
+
+/* ---- 1. 히어로 fact 3('60분 특강 리포트 범위') — 접이식으로 ---- */
+.mkt-hero details.ax-fact.ax-fact-fold{display:block;}
+.mkt-hero details.ax-fact.ax-fact-fold > summary{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 8px;cursor:pointer;list-style:none;position:relative;padding-right:26px;}
+.mkt-hero details.ax-fact.ax-fact-fold > summary::-webkit-details-marker{display:none;}
+.mkt-hero details.ax-fact.ax-fact-fold > summary::after{content:"▾";position:absolute;right:2px;top:50%;transform:translateY(-50%);font-size:11px;font-weight:800;color:#1D4ED8;line-height:1;}
+.mkt-hero details.ax-fact.ax-fact-fold[open] > summary::after{content:"▴";}
+.mkt-hero details.ax-fact.ax-fact-fold > span{display:block;flex:1 1 100%;margin-top:5px;}
+
+/* ---- 2. 히어로 상세(무료 시작 범위·정식 요금·상담 현황) — 접기 ---- */
+.mkt-hero details.mh-more{max-width:52em;margin:14px auto 0;border:1px solid #DCE6F3;border-radius:12px;background:#fff;overflow:hidden;}
+.mkt-hero details.mh-more > summary{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 13px;cursor:pointer;list-style:none;font-size:12.6px;font-weight:800;color:#1E3A8A;line-height:1.45;word-break:keep-all;overflow-wrap:anywhere;}
+.mkt-hero details.mh-more > summary::-webkit-details-marker{display:none;}
+.mkt-hero details.mh-more > summary::after{content:"▾";flex:0 0 auto;font-size:12px;color:#1D4ED8;}
+.mkt-hero details.mh-more[open] > summary::after{content:"▴";}
+.mkt-hero .mh-more-body{padding:2px 13px 12px;border-top:1px solid #E6EDF6;}
+.mkt-hero .mh-more-body > .ot-hero-rate{margin-top:10px;}
+.mkt-hero .mh-gloss-fold > .mh-gloss{margin:12px 0 0;padding:0 13px 13px;}
+
+/* ---- 3. 마켓 하단(첫 화면 밖 히어로 하단에서 이동): 메모 CTA + 피클 연결 한 줄 ---- */
+.mh-aux{display:flex;flex-wrap:wrap;justify-content:center;align-items:stretch;gap:8px 14px;max-width:52em;margin:14px auto 0;}
+.mh-aux .p6-memo-cta{flex:1 1 300px;min-width:0;margin:0;}
+.mh-aux .hero-connect{flex:0 1 auto;align-items:center;margin:0;}
+
+/* ---- 4. 첫 화면 CTA 우선순위 (모바일 390/360) ---- */
+@media (max-width:640px){
+  .mkt-hero{padding-top:16px;padding-bottom:8px;}
+  .mkt-hero .ax-diff{margin-top:8px;}
+  .mkt-hero .ax-hero-facts{gap:5px;margin-top:9px;}
+  .mkt-hero .mh-actions{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:7px;margin:12px 0 0;}
+  .mkt-hero .mh-actions .btn{width:100%;min-width:0;justify-content:center;padding:10px 8px;font-size:12.6px;line-height:1.3;white-space:normal;text-align:center;}
+  .mkt-hero .mh-actions .btn-primary{grid-column:1 / -1;padding:13px 12px;font-size:15px;font-weight:800;}
+  .mkt-hero .mh-actions .btn-hero-card{grid-column:1 / -1;padding:11px 8px;font-size:13px;}
+  .mkt-hero details.mh-more{margin-top:10px;}
+  .mkt-hero details.mh-more > summary{padding:9px 12px;font-size:12.2px;}
+  .mkt-section{padding-top:4px;}
+  .mkt-section .mkt-res{margin-top:10px;}
+}
+
+/* 내 명함 등록 버튼 — 세 번째 핵심 동선으로 살짝 강조 */
+.mkt-hero .mh-actions .btn-hero-card{border-color:#B08344;color:#7A4A0E;background:#FFFDF8;}
+.mkt-hero .mh-actions .btn-hero-card:hover{border-color:#8A641F;}
+
+/* 데스크톱: 1줄 차 = 핵심 CTA 2개(상담 신청 · 내 명함 등록), 2줄 차 = 보조 4개 */
+.mkt-hero .mh-actions-sub{margin-top:8px;}
+.mkt-hero .mh-actions-sub .btn{padding:10px 16px;font-size:13.2px;}
+
+/* ---- 5. 중복 문구 1회 노출 (HTML 문구는 그대로 유지) ---- */
+/* 5-1. 상단 오픈테스트 배너 ↔ 히어로 fact 1이 같은 문구 — 홈(마켓) 뷰에서는 배너 숨김 */
+body:has(#view-market:not([hidden])) .ot-banner{display:none;}
+/* 5-2. 마켓 제목(h2)과 같은 '지금 실제 상담 가능 1명 · 예시 9종' 상태 배지 — 1회만 */
+.mkt-res .mkt-flag{display:none;}
+/* 5-3. 공개 사례 kicker와 같은 공개 배지 — 1회만 */
+.p6-badges .p6-badge.is-public{display:none;}
+/* 5-4. 공개 사례 lead와 같은 본문 문단 — 1회만(제목·로그인 링크는 유지) */
+.p6-priv p{display:none;}
+
+@media (max-width:380px){
+  .mkt-hero{padding-top:12px;}
+  .mkt-hero .ax-diff{padding:9px 11px;}
+  .mkt-section .mkt-res{margin-top:7px;}
+}
+
+@media (max-width:640px){
+  .mkt-hero .mh-actions-sub{margin-top:7px;}
+  .mkt-hero .mh-actions-sub .btn{padding:10px 8px;font-size:12.6px;}
+}
