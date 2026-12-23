@@ -1,12 +1,12 @@
 /* AIDODO PRO (pro.aidodo.kr) — 홈 화면 앱(PWA) 서비스 워커
    화면(shell)은 캐시에서 먼저 열고, 페이지 이동은 네트워크를 먼저 시도합니다. */
-const CACHE = 'aidodo-pro-v49-20261223v2';
+const CACHE = 'aidodo-pro-v50-20261223v3';
 const SHELL = [
   '/',
   '/index.html',
   '/assets/site.css?v=20261221sales',
   '/assets/p6-cases.css?v=20261222p6',
-  '/assets/i18n.js?v=20261223v2',
+  '/assets/i18n.js?v=20261223v3',
   '/cases/',
   '/cases/index.html',
   '/ax-free-diagnosis/',
@@ -18,7 +18,7 @@ const SHELL = [
   '/assets/p6s-4.css?v=20261222p6',
   '/assets/p6s-5.css?v=20261222p6',
   '/assets/p6s-6.css?v=20261222p6',
-  '/assets/pro-clean.css?v=20261223v2',
+  '/assets/pro-clean.css?v=20261223v3',
   '/assets/p6j-1.js?v=20261222p6',
   '/assets/p6j-2.js?v=20261222p6',
   '/assets/p6j-3.js?v=20261222p6',

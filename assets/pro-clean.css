@@ -112,3 +112,32 @@ body:has(#view-market:not([hidden])) .ot-banner{display:none;}
   .ai-dev-actions .mh-actions .btn{width:100%;justify-content:center;text-align:center;}
   .ai-dev-body .p6-flow{padding-top:14px;margin-top:14px;}
 }
+
+/* ============================================================================
+   3차 정리 (2026-12-23) — 히어로에는 판크 연결 버튼 하나만 · AXC 반복 안내는
+   페이지 맨 아래 기본 접힘(#aiDevInfo)으로 이동 (문구 삭제 0건)
+   ============================================================================ */
+.mkt-hero.mkt-hero-solo{padding:14px 0 12px;}
+.mkt-hero.mkt-hero-solo .mh-actions-solo{display:flex;justify-content:center;margin:0;}
+.mkt-hero.mkt-hero-solo .mh-actions-solo .btn-hero-card{min-width:min(100%,360px);justify-content:center;padding:13px 26px;border-radius:14px;font-size:15px;font-weight:800;line-height:1.35;text-align:center;white-space:normal;}
+
+.ai-dev-hero .mh-kicker{display:inline-flex;align-items:center;gap:8px;margin:0;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);}
+.ai-dev-hero .mh-kicker::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gold);}
+.ai-dev-hero h1{margin:7px 0 0;font-size:clamp(21px,2.4vw,28px);font-weight:800;letter-spacing:-.04em;line-height:1.28;color:var(--navy);word-break:keep-all;}
+.ai-dev-hero h1 em{font-style:normal;background:linear-gradient(180deg,transparent 62%, rgba(176,131,68,.28) 62%);padding-bottom:2px;}
+.ai-dev-hero .ax-hero-facts{margin-top:10px;max-width:none;}
+.ai-dev-hero .mh-actions{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0;}
+.ai-dev-hero .mh-actions .btn{padding:10px 15px;font-size:13px;}
+
+.ai-dev-body .ax-ask{padding:16px 0 0;margin-top:16px;border-top:1px solid #E4EAF2;}
+.ai-dev-body .ax-ask > .container{max-width:none;padding-left:0;padding-right:0;}
+.ai-dev-body .ax-ask .ax-h{font-size:clamp(17px,2vw,22px);}
+
+@media (max-width:640px){
+  .mkt-hero.mkt-hero-solo{padding:12px 0 6px;}
+  .mkt-hero.mkt-hero-solo .mh-actions-solo{display:block;margin:0;}
+  .mkt-hero.mkt-hero-solo .mh-actions-solo .btn-hero-card{width:100%;padding:13px 12px;font-size:14px;}
+  .ai-dev-hero .mh-actions{display:grid;grid-template-columns:minmax(0,1fr);gap:7px;}
+  .ai-dev-hero .mh-actions .btn{width:100%;justify-content:center;text-align:center;}
+  .ai-dev-body .ax-ask{padding-top:13px;margin-top:13px;}
+}
